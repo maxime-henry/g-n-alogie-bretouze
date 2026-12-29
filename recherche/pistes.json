@@ -37,36 +37,45 @@
       "question": "D'où viennent les Bretouze, en Ardèche ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'après ses âges et son acte de décès. L'acte de décès de Mathieu, son père, ne dit pas d'où il vient. Le lieu exact et la paroisse restent inconnus.",
+      "reponse_actuelle": "De La Voulte. « St Michel » est le domaine de Saint-Michel, dans cette paroisse : Mathieu y vit de 1769 à 1786 au moins, et son père Jean y meurt en 1779. La famille passe le Rhône vers 1787-1789, pour la grange de Giton. On ne sait pas encore d'où venait Jean, né vers 1708.",
       "candidats": [],
       "indices_pour": [
         "L'acte de décès de 1836 dit « St Michel (Ardèche) ».",
         "Une famille Bretouse vit à La Voulte : Pierre et Magdelaine Nas ont une fille en novembre 1771, mariée en 1794 à Jean Charles Bastier. Un Mathieu Bretouse, 62 ans, est l'oncle de la mariée (acte lu).",
         "Le père de Louise Bastier a un acte de décès délivré à La Voulte : les deux familles pouvaient se connaître là-bas.",
-        "Table des mariages de La Voulte, 1792-1802 : Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII. Table des décès : Marie Anne Bretouse, 10 juillet 1793. Actes non lus."
+        "Table des mariages de La Voulte, 1792-1802 : Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII. Table des décès : Marie Anne Bretouse, 10 juillet 1793. Actes non lus.",
+        "Mariage de Mathieu et de Marianne Desenfants, La Voulte, 8 juin 1779.",
+        "Saint-Michel et les Gonnettes, où vivent les deux frères, sont encore des lieux de La Voulte (IGN)."
       ],
-      "indices_contre": [
-        "Le lien entre Mathieu de La Voulte et Mathieu de Livron n'est pas prouvé.",
-        "La Voulte n'est pas Saint-Michel."
-      ],
+      "indices_contre": ["Aucun acte ne dit où sont nés Jean et Mathieu."],
       "actes_lus": [
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet",
         "mariage-1805-bretouze-bastier",
         "naissance-1808-jean-pierre",
         "deces-1803-mathieu",
-        "mariage-1794-bastier-bretouse"
+        "mariage-1794-bastier-bretouse",
+        "mariage-1769-bretouze-usson",
+        "mariages-1769-catherine-pierre",
+        "bapteme-1771-anne-marie-bretouze",
+        "sepulture-1779-jean-bretouze",
+        "mariage-1779-bretouze-desenfants",
+        "bapteme-1779-antoine",
+        "bapteme-1781-marie-catherine",
+        "bapteme-1783-jean-pierre",
+        "bapteme-1786-marie",
+        "bapteme-1789-marianne-giton",
+        "bapteme-1790-jacques"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Chercher Antoine Bretouze, vivant à Livron en 1807 (question « antoine-livron ») : son mariage ou son décès peut nommer une paroisse d'Ardèche."
+          "texte": "La Voulte, 1747-1760 puis 1735-1748 : mariage de Jean Bretouze et de Marianne Malaval, baptêmes de Mathieu, Pierre et Catherine.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/1"
         },
+        { "texte": "Chercher les Malaval : un « Sr. Jean Jacques Malaval » de La Voulte est parrain en 1789." },
         {
-          "texte": "Aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Les registres de l'Ardèche se lisent en ligne, sans inscription."
-        },
-        {
-          "texte": "La Voulte, mariage de Jean Bretouse et de Marguerite Boissier, 10 ventôse an VIII (1er mars 1800) : l'acte peut nommer Mathieu parmi les parents.",
+          "texte": "La Voulte, mariage de Jean Bretouse et de Marguerite Boissier, 10 ventôse an VIII.",
           "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/1"
         }
       ]
@@ -91,9 +100,12 @@
       "statut": "ouverte",
       "reponse_actuelle": "Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé. Aucun mariage d’Antoine à Livron de 1792 à 1822 (tables lues). Aucun Bretouze à Livron de 1792 à l’an X dans les tables.",
       "candidats": [],
-      "indices_pour": ["Voir le rapprochement « jean-pierre-1807-pierre »."],
+      "indices_pour": [
+        "Voir le rapprochement « jean-pierre-1807-pierre ».",
+        "Un Antoine, fils de Mathieu et de Marianne Desenfants, est baptisé à La Voulte le 21 septembre 1779."
+      ],
       "indices_contre": [],
-      "actes_lus": ["deces-1807-jean-pierre", "naissance-1805-jean-pierre"],
+      "actes_lus": ["deces-1807-jean-pierre", "naissance-1805-jean-pierre", "bapteme-1779-antoine"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
@@ -107,25 +119,30 @@
       "question": "D'où venait Marianne Desenfants, mère de Pierre ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Le nom Desenfants est retenu par le responsable depuis le 29 décembre 2026, avec la variante Desenfans. « desenfans » en un mot dans le décès de Mathieu (1803), « des enfants » en deux mots dans le mariage de Pierre (1805). Ses parents, son origine et son décès restent inconnus.",
+      "reponse_actuelle": "De la paroisse de Saint-Maurice, pas encore située. Elle a 27 ans en juin 1779 et vit à La Voulte depuis environ cinq ans. Ses parents sont Jacques Desenfants et Marianne Payot. Son décès reste inconnu.",
       "candidats": [],
       "indices_pour": [
         "Deux actes différents, à treize mois d'écart, donnent le même nom.",
-        "La relecture agrandie de l'acte de 1805 donne nettement « des enfants », sans autre lecture plausible."
+        "La relecture agrandie de l'acte de 1805 donne nettement « des enfants », sans autre lecture plausible.",
+        "Le nom est écrit de la même façon à La Voulte, de 1779 à 1790."
       ],
       "indices_contre": [
-        "Les deux actes sont écrits par le même adjoint, Jean Peyre : il a pu noter deux fois le nom comme il l'entendait.",
-        "La fin du nom est surchargée dans l'acte de 1803.",
         "Aucun décès Desenfants à la lettre D des tables de Livron, de l'an XI à 1822. Elle a pu mourir ailleurs, plus tard, ou être inscrite sous un autre nom."
       ],
-      "actes_lus": ["deces-1803-mathieu", "mariage-1805-bretouze-bastier"],
+      "actes_lus": [
+        "deces-1803-mathieu",
+        "mariage-1805-bretouze-bastier",
+        "mariage-1779-bretouze-desenfants",
+        "bapteme-1790-jacques"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Chercher le mariage d'Antoine Bretouze (question « antoine-livron ») : s'il est le fils de Mathieu, l'acte nomme aussi sa mère, peut-être sous une autre orthographe et avec un lieu."
+          "texte": "Situer Saint-Maurice. En Ardèche : Saint-Maurice-en-Chalencon, Saint-Maurice-d'Ardèche, Saint-Maurice-d'Ibie. Chercher son baptême vers 1752."
         },
         {
-          "texte": "En Ardèche, chercher le mariage Bretouze-Desenfants avant 1785 environ, autour de Saint-Michel-de-Chabrillanoux et de La Voulte, sous Desenfants, Desenfans, Dezenfans ou Enfant."
+          "texte": "Relire le baptême de Jacques, 1790 : la paroisse du parrain Jacques Desenfants, peut-être Baix.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/222"
         },
         {
           "texte": "Lire la vue 23 de la table 1813-1822 (début des décès à la lettre B), au cas où elle serait inscrite sous Bretouze, puis la table 1823-1832.",
@@ -141,31 +158,38 @@
       "question": "D'où viennent Jean Pierre Bastier et Constance Mesen, parents de Louise ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "De La Voulte, très probablement. Un couple du même nom y a un fils, Jean Charles, né le 5 janvier 1767 « dans les [îles] ». Jean Pierre est mort avant avril 1794, sans doute avant septembre 1792. Le baptême de Louise reste à trouver.",
+      "reponse_actuelle": "Des îles du Rhône, paroisse de La Voulte, côté Dauphiné. Ils vivent à la grange de Gary en 1771 et 1777. Jean Pierre meurt aux Petits Robins le 28 avril 1787, à environ 50 ans. La famille de Constance serait d'Allex. Le baptême de Louise n'est pas sûr : une Marie Louise naît en 1768, mais elle paraît trop âgée.",
       "candidats": [],
       "indices_pour": [
         "Le mariage de Jean Charles Bastier à La Voulte, en 1794, nomme les deux parents.",
-        "Aucun Bastier dans les tables des décès de La Voulte de septembre 1792 à 1812 : le père de Louise serait mort avant, sous l'Ancien Régime."
+        "Aucun Bastier dans les tables des décès de La Voulte de septembre 1792 à 1812 : le père de Louise serait mort avant, sous l'Ancien Régime.",
+        "Parrains et marraines Mezen d'Allex, en 1771 et 1777."
       ],
       "indices_contre": [
         "Le baptême de Jean Charles, daté du 6 janvier 1767, n'est pas à sa place dans le registre catholique : la page de janvier 1767 (vue 130) passe du 5 au 7 janvier."
       ],
-      "actes_lus": ["mariage-1805-bretouze-bastier", "mariage-1794-bastier-bretouse"],
+      "actes_lus": [
+        "mariage-1805-bretouze-bastier",
+        "mariage-1794-bastier-bretouse",
+        "bapteme-1768-marie-louise-bastier",
+        "bapteme-1771-jean-jacques-bastier",
+        "bapteme-1777-jean-antoine-bastier",
+        "sepulture-1787-jean-pierre-bastier",
+        "mariage-1789-chauvet-bastier",
+        "bapteme-1790-jean-jacques-chauvet"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Registre paroissial de La Voulte, 1773-1782 (287 vues) : baptême de Louise et sépulture de Jean Pierre, d'après les noms en marge. Continuer dans 1783-1792 (295 vues).",
-          "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/1"
+          "texte": "Livron et Allex, vers 1778-1784 : baptême d'une Louise Bastier plus jeune que celle de 1768."
+        },
+        { "texte": "Décès de Louise à Livron après 1836 : son âge dira laquelle est la bonne." },
+        {
+          "texte": "Allex, avant 1767 : mariage de Jean Pierre Bastier et de Constance Mezen, qui nommerait leurs parents. Sinon La Voulte, registres 1747-1760 et 1761-1766."
         },
         {
-          "texte": "Registre 1761-1772 (295 vues) : baptêmes de 1767 à 1772. Vues 128, 130 à 133, 140 et 151 déjà lues.",
-          "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/1"
-        },
-        {
-          "texte": "Si rien ne vient, regarder les paroisses voisines et les registres protestants. « Les îles » peuvent être celles du Rhône."
-        },
-        {
-          "texte": "Mariage de Jean Pierre Bastier et de Constance Mesen, avant 1767 : registres 1747-1760, puis 1761-1772."
+          "texte": "La Voulte, 1779-1780 : le bas des pages de droite n'a pas été relu en entier, les marges sont cachées par la reliure.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/164"
         }
       ]
     },
@@ -240,7 +264,8 @@
       "candidats": [],
       "indices_pour": [
         "Jeton est un lieu-dit habité de Livron (IGN, 44.8057, 4.8113), déjà sur la carte de 1950, à 700 m environ des Petits Robins où naît Martial en 1912. Giton et Jeton se prononcent presque pareil.",
-        "Couthiol est un lieu-dit habité de Livron (IGN, 44.7845, 4.8417). La carte de Cassini écrit à cet endroit un nom lu « Couthole »."
+        "Couthiol est un lieu-dit habité de Livron (IGN, 44.7845, 4.8417). La carte de Cassini écrit à cet endroit un nom lu « Couthole ».",
+        "En mars 1789, Giton est une « grange […] aux isles dud. Lavoulte a la part du dauphiné » : donc sur la rive de Livron, près du Rhône, comme Jeton."
       ],
       "indices_contre": [
         "Aucun « Giton » dans les noms de lieux de l'IGN autour de Livron, ni sur les extraits de Cassini et d'état-major regardés.",
@@ -251,7 +276,8 @@
         "deces-1803-mathieu",
         "naissance-1805-jean-pierre",
         "deces-1836-bretouze",
-        "mariage-1836-bretouze-favet"
+        "mariage-1836-bretouze-favet",
+        "bapteme-1789-marianne-giton"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [

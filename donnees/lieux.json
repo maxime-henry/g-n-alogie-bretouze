@@ -46,7 +46,7 @@
     "genre": "hameau",
     "lat": 44.8014,
     "lon": 4.8182,
-    "texte": "[[personne:martial-joseph-bretouze-1912|Martial]] y naît le 20 novembre 1912. « Les Robins » figurent déjà sur la carte de Cassini, au XVIIIe siècle.",
+    "texte": "[[personne:martial-joseph-bretouze-1912|Martial]] y naît le 20 novembre 1912. « Les Robins » figurent déjà sur la carte de Cassini, au XVIIIe siècle. [[personne:jean-pierre-bastier|Jean Pierre Bastier]] y meurt en 1787 : le hameau dépendait alors de la paroisse de La Voulte, de l'autre côté du Rhône.",
     "maison": ["bretouze"],
     "familles": ["bretouze"]
   },
@@ -67,6 +67,25 @@
     "lat": 44.6946,
     "lon": 4.8177,
     "texte": "Les parents de [[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] y vivent en 1876, au mariage de leur fille.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "la-voulte": {
+    "nom": "La Voulte-sur-Rhône",
+    "commune": "La Voulte-sur-Rhône",
+    "genre": "bourg",
+    "lat": 44.7996,
+    "lon": 4.7829,
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
+  },
+  "saint-michel": {
+    "nom": "Saint-Michel",
+    "commune": "La Voulte-sur-Rhône",
+    "genre": "hameau",
+    "lat": 44.8139,
+    "lon": 4.7976,
+    "texte": "Grange, domaine ou mas, selon les actes. [[personne:mathieu-bretouze|Mathieu Bretouze]] y vit de 1769 à 1786 au moins, et son père [[personne:jean-bretouze-d1779|Jean]] y meurt en 1779. C'est le « St Michel (Ardèche) » de l'acte de 1836.",
     "maison": ["bretouze"],
     "familles": ["bretouze"]
   }

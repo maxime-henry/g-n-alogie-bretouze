@@ -146,7 +146,10 @@
 1 REFN pierre-bretouze-1785
 1 BIRT
 2 DATE ABT 1785
-2 PLAC Saint-Michel, Ardèche, Auvergne-Rhône-Alpes, France
+2 PLAC Saint-Michel, La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8139
+4 LONG E4.7976
 1 DEAT
 2 DATE 21 APR 1836
 2 PLAC Giton, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
@@ -191,6 +194,7 @@
 1 OCCU Cultivateur
 2 DATE 29 DEC 1803
 2 PLAC Giton, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F11@
 1 FAMS @F9@
 0 @I18@ INDI
 1 NAME Marianne /Desenfants/
@@ -198,6 +202,9 @@
 2 SURN Desenfants
 1 SEX F
 1 REFN marianne-desenfants
+1 BIRT
+2 DATE ABT 1752
+1 FAMC @F12@
 1 FAMS @F9@
 0 @I19@ INDI
 1 NAME Jean Pierre /Bastier/
@@ -205,8 +212,14 @@
 2 SURN Bastier
 1 SEX M
 1 REFN jean-pierre-bastier
+1 BIRT
+2 DATE ABT 1737
 1 DEAT
-2 DATE BEF 5 FEB 1805
+2 DATE 28 APR 1787
+2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8014
+4 LONG E4.8182
 1 FAMS @F10@
 0 @I20@ INDI
 1 NAME Constance /Mezent/
@@ -215,6 +228,44 @@
 1 SEX F
 1 REFN constance-mezent
 1 FAMS @F10@
+0 @I21@ INDI
+1 NAME Jean /Bretouze/
+2 GIVN Jean
+2 SURN Bretouze
+1 SEX M
+1 REFN jean-bretouze-d1779
+1 BIRT
+2 DATE ABT 1708
+1 DEAT
+2 DATE 23 FEB 1779
+2 PLAC Saint-Michel, La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8139
+4 LONG E4.7976
+1 FAMS @F11@
+0 @I22@ INDI
+1 NAME Marianne /Malaval/
+2 GIVN Marianne
+2 SURN Malaval
+1 SEX F
+1 REFN marianne-malaval
+1 DEAT
+2 DATE BEF 24 JAN 1769
+1 FAMS @F11@
+0 @I23@ INDI
+1 NAME Jacques /Desenfants/
+2 GIVN Jacques
+2 SURN Desenfants
+1 SEX M
+1 REFN jacques-desenfants
+1 FAMS @F12@
+0 @I24@ INDI
+1 NAME Marianne /Payot/
+2 GIVN Marianne
+2 SURN Payot
+1 SEX F
+1 REFN marianne-payot
+1 FAMS @F12@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -271,8 +322,22 @@
 1 HUSB @I17@
 1 WIFE @I18@
 1 CHIL @I13@
+1 MARR
+2 DATE 8 JUN 1779
+2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7996
+4 LONG E4.7829
 0 @F10@ FAM
 1 HUSB @I19@
 1 WIFE @I20@
 1 CHIL @I14@
+0 @F11@ FAM
+1 HUSB @I21@
+1 WIFE @I22@
+1 CHIL @I17@
+0 @F12@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I18@
 0 TRLR

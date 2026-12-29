@@ -20,10 +20,15 @@
   "pierre-bretouze-1785": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fils de Mathieu Bretouze, né à « St Michel (Ardèche) » entre 1781 et 1785 environ : les âges varient d'un acte à l'autre. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton en 1836.",
+    "texte": "Fils de Mathieu Bretouze et de Marianne Desenfants, né à « St Michel (Ardèche) » : le domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Un Jean Pierre, fils du même couple, y naît le 12 février 1783. C'est sans doute lui, mais ce n'est pas encore confirmé. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton en 1836.",
     "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés et morts en janvier 1816. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808)."
   },
-  "louise-bastier": { "preuve": "acte", "vivant": false },
+  "louise-bastier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fille de Jean Pierre Bastier et de Constance Mezen, qui vivent aux îles de La Voulte. Majeure à son mariage, en 1805.",
+    "aChercher": "Son baptême. Une Marie Louise, fille des mêmes parents, naît en 1768 : elle paraît trop âgée, car Louise a des enfants jusqu'en 1816."
+  },
   "francois-favet": { "preuve": "acte", "vivant": false },
   "marie-liou": {
     "preuve": "acte",
@@ -33,15 +38,51 @@
   "mathieu-bretouze": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Le plus ancien Bretouze trouvé jusqu'ici. Cultivateur, il demeure à Giton et meurt à minuit, à 76 ans, d'après l'acte du 29 décembre 1803 (7 nivôse an XII). Son fils Pierre et un voisin, Étienne Chambon, déclarent le décès.",
-    "aChercher": "Son lieu de naissance : l'acte de décès ne le dit pas.",
-    "enfantsConnus": "Pierre ; Marie, mariée à Livron en 1811 à Jean François Metiffiot."
+    "texte": "Laboureur au domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Il épouse Marguerite Usson le 24 janvier 1769, le jour où son frère et sa sœur se marient aussi. Veuf en 1778, il épouse Marianne Desenfants en juin 1779. La famille passe le Rhône : elle est à la grange de Giton en mars 1789. Il y meurt fin décembre 1803, à 76 ans d'après l'acte.",
+    "aChercher": "Son baptême. Il serait né vers 1727 ou vers 1732, selon les actes.",
+    "enfantsConnus": "Avec Marianne : Antoine (1779), Marie Catherine (1781-1782), Jean Pierre (1783), Marie (1786, mariée à Livron en 1811 à Jean François Metiffiot), Marianne (1789, morte le lendemain) et Jacques (1790).",
+    "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas."
   },
-  "marianne-desenfants": { "preuve": "acte", "vivant": false, "aChercher": "Son origine et son décès, encore inconnus." },
-  "jean-pierre-bastier": { "preuve": "acte", "vivant": false, "aChercher": "Son acte de décès, délivré à La Voulte, en Ardèche." },
+  "marianne-desenfants": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "Quelle paroisse de Saint-Maurice, et son décès.",
+    "texte": "Elle a 27 ans à son mariage, le 8 juin 1779, à La Voulte. Elle est née à Saint-Maurice et vit à La Voulte depuis cinq ans environ."
+  },
+  "jean-pierre-bastier": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "Son mariage, avant 1767, peut-être à Allex.",
+    "texte": "Il vit sur les îles du Rhône, à la grange de Gary, « à la part du Dauphiné ». Il meurt le 28 avril 1787 aux [[lieu:petits-robins|Petits Robins]], à environ 50 ans. Martial, son lointain descendant, naît dans ce hameau en 1912.",
+    "enfantsConnus": "Marie Louise (1768), Jean Jacques (1771), Jean Antoine (1777) et Marguerite, mariée en 1789. Sans doute aussi Jean Charles (1767)."
+  },
   "constance-mezent": {
     "preuve": "acte",
     "vivant": false,
-    "aChercher": "L'orthographe de son nom, difficile à lire dans l'acte de 1805."
+    "aChercher": "Son baptême et son mariage, peut-être à Allex.",
+    "texte": "Son nom est écrit mezen, mezens, mezene ou mezande dans les actes de La Voulte : Mezen est la lecture la plus sûre. Deux marraines de ses enfants, Marie et Magdeleine Mezen, viennent d'Allex, en Drôme. Veuve en 1787, elle vit encore au mariage de Louise en 1805."
+  },
+  "jean-bretouze-d1779": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Le plus ancien Bretouze trouvé. Il meurt le 23 février 1779 à la grange de [[lieu:saint-michel|Saint-Michel]], à La Voulte, à environ 71 ans.",
+    "aChercher": "Son origine et son mariage, dans les registres d'avant 1760."
+  },
+  "marianne-malaval": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mère de Mathieu, de Pierre et de Catherine. Elle est morte avant le triple mariage de ses enfants, en janvier 1769.",
+    "aChercher": "Son décès et ses parents."
+  },
+  "jacques-desenfants": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il assiste au mariage de sa fille Marianne, à La Voulte, en juin 1779. Il ne sait pas signer.",
+    "aChercher": "Sa paroisse, Saint-Maurice."
+  },
+  "marianne-payot": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "Tout, sauf son nom, donné au mariage de sa fille en 1779."
   }
 }

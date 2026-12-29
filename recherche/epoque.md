@@ -50,3 +50,16 @@ Coordonnées : IGN, BD Topo, Géoplateforme.
 - **Soie** : où travaillait Flavie Imbert en 1902 ? Le recensement de Livron de 1901 ou de 1906 pourrait nommer son employeur.
 - **1914-1918** : le registre matricule d'Émile Joseph, classe 1898, aux Archives de la Drôme.
 - **1940** : retrouver le parcours du 11e régiment de zouaves. Rien de sûr trouvé en ligne ; voir la piste `carnet-de-captivite`.
+
+## Les lieux-dits de La Voulte, 1767-1792
+
+Lus dans les registres paroissiaux. Points d'après l'IGN.
+
+| Nom dans les actes | Aujourd'hui | Actes |
+|---|---|---|
+| Grange, domaine, mas de Saint-Michel | Saint-Michel, La Voulte, 44.8139, 4.7976 | 1769 à 1787 |
+| Mas, lieu des Gonnettes | les Gonnettes, La Voulte, 44.8117, 4.7923 | 1778, 1779 |
+| Grange de Garri, de Gary, aux îles, côté Dauphiné | **Pas confirmé.** Peut-être Gary, à Livron, 44.8096, 4.8208 | 1771, 1777 |
+| Petits Robins « en Dauphiné, paroisse de La Voulte » | Les Petits Robins, Livron | 1787 |
+| Grange de Giton, aux îles, côté Dauphiné | Pas situé, voir la piste `situer-giton` | 1789 |
+| Domaine de [Donzol], en Dauphiné | Pas situé | 1790 |

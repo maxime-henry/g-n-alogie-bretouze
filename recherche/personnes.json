@@ -210,10 +210,23 @@
       "sexe": "M",
       "naissance": "vers 1727 (76 ans en décembre 1803)",
       "deces": "29 décembre 1803 (7 nivôse an XII), Livron-sur-Drôme",
-      "lieux": ["Livron-sur-Drôme, Giton"],
-      "variantes": [],
-      "note": "Cultivateur. Lieu de naissance inconnu.",
-      "actes": ["deces-1803-mathieu", "mariage-1805-bretouze-bastier", "mariage-1811-metifiot-bretouze"]
+      "lieux": ["Saint-Michel, La Voulte-sur-Rhône (1769-1786)", "Livron-sur-Drôme, Giton (dès 1789)"],
+      "variantes": ["Mathieu Augustin (mariage de 1769)"],
+      "note": "Laboureur, puis cultivateur. Marié deux fois. Lieu de naissance inconnu.",
+      "actes": [
+        "mariage-1769-bretouze-usson",
+        "sepulture-1778-marguerite-usson",
+        "mariage-1779-bretouze-desenfants",
+        "bapteme-1779-antoine",
+        "bapteme-1781-marie-catherine",
+        "bapteme-1783-jean-pierre",
+        "bapteme-1786-marie",
+        "bapteme-1789-marianne-giton",
+        "bapteme-1790-jacques",
+        "deces-1803-mathieu",
+        "mariage-1805-bretouze-bastier",
+        "mariage-1811-metifiot-bretouze"
+      ]
     },
     {
       "id": "bretouze-jean-pierre-livron-1807",
@@ -256,24 +269,47 @@
       "prenom": "Marianne",
       "nom": "Desenfants",
       "sexe": "F",
-      "naissance": null,
+      "naissance": "vers 1752, Saint-Maurice (paroisse à situer)",
       "deces": null,
       "lieux": [],
-      "variantes": ["desenfans (décès de Mathieu, 1803)", "des enfants (mariage de 1805)"],
+      "variantes": [
+        "desenfans (décès de Mathieu, 1803)",
+        "des enfants (mariage de 1805)",
+        "desenfants, desanfans, desanfant (1779-1790)"
+      ],
       "note": "Veuve de Mathieu, vivante en février 1805. Nom retenu par le responsable le 29 décembre 2026, d'après deux actes concordants.",
-      "actes": ["deces-1803-mathieu", "mariage-1805-bretouze-bastier", "mariage-1811-metifiot-bretouze"]
+      "actes": [
+        "mariage-1779-bretouze-desenfants",
+        "bapteme-1779-antoine",
+        "bapteme-1781-marie-catherine",
+        "bapteme-1783-jean-pierre",
+        "bapteme-1786-marie",
+        "bapteme-1789-marianne-giton",
+        "bapteme-1790-jacques",
+        "deces-1803-mathieu",
+        "mariage-1805-bretouze-bastier",
+        "mariage-1811-metifiot-bretouze"
+      ]
     },
     {
       "id": "bastier-jean-pierre",
       "prenom": "Jean Pierre",
       "nom": "Bastier",
       "sexe": "M",
-      "naissance": null,
-      "deces": "avant le 23 avril 1794, sans doute avant septembre 1792",
-      "lieux": ["La Voulte-sur-Rhône"],
+      "naissance": "vers 1737",
+      "deces": "28 avril 1787, Les Petits Robins (Livron), paroisse de La Voulte",
+      "lieux": ["îles de La Voulte, grange de Gary (1771-1777)", "Les Petits Robins (1787)"],
       "variantes": [],
-      "note": "Dit défunt au mariage de son fils Jean Charles, en 1794. Absent des tables des décès de La Voulte depuis septembre 1792. La copie de son acte de décès a été délivrée à La Voulte en 1805.",
-      "actes": ["mariage-1794-bastier-bretouse", "mariage-1805-bretouze-bastier"]
+      "note": "Il ne sait pas signer.",
+      "actes": [
+        "bapteme-1768-marie-louise-bastier",
+        "bapteme-1771-jean-jacques-bastier",
+        "bapteme-1777-jean-antoine-bastier",
+        "sepulture-1787-jean-pierre-bastier",
+        "mariage-1789-chauvet-bastier",
+        "mariage-1794-bastier-bretouse",
+        "mariage-1805-bretouze-bastier"
+      ]
     },
     {
       "id": "mezent-constance",
@@ -282,10 +318,25 @@
       "sexe": "F",
       "naissance": null,
       "deces": null,
-      "lieux": ["La Voulte-sur-Rhône"],
-      "variantes": ["Mesen (trois fois en 1794)", "[Mezent] (1805)"],
-      "note": "Consent au mariage de son fils en 1794. Veuve, vivante en février 1805. Le nom se lit nettement « mesen » en 1794 : peut-être Mézen.",
-      "actes": ["mariage-1794-bastier-bretouse", "mariage-1805-bretouze-bastier"]
+      "lieux": ["îles de La Voulte, grange de Gary"],
+      "variantes": [
+        "Mesen (trois fois en 1794)",
+        "[Mezent] (1805)",
+        "mezens (1771)",
+        "mezen (1777)",
+        "mezande (1789)",
+        "mezene (1790)"
+      ],
+      "note": "Veuve en 1787, vivante en février 1805. Sa famille serait d'Allex : deux marraines Mezen en viennent. Lecture la plus sûre : Mezen.",
+      "actes": [
+        "bapteme-1768-marie-louise-bastier",
+        "bapteme-1771-jean-jacques-bastier",
+        "bapteme-1777-jean-antoine-bastier",
+        "mariage-1789-chauvet-bastier",
+        "bapteme-1790-jean-jacques-chauvet",
+        "mariage-1794-bastier-bretouse",
+        "mariage-1805-bretouze-bastier"
+      ]
     },
     {
       "id": "bastier-jean-charles-1767",
@@ -309,7 +360,7 @@
       "lieux": ["La Voulte-sur-Rhône"],
       "variantes": ["Brethouse"],
       "note": "",
-      "actes": ["mariage-1794-bastier-bretouse"]
+      "actes": ["bapteme-1771-anne-marie-bretouze", "mariage-1794-bastier-bretouse"]
     },
     {
       "id": "bretouse-pierre-la-voulte",
@@ -321,7 +372,13 @@
       "lieux": ["La Voulte-sur-Rhône"],
       "variantes": [],
       "note": "Vivant en avril 1794. Il ne sait pas signer.",
-      "actes": ["mariage-1794-bastier-bretouse"]
+      "actes": [
+        "mariages-1769-catherine-pierre",
+        "bapteme-1771-anne-marie-bretouze",
+        "bapteme-1783-jean-pierre",
+        "bapteme-1786-marie",
+        "mariage-1794-bastier-bretouse"
+      ]
     },
     {
       "id": "nas-magdelaine",
@@ -332,8 +389,12 @@
       "deces": null,
       "lieux": ["La Voulte-sur-Rhône"],
       "variantes": [],
-      "note": "Vivante en avril 1794.",
-      "actes": ["mariage-1794-bastier-bretouse"]
+      "note": "Vivante en avril 1794. Fille de Jean Nas et d'Élisabeth Touloumet.",
+      "actes": [
+        "mariages-1769-catherine-pierre",
+        "bapteme-1771-anne-marie-bretouze",
+        "mariage-1794-bastier-bretouse"
+      ]
     },
     {
       "id": "bretouse-mathieu-la-voulte",
@@ -348,16 +409,250 @@
       "actes": ["mariage-1794-bastier-bretouse"]
     },
     {
+      "id": "bretouze-jean-d1779",
+      "prenom": "Jean",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1708 (environ [71] ans en 1779)",
+      "deces": "23 février 1779, Saint-Michel, La Voulte-sur-Rhône",
+      "lieux": ["Saint-Michel, La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "Père de Mathieu, Pierre et Catherine.",
+      "actes": [
+        "mariage-1769-bretouze-usson",
+        "mariages-1769-catherine-pierre",
+        "bapteme-1771-anne-marie-bretouze",
+        "sepulture-1779-jean-bretouze",
+        "mariage-1779-bretouze-desenfants"
+      ]
+    },
+    {
+      "id": "malaval-marianne",
+      "prenom": "Marianne",
+      "nom": "Malaval",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant le 24 janvier 1769",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": ["marie anne malaval (1769)", "marianne maleval (1779)"],
+      "note": "",
+      "actes": ["mariage-1769-bretouze-usson", "mariages-1769-catherine-pierre", "mariage-1779-bretouze-desenfants"]
+    },
+    {
+      "id": "desenfants-jacques",
+      "prenom": "Jacques",
+      "nom": "Desenfants",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": ["desanfant"],
+      "note": "Présent au mariage de sa fille en juin 1779. Il ne sait pas signer.",
+      "actes": ["mariage-1779-bretouze-desenfants"]
+    },
+    {
+      "id": "payot-marianne",
+      "prenom": "Marianne",
+      "nom": "Payot",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1779-bretouze-desenfants"]
+    },
+    {
+      "id": "usson-marguerite",
+      "prenom": "Marguerite",
+      "nom": "Usson",
+      "sexe": "F",
+      "naissance": "vers 1740, La Voulte",
+      "deces": "2 novembre 1778, La Voulte",
+      "lieux": ["La Voulte-sur-Rhône", "Lyon, avant 1769"],
+      "variantes": ["Husson"],
+      "note": "Première femme de Mathieu.",
+      "actes": ["mariage-1769-bretouze-usson", "sepulture-1778-marguerite-usson"]
+    },
+    {
+      "id": "bretouze-catherine",
+      "prenom": "Catherine",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Royas"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariages-1769-catherine-pierre", "bapteme-1771-anne-marie-bretouze"]
+    },
+    {
+      "id": "crespin-jacques",
+      "prenom": "Jacques",
+      "nom": "Crespin",
+      "sexe": "M",
+      "naissance": "vers 1739",
+      "deces": null,
+      "lieux": ["Royas"],
+      "variantes": ["Crépin"],
+      "note": "Ménager. Témoin en 1794, à 55 ans. Il signe.",
+      "actes": ["mariages-1769-catherine-pierre"]
+    },
+    {
+      "id": "bretouze-francoise",
+      "prenom": "Françoise",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "Dite sœur de Marianne au baptême de 1789. Son baptême n'est pas trouvé.",
+      "actes": ["bapteme-1789-marianne-giton"]
+    },
+    {
+      "id": "bastier-marie-louise-1768",
+      "prenom": "Marie Louise",
+      "nom": "Bastier",
+      "sexe": "F",
+      "naissance": "28 novembre 1768, îles de La Voulte",
+      "deces": null,
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1768-marie-louise-bastier"]
+    },
+    {
+      "id": "bastier-jean-jacques-1771",
+      "prenom": "Jean Jacques",
+      "nom": "Bastier",
+      "sexe": "M",
+      "naissance": "mars 1771, grange de Gary, îles de La Voulte",
+      "deces": null,
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1771-jean-jacques-bastier"]
+    },
+    {
+      "id": "bastier-jean-antoine-1777",
+      "prenom": "Jean Antoine",
+      "nom": "Bastier",
+      "sexe": "M",
+      "naissance": "30 mars 1777 environ, grange de Garri, îles de La Voulte",
+      "deces": null,
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1777-jean-antoine-bastier"]
+    },
+    {
+      "id": "bastier-marguerite",
+      "prenom": "Marguerite",
+      "nom": "Bastier",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["îles de La Voulte, côté Dauphiné"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1789-chauvet-bastier", "bapteme-1790-jean-jacques-chauvet"]
+    },
+    {
+      "id": "chauvet-jacob",
+      "prenom": "Jacob",
+      "nom": "Chauvet",
+      "sexe": "M",
+      "naissance": "vers 1754",
+      "deces": null,
+      "lieux": ["îles de La Voulte, côté Dauphiné"],
+      "variantes": ["Chouvet"],
+      "note": "Il signe. Témoin en 1794, à 40 ans.",
+      "actes": ["mariage-1789-chauvet-bastier", "bapteme-1790-jean-jacques-chauvet"]
+    },
+    {
+      "id": "chauvet-jean-jacques-1790",
+      "prenom": "Jean Jacques",
+      "nom": "Chauvet",
+      "sexe": "M",
+      "naissance": "26 octobre 1790, îles de La Voulte, côté Dauphiné",
+      "deces": null,
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1790-jean-jacques-chauvet"]
+    },
+    {
+      "id": "bretouze-antoine-1779",
+      "prenom": "Antoine",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "20 septembre 1779, Saint-Michel, La Voulte-sur-Rhône",
+      "deces": null,
+      "lieux": ["Saint-Michel, La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1779-antoine"]
+    },
+    {
+      "id": "bretouze-marie-catherine-1781",
+      "prenom": "Marie Catherine",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "12 juillet 1781, Saint-Michel, La Voulte-sur-Rhône",
+      "deces": "20 avril 1782, Saint-Michel, La Voulte-sur-Rhône",
+      "lieux": ["Saint-Michel, La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1781-marie-catherine"]
+    },
+    {
+      "id": "bretouze-jean-pierre-1783",
+      "prenom": "Jean Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "12 février 1783, Saint-Michel, La Voulte-sur-Rhône",
+      "deces": null,
+      "lieux": ["Saint-Michel, La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1783-jean-pierre"]
+    },
+    {
       "id": "bretouze-marie-1786",
       "prenom": "Marie",
       "nom": "Bretouze",
       "sexe": "F",
-      "naissance": "vers 1786, La Voulte (Ardèche)",
+      "naissance": "15 juillet 1786, Saint-Michel, La Voulte-sur-Rhône",
       "deces": null,
-      "lieux": ["La Voulte-sur-Rhône", "Livron-sur-Drôme"],
+      "lieux": ["Saint-Michel, La Voulte-sur-Rhône", "La Voulte-sur-Rhône", "Livron-sur-Drôme"],
       "variantes": [],
-      "note": "Mariée en 1811 à Jean François Metiffiot.",
-      "actes": ["mariage-1811-metifiot-bretouze"]
+      "note": "Mariée à Livron en 1811 à Jean François Metiffiot.",
+      "actes": ["bapteme-1786-marie", "mariage-1811-metifiot-bretouze"]
+    },
+    {
+      "id": "bretouze-marianne-1789",
+      "prenom": "Marianne",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "19 mars 1789, grange de Giton",
+      "deces": "20 mars 1789",
+      "lieux": ["Giton"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1789-marianne-giton"]
+    },
+    {
+      "id": "bretouze-jacques-1790",
+      "prenom": "Jacques",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "18 octobre 1790, domaine de [Donzol]",
+      "deces": null,
+      "lieux": ["îles de La Voulte, côté Dauphiné"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1790-jacques"]
     },
     {
       "id": "metifiot-jean-francois",

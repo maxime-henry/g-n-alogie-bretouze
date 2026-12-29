@@ -40,6 +40,52 @@
           "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron »"
         }
       ]
+    },
+    {
+      "id": "la-voulte",
+      "titre": "À La Voulte, dans les registres du curé",
+      "court": "La Voulte",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Les registres de 1767 à 1792 ont été parcourus page par page. Voici des voisins des Bretouze, croisés au passage."
+        },
+        {
+          "type": "trouvaille",
+          "titre": "L'inconnu au chapelet",
+          "date": "5 décembre 1769, La Voulte",
+          "texte": "Un voisin inconnu : on trouve un homme noyé dans le Rhône. Il a en poche un chapelet de cinq dizaines. Cela décide le curé à l'enterrer en terre d'Église.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 205"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Noyé en se baignant",
+          "date": "29 juillet 1777, La Voulte",
+          "texte": "Pierre Augustin Teyssonnier, 16 ans, fils d'un avocat de Valence, s'est noyé le 22 juillet « en prenant les bains ». Le Rhône le porte jusqu'à La Voulte. Le juge fait lever le corps avant l'enterrement.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 138"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Écrasé par sa charrette",
+          "date": "18 janvier 1779, La Voulte",
+          "texte": "Un charretier de Nîmes, Simon, passe sous sa propre charrette le 14 janvier. On le porte au bourg, où il meurt trois jours plus tard.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 210"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "L'aveugle et son conducteur",
+          "date": "21 mars 1787, La Voulte",
+          "texte": "Louis Bermond, un pauvre aveugle de 75 ans venu du diocèse de Pignerol, meurt à la grange de Saint-Michel, où vivait Mathieu Bretouze l'année précédente. Son conducteur donne son nom et signe l'acte.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 139"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Un divorce de l'an II",
+          "date": "1794, La Voulte",
+          "texte": "Louise Élisabeth Bertheau Duchesne divorce de Louis François Duparquet, qui ne se présente pas. La loi permet le divorce depuis moins de deux ans.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 105"
+        }
+      ]
     }
   ]
 }
