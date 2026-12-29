@@ -1,0 +1,11 @@
+{
+  "name": "genealogie-familiale",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "verifie": "node outils/verifie.mjs",
+    "publie": "node outils/publie.mjs",
+    "range": "node outils/range.mjs"
+  }
+}

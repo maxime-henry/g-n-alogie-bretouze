@@ -1,0 +1,12 @@
+[
+  {
+    "id": "bretouze",
+    "titre": "Les Bretouze",
+    "nom": "Bretouze",
+    "teinte": "bleu",
+    "racine": ["martial-joseph-bretouze-1912", "marie-arthaud"],
+    "regions": ["France", "Drôme"],
+    "carte": "valence",
+    "designation": "la famille Bretouze"
+  }
+]

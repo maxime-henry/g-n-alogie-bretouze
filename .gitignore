@@ -1,0 +1,6 @@
+publication/
+node_modules/
+.DS_Store
+__pycache__/
+*.ged
+!donnees/arbre.ged

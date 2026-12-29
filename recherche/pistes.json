@@ -1,0 +1,57 @@
+{
+  "mis_a_jour": "2026-12-29",
+  "mode_d_emploi": "LISEZMOI.md",
+  "pistes": [
+    {
+      "id": "naissance-martial-1912",
+      "question": "Qui sont les parents de Martial Joseph Bretouze, et quelles mentions porte son acte de naissance ?",
+      "priorite": "haute",
+      "statut": "ouverte",
+      "reponse_actuelle": "Aucun acte lu. La famille confirme que Martial Joseph Bretouze est né le 20 novembre 1912 à Livron-sur-Drôme.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "Demander à la mairie de Livron-sur-Drôme la copie intégrale de l'acte de naissance de 1912, avec ses mentions marginales (mariage, décès)."
+        }
+      ]
+    },
+    {
+      "id": "mariage-1936",
+      "question": "Qui sont les parents des deux époux mariés à Montmeyran le 19 mai 1936 ?",
+      "priorite": "haute",
+      "statut": "ouverte",
+      "reponse_actuelle": "Aucun acte lu. La famille confirme le mariage à Montmeyran.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "Demander à la mairie de Montmeyran la copie intégrale de l'acte de mariage de 1936, qui nomme les parents des deux époux."
+        }
+      ]
+    },
+    {
+      "id": "deces",
+      "question": "Quand Martial Bretouze et Marie Arthaud sont-ils morts ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "Pas connu. La page les montre parce que leur naissance a plus de 110 ans ou est estimée d'après celle du conjoint.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "Chercher dans le fichier des décès de l'Insee (depuis 1970) et dans les mentions marginales."
+        }
+      ]
+    }
+  ]
+}

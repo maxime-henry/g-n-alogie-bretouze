@@ -1,0 +1,33 @@
+0 HEAD
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Martial Joseph /Bretouze/
+2 GIVN Martial Joseph
+2 SURN Bretouze
+1 SEX M
+1 BIRT
+2 DATE 20 NOV 1912
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7912
+4 LONG E4.8257
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Marie /Arthaud/
+2 GIVN Marie
+2 SURN Arthaud
+1 SEX F
+1 FAMS @F1@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 MARR
+2 DATE 19 MAY 1936
+2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8362
+4 LONG E4.9821
+0 TRLR

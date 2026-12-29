@@ -1,0 +1,32 @@
+[
+  {
+    "id": "carte-valence-cassini",
+    "genre": "carte",
+    "annee": 1760,
+    "date": "XVIIIe siècle",
+    "titre": "La carte de Cassini",
+    "fond": "cassini",
+    "vignette": "vignettes/carte-valence-cassini.webp",
+    "source": { "texte": "BnF et IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-valence-em",
+    "genre": "carte",
+    "annee": 1850,
+    "date": "1820-1866",
+    "titre": "La carte d’état-major",
+    "fond": "em",
+    "vignette": "vignettes/carte-valence-em.webp",
+    "source": { "texte": "IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-valence-s50",
+    "genre": "carte",
+    "annee": 1950,
+    "date": "vers 1950",
+    "titre": "La carte de 1950",
+    "fond": "s50",
+    "vignette": "vignettes/carte-valence-s50.webp",
+    "source": { "texte": "IGN, Géoplateforme" }
+  }
+]

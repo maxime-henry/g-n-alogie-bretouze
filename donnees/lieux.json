@@ -1,0 +1,18 @@
+{
+  "livron": {
+    "nom": "Livron-sur-Drôme",
+    "commune": "Livron-sur-Drôme",
+    "genre": "bourg",
+    "lat": 44.7912,
+    "lon": 4.8257,
+    "familles": ["bretouze"]
+  },
+  "montmeyran": {
+    "nom": "Montmeyran",
+    "commune": "Montmeyran",
+    "genre": "bourg",
+    "lat": 44.8362,
+    "lon": 4.9821,
+    "familles": ["bretouze"]
+  }
+}
