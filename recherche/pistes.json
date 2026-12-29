@@ -83,19 +83,19 @@
       "question": "Qui est Antoine Bretouze, cultivateur à Livron en 1807 ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. Peut-être le frère de Pierre, et un fils de Mathieu : hypothèse, pas prouvée.",
+      "reponse_actuelle": "Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé.",
       "candidats": [],
       "indices_pour": ["Voir le rapprochement « jean-pierre-1807-pierre »."],
       "indices_contre": [],
-      "actes_lus": ["deces-1807-jean-pierre"],
+      "actes_lus": ["deces-1807-jean-pierre", "naissance-1805-jean-pierre"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Naissance de l'enfant, vers décembre 1805 (an XIV) : lire la lettre B des naissances dans la table an XI-1812, puis l'acte dans 5 Mi 66/R9. Il nomme la mère : si c'est Louise Bastier, Antoine est le frère de Pierre ou son demi-frère.",
+          "texte": "Mariage d'Antoine : lire la lettre B des mariages dans la table an XI-1812 (vues 17 et 18, déjà lues pour Pierre seulement), puis les tables suivantes. Son acte de mariage nommerait ses parents.",
           "lien": "https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8"
         },
         {
-          "texte": "Mariage ou décès d'Antoine à Livron, par les tables décennales. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23)."
+          "texte": "Décès d'Antoine à Livron, par les tables d'après 1812. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23)."
         }
       ]
     },

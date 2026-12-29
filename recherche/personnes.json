@@ -147,6 +147,7 @@
       "actes": [
         "deces-1803-mathieu",
         "mariage-1805-bretouze-bastier",
+        "naissance-1805-jean-pierre",
         "naissance-1808-jean-pierre",
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet"
@@ -164,6 +165,7 @@
       "note": "Majeure en 1805. Ménagère, vivante en décembre 1836.",
       "actes": [
         "mariage-1805-bretouze-bastier",
+        "naissance-1805-jean-pierre",
         "naissance-1808-jean-pierre",
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet"
@@ -214,7 +216,7 @@
       "deces": null,
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
-      "note": "Cultivateur à Livron en 1807. Peut-être Pierre, époux de Louise Bastier : voir la question ouverte.",
+      "note": "Cultivateur à Livron en 1807. Sans doute Pierre, époux de Louise Bastier : voir la question ouverte.",
       "actes": ["deces-1807-jean-pierre"]
     },
     {
@@ -234,12 +236,12 @@
       "prenom": "Jean Pierre",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "vers décembre 1805 (22 mois en octobre 1807)",
-      "deces": "3 octobre 1807, Livron-sur-Drôme",
+      "naissance": "27 novembre 1805 (6 frimaire an XIV), Livron-sur-Drôme, domaine de Giton",
+      "deces": "sans doute le 3 octobre 1807, Livron-sur-Drôme",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": null,
-      "actes": ["deces-1807-jean-pierre"]
+      "actes": ["naissance-1805-jean-pierre", "deces-1807-jean-pierre"]
     },
     {
       "id": "desenfants-marianne",

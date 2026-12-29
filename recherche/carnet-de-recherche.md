@@ -37,6 +37,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
+| Jean Pierre Bretouze | 27 novembre 1805 (6 frimaire an XIV), Livron-sur-Drôme, domaine de Giton | sans doute le 3 octobre 1807, Livron-sur-Drôme | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/0af5a565-1edd-4241-a4cc-4ab8778c9c33) |
 | Jean Pierre Bretouze | 23 avril 1808, Livron-sur-Drôme |  | prouvé | [1808](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/97b58fde-8776-4e1e-a567-062c1bd15bc5), [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016), [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5) |
 
 ### François Favet et Marie [Liou]
@@ -79,14 +80,14 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est l'adulte retrouvé vingt ans plus tard. Ces rapprochements sont donc notés à part.
 
-**Le Jean Pierre Bretouze qui perd un fils de 22 mois en 1807 est-il Pierre, époux de Louise Bastier ?** (piste)
+**Le Jean Pierre Bretouze qui perd un fils de 22 mois en 1807 est-il Pierre, époux de Louise Bastier ?** (probable)
 
 - Pour : Pierre est lui aussi nommé Jean Pierre dans l'acte de naissance de 1808 et dans le mariage de décembre 1836.
-- Pour : L'enfant est né vers décembre 1805, dix mois après le mariage de Pierre et Louise Bastier.
+- Pour : Pierre et Louise Bastier ont un fils Jean Pierre le 27 novembre 1805 : il aurait 22 mois et 6 jours le 3 octobre 1807, l'âge exact donné par l'acte.
 - Pour : Pierre et Louise nomment leur fils suivant Jean Pierre, en avril 1808, comme on le faisait après la mort d'un aîné.
 - Pour : Même commune, même métier, et aucun des deux ne sait signer.
 - Contre : L'acte de 1807 ne nomme pas la mère, ni le quartier.
-- Contre : Jean Pierre est un prénom courant chez les Bretouze : des arbres en ligne en donnent un autre à La Voulte.
+- Contre : Jean Pierre est un prénom courant : un autre couple Bretouze à Livron n'est pas exclu, car la page de la table des naissances qui le dirait manque.
 - Antoine Bretouze serait alors le frère de Pierre, et sans doute un fils de Mathieu.
 
 **Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?** (prouvé, confirmé le 29 décembre 2026)
@@ -143,14 +144,14 @@ Résolue. Priorité haute.
 
 Ouverte. Priorité haute.
 
-Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. Peut-être le frère de Pierre, et un fils de Mathieu : hypothèse, pas prouvée.
+Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé.
 
 - Pour : Voir le rapprochement « jean-pierre-1807-pierre ».
 
 À faire :
 
-- Naissance de l'enfant, vers décembre 1805 (an XIV) : lire la lettre B des naissances dans la table an XI-1812, puis l'acte dans 5 Mi 66/R9. Il nomme la mère : si c'est Louise Bastier, Antoine est le frère de Pierre ou son demi-frère. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
-- Mariage ou décès d'Antoine à Livron, par les tables décennales. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23).
+- Mariage d'Antoine : lire la lettre B des mariages dans la table an XI-1812 (vues 17 et 18, déjà lues pour Pierre seulement), puis les tables suivantes. Son acte de mariage nommerait ses parents. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
+- Décès d'Antoine à Livron, par les tables d'après 1812. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23).
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -263,6 +264,18 @@ Doutes : Nom de la mère de l'époux : [Desenfants], écrit en deux morceaux. No
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 166, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) et avancer jusqu'à la vue 166.
 
+### 6 frimaire an XIV (27 novembre 1805) : Naissance de Jean Pierre Bretouze, premier du nom
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an quatorze de la République et le Six frimaire a deux heures après midy pardevant nous Jean Peyre adjoint au Maire officier de l'etat Civil de la Commune de Livron Canton de Loriol departement de la drome est Comparu le Sr. Pierre Bretouze Cultivateur demeurant au domaine de Giton Commune de Livron lequel nous à Representé un enfant du Sexe Masculin né aujourdhui à huit heures du matin, de lui declarant, et de louise Bastier Son Epouse auquel il à declaré Vouloir donner les Prenoms de Jean Pierre […]
+
+Pierre Bretouze, cultivateur au domaine de Giton, déclare la naissance de son fils Jean Pierre, né le matin même de Louise Bastier, son épouse. Le père ne sait pas signer. Témoins : Charles Janoyer, cordonnier, 40 ans, et Jean Louis Laurent Albert, cordonnier, 42 ans.
+
+Pourquoi il compte : Montre que Pierre et Louise ont eu un premier Jean Pierre, avant celui de 1808. Il aurait eu 22 mois le 3 octobre 1807, l'âge exact de l'enfant mort ce jour-là. Giton est appelé « domaine » dès 1805.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 198, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/0af5a565-1edd-4241-a4cc-4ab8778c9c33) et avancer jusqu'à la vue 198.
+
 ### 3 octobre 1807 : Décès de Jean Pierre Bretouze, 22 mois
 
 Livron-sur-Drôme. Lecture bonne.
@@ -271,9 +284,9 @@ Livron-sur-Drôme. Lecture bonne.
 
 Jean Pierre Bretouze, 22 mois, meurt dans la maison de son père, aussi nommé Jean Pierre. Le père et Antoine Bretouze, oncle de l'enfant, tous deux cultivateurs à Livron, déclarent le décès. Ils ne savent pas signer.
 
-Pourquoi il compte : Un Antoine Bretouze vit à Livron en 1807. Si le père est notre Pierre, Antoine est sans doute son frère, donc une nouvelle voie vers l'origine de la famille.
+Pourquoi il compte : Un Antoine Bretouze vit à Livron en 1807. L'enfant a l'âge exact du fils de Pierre et de Louise Bastier né le 27 novembre 1805 : Antoine est donc sans doute le frère de Pierre, une nouvelle voie vers l'origine de la famille.
 
-Doutes : La mère n'est pas nommée : rien ne prouve que le père soit Pierre, époux de Louise Bastier.
+Doutes : La mère n'est pas nommée, et le père est dit Jean Pierre, pas Pierre.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 303, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/26e285ca-a31e-44df-9538-bb4c95cc02e0) et avancer jusqu'à la vue 303.
 
@@ -384,5 +397,5 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | Livron-sur-Drôme, 4 E 5370 | 90, 91, 98 | 1912 (naissances de novembre et décembre) |
 | Livron-sur-Drôme, 2 Mi 878/R3 | 52, 71 | 1878 (naissance du 30 mars 1878) |
 | Livron-sur-Drôme, 5 Mi 66/R10 | 10, 15, 17 | 1808 (naissance du 23 avril 1808) |
-| Livron-sur-Drôme, table décennale | 4, 17, 18, 22-24 | an XI-1812 (mariages ; décès à la lettre B, de l'an XI à novembre 1810 ; la vue 4 (naissances) seulement parcourue) |
-| Livron-sur-Drôme, 5 Mi 66/R9 | 80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 298, 302, 303 | an XII, an XIII et 1807 (décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114) |
+| Livron-sur-Drôme, table décennale | 2-4, 17, 18, 22-24 | an XI-1812 (mariages ; décès à la lettre B, de l'an XI à novembre 1810. Naissances à la lettre B : rien entre pluviôse an XI (fin de la vue 2) et juillet 1806 (début de la vue 3), une page semble manquer) |
+| Livron-sur-Drôme, 5 Mi 66/R9 | 80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 190, 196-198, 200, 298, 302, 303 | an XII à 1807 (décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114 ; naissances de brumaire et frimaire an XIV aux vues 196 à 198, de janvier 1806 à la vue 200) |
