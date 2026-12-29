@@ -1,1 +1,186 @@
-{ "mis_a_jour": "2026-12-29", "mode_d_emploi": "LISEZMOI.md", "personnes": [] }
+{
+  "mis_a_jour": "2026-12-29",
+  "mode_d_emploi": "LISEZMOI.md",
+  "personnes": [
+    {
+      "id": "bretouze-martial-1912",
+      "prenom": "Martial Joseph",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "20 novembre 1912, Livron-sur-Drôme",
+      "deces": "1989, Montmeyran (fichier des décès de l'Insee)",
+      "lieux": ["Livron-sur-Drôme, quartier des Petits Robins"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1912-martial"]
+    },
+    {
+      "id": "bretouze-emile-1878",
+      "prenom": "Émile Joseph",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "28 mars 1878, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": ["Joseph Émile (1912)"],
+      "note": "Cultivateur.",
+      "actes": ["mariage-1902-bretouze-imbert", "naissance-1912-martial"]
+    },
+    {
+      "id": "imbert-flavie-1875",
+      "prenom": "Marie Victoire Flavie",
+      "nom": "Imbert",
+      "sexe": "F",
+      "naissance": "25 septembre 1875, Chanéac (Ardèche)",
+      "deces": null,
+      "lieux": ["Chanéac", "Livron-sur-Drôme"],
+      "variantes": ["Marie Victorine Flavie (1902, une fois)"],
+      "note": "Ouvrière en soie en 1902.",
+      "actes": ["mariage-1902-bretouze-imbert", "naissance-1912-martial"]
+    },
+    {
+      "id": "bretouze-louis-joseph-1846",
+      "prenom": "Louis Joseph",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "7 décembre 1846, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": ["Joseph (1902)"],
+      "note": "Cultivateur.",
+      "actes": ["mariage-1876-bretouze-courbier", "mariage-1902-bretouze-imbert"]
+    },
+    {
+      "id": "courbier-emilie-1850",
+      "prenom": "Marie Émilie",
+      "nom": "Courbier",
+      "sexe": "F",
+      "naissance": "4 mai 1850, Mirmande",
+      "deces": null,
+      "lieux": ["Mirmande, quartier des Fougères", "Livron-sur-Drôme"],
+      "variantes": ["Émilie (1902)"],
+      "note": "Couturière en 1876. Elle signe « Emilie Bretouze » en 1902.",
+      "actes": ["mariage-1876-bretouze-courbier", "mariage-1902-bretouze-imbert"]
+    },
+    {
+      "id": "imbert-louis",
+      "prenom": "Louis",
+      "nom": "Imbert",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Chanéac"],
+      "variantes": [],
+      "note": "Cultivateur à Chanéac, vivant en 1902.",
+      "actes": ["mariage-1902-bretouze-imbert"]
+    },
+    {
+      "id": "bertrand-eugenie-d1899",
+      "prenom": "Eugénie",
+      "nom": "Bertrand",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "28 octobre 1899, Chanéac",
+      "lieux": ["Chanéac"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1902-bretouze-imbert"]
+    },
+    {
+      "id": "courbier-joseph",
+      "prenom": "Joseph",
+      "nom": "Courbier",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Mirmande, quartier des Fougères"],
+      "variantes": [],
+      "note": "Propriétaire, vivant en 1876.",
+      "actes": ["mariage-1876-bretouze-courbier"]
+    },
+    {
+      "id": "moulin-marie",
+      "prenom": "Marie",
+      "nom": "Moulin",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Mirmande, quartier des Fougères"],
+      "variantes": [],
+      "note": "Vivante en 1876.",
+      "actes": ["mariage-1876-bretouze-courbier"]
+    },
+    {
+      "id": "bretouze-jean-pierre-1808",
+      "prenom": "Jean Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "23 avril 1808, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme, domaine de Giton"],
+      "variantes": [],
+      "note": "Cultivateur en 1836, propriétaire en 1876. Il ne sait pas signer.",
+      "actes": ["mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
+    },
+    {
+      "id": "favet-jeanne-1812",
+      "prenom": "Jeanne",
+      "nom": "Favet",
+      "sexe": "F",
+      "naissance": "12 mars 1812, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Elle ne sait pas signer.",
+      "actes": ["mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
+    },
+    {
+      "id": "bretouze-pierre-d1836",
+      "prenom": "Jean Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1785, Saint-Michel (Ardèche)",
+      "deces": "21 avril 1836, Livron-sur-Drôme, quartier de Giton",
+      "lieux": ["Livron-sur-Drôme, quartier de Giton"],
+      "variantes": ["Pierre (acte de décès)"],
+      "note": "Cultivateur.",
+      "actes": ["deces-1836-bretouze", "mariage-1836-bretouze-favet"]
+    },
+    {
+      "id": "bastier-louise",
+      "prenom": "Louise",
+      "nom": "Bastier",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme, domaine de Giton"],
+      "variantes": [],
+      "note": "Ménagère, vivante en décembre 1836.",
+      "actes": ["deces-1836-bretouze", "mariage-1836-bretouze-favet"]
+    },
+    {
+      "id": "favet-francois",
+      "prenom": "François",
+      "nom": "Favet",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Cultivateur, vivant en décembre 1836. Il signe.",
+      "actes": ["mariage-1836-bretouze-favet"]
+    },
+    {
+      "id": "liou-marie",
+      "prenom": "Marie",
+      "nom": "[Liou]",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Nom de lecture incertaine.",
+      "actes": ["mariage-1836-bretouze-favet"]
+    }
+  ]
+}

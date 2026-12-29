@@ -1,1 +1,178 @@
-{ "mis_a_jour": "2026-12-29", "mode_d_emploi": "LISEZMOI.md", "actes": [] }
+{
+  "mis_a_jour": "2026-12-29",
+  "mode_d_emploi": "LISEZMOI.md",
+  "actes": [
+    {
+      "id": "deces-1836-bretouze",
+      "type": "décès",
+      "date": "1836-04-21",
+      "date_affichee": "21 avril 1836",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Décès de Pierre Bretouze, époux de Louise Bastier",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-pierre-d1836" },
+        { "role": "épouse", "personne": "bastier-louise" }
+      ],
+      "transcription": "L'an mil huit cent trente six et le vingt un avril à cinq heures du soir […] ont comparu sieurs pierre Bretouze et jean [Laurier], cultivateurs, âgé le premier de vingt cinq ans et le second, âgé de quarante ans […] lesquels nous ont déclaré que pierre Bretouze, âgé de cinquante un ans natif de St Michel (Ardèche), Cultivateur, époux de louise Bastier et père du premier comparant, lesdits déclarans ignorant les noms et prénoms de ses père et mère, est décédé aujourd'huy à deux heures du soir en sa Maison d'habitation située au quartier de [Giton] Commune dudit Livron.",
+      "francais": "Pierre Bretouze, cultivateur, meurt à 51 ans dans sa maison du quartier de Giton. Son fils Pierre, 25 ans, déclare le décès. Personne ne sait dire le nom des parents du défunt.",
+      "interet": "Le plus ancien Bretouze trouvé vient d'Ardèche, sur l'autre rive du Rhône. L'acte donne aussi un autre fils, Pierre, né vers 1811.",
+      "doutes": [
+        "L'acte dit seulement « St Michel (Ardèche) » : sans doute Saint-Michel-de-Chabrillanoux, à vérifier.",
+        "Le mariage de décembre 1836 place ce décès au 20 avril, l'acte de décès au 21."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1833-1842",
+          "image": 235,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-jean-pierre-1808"]
+    },
+    {
+      "id": "mariage-1836-bretouze-favet",
+      "type": "mariage",
+      "date": "1836-12-08",
+      "date_affichee": "8 décembre 1836",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Mariage de Jean Pierre Bretouze et de Jeanne Favet",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "épouse", "personne": "favet-jeanne-1812" },
+        { "role": "père de l'époux", "personne": "bretouze-pierre-d1836" },
+        { "role": "mère de l'époux", "personne": "bastier-louise" },
+        { "role": "père de l'épouse", "personne": "favet-francois" },
+        { "role": "mère de l'épouse", "personne": "liou-marie" }
+      ],
+      "transcription": "Sieur Jean pierre Bretouze, âgé de vingt huit ans né à Livron le vingt trois avril mil huit cent huit, Cultivateur, fils Majeur et légitime de feu Jean pierre Bretouze décédé audit Livron, le vingt avril présente année et de louise Bastier ménagère avec laquelle il demeure au domaine de [Giton], commune de Livron ici présente et consentante. Et honnête Jeanne favet âgée de vingt quatre ans née à Livron le douze mars mil huit cent douze, fille Majeure et légitime de françois favet, Cultivateur ici présent et consentant et de Marie [Liou] […] avec lesquels elle demeure au domaine du [Couol] situé sur la commune de Livron.",
+      "francais": "Jean Pierre Bretouze, 28 ans, épouse Jeanne Favet, 24 ans. Le père du marié est mort en avril. Le père de la mariée signe ; les époux et la mère du marié ne savent pas signer.",
+      "interet": "Il nomme les parents des deux époux et relie Jean Pierre au Pierre Bretouze mort en avril 1836.",
+      "doutes": [
+        "Le nom de la mère de Jeanne Favet, [Liou], et les deux domaines, [Giton] et [Couol], sont de lecture incertaine."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1833-1842",
+          "image": 226,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-jean-pierre-1808", "favet-jeanne-1812"]
+    },
+    {
+      "id": "mariage-1876-bretouze-courbier",
+      "type": "mariage",
+      "date": "1876-05-27",
+      "date_affichee": "27 mai 1876",
+      "lieu": "Mirmande",
+      "titre": "Mariage de Louis Joseph Bretouze et de Marie Émilie Courbier",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "épouse", "personne": "courbier-emilie-1850" },
+        { "role": "père de l'époux", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère de l'époux", "personne": "favet-jeanne-1812" },
+        { "role": "père de l'épouse", "personne": "courbier-joseph" },
+        { "role": "mère de l'épouse", "personne": "moulin-marie" }
+      ],
+      "transcription": "Sr Bretouze Louis Joseph, cultivateur, agé de vingt neuf ans révolus, fils majeur et légitime, de Sr Jean Pierre Bretouze et de dame Jeanne Favet, propriétaires avec lesquels il demeure à Livron, où il est né le sept décembre mil huit cent quarante six. Et demoiselle Courbier Marie Emilie, couturière agée de vingt six ans révolus, née et domiciliée à Mirmande le quatre Mai mil huit cent cinquante, fille majeure et légitime de Sr Joseph Courbier, et de dame Marie Moulin, propriétaires demeurant ensemble sur la Commune de Mirmande au quartier des Fougères.",
+      "francais": "Louis Joseph Bretouze, cultivateur de Livron, épouse à Mirmande Marie Émilie Courbier, couturière. Leurs quatre parents sont présents. Les époux et le père de la mariée signent ; les deux mères et le père du marié ne savent pas signer.",
+      "interet": "Il relie Louis Joseph au couple marié à Livron en 1836.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "mirmande-1875-1897",
+          "image": 60,
+          "page": "droite",
+          "rang": "dernier",
+          "lien": "https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/a28e0d3a-2ea0-4b62-90cf-fc133782157e"
+        },
+        {
+          "registre": "mirmande-1875-1897",
+          "image": 61,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/0efa5bb1-f47b-48fd-833e-418cff31f6dc"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-louis-joseph-1846", "courbier-emilie-1850"]
+    },
+    {
+      "id": "mariage-1902-bretouze-imbert",
+      "type": "mariage",
+      "date": "1902-04-04",
+      "date_affichee": "4 avril 1902",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Mariage d'Émile Joseph Bretouze et de Marie Victoire Flavie Imbert",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-emile-1878" },
+        { "role": "épouse", "personne": "imbert-flavie-1875" },
+        { "role": "père de l'époux", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "mère de l'époux", "personne": "courbier-emilie-1850" },
+        { "role": "père de l'épouse", "personne": "imbert-louis" },
+        { "role": "mère de l'épouse", "personne": "bertrand-eugenie-d1899" }
+      ],
+      "transcription": "M. Bretouze Emile Joseph, âgé de vingt-quatre ans, cultivateur, domicilié à Livron, où il est né le vingt-huit mars mil huit cent soixante dix huit, majeur, fils de Bretouze Joseph et de Courbier Emilie, cultivateurs, domiciliés à Livron, présents et consentant, d'une part. Et demoiselle Imbert Marie Victorine Flavie, âgée de vingt-six ans, ouvrière en soie, domiciliée à Livron, née à Chanéac, Ardèche, le vingt-cinq septembre mil huit cent soixante quinze, majeure, fille de Imbert Louis, cultivateur domicilié à Chanéac, consentant suivant acte reçu à la mairie de Chanéac le trente-et-un mars dernier […] et de Bertrand Eugénie, décédée à Chanéac le vingt-huit octobre mil huit cent quatre vingt dix-neuf.",
+      "francais": "Émile Joseph Bretouze, cultivateur, épouse Flavie Imbert, ouvrière en soie venue de Chanéac, en Ardèche. Le père de la mariée a donné son accord par acte. La mère du marié signe « Emilie Bretouze ».",
+      "interet": "Il donne les parents des deux époux.",
+      "doutes": ["Le père est appelé Joseph, et non Louis Joseph."],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1901-1904",
+          "image": 81,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-emile-1878", "imbert-flavie-1875"]
+    },
+    {
+      "id": "naissance-1912-martial",
+      "type": "naissance",
+      "date": "1912-11-22",
+      "date_affichee": "22 novembre 1912",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Martial Joseph Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-martial-1912" },
+        { "role": "père", "personne": "bretouze-emile-1878" },
+        { "role": "mère", "personne": "imbert-flavie-1875" }
+      ],
+      "transcription": "Le vingt deux novembre mil neuf cent douze, à neuf heures du matin […] il a été fait par M Bretouze Joseph Emile cultivateur, âgé de trente quatre ans, né à Livron domicilié à Livron la déclaration de naissance d'un enfant du sexe masculin, qu'[il] a présenté comme étant né le vingt du courant à neuf heures du soir, dans [s]a maison d'habitation sise en cette commune, quartier des Petits Robins, de lui déclarant et de dame Imbert Marie Victoire Flavie, son épouse, sans profession, âgée de trente sept ans, née à Chanéac (Ardèche), demeurant avec lui. Cet enfant a reçu les prénoms de Martial Joseph.\nEn marge : Marié à Montoison (Drôme) le 20 Mai 1936 avec Arthaud, Marie, Marcelle.",
+      "francais": "Martial Joseph naît le 20 novembre 1912, à neuf heures du soir, au quartier des Petits Robins. La marge ajoute son mariage à Montoison avec Marie Marcelle Arthaud.",
+      "interet": "Il prouve ses parents et confirme la date de naissance donnée par la famille.",
+      "doutes": [
+        "La famille situait le mariage à Montmeyran, le 19 mai 1936. Le responsable a retenu la version de la marge."
+      ],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1911-1912",
+          "image": 91,
+          "page": "gauche",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-martial-1912"]
+    }
+  ]
+}

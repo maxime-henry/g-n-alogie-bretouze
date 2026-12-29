@@ -28,5 +28,35 @@
     "fond": "s50",
     "vignette": "vignettes/carte-valence-s50.webp",
     "source": { "texte": "IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-rhone-cassini",
+    "genre": "carte",
+    "annee": 1760,
+    "date": "XVIIIe siècle",
+    "titre": "La carte de Cassini",
+    "fond": "cassini",
+    "vignette": "vignettes/carte-rhone-cassini.webp",
+    "source": { "texte": "BnF et IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-rhone-em",
+    "genre": "carte",
+    "annee": 1850,
+    "date": "1820-1866",
+    "titre": "La carte d’état-major",
+    "fond": "em",
+    "vignette": "vignettes/carte-rhone-em.webp",
+    "source": { "texte": "IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-rhone-s50",
+    "genre": "carte",
+    "annee": 1950,
+    "date": "vers 1950",
+    "titre": "La carte de 1950",
+    "fond": "s50",
+    "vignette": "vignettes/carte-rhone-s50.webp",
+    "source": { "texte": "IGN, Géoplateforme" }
   }
 ]

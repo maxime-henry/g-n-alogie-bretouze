@@ -6,53 +6,226 @@ Une information transmise par la famille, sans acte :
 
 - Martial Joseph Bretouze, né le 20 novembre 1912 à Livron-sur-Drôme ;
 - Marie Bretouze, née Arthaud ;
-- leur mariage, le 19 mai 1936 à Montmeyran (Drôme).
+- leur mariage, d'abord donné le 19 mai 1936 à Montmeyran. Le responsable retient depuis le 29 décembre 2026 la version de l'acte de naissance de Martial : Montoison, le 20 mai 1936 ;
+- Martial a été maire de Montmeyran.
 
 ## Les familles
 
 Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et ses parents.
 
+### Jean Pierre Bretouze et Louise Bastier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Pierre Bretouze | 23 avril 1808, Livron-sur-Drôme |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016), [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5) |
+
+### François Favet et Marie [Liou]
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jeanne Favet | 12 mars 1812, Livron-sur-Drôme |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) |
+
+### Jean Pierre Bretouze et Jeanne Favet
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Louis Joseph Bretouze | 7 décembre 1846, Livron-sur-Drôme |  | prouvé | [1876](https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/a28e0d3a-2ea0-4b62-90cf-fc133782157e) |
+
+### Joseph Courbier et Marie Moulin
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Émilie Courbier | 4 mai 1850, Mirmande |  | prouvé | [1876](https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/a28e0d3a-2ea0-4b62-90cf-fc133782157e) |
+
+### Louis Imbert et Eugénie Bertrand
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Victoire Flavie Imbert | 25 septembre 1875, Chanéac (Ardèche) |  | prouvé | [1902](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5) |
+
+### Louis Joseph Bretouze et Marie Émilie Courbier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Émile Joseph Bretouze | 28 mars 1878, Livron-sur-Drôme |  | probable | [1902](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5) |
+
+### Émile Joseph Bretouze et Marie Victoire Flavie Imbert
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Martial Joseph Bretouze | 20 novembre 1912, Livron-sur-Drôme | 1989, Montmeyran (fichier des décès de l'Insee) | prouvé | [1912](https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c) |
+
 ## Les liens à confirmer
 
 Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est l'adulte retrouvé vingt ans plus tard. Ces rapprochements sont donc notés à part.
 
+**Joseph Bretouze, père du marié de 1902, est-il Louis Joseph, marié à Mirmande en 1876 ?** (probable)
+
+- Pour : L'épouse porte le même nom, Émilie Courbier, et sait signer dans les deux actes.
+- Pour : Louis Joseph vit à Livron, et Émile Joseph y naît moins de deux ans après ce mariage.
+- Pour : Plusieurs arbres en ligne donnent la même filiation, sans qu'on les ait vérifiés.
+- Contre : L'acte de 1902 dit Joseph, pas Louis Joseph.
+- L'acte de naissance d'Émile Joseph, le 28 mars 1878 à Livron, peut le prouver.
+
 ## Les pistes et la suite
 
-### Qui sont les parents de Martial Joseph Bretouze, et quelles mentions porte son acte de naissance ?
+### Émile Joseph Bretouze est-il bien le fils de Louis Joseph et de Marie Émilie Courbier ?
 
 Ouverte. Priorité haute.
 
-Aucun acte lu. La famille confirme que Martial Joseph Bretouze est né le 20 novembre 1912 à Livron-sur-Drôme.
+Très probable. L'acte de 1902 appelle son père Joseph.
 
 À faire :
 
-- Demander à la mairie de Livron-sur-Drôme la copie intégrale de l'acte de naissance de 1912, avec ses mentions marginales (mariage, décès).
+- Lire l'acte de naissance du 28 mars 1878 à Livron, registre 1877-1888.
 
-### Qui sont les parents des deux époux mariés à Montmeyran le 19 mai 1936 ?
+### Qui sont les parents du Pierre Bretouze mort à Livron en 1836 ?
 
 Ouverte. Priorité haute.
 
-Aucun acte lu. La famille confirme le mariage à Montmeyran.
+Il est né vers 1785 à « St Michel (Ardèche) ». Ses fils ne savaient pas nommer ses parents.
+
+- Pour : Des arbres en ligne donnent une famille Bretouze nombreuse à La Voulte-sur-Rhône au XVIIIe siècle, dont un Jean Pierre né en 1783.
+- Contre : Ce Jean Pierre serait né à La Voulte, pas à Saint-Michel.
 
 À faire :
 
-- Demander à la mairie de Montmeyran la copie intégrale de l'acte de mariage de 1936, qui nomme les parents des deux époux.
+- Chercher le mariage de Pierre Bretouze et de Louise Bastier, avant 1808, à Livron et dans les communes voisines.
+- Chercher le baptême vers 1785 à Saint-Michel-de-Chabrillanoux, aux Archives de l'Ardèche.
+
+### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
+
+Ouverte. Priorité moyenne.
+
+Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de naissance de Martial. Choix confirmé par le responsable le 29 décembre 2026.
+
+- Pour : Deux arbres en ligne disent Montoison, le 19 mai.
+- Contre : La famille disait Montmeyran, le 19 mai. Deux arbres en ligne disent Montoison, le 19 mai.
+
+À faire :
+
+- Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud.
+
+### Qui sont les parents de Marie Arthaud ?
+
+Ouverte. Priorité moyenne.
+
+Aucun acte lu. La marge de l'acte de 1912 la nomme Marie Marcelle. Un arbre en ligne la dit née en 1916 à Gigors-et-Lozeron, fille de Joseph Élie Arthaud et de Marie Rosalie Mazard.
+
+À faire :
+
+- Lire l'acte de mariage de 1936, puis l'acte de naissance.
 
 ### Quand Martial Bretouze et Marie Arthaud sont-ils morts ?
 
 Ouverte. Priorité moyenne.
 
-Pas connu. La page les montre parce que leur naissance a plus de 110 ans ou est estimée d'après celle du conjoint.
+Martial : 1989 à Montmeyran, d'après le fichier des décès de l'Insee. Des arbres en ligne précisent le 29 juin. Marie : juin 2019, d'après un relevé de cimetière à Montmeyran et un arbre en ligne, à confirmer.
 
 À faire :
 
-- Chercher dans le fichier des décès de l'Insee (depuis 1970) et dans les mentions marginales.
+- Demander à la famille de confirmer ces dates.
+
+### Que raconte le carnet de guerre de Martial Bretouze ?
+
+Ouverte. Priorité moyenne.
+
+D'après un article du journal Le Crestois de mars 2015, cité dans un arbre en ligne, Martial a tenu un carnet pendant sa captivité, après la campagne de 1940 avec le 11e régiment de zouaves. L'article d'origine n'a pas été lu.
+
+À faire :
+
+- Retrouver l'article, et demander à la famille si le carnet peut être montré.
+
+### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
+
+Résolue. Priorité basse.
+
+De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La famille le disait aussi. Son successeur commence en 1983.
+
+À faire :
+
+- Retrouver les délibérations du conseil municipal pour les dates exactes. Liste : https://www.montmeyran.fr/commune/histoire-et-patrimoine/les-maires/
 
 ## Les actes
 
 Les mots entre crochets sont incertains, […] marque un mot illisible.
 
+### 21 avril 1836 : Décès de Pierre Bretouze, époux de Louise Bastier
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an mil huit cent trente six et le vingt un avril à cinq heures du soir […] ont comparu sieurs pierre Bretouze et jean [Laurier], cultivateurs, âgé le premier de vingt cinq ans et le second, âgé de quarante ans […] lesquels nous ont déclaré que pierre Bretouze, âgé de cinquante un ans natif de St Michel (Ardèche), Cultivateur, époux de louise Bastier et père du premier comparant, lesdits déclarans ignorant les noms et prénoms de ses père et mère, est décédé aujourd'huy à deux heures du soir en sa Maison d'habitation située au quartier de [Giton] Commune dudit Livron.
+
+Pierre Bretouze, cultivateur, meurt à 51 ans dans sa maison du quartier de Giton. Son fils Pierre, 25 ans, déclare le décès. Personne ne sait dire le nom des parents du défunt.
+
+Pourquoi il compte : Le plus ancien Bretouze trouvé vient d'Ardèche, sur l'autre rive du Rhône. L'acte donne aussi un autre fils, Pierre, né vers 1811.
+
+Doutes : L'acte dit seulement « St Michel (Ardèche) » : sans doute Saint-Michel-de-Chabrillanoux, à vérifier. Le mariage de décembre 1836 place ce décès au 20 avril, l'acte de décès au 21.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 235, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5) et avancer jusqu'à la vue 235.
+
+### 8 décembre 1836 : Mariage de Jean Pierre Bretouze et de Jeanne Favet
+
+Livron-sur-Drôme. Lecture bonne.
+
+> Sieur Jean pierre Bretouze, âgé de vingt huit ans né à Livron le vingt trois avril mil huit cent huit, Cultivateur, fils Majeur et légitime de feu Jean pierre Bretouze décédé audit Livron, le vingt avril présente année et de louise Bastier ménagère avec laquelle il demeure au domaine de [Giton], commune de Livron ici présente et consentante. Et honnête Jeanne favet âgée de vingt quatre ans née à Livron le douze mars mil huit cent douze, fille Majeure et légitime de françois favet, Cultivateur ici présent et consentant et de Marie [Liou] […] avec lesquels elle demeure au domaine du [Couol] situé sur la commune de Livron.
+
+Jean Pierre Bretouze, 28 ans, épouse Jeanne Favet, 24 ans. Le père du marié est mort en avril. Le père de la mariée signe ; les époux et la mère du marié ne savent pas signer.
+
+Pourquoi il compte : Il nomme les parents des deux époux et relie Jean Pierre au Pierre Bretouze mort en avril 1836.
+
+Doutes : Le nom de la mère de Jeanne Favet, [Liou], et les deux domaines, [Giton] et [Couol], sont de lecture incertaine.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 226, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) et avancer jusqu'à la vue 226.
+
+### 27 mai 1876 : Mariage de Louis Joseph Bretouze et de Marie Émilie Courbier
+
+Mirmande. Lecture sûre.
+
+> Sr Bretouze Louis Joseph, cultivateur, agé de vingt neuf ans révolus, fils majeur et légitime, de Sr Jean Pierre Bretouze et de dame Jeanne Favet, propriétaires avec lesquels il demeure à Livron, où il est né le sept décembre mil huit cent quarante six. Et demoiselle Courbier Marie Emilie, couturière agée de vingt six ans révolus, née et domiciliée à Mirmande le quatre Mai mil huit cent cinquante, fille majeure et légitime de Sr Joseph Courbier, et de dame Marie Moulin, propriétaires demeurant ensemble sur la Commune de Mirmande au quartier des Fougères.
+
+Louis Joseph Bretouze, cultivateur de Livron, épouse à Mirmande Marie Émilie Courbier, couturière. Leurs quatre parents sont présents. Les époux et le père de la mariée signent ; les deux mères et le père du marié ne savent pas signer.
+
+Pourquoi il compte : Il relie Louis Joseph au couple marié à Livron en 1836.
+
+Source : Archives départementales de la Drôme, Mirmande, 2 Mi 900/R2, vue 60, page de droite, dernier acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/a28e0d3a-2ea0-4b62-90cf-fc133782157e) et avancer jusqu'à la vue 60.
+
+Suite : Archives départementales de la Drôme, Mirmande, 2 Mi 900/R2, vue 61, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/0efa5bb1-f47b-48fd-833e-418cff31f6dc) et avancer jusqu'à la vue 61.
+
+### 4 avril 1902 : Mariage d'Émile Joseph Bretouze et de Marie Victoire Flavie Imbert
+
+Livron-sur-Drôme. Lecture sûre.
+
+> M. Bretouze Emile Joseph, âgé de vingt-quatre ans, cultivateur, domicilié à Livron, où il est né le vingt-huit mars mil huit cent soixante dix huit, majeur, fils de Bretouze Joseph et de Courbier Emilie, cultivateurs, domiciliés à Livron, présents et consentant, d'une part. Et demoiselle Imbert Marie Victorine Flavie, âgée de vingt-six ans, ouvrière en soie, domiciliée à Livron, née à Chanéac, Ardèche, le vingt-cinq septembre mil huit cent soixante quinze, majeure, fille de Imbert Louis, cultivateur domicilié à Chanéac, consentant suivant acte reçu à la mairie de Chanéac le trente-et-un mars dernier […] et de Bertrand Eugénie, décédée à Chanéac le vingt-huit octobre mil huit cent quatre vingt dix-neuf.
+
+Émile Joseph Bretouze, cultivateur, épouse Flavie Imbert, ouvrière en soie venue de Chanéac, en Ardèche. Le père de la mariée a donné son accord par acte. La mère du marié signe « Emilie Bretouze ».
+
+Pourquoi il compte : Il donne les parents des deux époux.
+
+Doutes : Le père est appelé Joseph, et non Louis Joseph.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 1467/R1, vue 81, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5) et avancer jusqu'à la vue 81.
+
+### 22 novembre 1912 : Naissance de Martial Joseph Bretouze
+
+Livron-sur-Drôme. Lecture sûre.
+
+> Le vingt deux novembre mil neuf cent douze, à neuf heures du matin […] il a été fait par M Bretouze Joseph Emile cultivateur, âgé de trente quatre ans, né à Livron domicilié à Livron la déclaration de naissance d'un enfant du sexe masculin, qu'[il] a présenté comme étant né le vingt du courant à neuf heures du soir, dans [s]a maison d'habitation sise en cette commune, quartier des Petits Robins, de lui déclarant et de dame Imbert Marie Victoire Flavie, son épouse, sans profession, âgée de trente sept ans, née à Chanéac (Ardèche), demeurant avec lui. Cet enfant a reçu les prénoms de Martial Joseph.
+> En marge : Marié à Montoison (Drôme) le 20 Mai 1936 avec Arthaud, Marie, Marcelle.
+
+Martial Joseph naît le 20 novembre 1912, à neuf heures du soir, au quartier des Petits Robins. La marge ajoute son mariage à Montoison avec Marie Marcelle Arthaud.
+
+Pourquoi il compte : Il prouve ses parents et confirme la date de naissance donnée par la famille.
+
+Doutes : La famille situait le mariage à Montmeyran, le 19 mai 1936. Le responsable a retenu la version de la marge.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vue 91, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c) et avancer jusqu'à la vue 91.
+
 ## Les pages déjà lues
 
 | Registre | Images | Contenu |
 |---|---|---|
+| Livron-sur-Drôme, 5 Mi 66/R14 | 212, 216, 226, 228, 234, 235, 240 | 1836-1837 (mariage de décembre 1836, table des décès de 1836, décès d'avril) |
+| Mirmande, 2 Mi 900/R2 | 40, 59-61 | 1876 (début des naissances, mariages d'avril à juin) |
+| Livron-sur-Drôme, 2 Mi 1467/R1 | 81 | avril 1902 |
+| Livron-sur-Drôme, 4 E 5370 | 90, 91, 98 | 1912 (naissances de novembre et décembre) |

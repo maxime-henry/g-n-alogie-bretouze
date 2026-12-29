@@ -3,37 +3,72 @@
   "mode_d_emploi": "LISEZMOI.md",
   "pistes": [
     {
-      "id": "naissance-martial-1912",
-      "question": "Qui sont les parents de Martial Joseph Bretouze, et quelles mentions porte son acte de naissance ?",
-      "priorite": "haute",
+      "id": "mariage-1936",
+      "question": "Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?",
+      "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Aucun acte lu. La famille confirme que Martial Joseph Bretouze est né le 20 novembre 1912 à Livron-sur-Drôme.",
+      "reponse_actuelle": "Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de naissance de Martial. Choix confirmé par le responsable le 29 décembre 2026.",
       "candidats": [],
-      "indices_pour": [],
-      "indices_contre": [],
-      "actes_lus": [],
+      "indices_pour": ["Deux arbres en ligne disent Montoison, le 19 mai."],
+      "indices_contre": ["La famille disait Montmeyran, le 19 mai. Deux arbres en ligne disent Montoison, le 19 mai."],
+      "actes_lus": ["naissance-1912-martial"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Demander à la mairie de Livron-sur-Drôme la copie intégrale de l'acte de naissance de 1912, avec ses mentions marginales (mariage, décès)."
+          "texte": "Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud."
         }
       ]
     },
     {
-      "id": "mariage-1936",
-      "question": "Qui sont les parents des deux époux mariés à Montmeyran le 19 mai 1936 ?",
+      "id": "naissance-emile-1878",
+      "question": "Émile Joseph Bretouze est-il bien le fils de Louis Joseph et de Marie Émilie Courbier ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Aucun acte lu. La famille confirme le mariage à Montmeyran.",
+      "reponse_actuelle": "Très probable. L'acte de 1902 appelle son père Joseph.",
       "candidats": [],
       "indices_pour": [],
       "indices_contre": [],
-      "actes_lus": [],
+      "actes_lus": ["mariage-1902-bretouze-imbert", "mariage-1876-bretouze-courbier"],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        { "texte": "Lire l'acte de naissance du 28 mars 1878 à Livron, registre 1877-1888." }
+      ]
+    },
+    {
+      "id": "origine-ardeche",
+      "question": "Qui sont les parents du Pierre Bretouze mort à Livron en 1836 ?",
+      "priorite": "haute",
+      "statut": "ouverte",
+      "reponse_actuelle": "Il est né vers 1785 à « St Michel (Ardèche) ». Ses fils ne savaient pas nommer ses parents.",
+      "candidats": [],
+      "indices_pour": [
+        "Des arbres en ligne donnent une famille Bretouze nombreuse à La Voulte-sur-Rhône au XVIIIe siècle, dont un Jean Pierre né en 1783."
+      ],
+      "indices_contre": ["Ce Jean Pierre serait né à La Voulte, pas à Saint-Michel."],
+      "actes_lus": ["deces-1836-bretouze", "mariage-1836-bretouze-favet"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Demander à la mairie de Montmeyran la copie intégrale de l'acte de mariage de 1936, qui nomme les parents des deux époux."
+          "texte": "Chercher le mariage de Pierre Bretouze et de Louise Bastier, avant 1808, à Livron et dans les communes voisines."
+        },
+        {
+          "texte": "Chercher le baptême vers 1785 à Saint-Michel-de-Chabrillanoux, aux Archives de l'Ardèche."
         }
+      ]
+    },
+    {
+      "id": "arthaud",
+      "question": "Qui sont les parents de Marie Arthaud ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "Aucun acte lu. La marge de l'acte de 1912 la nomme Marie Marcelle. Un arbre en ligne la dit née en 1916 à Gigors-et-Lozeron, fille de Joseph Élie Arthaud et de Marie Rosalie Mazard.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": ["naissance-1912-martial"],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        { "texte": "Lire l'acte de mariage de 1936, puis l'acte de naissance." }
       ]
     },
     {
@@ -41,7 +76,37 @@
       "question": "Quand Martial Bretouze et Marie Arthaud sont-ils morts ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Pas connu. La page les montre parce que leur naissance a plus de 110 ans ou est estimée d'après celle du conjoint.",
+      "reponse_actuelle": "Martial : 1989 à Montmeyran, d'après le fichier des décès de l'Insee. Des arbres en ligne précisent le 29 juin. Marie : juin 2019, d'après un relevé de cimetière à Montmeyran et un arbre en ligne, à confirmer.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        { "texte": "Demander à la famille de confirmer ces dates." }
+      ]
+    },
+    {
+      "id": "carnet-de-captivite",
+      "question": "Que raconte le carnet de guerre de Martial Bretouze ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "D'après un article du journal Le Crestois de mars 2015, cité dans un arbre en ligne, Martial a tenu un carnet pendant sa captivité, après la campagne de 1940 avec le 11e régiment de zouaves. L'article d'origine n'a pas été lu.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        { "texte": "Retrouver l'article, et demander à la famille si le carnet peut être montré." }
+      ]
+    },
+    {
+      "id": "maire-montmeyran",
+      "question": "Quand Martial Bretouze a-t-il été maire de Montmeyran ?",
+      "priorite": "basse",
+      "statut": "résolue",
+      "reponse_actuelle": "De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La famille le disait aussi. Son successeur commence en 1983.",
       "candidats": [],
       "indices_pour": [],
       "indices_contre": [],
@@ -49,7 +114,7 @@
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Chercher dans le fichier des décès de l'Insee (depuis 1970) et dans les mentions marginales."
+          "texte": "Retrouver les délibérations du conseil municipal pour les dates exactes. Liste : https://www.montmeyran.fr/commune/histoire-et-patrimoine/les-maires/"
         }
       ]
     }

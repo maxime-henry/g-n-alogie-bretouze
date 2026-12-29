@@ -1,5 +1,34 @@
 {
   "mis_a_jour": "2026-12-29",
   "mode_d_emploi": "LISEZMOI.md",
-  "registres": {}
+  "registres": {
+    "livron-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "5 Mi 66/R14",
+      "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z",
+      "periode_affichee": "1833-1842"
+    },
+    "mirmande-1875-1897": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "2 Mi 900/R2",
+      "lien": "https://archives.ladrome.fr/ark:/24626/svjndbf84cg6",
+      "periode_affichee": "1875-1897"
+    },
+    "livron-1901-1904": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "2 Mi 1467/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3",
+      "periode_affichee": "1901-1904"
+    },
+    "livron-1911-1912": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "4 E 5370",
+      "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx",
+      "periode_affichee": "1911-1912"
+    }
+  }
 }

@@ -1,0 +1,123 @@
+{
+  "court": "Les Bretouze",
+  "chapeau": "Cinq actes, de 1912 à 1836, pour remonter des bords de la Drôme jusqu'à l'Ardèche. Les mots entre crochets sont de lecture incertaine.",
+  "chapitres": [
+    {
+      "id": "petits-robins",
+      "titre": "Martial naît aux Petits Robins",
+      "date": "22 novembre 1912",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:martial-joseph-bretouze-1912|Martial]] est le fils d'[[personne:emile-joseph-bretouze-1878|Émile Joseph Bretouze]], cultivateur, et de [[personne:marie-victoire-flavie-imbert-1875|Flavie Imbert]]. La marge de l'acte place son mariage à Montoison le 20 mai 1936. La famille le situait à Montmeyran, le 19 mai."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Martial Joseph Bretouze",
+          "date": "22 novembre 1912",
+          "nature": "epoque",
+          "textes": [
+            "Le vingt deux novembre mil neuf cent douze, à neuf heures du matin […] il a été fait par M Bretouze Joseph Emile cultivateur, âgé de trente quatre ans, né à Livron domicilié à Livron la déclaration de naissance d'un enfant du sexe masculin, qu'[il] a présenté comme étant né le vingt du courant à neuf heures du soir, dans [s]a maison d'habitation sise en cette commune, quartier des Petits Robins, de lui déclarant et de dame Imbert Marie Victoire Flavie, son épouse, sans profession, âgée de trente sept ans, née à Chanéac (Ardèche), demeurant avec lui. Cet enfant a reçu les prénoms de Martial Joseph.",
+            "En marge : Marié à Montoison (Drôme) le 20 Mai 1936 avec Arthaud, Marie, Marcelle."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vue 91, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c"
+        },
+        {
+          "type": "encadre",
+          "titre": "Maire de Montmeyran",
+          "textes": ["Martial est maire de [[lieu:montmeyran|Montmeyran]] de 1977 à 1983."]
+        },
+        { "type": "source", "texte": "Source : commune de Montmeyran, « Les maires », montmeyran.fr." }
+      ]
+    },
+    {
+      "id": "soie",
+      "titre": "Le cultivateur et l'ouvrière en soie",
+      "date": "4 avril 1902",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:marie-victoire-flavie-imbert-1875|Flavie]] est née à [[lieu:chaneac|Chanéac]], en Ardèche. Elle est ouvrière en soie et habite Livron. Son père a donné son accord devant le maire de Chanéac ; sa mère est morte en 1899. La mère du marié signe « Emilie Bretouze »."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage d'Émile Joseph Bretouze et de Marie Victoire Flavie Imbert",
+          "date": "4 avril 1902",
+          "nature": "epoque",
+          "textes": [
+            "M. Bretouze Emile Joseph, âgé de vingt-quatre ans, cultivateur, domicilié à Livron, où il est né le vingt-huit mars mil huit cent soixante dix huit, majeur, fils de Bretouze Joseph et de Courbier Emilie, cultivateurs, domiciliés à Livron, présents et consentant, d'une part. Et demoiselle Imbert Marie Victorine Flavie, âgée de vingt-six ans, ouvrière en soie, domiciliée à Livron, née à Chanéac, Ardèche, le vingt-cinq septembre mil huit cent soixante quinze, majeure, fille de Imbert Louis, cultivateur domicilié à Chanéac, consentant suivant acte reçu à la mairie de Chanéac le trente-et-un mars dernier […] et de Bertrand Eugénie, décédée à Chanéac le vingt-huit octobre mil huit cent quatre vingt dix-neuf."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 1467/R1, vue 81, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5"
+        }
+      ]
+    },
+    {
+      "id": "mirmande",
+      "titre": "Un mariage à Mirmande",
+      "date": "27 mai 1876",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:louis-joseph-bretouze-1846|Louis Joseph]] vit à Livron, chez ses parents. [[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] est couturière à [[lieu:mirmande|Mirmande]], au quartier des Fougères. L'acte de 1902 appelle le père du marié « Joseph » : c'est très probablement lui, mais ce lien reste à confirmer."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Louis Joseph Bretouze et de Marie Émilie Courbier",
+          "date": "27 mai 1876",
+          "nature": "epoque",
+          "textes": [
+            "Sr Bretouze Louis Joseph, cultivateur, agé de vingt neuf ans révolus, fils majeur et légitime, de Sr Jean Pierre Bretouze et de dame Jeanne Favet, propriétaires avec lesquels il demeure à Livron, où il est né le sept décembre mil huit cent quarante six. Et demoiselle Courbier Marie Emilie, couturière agée de vingt six ans révolus, née et domiciliée à Mirmande le quatre Mai mil huit cent cinquante, fille majeure et légitime de Sr Joseph Courbier, et de dame Marie Moulin, propriétaires demeurant ensemble sur la Commune de Mirmande au quartier des Fougères."
+          ],
+          "source": "Archives départementales de la Drôme, Mirmande, 2 Mi 900/R2, vue 60, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/a28e0d3a-2ea0-4b62-90cf-fc133782157e"
+        }
+      ]
+    },
+    {
+      "id": "giton",
+      "titre": "Jean Pierre et Jeanne",
+      "date": "8 décembre 1836",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] a 28 ans, [[personne:jeanne-favet-1812|Jeanne]] 24. Il vit avec sa mère au domaine de Giton, elle chez ses parents, dans un autre domaine de Livron. Le père de la mariée signe. Ni les époux ni la mère du marié ne savent signer."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Jean Pierre Bretouze et de Jeanne Favet",
+          "date": "8 décembre 1836",
+          "nature": "epoque",
+          "textes": [
+            "Sieur Jean pierre Bretouze, âgé de vingt huit ans né à Livron le vingt trois avril mil huit cent huit, Cultivateur, fils Majeur et légitime de feu Jean pierre Bretouze décédé audit Livron, le vingt avril présente année et de louise Bastier ménagère avec laquelle il demeure au domaine de [Giton], commune de Livron ici présente et consentante. Et honnête Jeanne favet âgée de vingt quatre ans née à Livron le douze mars mil huit cent douze, fille Majeure et légitime de françois favet, Cultivateur ici présent et consentant et de Marie [Liou] […] avec lesquels elle demeure au domaine du [Couol] situé sur la commune de Livron."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 226, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016"
+        }
+      ]
+    },
+    {
+      "id": "ardeche",
+      "titre": "L'homme venu d'Ardèche",
+      "date": "21 avril 1836",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:pierre-bretouze-1785|Pierre Bretouze]] meurt à 51 ans au quartier de Giton. L'acte le dit né à « St Michel (Ardèche) », sans doute Saint-Michel-de-Chabrillanoux. Son fils Pierre déclare le décès, et ne sait pas nommer ses grands-parents. La lignée s'arrête là pour l'instant, sur l'autre rive du Rhône."
+        },
+        {
+          "type": "piece",
+          "titre": "Décès de Pierre Bretouze, époux de Louise Bastier",
+          "date": "21 avril 1836",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent trente six et le vingt un avril à cinq heures du soir […] ont comparu sieurs pierre Bretouze et jean [Laurier], cultivateurs, âgé le premier de vingt cinq ans et le second, âgé de quarante ans […] lesquels nous ont déclaré que pierre Bretouze, âgé de cinquante un ans natif de St Michel (Ardèche), Cultivateur, époux de louise Bastier et père du premier comparant, lesdits déclarans ignorant les noms et prénoms de ses père et mère, est décédé aujourd'huy à deux heures du soir en sa Maison d'habitation située au quartier de [Giton] Commune dudit Livron."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 235, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5"
+        }
+      ]
+    }
+  ]
+}
