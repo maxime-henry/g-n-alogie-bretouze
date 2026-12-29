@@ -35,15 +35,21 @@
     },
     {
       "registre": "livron-tables-1802-1812",
-      "images": "4, 17, 18, 22-24",
+      "images": "4, 17, 18, 22-26",
       "periode": "an XI-1812",
-      "note": "mariages ; décès à la lettre B, de l'an XI à novembre 1810 ; la vue 4 (naissances) seulement parcourue"
+      "note": "mariages ; décès aux lettres A (fin), B, C et D, de l'an XI à 1812 ; la vue 4 (naissances) seulement parcourue"
     },
     {
       "registre": "livron-1803-1807",
-      "images": "80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 298, 302, 303",
+      "images": "80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 292, 298, 301-303",
       "periode": "an XII, an XIII et 1807",
-      "note": "décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114"
+      "note": "décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114. Les décès de 1807 commencent à la vue 292. Lieu-dit : « Champagna », commune de Livron (décès de Jean Rolland, vue 114, à gauche). Curiosité : entre fin août et début octobre 1807, beaucoup de défunts sont des enfants de moins de deux ans"
+    },
+    {
+      "registre": "livron-tables-1813-1822",
+      "images": "24-28",
+      "periode": "1813-1822",
+      "note": "décès à la lettre B, du courant de 1813 à 1822 (le début, vue 23, reste à lire), et à la lettre D en entier. Bretouze : Jean et Pierre, tous deux le 17 janvier 1816, et Pierre, le 27 février 1821"
     }
   ],
   "mentions": []

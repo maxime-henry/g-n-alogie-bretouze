@@ -95,7 +95,8 @@
           "lien": "https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8"
         },
         {
-          "texte": "Mariage ou décès d'Antoine à Livron, par les tables décennales. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23)."
+          "texte": "Mariage ou décès d'Antoine à Livron, par les tables décennales. Aucun décès à son nom de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822. Deux Bretouze, Jean et Pierre, y meurent le même jour, le 17 janvier 1816, et un Pierre le 27 février 1821 : lire ces actes, qui peuvent nommer leurs parents.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p"
         }
       ]
     },
@@ -104,21 +105,32 @@
       "question": "Comment s'appelait vraiment la mère de Pierre, Marianne « Desenfants » ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Lecture incertaine : « d[es] enfants », en deux morceaux, sous une tache de l'acte de 1805. Elle est veuve et vivante en février 1805.",
+      "reponse_actuelle": "Desenfants, ou Desenfans, selon toute apparence. « desenfans » en un mot dans le décès de Mathieu (1803), « des enfants » en deux mots dans le mariage de Pierre (1805). L'orthographe à retenir attend la confirmation du responsable. Ses parents, son origine et son décès restent inconnus.",
       "candidats": [],
-      "indices_pour": [],
-      "indices_contre": ["Aucun autre acte lu ne la nomme."],
-      "actes_lus": ["mariage-1805-bretouze-bastier"],
+      "indices_pour": [
+        "Deux actes différents, à treize mois d'écart, donnent le même nom.",
+        "La relecture agrandie de l'acte de 1805 donne nettement « des enfants », sans autre lecture plausible."
+      ],
+      "indices_contre": [
+        "Les deux actes sont écrits par le même adjoint, Jean Peyre : il a pu noter deux fois le nom comme il l'entendait.",
+        "La fin du nom est surchargée dans l'acte de 1803.",
+        "Aucun décès Desenfants à la lettre D des tables de Livron, de l'an XI à 1822. Elle a pu mourir ailleurs, plus tard, ou être inscrite sous un autre nom."
+      ],
+      "actes_lus": ["deces-1803-mathieu", "mariage-1805-bretouze-bastier"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
-        { "texte": "Comparer avec l'acte de décès de Mathieu, qui devrait nommer son épouse." },
         {
-          "texte": "Chercher son décès à Livron après février 1805, dans la partie des décès de la table an XI-1812.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8"
+          "texte": "Chercher le mariage d'Antoine Bretouze (question « antoine-livron ») : s'il est le fils de Mathieu, l'acte nomme aussi sa mère, peut-être sous une autre orthographe et avec un lieu."
         },
         {
-          "texte": "Relire au besoin l'acte de 1805 : 5 Mi 66/R9, vue 166, page de droite, 4e et 5e lignes.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb"
+          "texte": "En Ardèche, chercher le mariage Bretouze-Desenfants avant 1785 environ, autour de Saint-Michel-de-Chabrillanoux et de La Voulte, sous Desenfants, Desenfans, Dezenfans ou Enfant."
+        },
+        {
+          "texte": "Lire la vue 23 de la table 1813-1822 (début des décès à la lettre B), au cas où elle serait inscrite sous Bretouze, puis la table 1823-1832.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p"
+        },
+        {
+          "texte": "Chercher le nom sur Geneanet : l'index demande une connexion, il n'a pas pu être consulté le 29 décembre 2026."
         }
       ]
     },

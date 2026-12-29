@@ -249,8 +249,8 @@
       "naissance": null,
       "deces": null,
       "lieux": [],
-      "variantes": [],
-      "note": "Veuve, vivante en février 1805. Nom de lecture incertaine.",
+      "variantes": ["desenfans (décès de Mathieu, 1803)", "des enfants (mariage de 1805)"],
+      "note": "Veuve de Mathieu, vivante en février 1805. Deux actes concordent sur le nom ; l'orthographe à retenir attend l'accord du responsable.",
       "actes": ["deces-1803-mathieu", "mariage-1805-bretouze-bastier"]
     },
     {
