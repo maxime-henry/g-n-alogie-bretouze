@@ -59,7 +59,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Émile Joseph Bretouze | 28 mars 1878, Livron-sur-Drôme | 22 juillet 1948, Montmeyran (marge de l'acte de naissance) | probable | [1902](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5), [1878](https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7) |
+| Émile Joseph Bretouze | 28 mars 1878, Livron-sur-Drôme | 22 juillet 1948, Montmeyran (marge de l'acte de naissance) | prouvé | [1902](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5), [1878](https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7) |
 
 ### Émile Joseph Bretouze et Marie Victoire Flavie Imbert
 
@@ -71,7 +71,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est l'adulte retrouvé vingt ans plus tard. Ces rapprochements sont donc notés à part.
 
-**Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?** (probable)
+**Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?** (prouvé, confirmé le 29 décembre 2026)
 
 - Pour : Le père a 31 ans dans l'acte du 30 mars 1878 : exactement l'âge de Louis Joseph, né le 7 décembre 1846.
 - Pour : L'épouse porte le même nom, Émilie Courbier, et sait signer dans les deux actes.
@@ -79,22 +79,21 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Pour : Plusieurs arbres en ligne donnent la même filiation, sans qu'on les ait vérifiés.
 - Contre : Les actes de 1878 et de 1902 disent Joseph, pas Louis Joseph.
 - Contre : En 1878 la mère a 29 ans selon l'acte ; Marie Émilie Courbier en avait 27.
-- Il reste au responsable à confirmer ce lien. L'acte de naissance de 1878 le renforce sans nommer Louis.
+- Émile Joseph est le fils de Louis Joseph et de Marie Émilie Courbier : lien confirmé par le responsable le 29 décembre 2026.
 
 ## Les pistes et la suite
 
 ### Émile Joseph Bretouze est-il bien le fils de Louis Joseph et de Marie Émilie Courbier ?
 
-Ouverte. Priorité haute.
+Résolue. Priorité haute.
 
-Presque certain. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph. En attente de la confirmation du responsable.
+Oui. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph, époux d'Émilie Courbier. Lien confirmé par le responsable le 29 décembre 2026.
 
 - Pour : L'âge du père en 1878.
 - Contre : L'âge de la mère : 29 ans dans l'acte, 27 attendus.
 
 À faire :
 
-- Demander la confirmation du responsable.
 
 ### D'où viennent Mathieu Bretouze et Marianne [Desenfants], parents de Pierre ?
 

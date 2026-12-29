@@ -17,10 +17,10 @@
       "enfant": "bretouze-emile-1878",
       "pere": "bretouze-louis-joseph-1846",
       "mere": "courbier-emilie-1850",
-      "niveau": "probable",
+      "niveau": "prouvé",
       "actes": ["mariage-1902-bretouze-imbert", "naissance-1878-emile"],
       "documents_de_la_page": [],
-      "confirme": false
+      "confirme": true
     },
     {
       "id": "imbert-flavie-1875",
@@ -99,7 +99,7 @@
       "question": "Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?",
       "personne_a": "bretouze-emile-1878",
       "personne_b": "bretouze-louis-joseph-1846",
-      "niveau": "probable",
+      "niveau": "prouvé",
       "pour": [
         "Le père a 31 ans dans l'acte du 30 mars 1878 : exactement l'âge de Louis Joseph, né le 7 décembre 1846.",
         "L'épouse porte le même nom, Émilie Courbier, et sait signer dans les deux actes.",
@@ -112,8 +112,9 @@
       ],
       "actes": ["mariage-1876-bretouze-courbier", "mariage-1902-bretouze-imbert", "naissance-1878-emile"],
       "documents_de_la_page": [],
-      "confirme": false,
-      "consequence": "Il reste au responsable à confirmer ce lien. L'acte de naissance de 1878 le renforce sans nommer Louis."
+      "confirme": true,
+      "consequence": "Émile Joseph est le fils de Louis Joseph et de Marie Émilie Courbier : lien confirmé par le responsable le 29 décembre 2026.",
+      "confirmation": { "date": "2026-12-29" }
     }
   ]
 }

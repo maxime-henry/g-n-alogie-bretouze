@@ -23,16 +23,14 @@
       "id": "naissance-emile-1878",
       "question": "Émile Joseph Bretouze est-il bien le fils de Louis Joseph et de Marie Émilie Courbier ?",
       "priorite": "haute",
-      "statut": "ouverte",
-      "reponse_actuelle": "Presque certain. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph. En attente de la confirmation du responsable.",
+      "statut": "résolue",
+      "reponse_actuelle": "Oui. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph, époux d'Émilie Courbier. Lien confirmé par le responsable le 29 décembre 2026.",
       "candidats": [],
       "indices_pour": ["L'âge du père en 1878."],
       "indices_contre": ["L'âge de la mère : 29 ans dans l'acte, 27 attendus."],
       "actes_lus": ["mariage-1902-bretouze-imbert", "mariage-1876-bretouze-courbier", "naissance-1878-emile"],
       "documents_de_la_page": [],
-      "prochaines_etapes": [
-        { "texte": "Demander la confirmation du responsable." }
-      ]
+      "prochaines_etapes": []
     },
     {
       "id": "origine-ardeche",
