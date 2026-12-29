@@ -9,6 +9,14 @@ Une information transmise par la famille, sans acte :
 - leur mariage, d'abord donné le 19 mai 1936 à Montmeyran. Le responsable retient depuis le 29 décembre 2026 la version de l'acte de naissance de Martial : Montoison, le 20 mai 1936 ;
 - Martial a été maire de Montmeyran.
 
+## Pour reprendre une enquête
+
+Une conversation par enquête. Partir d'une question ouverte ci-dessous, puis noter ici les résultats, les pages lues et la piste suivante.
+
+- Le site des Archives de la Drôme s'ouvre dans un navigateur, après acceptation de ses conditions. Elles interdisent de diffuser les images : on transcrit et on cite, sans publier les vues.
+- Le lien d'un registre ouvre sa visionneuse ; taper le numéro de la vue dans la case « Média ».
+- Les arbres en ligne donnent des idées, jamais des preuves.
+
 ## Les familles
 
 Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et ses parents.
@@ -95,19 +103,36 @@ Oui. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph, époux d'�
 À faire :
 
 
-### D'où viennent Mathieu Bretouze et Marianne [Desenfants], parents de Pierre ?
+### D'où viennent les Bretouze, en Ardèche ?
 
 Ouverte. Priorité haute.
 
-Le mariage de 1805 à Livron nomme les parents de Pierre : Mathieu Bretouze, mort avant cette date, et Marianne [Desenfants]. Pierre est né à « St Michel (Ardèche) » selon son acte de décès.
+Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'après ses âges et son acte de décès. Le lieu exact et la paroisse de ses parents restent inconnus.
 
-- Pour : Des arbres en ligne donnent une famille Bretouze nombreuse à La Voulte-sur-Rhône au XVIIIe siècle, dont un Jean Pierre né en 1783.
-- Contre : Ce Jean Pierre serait né à La Voulte, pas à Saint-Michel.
+- Pour : L'acte de décès de 1836 dit « St Michel (Ardèche) ».
+- Pour : Des arbres en ligne, non vérifiés, donnent une famille Bretouze à La Voulte-sur-Rhône au XVIIIe siècle : un Jean Pierre né en 1775 ou 1783, un Pierre marié en 1769 à Magdelaine Nas, une Anne Marie mariée en 1794 à Jean Charles Bastier.
+- Pour : Le père de Louise Bastier a un acte de décès délivré à La Voulte : les deux familles pouvaient se connaître là-bas.
+- Contre : Mathieu n'apparaît pas dans ce qu'on a relevé de ces arbres (fait avant de connaître son nom).
+- Contre : La Voulte n'est pas Saint-Michel.
 
 À faire :
 
-- Lire l'acte de décès de Mathieu Bretouze à Livron, avant février 1805 : tables décennales, puis registre.
-- Chercher le baptême de Pierre, entre 1780 et 1785, à Saint-Michel-de-Chabrillanoux, et le mariage de ses parents, aux Archives de l'Ardèche.
+- Commencer par le décès de Mathieu (question suivante) : l'acte peut nommer son lieu de naissance.
+- Ensuite, aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Aucun registre de l'Ardèche n'a encore été ouvert, et l'accès en ligne n'a pas été vérifié.
+
+### Quand et où est mort Mathieu Bretouze, et d'où venait-il ?
+
+Ouverte. Priorité haute.
+
+Mort avant le 5 février 1805. Son acte de décès a été délivré par le maire de Livron le 15 pluviôse an XIII (4 février 1805) : c'est la date de la copie, pas forcément celle du décès.
+
+- Pour : Un acte délivré à Livron : le décès doit être dans les registres de la commune.
+
+À faire :
+
+- Livron, table décennale an XI-1812 : lire la partie des décès, à la lettre B. Seules les vues 17 et 18, des mariages, ont été lues. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
+- S'il y est : ouvrir l'acte dans le registre 1803-1807, 5 Mi 66/R9 (305 vues ; vues 105, 134, 159 et 165 à 167 déjà vues). [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl)
+- S'il n'y est pas, il est mort avant septembre 1802 : chercher la table 1792-an X, puis les registres d'avant.
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -121,6 +146,20 @@ Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de nais
 À faire :
 
 - Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud.
+
+### Comment s'appelait vraiment la mère de Pierre, Marianne « Desenfants » ?
+
+Ouverte. Priorité moyenne.
+
+Lecture incertaine : « d[es] enfants », en deux morceaux, sous une tache de l'acte de 1805. Elle est veuve et vivante en février 1805.
+
+- Contre : Aucun autre acte lu ne la nomme.
+
+À faire :
+
+- Comparer avec l'acte de décès de Mathieu, qui devrait nommer son épouse.
+- Chercher son décès à Livron après février 1805, dans la partie des décès de la table an XI-1812. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
+- Relire au besoin l'acte de 1805 : 5 Mi 66/R9, vue 166, page de droite, 4e et 5e lignes. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb)
 
 ### Qui sont les parents de Marie Arthaud ?
 
@@ -151,6 +190,16 @@ D'après un article du journal Le Crestois de mars 2015, cité dans un arbre en 
 À faire :
 
 - Retrouver l'article, et demander à la famille si le carnet peut être montré.
+
+### D'où viennent Jean Pierre Bastier et Constance [Mezent], parents de Louise ?
+
+Ouverte. Priorité basse.
+
+Jean Pierre est mort avant le 5 février 1805. Son acte de décès a été délivré à La Voulte (Ardèche) le 14 pluviôse an XIII. Constance est veuve et vivante à cette date.
+
+À faire :
+
+- Aux Archives de l'Ardèche, La Voulte : décès de Jean Pierre Bastier avant février 1805, puis baptême de Louise avant 1784, car elle est majeure en 1805.
 
 ### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
 
