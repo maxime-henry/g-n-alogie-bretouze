@@ -328,16 +328,22 @@
       "question": "Que deviennent Louise Bastier, Jean Pierre, Jeanne Favet et les enfants après 1822 ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées.",
+      "reponse_actuelle": "Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées. Ajout : 1823-1832 lu (lettre B des tables, puis cinq actes). Louise Bastier n'y meurt pas. Les tables de 1833 à 1902 restent à lire.",
       "candidats": [],
       "indices_pour": [],
       "indices_contre": [],
-      "actes_lus": [],
+      "actes_lus": [
+        "deces-1823-jean-pommeau",
+        "naissance-1828-lucie",
+        "naissance-1830-rosalie",
+        "deces-1832-bastier",
+        "deces-1832-rosalie"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Lire la lettre B (et F) des tables 1823-1832 à 1893-1902 : décès de Louise Bastier (vivante en décembre 1836), mariages de Louise, Marie et de Marie Magdeleine, décès de Jeanne Favet (vivante en 1876).",
-          "lien": "https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct"
+          "texte": "Lire la lettre B (et F) des tables 1833-1842 à 1893-1902 : décès de Louise Bastier (vivante en décembre 1836), mariages de Louise et de Marie, décès de Jeanne Favet (vivante en 1876), décès et mariages à Pommeau.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/l1sbxwfph63m"
         }
       ]
     },
@@ -346,11 +352,19 @@
       "question": "Qui est Jean Bretouze, granger à Pommeau en 1800, et quel lien avec Pierre et Mathieu ?",
       "priorite": "basse",
       "statut": "ouverte",
-      "reponse_actuelle": "Peut-être un fils de Pierre et de Magdelaine Nas (Jean Pierre, né en décembre 1775 à La Voulte). Pas prouvé.",
+      "reponse_actuelle": "Peut-être un fils de Pierre et de Magdelaine Nas (Jean Pierre, né en décembre 1775 à La Voulte). Pas prouvé. Ajout : Jean meurt à Pommeau le 13 août 1823, à 47 ans. Son fils Jean, avec Rosalie Brunet, y a Lucie (1828) et Rosalie (1830). Pierre de Giton et sans doute François Metiffiot y sont témoins.",
       "candidats": [],
       "indices_pour": ["Pierre, veuf de Magdelaine Nas, meurt à Pommeau en 1821."],
       "indices_contre": [],
-      "actes_lus": ["jugement-1820-marie-magdeleine", "mariage-1820-eveque-bretouze", "deces-1821-pierre"],
+      "actes_lus": [
+        "jugement-1820-marie-magdeleine",
+        "mariage-1820-eveque-bretouze",
+        "deces-1821-pierre",
+        "deces-1823-jean-pommeau",
+        "naissance-1828-lucie",
+        "naissance-1830-rosalie",
+        "deces-1832-rosalie"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         { "texte": "Lire le décès de Jean Bretouze et de Marguerite Reboul après 1822." }

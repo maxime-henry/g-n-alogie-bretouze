@@ -153,6 +153,7 @@
         "naissance-1813-marie",
         "naissance-1816-jumeaux",
         "deces-1816-jumeaux",
+        "naissance-1828-lucie",
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet"
       ]
@@ -664,7 +665,7 @@
       "lieux": ["Loriol", "Livron-sur-Drôme"],
       "variantes": [],
       "note": "Cultivateur.",
-      "actes": ["mariage-1811-metifiot-bretouze"]
+      "actes": ["mariage-1811-metifiot-bretouze", "naissance-1830-rosalie"]
     },
     {
       "id": "bretouze-louise-1811",
@@ -736,7 +737,7 @@
       "lieux": ["Livron-sur-Drôme, domaine de Pommeau"],
       "variantes": [],
       "note": "Granger de M. Dupin à Pommeau en 1800.",
-      "actes": ["mariage-1820-eveque-bretouze", "jugement-1820-marie-magdeleine"]
+      "actes": ["mariage-1820-eveque-bretouze", "jugement-1820-marie-magdeleine", "deces-1823-jean-pommeau"]
     },
     {
       "id": "reboul-marguerite",
@@ -784,7 +785,7 @@
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Témoin en 1820 et déclarant en 1821, sans doute Jean Charles Bastier (marié à La Voulte en 1794).",
-      "actes": ["jugement-1820-marie-magdeleine", "deces-1821-pierre"]
+      "actes": ["jugement-1820-marie-magdeleine", "deces-1821-pierre", "deces-1832-bastier"]
     },
     {
       "id": "bretouze-anne-marie-bastier-temoin",
@@ -796,7 +797,7 @@
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Femme Bastier, témoin en 1820, sans doute Anne Marie Bretouse (mariée en 1794).",
-      "actes": ["jugement-1820-marie-magdeleine"]
+      "actes": ["jugement-1820-marie-magdeleine", "deces-1832-bastier"]
     },
     {
       "id": "arthaud-marie-1916",
@@ -1088,6 +1089,66 @@
       "variantes": [],
       "note": "",
       "actes": ["deces-1849-marguerite-arthaud"]
+    },
+    {
+      "id": "bretouze-jean-pommeau-1796",
+      "prenom": "Jean",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1796-1797",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme, domaine de Pommeau"],
+      "variantes": [],
+      "note": "Fils de Jean. Sait signer.",
+      "actes": ["deces-1823-jean-pommeau", "naissance-1828-lucie", "naissance-1830-rosalie", "deces-1832-rosalie"]
+    },
+    {
+      "id": "brunet-rosalie",
+      "prenom": "Rosalie",
+      "nom": "Brunet",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme, domaine de Pommeau"],
+      "variantes": [],
+      "note": "Épouse de Jean Bretouze de Pommeau.",
+      "actes": ["naissance-1828-lucie", "naissance-1830-rosalie", "deces-1832-rosalie"]
+    },
+    {
+      "id": "bretouze-lucie-1828",
+      "prenom": "Lucie",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "18 octobre 1828, Livron-sur-Drôme, domaine de Pommeau",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1828-lucie"]
+    },
+    {
+      "id": "bretouze-rosalie-1830",
+      "prenom": "Rosalie",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "7 mars 1830, Livron-sur-Drôme, domaine de Pommeau",
+      "deces": "4 novembre 1832, Livron-sur-Drôme, domaine de Pommeau",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1830-rosalie", "deces-1832-rosalie"]
+    },
+    {
+      "id": "bretouze-jean-pierre-pommeau-1832",
+      "prenom": "Jean Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1806",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme, quartier de Pommeau"],
+      "variantes": [],
+      "note": "26 ans en 1832, cousin de Rosalie. Ne sait pas signer.",
+      "actes": ["deces-1832-rosalie"]
     }
   ]
 }

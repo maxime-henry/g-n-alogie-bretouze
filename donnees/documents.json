@@ -1280,5 +1280,120 @@
       "lien": "https://archives.ladrome.fr/ark:/24626/0vcbdslrjm6f/b7eb5844-8932-4d79-b645-9fa5612c005e"
     },
     "lieu": "picous"
+  },
+  {
+    "id": "deces-1823-jean-pommeau",
+    "genre": "acte",
+    "annee": 1823,
+    "date": "13 août 1823",
+    "titre": "Jean Bretouze meurt à Pommeau",
+    "personnes": [],
+    "texte": "L'an mil huit cent vingt trois et le quatorze du mois d'août à dix heures du matin pardevant nous Jean Antoine Agrel aîné maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme, sont comparus les Sieurs Jean Bretouze âgé de vingt sept ans cultivateur demeurant sur le terroir de Livron et Joseph Reboul âgé de cinquante ans, maçon demeurant à Loriol, lesquels nous ont déclaré que Jean Bretouze père âgé de quarante sept ans époux de Marguerite Reboul âgée de cinquante ans, est décédé hier à une heure du matin dans le domaine de Pommeau sur le terroir de Livron, et ont les déclarants signé avec nous le présent acte après qu'il en a été donné lecture : approuvons la surcharge et interligne quarante sept. Bretouze Jean, Reboul, Agrel aîné maire.",
+    "aujourdhui": "Jean Bretouze père, 47 ans, époux de Marguerite Reboul, meurt à une heure du matin au domaine de Pommeau. Son fils Jean, 27 ans, et Joseph Reboul, maçon à Loriol, le déclarent. Les deux savent signer.",
+    "note": "Les Bretouze de Pommeau. Leur lien avec ceux de Giton reste à prouver.",
+    "lecture": "bonne",
+    "lien": "a-prouver",
+    "lieu": "livron",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 43, page de droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 66/R13",
+      "vue": 43,
+      "page": "droite",
+      "rang": 2,
+      "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc"
+    }
+  },
+  {
+    "id": "naissance-1828-lucie",
+    "genre": "acte",
+    "annee": 1828,
+    "date": "18 octobre 1828",
+    "titre": "Naissance de Lucie Bretouze, Pierre témoin",
+    "personnes": ["pierre-bretouze-1785"],
+    "texte": "L'an mil huit cent vingt huit et le vingt du mois d'octobre à neuf heures du matin pardevant nous Jean Antoine Agrel aîné maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme est comparu le Sieur Jean Bretouze âgé de trente un ans cultivateur demeurant domaine de Pommeau commune de Livron lequel nous a présenté un enfant du sexe féminin né samedi dix huit du présent mois à sept heures du soir, en son dit domicile de lui déclarant et de Rosalie Brunet mariés, et auquel il a déclaré vouloir donner le prénom de Lucie, les dites présentation et déclaration faites en présence des Sieurs Pierre Bretouze âgé de quarante huit ans cultivateur demeurant domaine de Giton commune du dit Livron, et Pierre Lubac âgé de vingt huit ans préposé de l'octroi municipal demeurant à Livron, témoins choisis par le déclarant, de quoi avons dressé le présent acte de naissance que le père de l'enfant et le dit Lubac ont signé après qu'il en a été donné lecture, non le dit Bretouze qui s'est déclaré illitéré, approuvant la surcharge du mot Bretouze à la cinquième et du mot Pommeau à la septième ligne. Bretouze, Lubac, Agrel aîné maire.",
+    "aujourdhui": "Lucie naît au domaine de Pommeau, fille de Jean Bretouze, 31 ans, et de Rosalie Brunet. L'un des témoins est Pierre Bretouze, 48 ans, cultivateur au domaine de Giton. Le père signe, Pierre ne sait pas.",
+    "note": "Pierre, de Giton, est témoin à Pommeau. Il ne sait pas signer, le père de Lucie oui.",
+    "lecture": "bonne",
+    "lien": "a-prouver",
+    "lieu": "livron",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 289, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 66/R13",
+      "vue": 289,
+      "page": "gauche",
+      "rang": 1,
+      "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8a6d67dc-cd7c-406b-bf75-4f45033d737c"
+    }
+  },
+  {
+    "id": "naissance-1830-rosalie",
+    "genre": "acte",
+    "annee": 1830,
+    "date": "7 mars 1830",
+    "titre": "Naissance de Rosalie Bretouze",
+    "personnes": [],
+    "texte": "L'an mil huit cent trente et le huit du mois de mars à neuf heures du matin, pardevant nous Jean Antoine Agrel aîné, maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme, est comparu le Sieur Jean Bretouze, âgé de trente trois ans, cultivateur domicilié au domaine de Pommeau sur la commune de Livron, lequel nous a présenté un enfant du sexe féminin né hier à quatre heures du matin, de lui déclarant et de Rosalie Brunet, son épouse, en leur dit domicile, et auquel il a déclaré vouloir donner le prénom de Rosalie, les dites présentation et déclaration faites en présence des Sieurs Mathieu Fay, âgé de vingt quatre ans, cultivateur domicilié sur la commune d'Étoile, et de François Metiffiot, âgé de quarante cinq ans, aussi cultivateur domicilié sur le terroir du dit Livron, témoins choisis par le déclarant, et a le père signé avec nous le présent acte de naissance après qu'il en a été donné lecture, non les témoins qui se sont déclarés illitérés. Bretouze, Agrel aîné maire.",
+    "aujourdhui": "Rosalie naît à Pommeau. L'un des témoins est François Metiffiot, 45 ans, cultivateur : sans doute le mari de Marie Bretouze, fille de Mathieu.",
+    "note": "Le témoin Metiffiot est sans doute le mari de Marie, la sœur de Pierre.",
+    "lecture": "bonne",
+    "lien": "a-prouver",
+    "lieu": "livron",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 410, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 66/R13",
+      "vue": 410,
+      "page": "gauche",
+      "rang": 1,
+      "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/b083000e-17be-424f-af80-62829cfe6345"
+    }
+  },
+  {
+    "id": "deces-1832-bastier",
+    "genre": "acte",
+    "annee": 1832,
+    "date": "21 février 1832",
+    "titre": "Jean Bastier meurt aux Petits Robins",
+    "personnes": [],
+    "texte": "L'an mil huit cent trente deux et le vingt un du mois de février, à trois heures de l'après midi, pardevant nous Joseph Numa Bernard maire officier de l'état civil de la commune de Livron canton de Loriol, département de la Drôme, ont comparu Sieurs Jean Bastier, cultivateur âgé de trente sept ans, demeurant dans la plaine d'Étoile quartier des [Blis], et Louis Deville géomètre âgé de vingt deux ans domicilié au bas du bourg de Livron, quartier de la grande route, lesquels nous ont déclaré que sieur Jean Bastier, cultivateur, âgé de septante deux ans, demeurant dans la plaine de Livron quartier des petits Robins, père du premier déclarant, époux de Marianne Bretouse, est décédé aujourd'hui à deux de l'après midi, assuré du décès avons dressé le présent acte que les déclarants ont signé avec nous après qu'il leur en a été donné lecture, approuvant ces deux renvois. Bastier, Deville, Bernard maire.",
+    "aujourdhui": "Jean Bastier, cultivateur, époux de Marianne Bretouse, meurt aux Petits Robins, 72 ans d'après l'acte. Son fils Jean, 37 ans, et le géomètre Louis Deville le déclarent.",
+    "note": "L'époux de Marianne Bretouse. Les Petits Robins sont le quartier où Martial naît en 1912.",
+    "lecture": "bonne",
+    "lien": "a-prouver",
+    "lieu": "livron",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 595, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 66/R13",
+      "vue": 595,
+      "page": "gauche",
+      "rang": 3,
+      "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/29756657-a53c-4ef2-8b9f-77096e4b4da1"
+    }
+  },
+  {
+    "id": "deces-1832-rosalie",
+    "genre": "acte",
+    "annee": 1832,
+    "date": "4 novembre 1832",
+    "titre": "Rosalie Bretouze meurt à trois ans",
+    "personnes": [],
+    "texte": "L'an mil huit cent trente deux et le quatre novembre à une heure de l'après midi, pardevant nous Joseph Numa Bernard maire officier de l'état civil de la commune de Livron, canton de Loriol, département de la Drôme, ont comparu Jean Bretouze âgé de trente six ans et Jean Pierre Bretouze âgé de vingt six ans, tous les deux cultivateurs, demeurant sur la commune de Livron, au quartier de Pommeau, lesquels nous ont déclaré que Rosalie Bretouze âgée de trois ans fille du premier déclarant et de Rosalie Brunet, cousine du second déclarant, née en la dite commune de Livron, est décédée aujourd'hui à huit heures du matin, dans le domicile de ses père et mère, assuré du décès avons dressé le présent acte que nous avons signé avec le premier déclarant, non le dit Jean Pierre Bretouze pour ne savoir le faire. Bretouze, Bernard maire.",
+    "aujourdhui": "Rosalie meurt à trois ans à Pommeau. Son père et Jean Pierre Bretouze, 26 ans, qui se dit son cousin, la déclarent.",
+    "note": "Un cousin, Jean Pierre Bretouze, déclare avec le père.",
+    "lecture": "bonne",
+    "lien": "a-prouver",
+    "lieu": "livron",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 605, page de droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 66/R13",
+      "vue": 605,
+      "page": "droite",
+      "rang": 2,
+      "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8c72e84c-0863-4243-9f02-99a564833313"
+    }
   }
 ]
