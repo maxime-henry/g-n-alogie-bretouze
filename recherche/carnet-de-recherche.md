@@ -21,24 +21,54 @@ Une conversation par enquête. Partir d'une question ouverte ci-dessous, puis no
 
 Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et ses parents.
 
+### Jean Bretouze et Marianne Malaval
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Mathieu Bretouze | vers 1727 (76 ans en décembre 1803) | 29 décembre 1803 (7 nivôse an XII), Livron-sur-Drôme | prouvé | [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/179), [1779](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) |
+| Catherine Bretouze |  |  | prouvé | [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180) |
+| Pierre Bretouse |  |  | prouvé | [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180) |
+
+### Jacques Desenfants et Marianne Payot
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marianne Desenfants | vers 1752, Saint-Maurice (paroisse à situer) |  | prouvé | [1779](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) |
+
 ### Jean Pierre Bastier et Constance [Mezent]
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Jean Charles Bastier | 5 janvier 1767, « dans les [îles] », La Voulte-sur-Rhône |  | prouvé | [1794](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106) |
+| Marie Louise Bastier | 28 novembre 1768, îles de La Voulte |  | prouvé | [1768](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/168) |
+| Jean Jacques Bastier | mars 1771, grange de Gary, îles de La Voulte |  | prouvé | [1771](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/241) |
+| Jean Antoine Bastier | 30 mars 1777 environ, grange de Garri, îles de La Voulte |  | prouvé | [1777](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/121) |
+| Marguerite Bastier |  |  | prouvé | [1789](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/184) |
 | Louise Bastier |  |  | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) |
 
 ### Pierre Bretouse et Magdelaine Nas
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Anne Marie Bretouse | novembre 1771 (acte du 26), La Voulte-sur-Rhône |  | prouvé | [1794](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106) |
+| Anne Marie Bretouse | novembre 1771 (acte du 26), La Voulte-sur-Rhône |  | prouvé | [1794](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106), [1771](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/253) |
 
 ### Mathieu Bretouze et Marianne Desenfants
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
+| Antoine Bretouze | 20 septembre 1779, Saint-Michel, La Voulte-sur-Rhône |  | prouvé | [1779](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/175) |
 | Jean Pierre Bretouze | entre 1781 et 1785 environ, Saint-Michel (Ardèche) | 21 avril 1836, Livron-sur-Drôme, quartier de Giton | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb), [1803](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9) |
+| Marie Catherine Bretouze | 12 juillet 1781, Saint-Michel, La Voulte-sur-Rhône | 20 avril 1782, Saint-Michel, La Voulte-sur-Rhône | prouvé | [1781](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/243) |
+| Jean Pierre Bretouze | 12 février 1783, Saint-Michel, La Voulte-sur-Rhône |  | prouvé | [1783](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/3) |
+| Marie Bretouze | 15 juillet 1786, Saint-Michel, La Voulte-sur-Rhône |  | prouvé | [1786](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/95) |
+| Marianne Bretouze | 19 mars 1789, grange de Giton | 20 mars 1789 | prouvé | [1789](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/185) |
+| Jacques Bretouze | 18 octobre 1790, domaine de [Donzol] |  | prouvé | [1790](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/221) |
+
+### Jacob Chauvet et Marguerite Bastier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Jacques Chauvet | 26 octobre 1790, îles de La Voulte, côté Dauphiné |  | prouvé | [1790](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/222) |
 
 ### Jean Pierre Bretouze et Louise Bastier
 
@@ -103,19 +133,37 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Pour : Le père est mort et la mère vivante dans les deux actes, en 1794 et en 1805.
 - Pour : L'acte de décès du père de Louise a été délivré à La Voulte, où vit Jean Charles.
 - Pour : Jean Charles épouse une Bretouse, Louise un Bretouze.
-- Contre : Aucun acte lu ne dit que Louise est née à La Voulte, ni ne les nomme ensemble.
-- Contre : Le nom de la mère est de lecture incertaine en 1805.
+- Pour : Aucun autre couple Bastier-Mezen dans les registres de La Voulte de 1767 à 1792.
+- Pour : Le père meurt en 1787 aux Petits Robins, à Livron, où Louise se marie.
+- Contre : Aucun acte lu ne nomme Jean Charles et Louise ensemble.
 - Les parents de Louise vivaient à La Voulte dès janvier 1767.
 
-**Mathieu Bretouse, témoin à La Voulte en 1794, est-il Mathieu, mort à Livron en 1803 ?** (piste)
+**Jean Pierre Bretouze, baptisé à La Voulte en 1783, est-il Pierre, époux de Louise Bastier ?** (probable)
 
-- Pour : Même prénom et même nom, tous deux travaillent la terre.
-- Pour : Il est l'oncle de l'épouse de Jean Charles Bastier, frère probable de Louise, qui épouse le fils de Mathieu : les deux familles seraient alliées deux fois.
-- Pour : Aucun Mathieu Bretouze dans les tables des décès de La Voulte de 1792 à 1812.
-- Contre : Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.
-- Contre : Pierre, le fils de Mathieu, est dit natif de Saint-Michel, pas de La Voulte.
-- Contre : L'acte de 1794 ne nomme pas l'épouse de Mathieu.
-- Mathieu serait l'oncle d'Anne Marie Bretouse, sans doute le frère de Pierre, époux de Magdelaine Nas.
+- Pour : Mêmes parents : Mathieu Bretouze et Marianne Desenfants.
+- Pour : Pierre est dit né à « St Michel (Ardèche) » : l'enfant naît au domaine de Saint-Michel.
+- Pour : Pierre est nommé Jean Pierre en 1808 et en décembre 1836.
+- Pour : Aucun autre Pierre parmi les enfants du couple à La Voulte, de 1779 à 1790.
+- Pour : À 21 ans, il est bien mineur pour se marier en février 1805.
+- Contre : Il aurait 25 ans en 1808 et 53 ans en 1836 : les actes disent 26 et 51.
+- Contre : Aucun acte ne relie directement ce baptême à Pierre.
+- Pierre serait né le 12 février 1783.
+
+**Antoine Bretouze, baptisé en 1779, est-il celui de Livron en 1807 ?** (probable)
+
+- Pour : Même nom, et la famille passe à Livron avant 1789.
+- Pour : Antoine de Livron est l'oncle probable d'un fils de Pierre, lui-même fils de Mathieu.
+- Contre : L'acte de 1807 ne donne ni son âge ni ses parents.
+- Antoine serait le frère aîné de Pierre.
+
+**Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?** (piste)
+
+- Pour : Mêmes parents.
+- Pour : Aucune autre Louise trouvée de 1767 à 1792 à La Voulte.
+- Contre : Elle aurait 36 ans au mariage de 1805, et son mari 22.
+- Contre : Louise a des enfants à Livron jusqu'en 1816 : Marie Louise aurait alors 47 ans.
+- Contre : Une Louise plus jeune a pu être baptisée ailleurs, à Livron ou à Allex, avant 1784.
+- La date de naissance de Louise reste inconnue.
 
 **Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?** (prouvé, confirmé le 29 décembre 2026)
 
@@ -126,6 +174,22 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Les actes de 1878 et de 1902 disent Joseph, pas Louis Joseph.
 - Contre : En 1878 la mère a 29 ans selon l'acte ; Marie Émilie Courbier en avait 27.
 - Émile Joseph est le fils de Louis Joseph et de Marie Émilie Courbier : lien confirmé par le responsable le 29 décembre 2026.
+
+**Mathieu Bretouse, témoin à La Voulte en 1794, est-il Mathieu, mort à Livron en 1803 ?** (prouvé)
+
+- Pour : Le 8 juin 1779, Mathieu de La Voulte épouse Marianne Desenfants : c'est le nom rare de la femme de Mathieu de Livron, en 1803 et en 1805.
+- Pour : En mars 1789, le couple vit à la grange de Giton, « à la part du Dauphiné ». Mathieu de Livron meurt à Giton en 1803.
+- Pour : Même prénom, même métier.
+- Contre : Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.
+- Mathieu est le fils de Jean Bretouze et de Marianne Malaval. Preuve par les actes, pas encore relue par le responsable.
+
+**Jean Pierre Bastier, mort aux Petits Robins en 1787, est-il le père de Louise ?** (prouvé)
+
+- Pour : En 1805, l'acte de décès du père de Louise est délivré par La Voulte.
+- Pour : C'est le seul Jean Pierre Bastier enterré à La Voulte de 1773 à 1792 dont l'acte a été trouvé ; aucun Bastier dans les tables de 1792 à 1812.
+- Pour : Sa fille Marguerite, au mariage de 1789, le dit mort.
+- Contre : L'acte de 1787 ne nomme pas sa femme.
+- Le père de Louise est mort le 28 avril 1787.
 
 ## Les pistes et la suite
 
@@ -145,20 +209,21 @@ Oui. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph, époux d'�
 
 Ouverte. Priorité haute.
 
-Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'après ses âges et son acte de décès. L'acte de décès de Mathieu, son père, ne dit pas d'où il vient. Le lieu exact et la paroisse restent inconnus.
+De La Voulte. « St Michel » est le domaine de Saint-Michel, dans cette paroisse : Mathieu y vit de 1769 à 1786 au moins, et son père Jean y meurt en 1779. La famille passe le Rhône vers 1787-1789, pour la grange de Giton. On ne sait pas encore d'où venait Jean, né vers 1708.
 
 - Pour : L'acte de décès de 1836 dit « St Michel (Ardèche) ».
 - Pour : Une famille Bretouse vit à La Voulte : Pierre et Magdelaine Nas ont une fille en novembre 1771, mariée en 1794 à Jean Charles Bastier. Un Mathieu Bretouse, 62 ans, est l'oncle de la mariée (acte lu).
 - Pour : Le père de Louise Bastier a un acte de décès délivré à La Voulte : les deux familles pouvaient se connaître là-bas.
 - Pour : Table des mariages de La Voulte, 1792-1802 : Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII. Table des décès : Marie Anne Bretouse, 10 juillet 1793. Actes non lus.
-- Contre : Le lien entre Mathieu de La Voulte et Mathieu de Livron n'est pas prouvé.
-- Contre : La Voulte n'est pas Saint-Michel.
+- Pour : Mariage de Mathieu et de Marianne Desenfants, La Voulte, 8 juin 1779.
+- Pour : Saint-Michel et les Gonnettes, où vivent les deux frères, sont encore des lieux de La Voulte (IGN).
+- Contre : Aucun acte ne dit où sont nés Jean et Mathieu.
 
 À faire :
 
-- Chercher Antoine Bretouze, vivant à Livron en 1807 (question « antoine-livron ») : son mariage ou son décès peut nommer une paroisse d'Ardèche.
-- Aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Les registres de l'Ardèche se lisent en ligne, sans inscription.
-- La Voulte, mariage de Jean Bretouse et de Marguerite Boissier, 10 ventôse an VIII (1er mars 1800) : l'acte peut nommer Mathieu parmi les parents. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/1)
+- La Voulte, 1747-1760 puis 1735-1748 : mariage de Jean Bretouze et de Marianne Malaval, baptêmes de Mathieu, Pierre et Catherine. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/1)
+- Chercher les Malaval : un « Sr. Jean Jacques Malaval » de La Voulte est parrain en 1789.
+- La Voulte, mariage de Jean Bretouse et de Marguerite Boissier, 10 ventôse an VIII. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/1)
 
 ### Quand et où est mort Mathieu Bretouze ?
 
@@ -176,6 +241,7 @@ Ouverte. Priorité haute.
 Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé.
 
 - Pour : Voir le rapprochement « jean-pierre-1807-pierre ».
+- Pour : Un Antoine, fils de Mathieu et de Marianne Desenfants, est baptisé à La Voulte le 21 septembre 1779.
 
 À faire :
 
@@ -200,18 +266,17 @@ Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de nais
 
 Ouverte. Priorité moyenne.
 
-Le nom Desenfants est retenu par le responsable depuis le 29 décembre 2026, avec la variante Desenfans. « desenfans » en un mot dans le décès de Mathieu (1803), « des enfants » en deux mots dans le mariage de Pierre (1805). Ses parents, son origine et son décès restent inconnus.
+De la paroisse de Saint-Maurice, pas encore située. Elle a 27 ans en juin 1779 et vit à La Voulte depuis environ cinq ans. Ses parents sont Jacques Desenfants et Marianne Payot. Son décès reste inconnu.
 
 - Pour : Deux actes différents, à treize mois d'écart, donnent le même nom.
 - Pour : La relecture agrandie de l'acte de 1805 donne nettement « des enfants », sans autre lecture plausible.
-- Contre : Les deux actes sont écrits par le même adjoint, Jean Peyre : il a pu noter deux fois le nom comme il l'entendait.
-- Contre : La fin du nom est surchargée dans l'acte de 1803.
+- Pour : Le nom est écrit de la même façon à La Voulte, de 1779 à 1790.
 - Contre : Aucun décès Desenfants à la lettre D des tables de Livron, de l'an XI à 1822. Elle a pu mourir ailleurs, plus tard, ou être inscrite sous un autre nom.
 
 À faire :
 
-- Chercher le mariage d'Antoine Bretouze (question « antoine-livron ») : s'il est le fils de Mathieu, l'acte nomme aussi sa mère, peut-être sous une autre orthographe et avec un lieu.
-- En Ardèche, chercher le mariage Bretouze-Desenfants avant 1785 environ, autour de Saint-Michel-de-Chabrillanoux et de La Voulte, sous Desenfants, Desenfans, Dezenfans ou Enfant.
+- Situer Saint-Maurice. En Ardèche : Saint-Maurice-en-Chalencon, Saint-Maurice-d'Ardèche, Saint-Maurice-d'Ibie. Chercher son baptême vers 1752.
+- Relire le baptême de Jacques, 1790 : la paroisse du parrain Jacques Desenfants, peut-être Baix. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/222)
 - Lire la vue 23 de la table 1813-1822 (début des décès à la lettre B), au cas où elle serait inscrite sous Bretouze, puis la table 1823-1832. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p)
 - Chercher le nom sur Geneanet : l'index demande une connexion, il n'a pas pu être consulté le 29 décembre 2026.
 
@@ -219,18 +284,19 @@ Le nom Desenfants est retenu par le responsable depuis le 29 décembre 2026, ave
 
 Ouverte. Priorité moyenne.
 
-De La Voulte, très probablement. Un couple du même nom y a un fils, Jean Charles, né le 5 janvier 1767 « dans les [îles] ». Jean Pierre est mort avant avril 1794, sans doute avant septembre 1792. Le baptême de Louise reste à trouver.
+Des îles du Rhône, paroisse de La Voulte, côté Dauphiné. Ils vivent à la grange de Gary en 1771 et 1777. Jean Pierre meurt aux Petits Robins le 28 avril 1787, à environ 50 ans. La famille de Constance serait d'Allex. Le baptême de Louise n'est pas sûr : une Marie Louise naît en 1768, mais elle paraît trop âgée.
 
 - Pour : Le mariage de Jean Charles Bastier à La Voulte, en 1794, nomme les deux parents.
 - Pour : Aucun Bastier dans les tables des décès de La Voulte de septembre 1792 à 1812 : le père de Louise serait mort avant, sous l'Ancien Régime.
+- Pour : Parrains et marraines Mezen d'Allex, en 1771 et 1777.
 - Contre : Le baptême de Jean Charles, daté du 6 janvier 1767, n'est pas à sa place dans le registre catholique : la page de janvier 1767 (vue 130) passe du 5 au 7 janvier.
 
 À faire :
 
-- Registre paroissial de La Voulte, 1773-1782 (287 vues) : baptême de Louise et sépulture de Jean Pierre, d'après les noms en marge. Continuer dans 1783-1792 (295 vues). [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/1)
-- Registre 1761-1772 (295 vues) : baptêmes de 1767 à 1772. Vues 128, 130 à 133, 140 et 151 déjà lues. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/1)
-- Si rien ne vient, regarder les paroisses voisines et les registres protestants. « Les îles » peuvent être celles du Rhône.
-- Mariage de Jean Pierre Bastier et de Constance Mesen, avant 1767 : registres 1747-1760, puis 1761-1772.
+- Livron et Allex, vers 1778-1784 : baptême d'une Louise Bastier plus jeune que celle de 1768.
+- Décès de Louise à Livron après 1836 : son âge dira laquelle est la bonne.
+- Allex, avant 1767 : mariage de Jean Pierre Bastier et de Constance Mezen, qui nommerait leurs parents. Sinon La Voulte, registres 1747-1760 et 1761-1766.
+- La Voulte, 1779-1780 : le bas des pages de droite n'a pas été relu en entier, les marges sont cachées par la reliure. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/164)
 
 ### Qui sont les parents de Marie Arthaud ?
 
@@ -270,6 +336,7 @@ Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », pr
 
 - Pour : Jeton est un lieu-dit habité de Livron (IGN, 44.8057, 4.8113), déjà sur la carte de 1950, à 700 m environ des Petits Robins où naît Martial en 1912. Giton et Jeton se prononcent presque pareil.
 - Pour : Couthiol est un lieu-dit habité de Livron (IGN, 44.7845, 4.8417). La carte de Cassini écrit à cet endroit un nom lu « Couthole ».
+- Pour : En mars 1789, Giton est une « grange […] aux isles dud. Lavoulte a la part du dauphiné » : donc sur la rive de Livron, près du Rhône, comme Jeton.
 - Contre : Aucun « Giton » dans les noms de lieux de l'IGN autour de Livron, ni sur les extraits de Cassini et d'état-major regardés.
 - Contre : Le nom écrit près de Jeton sur la carte d'état-major est différent, et mal lisible.
 - Contre : Relu le 29 décembre 2026 : l'acte de 1836 dit bien « Giton ». L'autre nom se lit plutôt « Couol », sans le « th » de Couthiol.
@@ -292,6 +359,246 @@ De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La fam
 ## Les actes
 
 Les mots entre crochets sont incertains, […] marque un mot illisible.
+
+### 29 novembre 1768 : Baptême de Marie Louise Bastier
+
+La Voulte-sur-Rhône. Lecture difficile.
+
+> Le vingt neufvieme jour dumois de novembre mille Sept Cens Soixante huit a Eté baptizée dans L'Eglise paroissiale de Lavoulte marie Louise Bastier née Le jour precedent fille Legitime de Jean pierre Bastier & de Constance [mezene] [habitants] aux isles de Lavoulte. Son parrain a Eté [M. Me. Louis Robert avocat] [au parlement] & Sa marraine demlle marie [Clotilde] Robert […]
+
+Marie Louise Bastier, née la veille aux îles de La Voulte, est baptisée. Ses parents sont Jean Pierre Bastier et Constance Mezen. Le parrain est avocat, et la marraine est une demoiselle Robert.
+
+Pourquoi il compte : Seule Louise Bastier trouvée à La Voulte de 1767 à 1792. Elle a les parents de l'épouse de Pierre Bretouze. Mais elle aurait 36 ans au mariage de 1805, et 47 ans aux dernières naissances.
+
+Doutes : L'acte est écrit très petit : les noms du parrain et de la marraine sont à relire. Rien ne dit que Marie Louise est bien l'épouse de Pierre.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 168, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/168) et avancer jusqu'à la vue 168.
+
+### 24 janvier 1769 : Premier mariage de Mathieu Bretouze, avec Marguerite Usson
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Lan mille Sept Cens Soixante neuf & Le vingt quatrieme jour du mois de janvier après trois publications de bans de mariage faites au prone des messes de paroisse a Lavoulte, & une a Lion dans La paroisse de Sts. piere & Saturnin […] je Soussigné Curé de Lavoulte, apres avoir Reçu Le mutuel Consentement de mathieu augustin bretouze Laboureur habitant a La grange de St. michel paroisse dud. Lavoulte fils Legitime a jean & a marie anne malaval dune part & honette margueritte usson originaire de Lavoulte & habitante depuis Environ Six ans de la ville de Lyon […] fille Legitime a jean andré & a marie Regnet habitants du susd. Lavoulte dautre, Les ai Solemnellement Conjoints En mariage […]
+
+Mathieu Augustin Bretouze, laboureur à la grange de Saint-Michel, fils de Jean et de Marie Anne Malaval, épouse Marguerite Usson. Elle est née à La Voulte et vit à Lyon depuis six ans environ : un ban est aussi publié à Lyon. Les époux ne savent pas signer.
+
+Pourquoi il compte : Nomme les parents de Mathieu. Le même jour, son frère Pierre et sa sœur Catherine se marient aussi.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 179, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/179) et avancer jusqu'à la vue 179.
+
+Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 180, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180) et avancer jusqu'à la vue 180.
+
+### 24 janvier 1769 : Mariages de Catherine et de Pierre Bretouze, le même jour que Mathieu
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Lan mille Sept Cens Soixante neuf & le vingt quatrieme jour du mois de janvier […] Entre jacques Crespin menager habitant de La paroisse de Royas fils Legitime a autre jacques & a marie Chipre dune part & honnette Catherine bretouze habitante de Cette paroisse de Lavoulte fille aussi Legitime a jean & a feue marie anne malaval dautre […]
+> Lan mille Sept Cens Soixante neuf & le vingt quatrieme jour du mois de janvier […] Entre piere bretouze travailleur de terre fils Legitime a jean & a feue marie anne malaval habitant de La paroisse de Lavoulte dune part & magdeleine nas habitante dud. Lavoulte fille Legitime a feu jean & a Elisabeth touloumet dautre […]
+
+Catherine Bretouze épouse Jacques Crespin, ménager à Royas. Son frère Pierre, travailleur de terre, épouse Magdeleine Nas. Leur mère, Marie Anne Malaval, est morte. Les témoins sont les mêmes que pour Mathieu.
+
+Pourquoi il compte : Prouve que Mathieu, Pierre et Catherine sont frères et sœur. Pierre et Magdeleine Nas sont les parents d'Anne Marie, qui épouse Jean Charles Bastier en 1794.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 180, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180) et avancer jusqu'à la vue 180.
+
+Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 181, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/181) et avancer jusqu'à la vue 181.
+
+### 15 mars 1771 : Baptême de Jean Jacques Bastier
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Le quinzieme jour du mois de mars mille Sept Cens Soixante & onze a Eté baptizé dans L'Eglise paroissialle de Lavoulte jean jacques bastier né depuis deux jours fils Legitime de jean piere bastier & de Constance mezens habitans aux isles de Lavoulte a la grange de gary. Son parain a Eté jacques Chanal & Sa mareine magdeleine mezens tous deux de la paroisse dalais diocese de valence. ont Eté presens jacques duchamp & jean bernard illiteres de Ce Enquis. Leveque Curé
+
+Jean Jacques Bastier, né deux jours plus tôt, est baptisé. Ses parents habitent la grange de Gary, aux îles de La Voulte. Le parrain et la marraine, Magdeleine Mezen, viennent d'Allex, dans le diocèse de Valence.
+
+Pourquoi il compte : La famille de Constance serait d'Allex, en Drôme.
+
+Doutes : « dalais » : lu Allex, comme dans l'acte de 1777, où « d'alex » est net.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 241, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/241) et avancer jusqu'à la vue 241.
+
+### 26 novembre 1771 : Baptême d'Anne Marie Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Lan mil Sept cens Soixante & onze & Le vingt Sixieme Jour du mois de novembre a Eté Baptisée anne marie Bretouse née Le jour precedent fille Legitime de pierre & de magdelaine nas de la ville de Lavoulte. Son parrain a Eté jean Bretouse & sa maraine catherine Bretouse de la paroisse de Royas ont Eté presents Sr. Louis perrin & jacques crepin dud. Royas signés Le parrain & La maraine illiterés de ce Enquis. perrin crepin Combier vic.
+
+Anne Marie, fille de Pierre Bretouze et de Magdeleine Nas, est née la veille. Jean Bretouze est son parrain, et Catherine, de Royas, sa marraine.
+
+Pourquoi il compte : C'est l'acte cité au mariage de 1794 avec Jean Charles Bastier.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 253, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/253) et avancer jusqu'à la vue 253.
+
+### 1er avril 1777 : Baptême de Jean Antoine Bastier
+
+La Voulte-sur-Rhône. Lecture sûre.
+
+> le premier jour du mois d'avril mille sept cent soixante et dix et sept a eté baptisé dans l'eglise paroissiale de la voulte jean antoine bastier né depuis deux jours fils legitime de jean pierre bastier et de constance mezen habitant a la grange de garri aux illes dud la voulte a la part du Dauphiné son parain a eté jean antoine tamian et sa maraine marie mezen touts deux de la paroisse d'alex diocese de valence ont eté presents avec le pere du baptisé jean chanau de lad paroisse d'alex et pierre chastang dud la voulte touts illiterés de ce enquis. Leveque curé
+
+Jean Antoine Bastier, né deux jours plus tôt, est baptisé. Ses parents habitent la grange de Garri, aux îles de La Voulte, « à la part du Dauphiné ». Le parrain et la marraine, Marie Mezen, sont d'Allex. Personne ne sait signer.
+
+Pourquoi il compte : Les parents de Louise vivaient sur les îles du Rhône, côté Drôme. Le nom de la mère se lit nettement « mezen ».
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 121, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/121) et avancer jusqu'à la vue 121.
+
+### 3 novembre 1778 : Sépulture de Marguerite Usson, première femme de Mathieu
+
+La Voulte-sur-Rhône. Lecture sûre.
+
+> Le troisieme novembre mille sept cent soixante et dix huit a eté enterée au cimetiere de l'eglise paroissiale de la voulte margueritte husson epouse de mathieu bretouse, morte le jour precedent agée d'environ trente huit ans. ont assisté au convoy Sr. Louis perin, et jean chabriere touts deux de la voulte et signés avec nous.
+
+Marguerite Usson, femme de Mathieu Bretouze, est morte la veille, à environ 38 ans.
+
+Pourquoi il compte : Mathieu est veuf avant son mariage avec Marianne Desenfants.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 162, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/162) et avancer jusqu'à la vue 162.
+
+### 24 février 1779 : Sépulture de Jean Bretouze, à Saint-Michel
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Lan mil Sept Cent Soixante & dix neuf & Le vingt quatrieme jour de fevrier a Eté Enterré au Cimetiere de L'Eglise parroissiale de Lavoulte [jean] bretouze decedé Le jour precedant a la grange de St michel de cette [paroisse] agé d'Environ Soixante & [onze] ans muni des Sacrements de [penitence] d'Eucharistie & d'Extreme onction. ont assisté au Convoi Sr. Louis [perrin] & jean Chabriere habitants dud. Lavoulte Signés avec nous
+
+Jean Bretouze meurt le 23 février 1779 à la grange de Saint-Michel, à environ 71 ans.
+
+Pourquoi il compte : Le père de Mathieu serait né vers 1708. Il meurt là où vit son fils. C'est le plus ancien Bretouze trouvé.
+
+Doutes : L'âge : « soixante & [onze] », à relire. L'acte ne nomme pas ses enfants ; le mariage de Mathieu, en juin 1779, dit son père mort.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 211, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/211) et avancer jusqu'à la vue 211.
+
+### 8 juin 1779 : Mariage de Mathieu Bretouze et de Marianne Desenfants
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Lan mil Sept Cent Soixante & dix neuf & Le huitieme jour du mois de juin apres deux publications de bans de mariage Entre mathieu bretouze habitant au Domaine de St michel parroisse de Lavoulte fils Legitime de feux jean & de marianne maleval dune part Et marianne desenfants agée de 27 ans native de la parroisse de St maurice & habitante de Cette d. parroisse depuis Environ Cinq ans fille Legitime de jacques & de marianne payot dautre part […] Les ai Solemnellement Conjoints En mariage […] Le tout En presence de Sr. Louis perrin jean & autre jean Chabriere pere & fils & Claude mercurol tous quatre habitants dud. Lavoulte Signés. Les parties illiterées de meme que le pere de La fiancée qui a Eté aussi present
+
+Mathieu Bretouze, du domaine de Saint-Michel, fils des défunts Jean et Marianne Malaval, épouse Marianne Desenfants, 27 ans. Elle est née à Saint-Maurice et vit à La Voulte depuis cinq ans. Ses parents sont Jacques Desenfants et Marianne Payot. Son père est présent. Les époux ne savent pas signer.
+
+Pourquoi il compte : Prouve que Mathieu de La Voulte est celui de Livron : l'épouse porte le même nom, rare. L'acte nomme les quatre grands-parents de Pierre.
+
+Doutes : La paroisse de Saint-Maurice : plusieurs portent ce nom en Ardèche.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 172, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) et avancer jusqu'à la vue 172.
+
+### 21 septembre 1779 : Baptême d'Antoine Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Lan mil Sept Cent Soixante & dix neuf & Le vingt unieme jour de Septembre a Eté baptizé dans L'Eglise parroissiale de Lavoulte antoine bretouze né Le jour precedant fils Legitime de mathieu bretouze & de marianne desanfans habitants a la grange de St. michel de Cette d. parroisse. Son parrain a Eté Sr. antoine giraudel de Cette ville & sa marraine marie desanfans habitante aud. St. michel. ont Eté presents […]
+
+Antoine, fils de Mathieu Bretouze et de Marianne Desenfants, est né la veille à la grange de Saint-Michel. Le parrain est Antoine Giraudel, la marraine Marie Desenfants, qui vit aussi à Saint-Michel.
+
+Pourquoi il compte : Un Antoine Bretouze, frère probable de Pierre, vit à Livron en 1807 : c'est sans doute lui. L'enfant naît trois mois et demi après le mariage.
+
+Doutes : Le lien avec Antoine de Livron n'est pas prouvé.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 175, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/175) et avancer jusqu'à la vue 175.
+
+### 13 juillet 1781 : Baptême de Marie Catherine Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> L'an mil sept cent quatre vingt-un & le treizieme jour du mois de juillet a eté baptisée dans l'eglise parroissiale de la ville de la voulte marie catherine Bretouze née le jour précedant, fille legitime de mathieu Bretouze & de marie anne desenfan habitants au mas de St. michel dud. la voulte. son parrein a eté Sr. antoine giraudel & sa marreine marie moliere giraudel. ont eté presents Sr. louis perrein & jean Boissi illiteré […]
+
+Marie Catherine est née la veille au mas de Saint-Michel. Elle meurt au même endroit le 20 avril 1782, à neuf mois.
+
+Pourquoi il compte : Sa sépulture, le 21 avril 1782, est à la vue 281.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 243, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/243) et avancer jusqu'à la vue 243.
+
+### 12 février 1783 : Baptême de Jean Pierre Bretouze, à La Voulte
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Le douzieme fevrier mil Sept Cent quatre vingt trois a Eté baptizé dans L'Eglise parroissiale de Lavoulte jean pierre bretouze né Le meme jour fils Legitime de mathieu bretouze & de marianne desanfans habitants au domaine de St michel de cette parroisse. Son parrain a Eté piere bretouze Son oncle & [Son voisin], & Sa marraine anne [ponnier] Epouse de françois Cros de Cette ville […] ont été presents Sr. Louis perrein signé & [françois ducros] illiteré de ce Enquis
+
+Jean Pierre, fils de Mathieu Bretouze et de Marianne Desenfants, naît et est baptisé le même jour. Ses parents habitent le domaine de Saint-Michel, à La Voulte. Son oncle Pierre est son parrain.
+
+Pourquoi il compte : C'est très probablement Pierre, l'époux de Louise Bastier : mêmes parents, né à Saint-Michel, et nommé Jean Pierre en 1808. Aucun autre Pierre dans le registre.
+
+Doutes : Le nom de la marraine. Né en 1783, il aurait 25 ans en 1808 et 53 ans en 1836. Les actes disent 26 et 51.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 3, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/3) et avancer jusqu'à la vue 3.
+
+### 16 juillet 1786 : Baptême de Marie Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Le Seizieme jour du mois de juillet mil Sept Cent quatre vingt Six a Eté baptizée dans L'Eglise parroissiale de Lavoulte marie bretouze née Le jour precedant fille Legitime de mathieu bretouze, & de marianne desanfants habitants a la grange de St michel parroisse dud. La Voulte. son parrein a été pierre bretouze son oncle & sa marreine marie moliere giraudel sa cousine. ont été presents jacques crepin et andré loriol tous deux habitants de la parroisse Royas signés, led. parrein & marreine habitants dud. la voulte, illiterés de ce Enquis
+
+Marie est née la veille à la grange de Saint-Michel. Son oncle Pierre est son parrain. Jacques Crépin, de Royas, est présent.
+
+Pourquoi il compte : La famille est encore à Saint-Michel en 1786.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 95, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/95) et avancer jusqu'à la vue 95.
+
+### 29 avril 1787 : Sépulture de Jean Pierre Bastier, mort aux Petits Robins
+
+La Voulte-sur-Rhône. Lecture sûre.
+
+> Lan mil Sept Cent quatre vingt Sept & Le vingt neufvieme jour du mois d'avril a Eté Enterré au Cimetiere de L'Eglise parroissiale de Lavoulte jean pierre bastier decedé Le jour precedant au Lieu des petits Robins En dauphiné parroisse dud. Lavoulte agé d'Environ Cinquante ans muni des Sacrements de penitence d'Eucharistie & d'Extreme onction. ont assisté au Convoi Louis Chambon & jacques andré deydier Ses voisins habitants auxd. Robins illiterés de Ce Enquis. Peyron vicaire
+
+Jean Pierre Bastier meurt le 28 avril 1787 aux Petits Robins, à environ 50 ans. Le lieu est en Dauphiné, mais dépend de la paroisse de La Voulte. Deux voisins des Robins suivent l'enterrement.
+
+Pourquoi il compte : C'est l'acte que cite le mariage de Louise en 1805. Son père meurt aux Petits Robins, le hameau où naît Martial Bretouze en 1912.
+
+Doutes : L'acte ne nomme pas sa femme. Mais c'est le seul Jean Pierre Bastier enterré à La Voulte de 1773 à 1792, et sa fille Marguerite le dit mort en 1789.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 140, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/140) et avancer jusqu'à la vue 140.
+
+### 24 février 1789 : Mariage de Jacob Chauvet et de Marguerite Bastier
+
+La Voulte-sur-Rhône. Lecture sûre.
+
+> L'an mil sept cent quatre vingt neuf et le vingt quatre de fevrier apres une publication de bans de mariage duement faite entre jacob chauvet habitant de la paroisse de la voulte, fils legitime de defunts jean louis et de marie anne perlet d'une part et marguerite bastier habitante aussi de lad. parroisse fille legitime de defunt jean pierre et de constance mezande d'autre […]
+
+Jacob Chauvet épouse Marguerite Bastier, fille de feu Jean Pierre et de Constance Mezen. Il signe, elle ne sait pas.
+
+Pourquoi il compte : Jacob est le beau-frère témoin au mariage de Jean Charles Bastier en 1794. Le père est mort avant février 1789.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 184, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/184) et avancer jusqu'à la vue 184.
+
+### 19 mars 1789 : Baptême de Marianne Bretouze, à la grange de Giton
+
+La Voulte-sur-Rhône. Lecture sûre.
+
+> Le dix neufvieme jour du mois de mars a Eté baptizée dans L'Eglise parroissiale de Lavoulte marianne bretouze née le meme jour fille Legitime de mathieu bretouze & de marianne desanfants habitants a La grange de giton aux isles dud. Lavoulte a la part du dauphiné. Son parrain a Eté Sr. jean jacques malaval de Cette ville Signé & Sa marraine françoise bretouze Soeur de La baptizée, ont Eté presents Le pere de Lad. baptizée illiteré avec lad. marraine & Sr. antoine giraudel dud. Lavoulte aussi Signé.
+> En marge : obiit die 20a martii 1789
+
+Marianne naît à la grange de Giton, aux îles de La Voulte, « à la part du Dauphiné ». Sa sœur Françoise est sa marraine. La marge note en latin sa mort, le lendemain.
+
+Pourquoi il compte : La famille est passée de Saint-Michel à Giton entre juillet 1786 et mars 1789. Giton est donc près du Rhône, côté Drôme.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 185, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/185) et avancer jusqu'à la vue 185.
+
+### 19 octobre 1790 : Baptême de Jacques Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> L'an mil sept cents quatre vingt Dix & le Dix neuf d'octobre, a été Baptisé dans l'eglise parroissiale de la voulte jacques bretouze, né le jour precedant, fils legitime de mathieu bretouze & de marie anne desanfant habitants au domaine de [donzol] en dauphiné de la parroisse de la voulte. son parrein a été jacques desanfant illiteré & sa marreine a été marie anne [paierie] desanfant illiterée, tous deux de la parroisse de [Baix]. ont été presents mathieu bretouze illiteré et antoine giraudel signé
+
+Jacques est né la veille dans un domaine du Dauphiné qui dépend de La Voulte. Son parrain est Jacques Desenfants, sa marraine Marie Anne [Paierie] Desenfants.
+
+Pourquoi il compte : Le parrain et la marraine sont peut-être les parents de Marianne Desenfants. Leur paroisse peut mener à son origine.
+
+Doutes : Le nom du domaine : [donzol]. La paroisse du parrain : [Baix], lecture incertaine.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 221, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/221) et avancer jusqu'à la vue 221.
+
+Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 222, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/222) et avancer jusqu'à la vue 222.
+
+### 31 octobre 1790 : Baptême de Jean Jacques Chauvet, petit-fils de Constance Mezen
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Le trente unieme jour du mois d'octobre mil Sept Cent quatre vingt dix a Eté baptizé dans L'Eglise parroissiale de Lavoulte jean jacques Chouvet né Le vingt Sixieme du Courant fils Legitime de jacob Chouvet & de margueritte bastier habitants aux isles dud. Lavoulte a La part du dauphiné. Son parrain a Eté jean Louis Chouvet Son oncle qui a Substitué a Sa place jean bastier aussi Son oncle maternel & Sa marraine Constance mezene veufve bastier grand mere du baptizé […]
+
+Jean Jacques, fils de Jacob Chauvet et de Marguerite Bastier, a pour marraine sa grand-mère, Constance Mezen, veuve Bastier. Son oncle Jean Bastier remplace le parrain.
+
+Pourquoi il compte : Constance vit encore aux îles en octobre 1790.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 222, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/222) et avancer jusqu'à la vue 222.
 
 ### 4 floréal an II (23 avril 1794) : Mariage de Jean Charles Bastier et d'Anne Marie Bretouse
 
@@ -483,3 +790,6 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | La Voulte-sur-Rhône, NC 0 | 1, 2 | 1792-1802 (lettres A et B : Jean Charles Bastier et Anne Marie Bretouse, 4 floréal an II ; Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII) |
 | La Voulte-sur-Rhône, NC 3 | 100, 103, 105, 106, 107, 109, 250, 400, 600 | an II à an VII (mariage du 4 floréal an II (vues 106 et 107). Repères : mariages de l'an II aux vues 100 à 109, décès de brumaire an III à la vue 250, publications de frimaire an V à la vue 400, naissances de ventôse an VII à la vue 600. Curiosité : un divorce prononcé en l'an II entre Louise Élisabeth Bertheau Duchesne et Louis François Duparquet, qui ne vient pas (vue 105)) |
 | La Voulte-sur-Rhône, BMS 1761-1772 | 128, 130-133, 140, 151 | 1766-1767 (une page par vue ; baptêmes et mariages d'une année ensemble, puis sépultures. L'année 1767 commence à la vue 130, ses sépultures d'octobre et de novembre sont à la vue 151. Noms en marge. Le numéro écrit sur la page est celui de la vue moins un. Lieux-dits : « domaine de [Lentier] », paroisse de La Voulte (vue 140) ; les « îles de Beauchastel » (vue 130). Curiosité : le curé note en marge des baptêmes la date de mort des enfants (vues 130, 132, 140)) |
+| La Voulte-sur-Rhône, BMS 1761-1772 | 130-295 | 1767-1772 (toutes les marges lues. Autres actes Bretouze : Marie Magdeleine (2 décembre 1769, vue 197 ; morte le 9 octobre 1771, vue 261) et Jean Mathieu (3 mai 1771, vue 243 ; mort le 28 juillet 1771, vue 259), enfants de Mathieu et de Marguerite Usson ; Jean Pierre, fils de Pierre et de Magdeleine Nas (21 décembre 1769, vue 197) ; Jean Marie, fils de Jean Annet Bretouze et de Jeanne Chabert (novembre 1772, vue 285) ; Jean Annet, mort à 27 ans environ (enterré le 5 décembre 1772, vue 294). Le baptême de Jean Charles Bastier, janvier 1767, n'y est pas) |
+| La Voulte-sur-Rhône, BMS 1773-1782 | 2-287 | 1773-1782 (toutes les marges lues ; de 1779 à 1780, celles des pages de droite sont cachées par la reliure. Autres enfants de Mathieu et de Marguerite Usson : Marie Magdeleine (8 décembre 1773, vue 25), Louis (22 mars 1775, vues 66 et 67), Jean Mathieu (4 juin 1776, vue 93 ; enterré le 15 septembre 1776, vue 109), Thomas (2 août 1777, vue 126 ; enterré le 26 juillet 1779, vue 219). De Pierre et de Magdeleine Nas : Jean Pierre (3 décembre 1775, vue 76), Marie (12 juillet 1778, vue 151). Jeanne Chabert, veuve de Jean Annet Bretouze, se remarie en avril 1780 (vue 190). Constance Mezen est marraine le 25 mai 1779 (vue 172)) |
+| La Voulte-sur-Rhône, BMS 1783-1792 | 2-295 | 1783-1792 (toutes les marges lues. Ni Louise Bastier, ni autre Pierre Bretouze) |

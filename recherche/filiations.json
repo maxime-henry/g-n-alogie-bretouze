@@ -118,7 +118,157 @@
       "pere": "bretouse-pierre-la-voulte",
       "mere": "nas-magdelaine",
       "niveau": "prouvé",
-      "actes": ["mariage-1794-bastier-bretouse"],
+      "actes": ["mariage-1794-bastier-bretouse", "bapteme-1771-anne-marie-bretouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-mathieu",
+      "enfant": "bretouze-mathieu",
+      "pere": "bretouze-jean-d1779",
+      "mere": "malaval-marianne",
+      "niveau": "prouvé",
+      "actes": ["mariage-1769-bretouze-usson", "mariage-1779-bretouze-desenfants"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "desenfants-marianne",
+      "enfant": "desenfants-marianne",
+      "pere": "desenfants-jacques",
+      "mere": "payot-marianne",
+      "niveau": "prouvé",
+      "actes": ["mariage-1779-bretouze-desenfants"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-catherine",
+      "enfant": "bretouze-catherine",
+      "pere": "bretouze-jean-d1779",
+      "mere": "malaval-marianne",
+      "niveau": "prouvé",
+      "actes": ["mariages-1769-catherine-pierre"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouse-pierre-la-voulte",
+      "enfant": "bretouse-pierre-la-voulte",
+      "pere": "bretouze-jean-d1779",
+      "mere": "malaval-marianne",
+      "niveau": "prouvé",
+      "actes": ["mariages-1769-catherine-pierre"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bastier-marguerite",
+      "enfant": "bastier-marguerite",
+      "pere": "bastier-jean-pierre",
+      "mere": "mezent-constance",
+      "niveau": "prouvé",
+      "actes": ["mariage-1789-chauvet-bastier"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bastier-marie-louise-1768",
+      "enfant": "bastier-marie-louise-1768",
+      "pere": "bastier-jean-pierre",
+      "mere": "mezent-constance",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1768-marie-louise-bastier"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bastier-jean-jacques-1771",
+      "enfant": "bastier-jean-jacques-1771",
+      "pere": "bastier-jean-pierre",
+      "mere": "mezent-constance",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1771-jean-jacques-bastier"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bastier-jean-antoine-1777",
+      "enfant": "bastier-jean-antoine-1777",
+      "pere": "bastier-jean-pierre",
+      "mere": "mezent-constance",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1777-jean-antoine-bastier"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-antoine-1779",
+      "enfant": "bretouze-antoine-1779",
+      "pere": "bretouze-mathieu",
+      "mere": "desenfants-marianne",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1779-antoine"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-marie-catherine-1781",
+      "enfant": "bretouze-marie-catherine-1781",
+      "pere": "bretouze-mathieu",
+      "mere": "desenfants-marianne",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1781-marie-catherine"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-jean-pierre-1783",
+      "enfant": "bretouze-jean-pierre-1783",
+      "pere": "bretouze-mathieu",
+      "mere": "desenfants-marianne",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1783-jean-pierre"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-marie-1786",
+      "enfant": "bretouze-marie-1786",
+      "pere": "bretouze-mathieu",
+      "mere": "desenfants-marianne",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1786-marie"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-marianne-1789",
+      "enfant": "bretouze-marianne-1789",
+      "pere": "bretouze-mathieu",
+      "mere": "desenfants-marianne",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1789-marianne-giton"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-jacques-1790",
+      "enfant": "bretouze-jacques-1790",
+      "pere": "bretouze-mathieu",
+      "mere": "desenfants-marianne",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1790-jacques"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "chauvet-jean-jacques-1790",
+      "enfant": "chauvet-jean-jacques-1790",
+      "pere": "chauvet-jacob",
+      "mere": "bastier-marguerite",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1790-jean-jacques-chauvet"],
       "documents_de_la_page": [],
       "confirme": false
     }
@@ -182,13 +332,16 @@
         "Leurs parents portent les mêmes noms : Jean Pierre Bastier et Constance Mesen, prénom et nom peu courants.",
         "Le père est mort et la mère vivante dans les deux actes, en 1794 et en 1805.",
         "L'acte de décès du père de Louise a été délivré à La Voulte, où vit Jean Charles.",
-        "Jean Charles épouse une Bretouse, Louise un Bretouze."
+        "Jean Charles épouse une Bretouse, Louise un Bretouze.",
+        "Aucun autre couple Bastier-Mezen dans les registres de La Voulte de 1767 à 1792.",
+        "Le père meurt en 1787 aux Petits Robins, à Livron, où Louise se marie."
       ],
-      "contre": [
-        "Aucun acte lu ne dit que Louise est née à La Voulte, ni ne les nomme ensemble.",
-        "Le nom de la mère est de lecture incertaine en 1805."
+      "contre": ["Aucun acte lu ne nomme Jean Charles et Louise ensemble."],
+      "actes": [
+        "mariage-1805-bretouze-bastier",
+        "mariage-1794-bastier-bretouse",
+        "sepulture-1787-jean-pierre-bastier"
       ],
-      "actes": ["mariage-1805-bretouze-bastier", "mariage-1794-bastier-bretouse"],
       "documents_de_la_page": [],
       "confirme": false,
       "consequence": "Les parents de Louise vivaient à La Voulte dès janvier 1767."
@@ -198,21 +351,104 @@
       "question": "Mathieu Bretouse, témoin à La Voulte en 1794, est-il Mathieu, mort à Livron en 1803 ?",
       "personne_a": "bretouse-mathieu-la-voulte",
       "personne_b": "bretouze-mathieu",
-      "niveau": "piste",
+      "niveau": "prouvé",
       "pour": [
-        "Même prénom et même nom, tous deux travaillent la terre.",
-        "Il est l'oncle de l'épouse de Jean Charles Bastier, frère probable de Louise, qui épouse le fils de Mathieu : les deux familles seraient alliées deux fois.",
-        "Aucun Mathieu Bretouze dans les tables des décès de La Voulte de 1792 à 1812."
+        "Le 8 juin 1779, Mathieu de La Voulte épouse Marianne Desenfants : c'est le nom rare de la femme de Mathieu de Livron, en 1803 et en 1805.",
+        "En mars 1789, le couple vit à la grange de Giton, « à la part du Dauphiné ». Mathieu de Livron meurt à Giton en 1803.",
+        "Même prénom, même métier."
       ],
-      "contre": [
-        "Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.",
-        "Pierre, le fils de Mathieu, est dit natif de Saint-Michel, pas de La Voulte.",
-        "L'acte de 1794 ne nomme pas l'épouse de Mathieu."
+      "contre": ["Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803."],
+      "actes": [
+        "mariage-1779-bretouze-desenfants",
+        "bapteme-1789-marianne-giton",
+        "mariage-1794-bastier-bretouse",
+        "deces-1803-mathieu",
+        "mariage-1805-bretouze-bastier"
       ],
-      "actes": ["mariage-1794-bastier-bretouse", "deces-1803-mathieu", "deces-1836-bretouze"],
       "documents_de_la_page": [],
       "confirme": false,
-      "consequence": "Mathieu serait l'oncle d'Anne Marie Bretouse, sans doute le frère de Pierre, époux de Magdelaine Nas."
+      "consequence": "Mathieu est le fils de Jean Bretouze et de Marianne Malaval. Preuve par les actes, pas encore relue par le responsable."
+    },
+    {
+      "id": "jean-pierre-1783-pierre",
+      "question": "Jean Pierre Bretouze, baptisé à La Voulte en 1783, est-il Pierre, époux de Louise Bastier ?",
+      "personne_a": "bretouze-jean-pierre-1783",
+      "personne_b": "bretouze-pierre-d1836",
+      "niveau": "probable",
+      "pour": [
+        "Mêmes parents : Mathieu Bretouze et Marianne Desenfants.",
+        "Pierre est dit né à « St Michel (Ardèche) » : l'enfant naît au domaine de Saint-Michel.",
+        "Pierre est nommé Jean Pierre en 1808 et en décembre 1836.",
+        "Aucun autre Pierre parmi les enfants du couple à La Voulte, de 1779 à 1790.",
+        "À 21 ans, il est bien mineur pour se marier en février 1805."
+      ],
+      "contre": [
+        "Il aurait 25 ans en 1808 et 53 ans en 1836 : les actes disent 26 et 51.",
+        "Aucun acte ne relie directement ce baptême à Pierre."
+      ],
+      "actes": [
+        "bapteme-1783-jean-pierre",
+        "mariage-1805-bretouze-bastier",
+        "naissance-1808-jean-pierre",
+        "deces-1836-bretouze"
+      ],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Pierre serait né le 12 février 1783."
+    },
+    {
+      "id": "antoine-1779-livron",
+      "question": "Antoine Bretouze, baptisé en 1779, est-il celui de Livron en 1807 ?",
+      "personne_a": "bretouze-antoine-1779",
+      "personne_b": "bretouze-antoine-livron-1807",
+      "niveau": "probable",
+      "pour": [
+        "Même nom, et la famille passe à Livron avant 1789.",
+        "Antoine de Livron est l'oncle probable d'un fils de Pierre, lui-même fils de Mathieu."
+      ],
+      "contre": ["L'acte de 1807 ne donne ni son âge ni ses parents."],
+      "actes": ["bapteme-1779-antoine", "deces-1807-jean-pierre"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Antoine serait le frère aîné de Pierre."
+    },
+    {
+      "id": "marie-louise-1768-louise",
+      "question": "Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?",
+      "personne_a": "bastier-marie-louise-1768",
+      "personne_b": "bastier-louise",
+      "niveau": "piste",
+      "pour": ["Mêmes parents.", "Aucune autre Louise trouvée de 1767 à 1792 à La Voulte."],
+      "contre": [
+        "Elle aurait 36 ans au mariage de 1805, et son mari 22.",
+        "Louise a des enfants à Livron jusqu'en 1816 : Marie Louise aurait alors 47 ans.",
+        "Une Louise plus jeune a pu être baptisée ailleurs, à Livron ou à Allex, avant 1784."
+      ],
+      "actes": ["bapteme-1768-marie-louise-bastier", "mariage-1805-bretouze-bastier"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "La date de naissance de Louise reste inconnue."
+    },
+    {
+      "id": "jean-pierre-bastier-1787",
+      "question": "Jean Pierre Bastier, mort aux Petits Robins en 1787, est-il le père de Louise ?",
+      "personne_a": "bastier-jean-pierre",
+      "personne_b": "bastier-jean-pierre",
+      "niveau": "prouvé",
+      "pour": [
+        "En 1805, l'acte de décès du père de Louise est délivré par La Voulte.",
+        "C'est le seul Jean Pierre Bastier enterré à La Voulte de 1773 à 1792 dont l'acte a été trouvé ; aucun Bastier dans les tables de 1792 à 1812.",
+        "Sa fille Marguerite, au mariage de 1789, le dit mort."
+      ],
+      "contre": ["L'acte de 1787 ne nomme pas sa femme."],
+      "actes": [
+        "sepulture-1787-jean-pierre-bastier",
+        "mariage-1789-chauvet-bastier",
+        "mariage-1805-bretouze-bastier"
+      ],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Le père de Louise est mort le 28 avril 1787."
     }
   ]
 }

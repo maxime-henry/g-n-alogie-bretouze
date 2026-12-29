@@ -86,6 +86,24 @@
       "images": "128, 130-133, 140, 151",
       "periode": "1766-1767",
       "note": "une page par vue ; baptêmes et mariages d'une année ensemble, puis sépultures. L'année 1767 commence à la vue 130, ses sépultures d'octobre et de novembre sont à la vue 151. Noms en marge. Le numéro écrit sur la page est celui de la vue moins un. Lieux-dits : « domaine de [Lentier] », paroisse de La Voulte (vue 140) ; les « îles de Beauchastel » (vue 130). Curiosité : le curé note en marge des baptêmes la date de mort des enfants (vues 130, 132, 140)"
+    },
+    {
+      "registre": "la-voulte-bms-1761-1772",
+      "images": "130-295",
+      "periode": "1767-1772",
+      "note": "toutes les marges lues. Autres actes Bretouze : Marie Magdeleine (2 décembre 1769, vue 197 ; morte le 9 octobre 1771, vue 261) et Jean Mathieu (3 mai 1771, vue 243 ; mort le 28 juillet 1771, vue 259), enfants de Mathieu et de Marguerite Usson ; Jean Pierre, fils de Pierre et de Magdeleine Nas (21 décembre 1769, vue 197) ; Jean Marie, fils de Jean Annet Bretouze et de Jeanne Chabert (novembre 1772, vue 285) ; Jean Annet, mort à 27 ans environ (enterré le 5 décembre 1772, vue 294). Le baptême de Jean Charles Bastier, janvier 1767, n'y est pas"
+    },
+    {
+      "registre": "la-voulte-bms-1773-1782",
+      "images": "2-287",
+      "periode": "1773-1782",
+      "note": "toutes les marges lues ; de 1779 à 1780, celles des pages de droite sont cachées par la reliure. Autres enfants de Mathieu et de Marguerite Usson : Marie Magdeleine (8 décembre 1773, vue 25), Louis (22 mars 1775, vues 66 et 67), Jean Mathieu (4 juin 1776, vue 93 ; enterré le 15 septembre 1776, vue 109), Thomas (2 août 1777, vue 126 ; enterré le 26 juillet 1779, vue 219). De Pierre et de Magdeleine Nas : Jean Pierre (3 décembre 1775, vue 76), Marie (12 juillet 1778, vue 151). Jeanne Chabert, veuve de Jean Annet Bretouze, se remarie en avril 1780 (vue 190). Constance Mezen est marraine le 25 mai 1779 (vue 172)"
+    },
+    {
+      "registre": "la-voulte-bms-1783-1792",
+      "images": "2-295",
+      "periode": "1783-1792",
+      "note": "toutes les marges lues. Ni Louise Bastier, ni autre Pierre Bretouze"
     }
   ],
   "mentions": []

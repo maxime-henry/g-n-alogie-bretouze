@@ -106,6 +106,20 @@
       "cote": "BMS 1761-1772",
       "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/1",
       "periode_affichee": "1761-1772 (paroisse catholique)"
+    },
+    "la-voulte-bms-1773-1782": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "BMS 1773-1782",
+      "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/1",
+      "periode_affichee": "1773-1782 (paroisse catholique)"
+    },
+    "la-voulte-bms-1783-1792": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "BMS 1783-1792",
+      "lien": "https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/1",
+      "periode_affichee": "1783-1792 (paroisse catholique)"
     }
   }
 }

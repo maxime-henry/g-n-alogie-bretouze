@@ -1,5 +1,36 @@
 [
   {
+    "annee": 1769,
+    "date": "24 janvier 1769",
+    "titre": "Trois Bretouze se marient le même jour",
+    "texte": "Mathieu, Pierre et Catherine se marient à La Voulte le même jour, devant les mêmes témoins.",
+    "personnes": ["mathieu-bretouze", "jean-bretouze-d1779"],
+    "lieu": "la-voulte",
+    "document": "mariage-1769-bretouze-usson",
+    "preuve": "acte"
+  },
+  {
+    "annee": 1779,
+    "date": "8 juin 1779",
+    "titre": "Mathieu épouse Marianne Desenfants",
+    "texte": "Veuf depuis sept mois, il vit au domaine de Saint-Michel. Marianne a 27 ans.",
+    "personnes": ["mathieu-bretouze", "marianne-desenfants"],
+    "lieu": "la-voulte",
+    "document": "mariage-1779-bretouze-desenfants",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1787,
+    "date": "28 avril 1787",
+    "titre": "Jean Pierre Bastier meurt aux Petits Robins",
+    "texte": "Le hameau est en Dauphiné, mais on l'enterre à La Voulte, sa paroisse, de l'autre côté du Rhône.",
+    "personnes": ["jean-pierre-bastier", "constance-mezent"],
+    "lieu": "petits-robins",
+    "document": "sepulture-1787-jean-pierre-bastier",
+    "preuve": "acte"
+  },
+  {
     "annee": 1805,
     "date": "16 pluviôse an XIII",
     "titre": "Pierre Bretouze épouse Louise Bastier",

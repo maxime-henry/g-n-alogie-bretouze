@@ -126,7 +126,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "[[personne:pierre-bretouze-1785|Pierre Bretouze]] meurt à 51 ans au quartier de Giton. L'acte le dit né à « St Michel (Ardèche) », sans doute Saint-Michel-de-Chabrillanoux. Son fils Pierre déclare le décès, et ne sait pas nommer ses grands-parents. C'est l'acte de mariage de 1805 qui les nomme."
+          "texte": "[[personne:pierre-bretouze-1785|Pierre Bretouze]] meurt à 51 ans au quartier de Giton. L'acte le dit né à « St Michel (Ardèche) », le domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Son fils Pierre déclare le décès, et ne sait pas nommer ses grands-parents. C'est l'acte de mariage de 1805 qui les nomme."
         },
         {
           "type": "piece",
@@ -197,6 +197,118 @@
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 114, page de droite",
           "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9"
+        }
+      ]
+    },
+    {
+      "id": "passer-le-rhone",
+      "titre": "Passer le Rhône",
+      "date": "mars 1789",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En juillet 1786, [[personne:mathieu-bretouze|Mathieu]] et [[personne:marianne-desenfants|Marianne]] vivent encore à [[lieu:saint-michel|Saint-Michel]], sur la rive ardéchoise. En mars 1789, ils sont à la grange de Giton, aux îles, « à la part du Dauphiné ». Leur fille Marianne y naît le 19 mars. Le curé note sa mort en marge, en latin, le lendemain."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Marianne Bretouze, à la grange de Giton",
+          "date": "19 mars 1789",
+          "nature": "epoque",
+          "textes": [
+            "Le dix neufvieme jour du mois de mars a Eté baptizée dans L'Eglise parroissiale de Lavoulte marianne bretouze née le meme jour fille Legitime de mathieu bretouze & de marianne desanfants habitants a La grange de giton aux isles dud. Lavoulte a la part du dauphiné. Son parrain a Eté Sr. jean jacques malaval de Cette ville Signé & Sa marraine françoise bretouze Soeur de La baptizée, ont Eté presents Le pere de Lad. baptizée illiteré avec lad. marraine & Sr. antoine giraudel dud. Lavoulte aussi Signé.",
+            "En marge : obiit die 20a martii 1789"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 185",
+          "lien": "https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/185"
+        }
+      ]
+    },
+    {
+      "id": "robins-1787",
+      "titre": "Déjà les Petits Robins",
+      "date": "28 avril 1787",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Le père de [[personne:louise-bastier|Louise]], [[personne:jean-pierre-bastier|Jean Pierre Bastier]], vit sur les îles du Rhône, à la grange de Gary. Il meurt aux [[lieu:petits-robins|Petits Robins]]. Cent vingt-cinq ans plus tard, [[personne:martial-joseph-bretouze-1912|Martial]] naît dans ce même hameau."
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de Jean Pierre Bastier, mort aux Petits Robins",
+          "date": "29 avril 1787",
+          "nature": "epoque",
+          "textes": [
+            "Lan mil Sept Cent quatre vingt Sept & Le vingt neufvieme jour du mois d'avril a Eté Enterré au Cimetiere de L'Eglise parroissiale de Lavoulte jean pierre bastier decedé Le jour precedant au Lieu des petits Robins En dauphiné parroisse dud. Lavoulte agé d'Environ Cinquante ans muni des Sacrements de penitence d'Eucharistie & d'Extreme onction. ont assisté au Convoi Louis Chambon & jacques andré deydier Ses voisins habitants auxd. Robins illiterés de Ce Enquis. Peyron vicaire"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 140",
+          "lien": "https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/140"
+        }
+      ]
+    },
+    {
+      "id": "saint-michel",
+      "titre": "Le domaine de Saint-Michel",
+      "date": "8 juin 1779",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "L'année 1779 change tout pour Mathieu. Sa première femme, Marguerite Usson, est morte en novembre. Son père [[personne:jean-bretouze-d1779|Jean]] meurt le 23 février. Il épouse [[personne:marianne-desenfants|Marianne Desenfants]] le 8 juin. Son fils Thomas, un enfant de deux ans, est enterré le 26 juillet. Antoine naît le 20 septembre."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Mathieu Bretouze et de Marianne Desenfants",
+          "date": "8 juin 1779",
+          "nature": "epoque",
+          "textes": [
+            "Lan mil Sept Cent Soixante & dix neuf & Le huitieme jour du mois de juin apres deux publications de bans de mariage Entre mathieu bretouze habitant au Domaine de St michel parroisse de Lavoulte fils Legitime de feux jean & de marianne maleval dune part Et marianne desenfants agée de 27 ans native de la parroisse de St maurice & habitante de Cette d. parroisse depuis Environ Cinq ans fille Legitime de jacques & de marianne payot dautre part […] Les ai Solemnellement Conjoints En mariage […] Le tout En presence de Sr. Louis perrin jean & autre jean Chabriere pere & fils & Claude mercurol tous quatre habitants dud. Lavoulte Signés. Les parties illiterées de meme que le pere de La fiancée qui a Eté aussi present"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 172",
+          "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172"
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de Jean Bretouze, à Saint-Michel",
+          "date": "24 février 1779",
+          "nature": "epoque",
+          "textes": [
+            "Lan mil Sept Cent Soixante & dix neuf & Le vingt quatrieme jour de fevrier a Eté Enterré au Cimetiere de L'Eglise parroissiale de Lavoulte [jean] bretouze decedé Le jour precedant a la grange de St michel de cette [paroisse] agé d'Environ Soixante & [onze] ans muni des Sacrements de [penitence] d'Eucharistie & d'Extreme onction. ont assisté au Convoi Sr. Louis [perrin] & jean Chabriere habitants dud. Lavoulte Signés avec nous"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 211",
+          "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/211"
+        }
+      ]
+    },
+    {
+      "id": "trois-mariages",
+      "titre": "Trois mariages le même jour",
+      "date": "24 janvier 1769",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Ce jour-là, à [[lieu:la-voulte|La Voulte]], le curé marie trois enfants de [[personne:jean-bretouze-d1779|Jean Bretouze]] et de [[personne:marianne-malaval|Marianne Malaval]]. [[personne:mathieu-bretouze|Mathieu]] épouse Marguerite Usson, revenue de Lyon. Catherine épouse Jacques Crespin, de Royas. Pierre épouse Magdeleine Nas. Les mêmes témoins signent les trois actes."
+        },
+        {
+          "type": "piece",
+          "titre": "Premier mariage de Mathieu Bretouze, avec Marguerite Usson",
+          "date": "24 janvier 1769",
+          "nature": "epoque",
+          "textes": [
+            "Lan mille Sept Cens Soixante neuf & Le vingt quatrieme jour du mois de janvier après trois publications de bans de mariage faites au prone des messes de paroisse a Lavoulte, & une a Lion dans La paroisse de Sts. piere & Saturnin […] je Soussigné Curé de Lavoulte, apres avoir Reçu Le mutuel Consentement de mathieu augustin bretouze Laboureur habitant a La grange de St. michel paroisse dud. Lavoulte fils Legitime a jean & a marie anne malaval dune part & honette margueritte usson originaire de Lavoulte & habitante depuis Environ Six ans de la ville de Lyon […] fille Legitime a jean andré & a marie Regnet habitants du susd. Lavoulte dautre, Les ai Solemnellement Conjoints En mariage […]"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 179 et vue 180",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/179"
+        },
+        {
+          "type": "piece",
+          "titre": "Mariages de Catherine et de Pierre Bretouze, le même jour que Mathieu",
+          "date": "24 janvier 1769",
+          "nature": "epoque",
+          "textes": [
+            "Lan mille Sept Cens Soixante neuf & le vingt quatrieme jour du mois de janvier […] Entre jacques Crespin menager habitant de La paroisse de Royas fils Legitime a autre jacques & a marie Chipre dune part & honnette Catherine bretouze habitante de Cette paroisse de Lavoulte fille aussi Legitime a jean & a feue marie anne malaval dautre […]",
+            "Lan mille Sept Cens Soixante neuf & le vingt quatrieme jour du mois de janvier […] Entre piere bretouze travailleur de terre fils Legitime a jean & a feue marie anne malaval habitant de La paroisse de Lavoulte dune part & magdeleine nas habitante dud. Lavoulte fille Legitime a feu jean & a Elisabeth touloumet dautre […]"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 180 et vue 181",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180"
         }
       ]
     }
