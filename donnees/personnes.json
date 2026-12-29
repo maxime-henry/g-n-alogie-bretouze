@@ -36,11 +36,7 @@
     "texte": "Le plus ancien Bretouze trouvé jusqu'ici. Cultivateur, il demeure à Giton et meurt à minuit, à 76 ans, d'après l'acte du 29 décembre 1803 (7 nivôse an XII). Son fils Pierre et un voisin, Étienne Chambon, déclarent le décès.",
     "aChercher": "Son lieu de naissance : l'acte de décès ne le dit pas."
   },
-  "marianne-desenfants": {
-    "preuve": "acte",
-    "vivant": false,
-    "aChercher": "L'orthographe de son nom, difficile à lire dans l'acte de 1805."
-  },
+  "marianne-desenfants": { "preuve": "acte", "vivant": false, "aChercher": "Son origine et son décès, encore inconnus." },
   "jean-pierre-bastier": { "preuve": "acte", "vivant": false, "aChercher": "Son acte de décès, délivré à La Voulte, en Ardèche." },
   "constance-mezent": {
     "preuve": "acte",
