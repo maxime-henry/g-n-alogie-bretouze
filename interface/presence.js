@@ -67,7 +67,7 @@ export function cercle(points) {
 export function litLieu(texte) {
   const mots = texte.replace(/^\[(.+?)\]\s*-\s*/, '$1, ').split(',').map(x => x.trim()).filter(x => x && !/^\d+$/.test(x));
   const rang = Math.max(0, mots.length - 4);
-  return { hameau: mots.slice(0, rang).join(', '), commune: mots[rang] ?? '' };
+  return { hameau: mots.slice(0, rang).join(', '), commune: mots[rang] ?? '', departement: mots[rang + 1] ?? '' };
 }
 
 /** « le Perron » et « Perron » sont un seul hameau : l'article ne compte pas. */
@@ -98,6 +98,13 @@ export class Presence {
   }
 
   personne(id) { return this.donnees.personnes.get(id); }
+
+  /** Le département d'une commune, tel que l'arbre l'écrit. */
+  departement(commune) {
+    this.departements ??= new Map([...this.donnees.personnes.values()].flatMap(p => [...p.faits, ...p.unions]).filter(f => f.lieu)
+      .map(f => litLieu(f.lieu)).filter(l => l.departement).map(l => [nu(l.commune), l.departement]));
+    return commune && this.departements.get(nu(commune));
+  }
 
   /** Le point de la carte pour un lieu de l'arbre. `maison` est faux quand on ne sait situer que la commune. Sans coordonnées, pas de `lat`. */
   point({ lieu }) {
