@@ -4,5 +4,6 @@
   "description": "La généalogie de la famille Bretouze : arbre, frise et actes. Aucune personne vivante n'y figure.",
   "arbre": "arbre.ged",
   "familleDepart": "bretouze",
-  "focus": "bretouze"
+  "focus": "bretouze",
+  "motifs": { "Drôme": "lavande", "Ardèche": "chataigne" }
 }

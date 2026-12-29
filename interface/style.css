@@ -254,7 +254,7 @@ img { display: block; filter: var(--image); }
 .scene .double { fill: none; stroke: var(--encre); stroke-width: 2; stroke-linecap: round; vector-effect: non-scaling-stroke; pointer-events: none; }
 .cercles circle { fill: none; stroke: var(--filet); stroke-opacity: .55; }
 .vides path { fill: var(--case-vide); }
-.vides use { fill: var(--signe-vide); }
+.vides use { fill: var(--signe-vide); color: var(--signe-vide); }
 .noms text, .grands text { pointer-events: none; font-family: var(--livre); text-anchor: middle; }
 .noms text { fill: #fff; font-weight: 600; font-variant-numeric: lining-nums; }
 .noms text.date { font-weight: 500; fill-opacity: .84; }
