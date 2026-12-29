@@ -233,6 +233,23 @@
         "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 127, page gauche",
         "lien": "https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40"
       }
+    },
+    {
+      "id": "signature-pommeau",
+      "annee": 1828,
+      "date": "20 octobre 1828, Livron",
+      "titre": "À Pommeau, un Bretouze signe son nom",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-bretouze-1785"],
+      "note": "Au bas de l'acte de naissance de Lucie, le père écrit « Bretouze » de sa main. Pierre, témoin, venu du domaine de Giton, ne sait pas signer.",
+      "texte": "L'an mil huit cent vingt huit et le vingt du mois d'octobre à neuf heures du matin pardevant nous Jean Antoine Agrel aîné maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme est comparu le Sieur Jean Bretouze âgé de trente un ans cultivateur demeurant domaine de Pommeau commune de Livron lequel nous a présenté un enfant du sexe féminin né samedi dix huit du présent mois à sept heures du soir, en son dit domicile de lui déclarant et de Rosalie Brunet mariés, et auquel il a déclaré vouloir donner le prénom de Lucie, les dites présentation et déclaration faites en présence des Sieurs Pierre Bretouze âgé de quarante huit ans cultivateur demeurant domaine de Giton commune du dit Livron, et Pierre Lubac âgé de vingt huit ans préposé de l'octroi municipal demeurant à Livron, témoins choisis par le déclarant, de quoi avons dressé le présent acte de naissance que le père de l'enfant et le dit Lubac ont signé après qu'il en a été donné lecture, non le dit Bretouze qui s'est déclaré illitéré, approuvant la surcharge du mot Bretouze à la cinquième et du mot Pommeau à la septième ligne. Bretouze, Lubac, Agrel aîné maire.",
+      "aujourdhui": "Lucie naît au domaine de Pommeau, fille de Jean Bretouze, 31 ans, et de Rosalie Brunet. L'un des témoins est Pierre Bretouze, 48 ans, cultivateur au domaine de Giton. Le père signe, Pierre ne sait pas.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 289, page de gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8a6d67dc-cd7c-406b-bf75-4f45033d737c"
+      }
     }
   ]
 }

@@ -80,6 +80,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
+| Jean Bretouze | vers 1796-1797 |  | probable | [1823](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc) |
 | Marie Magdeleine Bretouze | 31 janvier 1800, Livron-sur-Drôme, domaine de Pommeau |  | prouvé | [1820](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/1db81874-e83f-495d-8b15-fb3e3bc2675b) |
 
 ### André Arthaud et Marguerite Arthaud
@@ -110,6 +111,13 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Jeanne Favet | 2 mars 1812, Livron-sur-Drôme |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) |
+
+### Jean Bretouze et Rosalie Brunet
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Lucie Bretouze | 18 octobre 1828, Livron-sur-Drôme, domaine de Pommeau |  | prouvé | [1828](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8a6d67dc-cd7c-406b-bf75-4f45033d737c) |
+| Rosalie Bretouze | 7 mars 1830, Livron-sur-Drôme, domaine de Pommeau | 4 novembre 1832, Livron-sur-Drôme, domaine de Pommeau | prouvé | [1830](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/b083000e-17be-424f-af80-62829cfe6345) |
 
 ### Pierre Arthaud et Françoise Liotard
 
@@ -242,6 +250,13 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Louise a des enfants à Livron jusqu'en 1816 : Marie Louise aurait alors 47 ans.
 - Contre : Une Louise plus jeune a pu être baptisée ailleurs, à Livron ou à Allex, avant 1784.
 - La date de naissance de Louise reste inconnue.
+
+**Le Jean Pierre Bretouze, 26 ans, cousin de Rosalie en 1832, est-il le fils de Pierre né en 1808 ?** (piste)
+
+- Pour : Il se dit cousin : Jean de Pommeau serait alors le petit-neveu ou le cousin de Pierre.
+- Pour : Pierre de Giton est témoin à la naissance de Lucie, à Pommeau, en 1828.
+- Contre : 26 ans en 1832, alors que Jean Pierre de 1808 en a 24.
+- Si oui, les Bretouze de Giton et ceux de Pommeau sont cousins. À confirmer par le responsable.
 
 **Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?** (prouvé, confirmé le 29 décembre 2026)
 
@@ -428,11 +443,11 @@ Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », pr
 
 Ouverte. Priorité moyenne.
 
-Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées.
+Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées. Ajout : 1823-1832 lu (lettre B des tables, puis cinq actes). Louise Bastier n'y meurt pas. Les tables de 1833 à 1902 restent à lire.
 
 À faire :
 
-- Lire la lettre B (et F) des tables 1823-1832 à 1893-1902 : décès de Louise Bastier (vivante en décembre 1836), mariages de Louise, Marie et de Marie Magdeleine, décès de Jeanne Favet (vivante en 1876). [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct)
+- Lire la lettre B (et F) des tables 1833-1842 à 1893-1902 : décès de Louise Bastier (vivante en décembre 1836), mariages de Louise et de Marie, décès de Jeanne Favet (vivante en 1876), décès et mariages à Pommeau. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/l1sbxwfph63m)
 
 ### Qui sont les parents d'André Arthaud et d'Antoine Arthaud, père de Marguerite ?
 
@@ -460,7 +475,7 @@ De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La fam
 
 Ouverte. Priorité basse.
 
-Peut-être un fils de Pierre et de Magdelaine Nas (Jean Pierre, né en décembre 1775 à La Voulte). Pas prouvé.
+Peut-être un fils de Pierre et de Magdelaine Nas (Jean Pierre, né en décembre 1775 à La Voulte). Pas prouvé. Ajout : Jean meurt à Pommeau le 13 août 1823, à 47 ans. Son fils Jean, avec Rosalie Brunet, y a Lucie (1828) et Rosalie (1830). Pierre de Giton et sans doute François Metiffiot y sont témoins.
 
 - Pour : Pierre, veuf de Magdelaine Nas, meurt à Pommeau en 1821.
 
@@ -961,6 +976,48 @@ Pourquoi il compte : Il montre d'où viennent les Liotard : Plan-de-Baix.
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 15, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/c76b62ff-9ab0-4d47-8f66-a700d1f232e1) et avancer jusqu'à la vue 15.
 
+### 13 août 1823 : Mort de Jean Bretouze, à Pommeau
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an mil huit cent vingt trois et le quatorze du mois d'août à dix heures du matin pardevant nous Jean Antoine Agrel aîné maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme, sont comparus les Sieurs Jean Bretouze âgé de vingt sept ans cultivateur demeurant sur le terroir de Livron et Joseph Reboul âgé de cinquante ans, maçon demeurant à Loriol, lesquels nous ont déclaré que Jean Bretouze père âgé de quarante sept ans époux de Marguerite Reboul âgée de cinquante ans, est décédé hier à une heure du matin dans le domaine de Pommeau sur le terroir de Livron, et ont les déclarants signé avec nous le présent acte après qu'il en a été donné lecture : approuvons la surcharge et interligne quarante sept. Bretouze Jean, Reboul, Agrel aîné maire.
+
+Jean Bretouze père, 47 ans, époux de Marguerite Reboul, meurt à une heure du matin au domaine de Pommeau. Son fils Jean, 27 ans, et Joseph Reboul, maçon à Loriol, le déclarent. Les deux savent signer.
+
+Pourquoi il compte : Il dit l'âge et la femme de Jean Bretouze, le granger de Pommeau, et montre son fils Jean.
+
+Doutes : 47 ans en 1823 le fait naître vers 1776, comme Jean Pierre né à La Voulte en décembre 1775 (fils de Pierre et de Magdelaine Nas). Non prouvé.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 43, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc) et avancer jusqu'à la vue 43.
+
+### 18 octobre 1828 : Naissance de Lucie Bretouze, avec Pierre de Giton pour témoin
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an mil huit cent vingt huit et le vingt du mois d'octobre à neuf heures du matin pardevant nous Jean Antoine Agrel aîné maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme est comparu le Sieur Jean Bretouze âgé de trente un ans cultivateur demeurant domaine de Pommeau commune de Livron lequel nous a présenté un enfant du sexe féminin né samedi dix huit du présent mois à sept heures du soir, en son dit domicile de lui déclarant et de Rosalie Brunet mariés, et auquel il a déclaré vouloir donner le prénom de Lucie, les dites présentation et déclaration faites en présence des Sieurs Pierre Bretouze âgé de quarante huit ans cultivateur demeurant domaine de Giton commune du dit Livron, et Pierre Lubac âgé de vingt huit ans préposé de l'octroi municipal demeurant à Livron, témoins choisis par le déclarant, de quoi avons dressé le présent acte de naissance que le père de l'enfant et le dit Lubac ont signé après qu'il en a été donné lecture, non le dit Bretouze qui s'est déclaré illitéré, approuvant la surcharge du mot Bretouze à la cinquième et du mot Pommeau à la septième ligne. Bretouze, Lubac, Agrel aîné maire.
+
+Lucie naît au domaine de Pommeau, fille de Jean Bretouze, 31 ans, et de Rosalie Brunet. L'un des témoins est Pierre Bretouze, 48 ans, cultivateur au domaine de Giton. Le père signe, Pierre ne sait pas.
+
+Pourquoi il compte : Pierre, de Giton, vient témoigner chez les Bretouze de Pommeau : les deux maisons se fréquentent.
+
+Doutes : Que ce Pierre soit bien l'ancêtre de la famille est très probable (même domaine de Giton), et que les deux maisons soient parentes reste à prouver par un acte qui le dise.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 289, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8a6d67dc-cd7c-406b-bf75-4f45033d737c) et avancer jusqu'à la vue 289.
+
+### 7 mars 1830 : Naissance de Rosalie Bretouze
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an mil huit cent trente et le huit du mois de mars à neuf heures du matin, pardevant nous Jean Antoine Agrel aîné, maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme, est comparu le Sieur Jean Bretouze, âgé de trente trois ans, cultivateur domicilié au domaine de Pommeau sur la commune de Livron, lequel nous a présenté un enfant du sexe féminin né hier à quatre heures du matin, de lui déclarant et de Rosalie Brunet, son épouse, en leur dit domicile, et auquel il a déclaré vouloir donner le prénom de Rosalie, les dites présentation et déclaration faites en présence des Sieurs Mathieu Fay, âgé de vingt quatre ans, cultivateur domicilié sur la commune d'Étoile, et de François Metiffiot, âgé de quarante cinq ans, aussi cultivateur domicilié sur le terroir du dit Livron, témoins choisis par le déclarant, et a le père signé avec nous le présent acte de naissance après qu'il en a été donné lecture, non les témoins qui se sont déclarés illitérés. Bretouze, Agrel aîné maire.
+
+Rosalie naît à Pommeau. L'un des témoins est François Metiffiot, 45 ans, cultivateur : sans doute le mari de Marie Bretouze, fille de Mathieu.
+
+Pourquoi il compte : Metiffiot, beau-frère de Pierre, est témoin à Pommeau.
+
+Doutes : Le témoin est prénommé François, le marié de 1811 Jean François ; leurs âges concordent.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 410, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/b083000e-17be-424f-af80-62829cfe6345) et avancer jusqu'à la vue 410.
+
 ### 14 mai 1831 : Mariage de Pierre Arthaud et Françoise Liotard
 
 Gigors-et-Lozeron. Lecture sûre.
@@ -974,6 +1031,34 @@ Pourquoi il compte : Il nomme ses parents et ceux de Françoise.
 Doutes : Les actes de 1841, 1874 et 1917 l'appellent « Jean Pierre » : même âge, même épouse, même hameau.
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 131, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec) et avancer jusqu'à la vue 131.
+
+### 21 février 1832 : Mort de Jean Bastier, aux Petits Robins
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an mil huit cent trente deux et le vingt un du mois de février, à trois heures de l'après midi, pardevant nous Joseph Numa Bernard maire officier de l'état civil de la commune de Livron canton de Loriol, département de la Drôme, ont comparu Sieurs Jean Bastier, cultivateur âgé de trente sept ans, demeurant dans la plaine d'Étoile quartier des [Blis], et Louis Deville géomètre âgé de vingt deux ans domicilié au bas du bourg de Livron, quartier de la grande route, lesquels nous ont déclaré que sieur Jean Bastier, cultivateur, âgé de septante deux ans, demeurant dans la plaine de Livron quartier des petits Robins, père du premier déclarant, époux de Marianne Bretouse, est décédé aujourd'hui à deux de l'après midi, assuré du décès avons dressé le présent acte que les déclarants ont signé avec nous après qu'il leur en a été donné lecture, approuvant ces deux renvois. Bastier, Deville, Bernard maire.
+
+Jean Bastier, cultivateur, époux de Marianne Bretouse, meurt aux Petits Robins, 72 ans d'après l'acte. Son fils Jean, 37 ans, et le géomètre Louis Deville le déclarent.
+
+Pourquoi il compte : Les Bastier vivent aux Petits Robins, le quartier où Martial naît en 1912.
+
+Doutes : L'acte dit 72 ans ; Jean Charles Bastier, né en janvier 1767, n'en aurait que 65. Le nom du quartier du fils, à Étoile, est mal lisible.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 595, page de gauche, 3e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/29756657-a53c-4ef2-8b9f-77096e4b4da1) et avancer jusqu'à la vue 595.
+
+### 4 novembre 1832 : Mort de Rosalie Bretouze, à trois ans
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an mil huit cent trente deux et le quatre novembre à une heure de l'après midi, pardevant nous Joseph Numa Bernard maire officier de l'état civil de la commune de Livron, canton de Loriol, département de la Drôme, ont comparu Jean Bretouze âgé de trente six ans et Jean Pierre Bretouze âgé de vingt six ans, tous les deux cultivateurs, demeurant sur la commune de Livron, au quartier de Pommeau, lesquels nous ont déclaré que Rosalie Bretouze âgée de trois ans fille du premier déclarant et de Rosalie Brunet, cousine du second déclarant, née en la dite commune de Livron, est décédée aujourd'hui à huit heures du matin, dans le domicile de ses père et mère, assuré du décès avons dressé le présent acte que nous avons signé avec le premier déclarant, non le dit Jean Pierre Bretouze pour ne savoir le faire. Bretouze, Bernard maire.
+
+Rosalie meurt à trois ans à Pommeau. Son père et Jean Pierre Bretouze, 26 ans, qui se dit son cousin, la déclarent.
+
+Pourquoi il compte : Un Jean Pierre Bretouze, cousin, vit à Pommeau en 1832.
+
+Doutes : Il aurait 26 ans : Jean Pierre, fils de Pierre, né en 1808, en a 24. C'est peut-être lui, ou un autre.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 605, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8c72e84c-0863-4243-9f02-99a564833313) et avancer jusqu'à la vue 605.
 
 ### 21 avril 1836 : Décès de Pierre Bretouze, époux de Louise Bastier
 
@@ -1261,3 +1346,5 @@ Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vu
 | Montoison, 2 Mi 919/R1 | 735-760 | 1872-1873 (Tables décennales de Montoison 1843-1882 parcourues.) |
 | Eygluy-Escoulin, 2 Mi 889/R1 | 233, 438-439 | 1854-1874 |
 | Gigors-et-Lozeron, 5 Mi 206/R5 | 80 | 1816 (Sur la même page, Marie Arthaud est déclarée morte le 17 juillet 1816.) |
+| Livron-sur-Drôme, 5 Mi 66/R13 | 43, 289, 410, 595, 605 | 1823-1832 (Décès de Jean Bretouze (1823), naissances de Lucie (1828) et de Rosalie (1830), décès de Jean Bastier et de Rosalie (1832). Curiosité non transcrite : à la vue 43, l'extrait mortuaire d'un chasseur de Livron, Jacques Chuillé ou Thuille, mort de fièvre à l'hôpital de Maubeuge le 27 juin 1823.) |
+| Livron-sur-Drôme, table décennale | 2-5, 14-30 | 1823-1832 (Lettre B. Naissances : Lucie (1828) et Rosalie (1830). Décès : Jean (1823), Rosalie (1832), Bastier Jean (1832). Aucun Bretouze à la lettre B des mariés. Aucun décès de Louise Bastier ni de Pierre.) |

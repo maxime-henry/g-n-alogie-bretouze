@@ -267,6 +267,13 @@
       "cote": "2 Mi 919/R1",
       "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8",
       "periode_affichee": "1844-1874"
+    },
+    "livron-1823-1832": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "5 Mi 66/R13",
+      "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd",
+      "periode_affichee": "1823-1832"
     }
   }
 }

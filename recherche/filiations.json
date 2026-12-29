@@ -431,6 +431,36 @@
       "actes": ["naissance-1916-marie"],
       "documents_de_la_page": ["naissance-1916-marie"],
       "confirme": false
+    },
+    {
+      "id": "bretouze-jean-pommeau-1796",
+      "enfant": "bretouze-jean-pommeau-1796",
+      "pere": "bretouze-jean-pommeau",
+      "mere": "reboul-marguerite",
+      "niveau": "probable",
+      "actes": ["deces-1823-jean-pommeau"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-lucie-1828",
+      "enfant": "bretouze-lucie-1828",
+      "pere": "bretouze-jean-pommeau-1796",
+      "mere": "brunet-rosalie",
+      "niveau": "prouvé",
+      "actes": ["naissance-1828-lucie"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-rosalie-1830",
+      "enfant": "bretouze-rosalie-1830",
+      "pere": "bretouze-jean-pommeau-1796",
+      "mere": "brunet-rosalie",
+      "niveau": "prouvé",
+      "actes": ["naissance-1830-rosalie"],
+      "documents_de_la_page": [],
+      "confirme": false
     }
   ],
   "rapprochements": [
@@ -626,6 +656,22 @@
       "documents_de_la_page": [],
       "confirme": false,
       "consequence": "Pierre, sans doute le frère de Mathieu, est mort à Livron en 1821. Confirmation du responsable à obtenir."
+    },
+    {
+      "id": "jean-pierre-1832-pierre",
+      "question": "Le Jean Pierre Bretouze, 26 ans, cousin de Rosalie en 1832, est-il le fils de Pierre né en 1808 ?",
+      "personne_a": "bretouze-jean-pierre-pommeau-1832",
+      "personne_b": "bretouze-jean-pierre-1808",
+      "niveau": "piste",
+      "pour": [
+        "Il se dit cousin : Jean de Pommeau serait alors le petit-neveu ou le cousin de Pierre.",
+        "Pierre de Giton est témoin à la naissance de Lucie, à Pommeau, en 1828."
+      ],
+      "contre": ["26 ans en 1832, alors que Jean Pierre de 1808 en a 24."],
+      "actes": ["deces-1832-rosalie", "naissance-1828-lucie"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Si oui, les Bretouze de Giton et ceux de Pommeau sont cousins. À confirmer par le responsable."
     }
   ]
 }

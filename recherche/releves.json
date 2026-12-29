@@ -177,6 +177,18 @@
       "images": "80",
       "periode": "1816",
       "note": "Sur la même page, Marie Arthaud est déclarée morte le 17 juillet 1816."
+    },
+    {
+      "registre": "livron-1823-1832",
+      "images": "43, 289, 410, 595, 605",
+      "periode": "1823-1832",
+      "note": "Décès de Jean Bretouze (1823), naissances de Lucie (1828) et de Rosalie (1830), décès de Jean Bastier et de Rosalie (1832). Curiosité non transcrite : à la vue 43, l'extrait mortuaire d'un chasseur de Livron, Jacques Chuillé ou Thuille, mort de fièvre à l'hôpital de Maubeuge le 27 juin 1823."
+    },
+    {
+      "registre": "livron-tables-1823-1832",
+      "images": "2-5, 14-30",
+      "periode": "1823-1832",
+      "note": "Lettre B. Naissances : Lucie (1828) et Rosalie (1830). Décès : Jean (1823), Rosalie (1832), Bastier Jean (1832). Aucun Bretouze à la lettre B des mariés. Aucun décès de Louise Bastier ni de Pierre."
     }
   ],
   "mentions": []
