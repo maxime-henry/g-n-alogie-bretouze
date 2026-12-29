@@ -6,7 +6,8 @@
     "teinte": "bleu",
     "racine": ["martial-joseph-bretouze-1912", "marie-arthaud"],
     "regions": ["France", "Drôme"],
-    "carte": "valence",
-    "designation": "la famille Bretouze"
+    "carte": "rhone",
+    "designation": "la famille Bretouze",
+    "recit": "recits/bretouze.json"
   }
 ]

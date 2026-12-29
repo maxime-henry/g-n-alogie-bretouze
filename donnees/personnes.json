@@ -1,1 +1,30 @@
-{}
+{
+  "martial-joseph-bretouze-1912": { "preuve": "acte" },
+  "emile-joseph-bretouze-1878": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "Son acte de naissance, le 28 mars 1878 à Livron, pour confirmer que son père « Joseph » est bien Louis Joseph."
+  },
+  "marie-victoire-flavie-imbert-1875": { "preuve": "acte", "vivant": false },
+  "louis-joseph-bretouze-1846": { "preuve": "acte", "vivant": false },
+  "marie-emilie-courbier-1850": { "preuve": "acte", "vivant": false },
+  "louis-imbert": { "preuve": "acte", "vivant": false },
+  "eugenie-bertrand-d1899": { "preuve": "acte", "vivant": false },
+  "joseph-courbier": { "preuve": "acte", "vivant": false },
+  "marie-moulin": { "preuve": "acte", "vivant": false },
+  "jean-pierre-bretouze-1808": { "preuve": "acte", "vivant": false },
+  "jeanne-favet-1812": { "preuve": "acte", "vivant": false },
+  "pierre-bretouze-1785": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Le plus ancien Bretouze trouvé jusqu'ici. Né vers 1785 à « St Michel (Ardèche) », il meurt à 51 ans au quartier de Giton, à Livron. Son fils Pierre, 25 ans, déclare le décès sans pouvoir nommer ses grands-parents.",
+    "enfantsConnus": "Jean Pierre, né en 1808, et Pierre, né vers 1811."
+  },
+  "louise-bastier": { "preuve": "acte", "vivant": false },
+  "francois-favet": { "preuve": "acte", "vivant": false },
+  "marie-liou": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "L'orthographe de son nom, difficile à lire dans l'acte de 1836."
+  }
+}

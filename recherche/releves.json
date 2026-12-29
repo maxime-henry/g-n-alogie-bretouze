@@ -1,1 +1,26 @@
-{ "mis_a_jour": "2026-12-29", "mode_d_emploi": "LISEZMOI.md", "pages_lues": [], "mentions": [] }
+{
+  "mis_a_jour": "2026-12-29",
+  "mode_d_emploi": "LISEZMOI.md",
+  "pages_lues": [
+    {
+      "registre": "livron-1833-1842",
+      "images": "212, 216, 226, 228, 234, 235, 240",
+      "periode": "1836-1837",
+      "note": "mariage de décembre 1836, table des décès de 1836, décès d'avril"
+    },
+    {
+      "registre": "mirmande-1875-1897",
+      "images": "40, 59-61",
+      "periode": "1876",
+      "note": "début des naissances, mariages d'avril à juin"
+    },
+    { "registre": "livron-1901-1904", "images": "81", "periode": "avril 1902", "note": "" },
+    {
+      "registre": "livron-1911-1912",
+      "images": "90, 91, 98",
+      "periode": "1912",
+      "note": "naissances de novembre et décembre"
+    }
+  ],
+  "mentions": []
+}

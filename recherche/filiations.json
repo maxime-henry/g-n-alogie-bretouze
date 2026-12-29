@@ -1,1 +1,95 @@
-{ "mis_a_jour": "2026-12-29", "mode_d_emploi": "LISEZMOI.md", "filiations": [], "rapprochements": [] }
+{
+  "mis_a_jour": "2026-12-29",
+  "mode_d_emploi": "LISEZMOI.md",
+  "filiations": [
+    {
+      "id": "bretouze-martial-1912",
+      "enfant": "bretouze-martial-1912",
+      "pere": "bretouze-emile-1878",
+      "mere": "imbert-flavie-1875",
+      "niveau": "prouvé",
+      "actes": ["naissance-1912-martial"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-emile-1878",
+      "enfant": "bretouze-emile-1878",
+      "pere": "bretouze-louis-joseph-1846",
+      "mere": "courbier-emilie-1850",
+      "niveau": "probable",
+      "actes": ["mariage-1902-bretouze-imbert"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "imbert-flavie-1875",
+      "enfant": "imbert-flavie-1875",
+      "pere": "imbert-louis",
+      "mere": "bertrand-eugenie-d1899",
+      "niveau": "prouvé",
+      "actes": ["mariage-1902-bretouze-imbert"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-louis-joseph-1846",
+      "enfant": "bretouze-louis-joseph-1846",
+      "pere": "bretouze-jean-pierre-1808",
+      "mere": "favet-jeanne-1812",
+      "niveau": "prouvé",
+      "actes": ["mariage-1876-bretouze-courbier"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "courbier-emilie-1850",
+      "enfant": "courbier-emilie-1850",
+      "pere": "courbier-joseph",
+      "mere": "moulin-marie",
+      "niveau": "prouvé",
+      "actes": ["mariage-1876-bretouze-courbier"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-jean-pierre-1808",
+      "enfant": "bretouze-jean-pierre-1808",
+      "pere": "bretouze-pierre-d1836",
+      "mere": "bastier-louise",
+      "niveau": "prouvé",
+      "actes": ["mariage-1836-bretouze-favet", "deces-1836-bretouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "favet-jeanne-1812",
+      "enfant": "favet-jeanne-1812",
+      "pere": "favet-francois",
+      "mere": "liou-marie",
+      "niveau": "prouvé",
+      "actes": ["mariage-1836-bretouze-favet"],
+      "documents_de_la_page": [],
+      "confirme": false
+    }
+  ],
+  "rapprochements": [
+    {
+      "id": "joseph-louis-joseph",
+      "question": "Joseph Bretouze, père du marié de 1902, est-il Louis Joseph, marié à Mirmande en 1876 ?",
+      "personne_a": "bretouze-emile-1878",
+      "personne_b": "bretouze-louis-joseph-1846",
+      "niveau": "probable",
+      "pour": [
+        "L'épouse porte le même nom, Émilie Courbier, et sait signer dans les deux actes.",
+        "Louis Joseph vit à Livron, et Émile Joseph y naît moins de deux ans après ce mariage.",
+        "Plusieurs arbres en ligne donnent la même filiation, sans qu'on les ait vérifiés."
+      ],
+      "contre": ["L'acte de 1902 dit Joseph, pas Louis Joseph."],
+      "actes": ["mariage-1876-bretouze-courbier", "mariage-1902-bretouze-imbert"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "L'acte de naissance d'Émile Joseph, le 28 mars 1878 à Livron, peut le prouver."
+    }
+  ]
+}

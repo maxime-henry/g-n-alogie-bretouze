@@ -14,5 +14,22 @@
     "lat": 44.8362,
     "lon": 4.9821,
     "familles": ["bretouze"]
+  },
+  "mirmande": {
+    "nom": "Mirmande",
+    "commune": "Mirmande",
+    "genre": "bourg",
+    "lat": 44.6986,
+    "lon": 4.8349,
+    "familles": ["bretouze"]
+  },
+  "chaneac": {
+    "nom": "Chanéac",
+    "commune": "Chanéac",
+    "genre": "bourg",
+    "lat": 44.9329,
+    "lon": 4.3194,
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
   }
 }

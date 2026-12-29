@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "annee": 1836,
+    "date": "21 avril 1836",
+    "titre": "Pierre Bretouze meurt à Livron",
+    "texte": "Il avait 51 ans et venait d'Ardèche. Sa maison était au quartier de Giton.",
+    "personnes": ["pierre-bretouze-1785"],
+    "lieu": "livron",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1902,
+    "date": "4 avril 1902",
+    "titre": "Un cultivateur épouse une ouvrière en soie",
+    "texte": "Flavie Imbert est née à Chanéac, en Ardèche, et habite Livron. Son père a donné son accord devant le maire de Chanéac.",
+    "personnes": ["emile-joseph-bretouze-1878", "marie-victoire-flavie-imbert-1875"],
+    "lieu": "livron",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1912,
+    "date": "20 novembre 1912",
+    "titre": "Martial naît aux Petits Robins",
+    "texte": "Il naît à neuf heures du soir, dans la maison de ses parents, au quartier des Petits Robins à Livron.",
+    "personnes": ["martial-joseph-bretouze-1912", "emile-joseph-bretouze-1878", "marie-victoire-flavie-imbert-1875"],
+    "lieu": "livron",
+    "preuve": "acte",
+    "demeure": true
+  }
+]
