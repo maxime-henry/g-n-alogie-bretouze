@@ -25,7 +25,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Jean Pierre Bretouze | entre 1781 et 1785 environ, Saint-Michel (Ardèche) | 21 avril 1836, Livron-sur-Drôme, quartier de Giton | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) |
+| Jean Pierre Bretouze | entre 1781 et 1785 environ, Saint-Michel (Ardèche) | 21 avril 1836, Livron-sur-Drôme, quartier de Giton | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb), [1803](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9) |
 
 ### Jean Pierre Bastier et Constance [Mezent]
 
@@ -79,6 +79,16 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est l'adulte retrouvé vingt ans plus tard. Ces rapprochements sont donc notés à part.
 
+**Le Jean Pierre Bretouze qui perd un fils de 22 mois en 1807 est-il Pierre, époux de Louise Bastier ?** (piste)
+
+- Pour : Pierre est lui aussi nommé Jean Pierre dans l'acte de naissance de 1808 et dans le mariage de décembre 1836.
+- Pour : L'enfant est né vers décembre 1805, dix mois après le mariage de Pierre et Louise Bastier.
+- Pour : Pierre et Louise nomment leur fils suivant Jean Pierre, en avril 1808, comme on le faisait après la mort d'un aîné.
+- Pour : Même commune, même métier, et aucun des deux ne sait signer.
+- Contre : L'acte de 1807 ne nomme pas la mère, ni le quartier.
+- Contre : Jean Pierre est un prénom courant chez les Bretouze : des arbres en ligne en donnent un autre à La Voulte.
+- Antoine Bretouze serait alors le frère de Pierre, et sans doute un fils de Mathieu.
+
 **Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?** (prouvé, confirmé le 29 décembre 2026)
 
 - Pour : Le père a 31 ans dans l'acte du 30 mars 1878 : exactement l'âge de Louis Joseph, né le 7 décembre 1846.
@@ -107,7 +117,7 @@ Oui. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph, époux d'�
 
 Ouverte. Priorité haute.
 
-Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'après ses âges et son acte de décès. Le lieu exact et la paroisse de ses parents restent inconnus.
+Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'après ses âges et son acte de décès. L'acte de décès de Mathieu, son père, ne dit pas d'où il vient. Le lieu exact et la paroisse restent inconnus.
 
 - Pour : L'acte de décès de 1836 dit « St Michel (Ardèche) ».
 - Pour : Des arbres en ligne, non vérifiés, donnent une famille Bretouze à La Voulte-sur-Rhône au XVIIIe siècle : un Jean Pierre né en 1775 ou 1783, un Pierre marié en 1769 à Magdelaine Nas, une Anne Marie mariée en 1794 à Jean Charles Bastier.
@@ -117,22 +127,30 @@ Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'aprè
 
 À faire :
 
-- Commencer par le décès de Mathieu (question suivante) : l'acte peut nommer son lieu de naissance.
-- Ensuite, aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Aucun registre de l'Ardèche n'a encore été ouvert, et l'accès en ligne n'a pas été vérifié.
+- Chercher Antoine Bretouze, vivant à Livron en 1807 (question « antoine-livron ») : son mariage ou son décès peut nommer une paroisse d'Ardèche.
+- Aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Aucun registre de l'Ardèche n'a encore été ouvert, et l'accès en ligne n'a pas été vérifié.
 
-### Quand et où est mort Mathieu Bretouze, et d'où venait-il ?
+### Quand et où est mort Mathieu Bretouze ?
 
-Ouverte. Priorité haute.
+Résolue. Priorité haute.
 
-Mort avant le 5 février 1805. Son acte de décès a été délivré par le maire de Livron le 15 pluviôse an XIII (4 février 1805) : c'est la date de la copie, pas forcément celle du décès.
-
-- Pour : Un acte délivré à Livron : le décès doit être dans les registres de la commune.
+À Livron, à minuit, d'après l'acte du 7 nivôse an XII (29 décembre 1803). Il demeurait à Giton et avait 76 ans, donc né vers 1727. L'acte ne dit pas d'où il venait : voir la question sur l'Ardèche.
 
 À faire :
 
-- Livron, table décennale an XI-1812 : lire la partie des décès, à la lettre B. Seules les vues 17 et 18, des mariages, ont été lues. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
-- S'il y est : ouvrir l'acte dans le registre 1803-1807, 5 Mi 66/R9 (305 vues ; vues 105, 134, 159 et 165 à 167 déjà vues). [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl)
-- S'il n'y est pas, il est mort avant septembre 1802 : chercher la table 1792-an X, puis les registres d'avant.
+
+### Qui est Antoine Bretouze, cultivateur à Livron en 1807 ?
+
+Ouverte. Priorité haute.
+
+Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. Peut-être le frère de Pierre, et un fils de Mathieu : hypothèse, pas prouvée.
+
+- Pour : Voir le rapprochement « jean-pierre-1807-pierre ».
+
+À faire :
+
+- Naissance de l'enfant, vers décembre 1805 (an XIV) : lire la lettre B des naissances dans la table an XI-1812, puis l'acte dans 5 Mi 66/R9. Il nomme la mère : si c'est Louise Bastier, Antoine est le frère de Pierre ou son demi-frère. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
+- Mariage ou décès d'Antoine à Livron, par les tables décennales. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23).
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -215,6 +233,22 @@ De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La fam
 
 Les mots entre crochets sont incertains, […] marque un mot illisible.
 
+### 7 nivôse an XII (29 décembre 1803) : Décès de Mathieu Bretouze
+
+Livron-sur-Drôme. Lecture bonne.
+
+> Du Septieme Nivose an Douze de la Republique française acte de decès de mathieu Bretouze, decedé aujourdhui à minuit, Cultivateur demeurant à Giton agé de Soixante Seize ans mari de Marianne [desenfans], Sur la déclaration a moi faite par Pierre Bretouze qui a dit être son fils Cultivateur, et par Etienne Chambon Cultivateur qui a dit être voisin du deffunt, et n'ont Signé Pour ne savoir. Constaté Suivant la Loi par moi Jean Peyre adjoint au Maire de Livron faisant les fonctions d'officier Public de l'etat Civil Soussigné. Peyre
+
+Mathieu Bretouze, cultivateur, demeurant à Giton, meurt à minuit, à 76 ans. Son fils Pierre et un voisin, Étienne Chambon, cultivateur, déclarent le décès. Ils ne savent pas signer.
+
+Pourquoi il compte : Mathieu serait né vers 1727. La famille est déjà à Giton, où Pierre mourra en 1836. L'acte confirme le lien entre Pierre et Mathieu, et nomme l'épouse. Il ne dit rien du lieu de naissance ni des parents de Mathieu.
+
+Doutes : La table décennale donne le 6 nivôse, l'acte est du 7 : « aujourd'hui à minuit » peut désigner la nuit du 6 au 7. La fin du nom de l'épouse, [desenfans], est surchargée. Le début est net, écrit en un seul mot.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 114, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9) et avancer jusqu'à la vue 114.
+
+Autre exemplaire : Archives départementales de la Drôme, Livron-sur-Drôme, table décennale, vue 22, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8/8bac82ad-5977-4908-85f9-1c404e501707) et avancer jusqu'à la vue 22.
+
 ### 16 pluviôse an XIII (5 février 1805) : Mariage de Pierre Bretouze et de Louise Bastier
 
 Livron-sur-Drôme. Lecture bonne.
@@ -228,6 +262,20 @@ Pourquoi il compte : Nomme les parents des deux époux. L'acte de décès de Mat
 Doutes : Nom de la mère de l'époux : [Desenfants], écrit en deux morceaux. Nom de la mère de l'épouse : [Mezent]. L'acte ne dit pas où les époux sont nés.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 166, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) et avancer jusqu'à la vue 166.
+
+### 3 octobre 1807 : Décès de Jean Pierre Bretouze, 22 mois
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an Mille huit Cent Sept et le trois octobre à Dix heures du Matin […] Sont Comparu Jean Pierre Bretouze, et antoine Bretouze Cultivateurs Domiciliés à Livron, lesquels nous ont Déclaré que Jean Pierre Bretouze agé de Vingt deux Mois, fils audit Jean Pierre, et neveu d'antoine, est decedé Ce Jourdhui à Cinq heures du Matin, dans la Maison de Son Pere, et n'ont lesdits Déclarants Signés […] Pour ne Savoir.
+
+Jean Pierre Bretouze, 22 mois, meurt dans la maison de son père, aussi nommé Jean Pierre. Le père et Antoine Bretouze, oncle de l'enfant, tous deux cultivateurs à Livron, déclarent le décès. Ils ne savent pas signer.
+
+Pourquoi il compte : Un Antoine Bretouze vit à Livron en 1807. Si le père est notre Pierre, Antoine est sans doute son frère, donc une nouvelle voie vers l'origine de la famille.
+
+Doutes : La mère n'est pas nommée : rien ne prouve que le père soit Pierre, époux de Louise Bastier.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 303, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/26e285ca-a31e-44df-9538-bb4c95cc02e0) et avancer jusqu'à la vue 303.
 
 ### 23 avril 1808 : Naissance de Jean Pierre Bretouze
 
@@ -336,5 +384,5 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | Livron-sur-Drôme, 4 E 5370 | 90, 91, 98 | 1912 (naissances de novembre et décembre) |
 | Livron-sur-Drôme, 2 Mi 878/R3 | 52, 71 | 1878 (naissance du 30 mars 1878) |
 | Livron-sur-Drôme, 5 Mi 66/R10 | 10, 15, 17 | 1808 (naissance du 23 avril 1808) |
-| Livron-sur-Drôme, table décennale | 17, 18 | an XI-1812 (table des mariages) |
-| Livron-sur-Drôme, 5 Mi 66/R9 | 105, 134, 159, 165-167 | an XIII (mariage du 16 pluviôse an XIII) |
+| Livron-sur-Drôme, table décennale | 4, 17, 18, 22-24 | an XI-1812 (mariages ; décès à la lettre B, de l'an XI à novembre 1810 ; la vue 4 (naissances) seulement parcourue) |
+| Livron-sur-Drôme, 5 Mi 66/R9 | 80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 298, 302, 303 | an XII, an XIII et 1807 (décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114) |

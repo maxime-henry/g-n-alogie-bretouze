@@ -145,6 +145,7 @@
       "variantes": ["Pierre (mariage de 1805, décès de 1836)"],
       "note": "Cultivateur. Mineur au mariage de 1805, 26 ans en 1808, 51 ans en 1836. Il ne sait pas signer.",
       "actes": [
+        "deces-1803-mathieu",
         "mariage-1805-bretouze-bastier",
         "naissance-1808-jean-pierre",
         "deces-1836-bretouze",
@@ -197,12 +198,48 @@
       "prenom": "Mathieu",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": null,
-      "deces": "avant le 5 février 1805",
-      "lieux": [],
+      "naissance": "vers 1727 (76 ans en décembre 1803)",
+      "deces": "29 décembre 1803 (7 nivôse an XII), Livron-sur-Drôme",
+      "lieux": ["Livron-sur-Drôme, Giton"],
       "variantes": [],
-      "note": "Son acte de décès a été délivré par la mairie de Livron.",
-      "actes": ["mariage-1805-bretouze-bastier"]
+      "note": "Cultivateur. Lieu de naissance inconnu.",
+      "actes": ["deces-1803-mathieu", "mariage-1805-bretouze-bastier"]
+    },
+    {
+      "id": "bretouze-jean-pierre-livron-1807",
+      "prenom": "Jean Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Cultivateur à Livron en 1807. Peut-être Pierre, époux de Louise Bastier : voir la question ouverte.",
+      "actes": ["deces-1807-jean-pierre"]
+    },
+    {
+      "id": "bretouze-antoine-livron-1807",
+      "prenom": "Antoine",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Cultivateur à Livron en 1807, oncle de l'enfant mort cette année-là.",
+      "actes": ["deces-1807-jean-pierre"]
+    },
+    {
+      "id": "bretouze-jean-pierre-1805",
+      "prenom": "Jean Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers décembre 1805 (22 mois en octobre 1807)",
+      "deces": "3 octobre 1807, Livron-sur-Drôme",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["deces-1807-jean-pierre"]
     },
     {
       "id": "desenfants-marianne",
@@ -214,7 +251,7 @@
       "lieux": [],
       "variantes": [],
       "note": "Veuve, vivante en février 1805. Nom de lecture incertaine.",
-      "actes": ["mariage-1805-bretouze-bastier"]
+      "actes": ["deces-1803-mathieu", "mariage-1805-bretouze-bastier"]
     },
     {
       "id": "bastier-jean-pierre",

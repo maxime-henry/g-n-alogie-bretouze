@@ -35,15 +35,15 @@
     },
     {
       "registre": "livron-tables-1802-1812",
-      "images": "17, 18",
+      "images": "4, 17, 18, 22-24",
       "periode": "an XI-1812",
-      "note": "table des mariages"
+      "note": "mariages ; décès à la lettre B, de l'an XI à novembre 1810 ; la vue 4 (naissances) seulement parcourue"
     },
     {
       "registre": "livron-1803-1807",
-      "images": "105, 134, 159, 165-167",
-      "periode": "an XIII",
-      "note": "mariage du 16 pluviôse an XIII"
+      "images": "80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 298, 302, 303",
+      "periode": "an XII, an XIII et 1807",
+      "note": "décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114"
     }
   ],
   "mentions": []

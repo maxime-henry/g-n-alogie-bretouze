@@ -180,8 +180,14 @@
 2 SURN Bretouze
 1 SEX M
 1 REFN mathieu-bretouze
+1 BIRT
+2 DATE ABT 1727
 1 DEAT
-2 DATE BEF 5 FEB 1805
+2 DATE 29 DEC 1803
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 OCCU Cultivateur
+2 DATE 29 DEC 1803
+2 PLAC Giton, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 FAMS @F9@
 0 @I18@ INDI
 1 NAME Marianne /Desenfants/
