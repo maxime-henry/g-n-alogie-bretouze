@@ -21,7 +21,7 @@ Une conversation par enquête. Partir d'une question ouverte ci-dessous, puis no
 
 Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et ses parents.
 
-### Mathieu Bretouze et Marianne [Desenfants]
+### Mathieu Bretouze et Marianne Desenfants
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
@@ -150,7 +150,7 @@ Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. Peut-être le frè
 À faire :
 
 - Naissance de l'enfant, vers décembre 1805 (an XIV) : lire la lettre B des naissances dans la table an XI-1812, puis l'acte dans 5 Mi 66/R9. Il nomme la mère : si c'est Louise Bastier, Antoine est le frère de Pierre ou son demi-frère. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
-- Mariage ou décès d'Antoine à Livron, par les tables décennales. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23).
+- Mariage ou décès d'Antoine à Livron, par les tables décennales. Aucun décès à son nom de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822. Deux Bretouze, Jean et Pierre, y meurent le même jour, le 17 janvier 1816, et un Pierre le 27 février 1821 : lire ces actes, qui peuvent nommer leurs parents. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p)
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -165,19 +165,24 @@ Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de nais
 
 - Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud.
 
-### Comment s'appelait vraiment la mère de Pierre, Marianne « Desenfants » ?
+### D'où venait Marianne Desenfants, mère de Pierre ?
 
 Ouverte. Priorité moyenne.
 
-Lecture incertaine : « d[es] enfants », en deux morceaux, sous une tache de l'acte de 1805. Elle est veuve et vivante en février 1805.
+Le nom Desenfants est retenu par le responsable depuis le 29 décembre 2026, avec la variante Desenfans. « desenfans » en un mot dans le décès de Mathieu (1803), « des enfants » en deux mots dans le mariage de Pierre (1805). Ses parents, son origine et son décès restent inconnus.
 
-- Contre : Aucun autre acte lu ne la nomme.
+- Pour : Deux actes différents, à treize mois d'écart, donnent le même nom.
+- Pour : La relecture agrandie de l'acte de 1805 donne nettement « des enfants », sans autre lecture plausible.
+- Contre : Les deux actes sont écrits par le même adjoint, Jean Peyre : il a pu noter deux fois le nom comme il l'entendait.
+- Contre : La fin du nom est surchargée dans l'acte de 1803.
+- Contre : Aucun décès Desenfants à la lettre D des tables de Livron, de l'an XI à 1822. Elle a pu mourir ailleurs, plus tard, ou être inscrite sous un autre nom.
 
 À faire :
 
-- Comparer avec l'acte de décès de Mathieu, qui devrait nommer son épouse.
-- Chercher son décès à Livron après février 1805, dans la partie des décès de la table an XI-1812. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
-- Relire au besoin l'acte de 1805 : 5 Mi 66/R9, vue 166, page de droite, 4e et 5e lignes. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb)
+- Chercher le mariage d'Antoine Bretouze (question « antoine-livron ») : s'il est le fils de Mathieu, l'acte nomme aussi sa mère, peut-être sous une autre orthographe et avec un lieu.
+- En Ardèche, chercher le mariage Bretouze-Desenfants avant 1785 environ, autour de Saint-Michel-de-Chabrillanoux et de La Voulte, sous Desenfants, Desenfans, Dezenfans ou Enfant.
+- Lire la vue 23 de la table 1813-1822 (début des décès à la lettre B), au cas où elle serait inscrite sous Bretouze, puis la table 1823-1832. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p)
+- Chercher le nom sur Geneanet : l'index demande une connexion, il n'a pas pu être consulté le 29 décembre 2026.
 
 ### Qui sont les parents de Marie Arthaud ?
 
@@ -253,13 +258,13 @@ Autre exemplaire : Archives départementales de la Drôme, Livron-sur-Drôme, ta
 
 Livron-sur-Drôme. Lecture bonne.
 
-> L'an treize et le Seize Pluviose Pardevant Nous Jean [Peyre] adjoint au Maire, officier de l'Etat Civil de la commune de Livron […] Pierre Bretouze fils mineur, assisté de Marianne [Desenfants] Veuve de Mathieu Bretouze sa Mere seulement, son Pere étant décédé comme il est constaté par acte de décès délivré par nous, le quinze Pluviose present mois, et Louise Bastier fille majeure assistée de sa Mere seulement [née] Constance [Mezent] Veuve de Jean Pierre Bastier, son Pere étant décédé comme il est constaté par l'acte de décès délivré à la Voulte Departement de l'Ardeche le quatorze Pluviose an treize.
+> L'an treize et le Seize Pluviose Pardevant Nous Jean [Peyre] adjoint au Maire, officier de l'Etat Civil de la commune de Livron […] Pierre Bretouze fils mineur, assisté de Marianne des enfants Veuve de Mathieu Bretouze sa Mere seulement, son Pere étant décédé comme il est constaté par acte de décès délivré par nous, le quinze Pluviose present mois, et Louise Bastier fille majeure assistée de sa Mere seulement [née] Constance [Mezent] Veuve de Jean Pierre Bastier, son Pere étant décédé comme il est constaté par l'acte de décès délivré à la Voulte Departement de l'Ardeche le quatorze Pluviose an treize.
 
-Pierre Bretouze, mineur, fils de Mathieu, mort, et de Marianne [Desenfants], épouse Louise Bastier, majeure, fille de Jean Pierre, mort, et de Constance [Mezent]. Les mères consentent. Les époux ne savent pas signer.
+Pierre Bretouze, mineur, fils de Mathieu, mort, et de Marianne Desenfants, épouse Louise Bastier, majeure, fille de Jean Pierre, mort, et de Constance [Mezent]. Les mères consentent. Les époux ne savent pas signer.
 
 Pourquoi il compte : Nomme les parents des deux époux. L'acte de décès de Mathieu a été délivré à Livron : il doit être dans les registres de la commune.
 
-Doutes : Nom de la mère de l'époux : [Desenfants], écrit en deux morceaux. Nom de la mère de l'épouse : [Mezent]. L'acte ne dit pas où les époux sont nés.
+Doutes : Nom de la mère de l'époux : « des enfants », écrit en deux mots. L'acte de 1803 donne [desenfans], en un mot. Nom de la mère de l'épouse : [Mezent]. L'acte ne dit pas où les époux sont nés.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 166, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) et avancer jusqu'à la vue 166.
 
@@ -384,5 +389,6 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | Livron-sur-Drôme, 4 E 5370 | 90, 91, 98 | 1912 (naissances de novembre et décembre) |
 | Livron-sur-Drôme, 2 Mi 878/R3 | 52, 71 | 1878 (naissance du 30 mars 1878) |
 | Livron-sur-Drôme, 5 Mi 66/R10 | 10, 15, 17 | 1808 (naissance du 23 avril 1808) |
-| Livron-sur-Drôme, table décennale | 4, 17, 18, 22-24 | an XI-1812 (mariages ; décès à la lettre B, de l'an XI à novembre 1810 ; la vue 4 (naissances) seulement parcourue) |
-| Livron-sur-Drôme, 5 Mi 66/R9 | 80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 298, 302, 303 | an XII, an XIII et 1807 (décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114) |
+| Livron-sur-Drôme, table décennale | 4, 17, 18, 22-26 | an XI-1812 (mariages ; décès aux lettres A (fin), B, C et D, de l'an XI à 1812 ; la vue 4 (naissances) seulement parcourue) |
+| Livron-sur-Drôme, 5 Mi 66/R9 | 80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 292, 298, 301-303 | an XII, an XIII et 1807 (décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114. Les décès de 1807 commencent à la vue 292. Lieu-dit : « Champagna », commune de Livron (décès de Jean Rolland, vue 114, à gauche). Curiosité : entre fin août et début octobre 1807, beaucoup de défunts sont des enfants de moins de deux ans) |
+| Livron-sur-Drôme, table décennale | 24-28 | 1813-1822 (décès à la lettre B, du courant de 1813 à 1822 (le début, vue 23, reste à lire), et à la lettre D en entier. Bretouze : Jean et Pierre, tous deux le 17 janvier 1816, et Pierre, le 27 février 1821) |

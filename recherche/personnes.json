@@ -244,13 +244,13 @@
     {
       "id": "desenfants-marianne",
       "prenom": "Marianne",
-      "nom": "[Desenfants]",
+      "nom": "Desenfants",
       "sexe": "F",
       "naissance": null,
       "deces": null,
       "lieux": [],
-      "variantes": [],
-      "note": "Veuve, vivante en février 1805. Nom de lecture incertaine.",
+      "variantes": ["desenfans (décès de Mathieu, 1803)", "des enfants (mariage de 1805)"],
+      "note": "Veuve de Mathieu, vivante en février 1805. Nom retenu par le responsable le 29 décembre 2026, d'après deux actes concordants.",
       "actes": ["deces-1803-mathieu", "mariage-1805-bretouze-bastier"]
     },
     {
