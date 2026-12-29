@@ -3,6 +3,51 @@
   "mode_d_emploi": "LISEZMOI.md",
   "actes": [
     {
+      "id": "mariage-1794-bastier-bretouse",
+      "type": "mariage",
+      "date": "1794-04-23",
+      "date_affichee": "4 floréal an II (23 avril 1794)",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Mariage de Jean Charles Bastier et d'Anne Marie Bretouse",
+      "personnes": [
+        { "role": "époux", "personne": "bastier-jean-charles-1767" },
+        { "role": "épouse", "personne": "bretouse-anne-marie-1771" },
+        { "role": "père de l'époux", "personne": "bastier-jean-pierre" },
+        { "role": "mère de l'époux", "personne": "mezent-constance" },
+        { "role": "père de l'épouse", "personne": "bretouse-pierre-la-voulte" },
+        { "role": "mère de l'épouse", "personne": "nas-magdelaine" },
+        { "role": "témoin, oncle de l'épouse", "personne": "bretouse-mathieu-la-voulte" }
+      ],
+      "transcription": "aujourdhui quatre floreal Segonde année de la republique française une et indivisible, et democratique […] Sont Comparus En la Sale publique, de la maison Com̃une pour Contracter mariage dune part Le Citoyen jean charle bastier, agriculteur, agé de vingt Sept ans habitant de la Commune de lavoulte fils de defunt jean pierre bastier, et de Constance mesen, domicilié dans ladite Com̃une dautre part La Citoyene anne marie brethouse agée de vingt deus ans et cinq mois, fille legitime au citoyen pierre bretouse, et a magdelaine nas habitans de ladite Commune […] mathieu brethouse agriculteur agé de soixante deus ans, oncle de la future, jacob [chouvet] agriculteur age de quarante ans beaufrere du futur conjoint […] lacte de nessance dudit jean charle bastier En date du six janvier mile sept cent soixante sept, qui constate quil est né le cinq dudit mois de jeanvier dans les [isles] Com̃une de la voulte, du mariage legitime Entre jean pierre bastier et constance mesen",
+      "francais": "Jean Charles Bastier, agriculteur de 27 ans, né le 5 janvier 1767 dans les [îles] de La Voulte, fils de feu Jean Pierre Bastier et de Constance Mesen, épouse Anne Marie Bretouse, 22 ans, née à La Voulte (acte du 26 novembre 1771), fille de Pierre Bretouse et de Magdelaine Nas. Témoins : Jacques Crépin, agriculteur à Royas, 55 ans, oncle maternel par alliance de l'épouse ; Mathieu Bretouse, agriculteur, 62 ans, oncle de l'épouse ; Jacob [Chouvet], agriculteur, 40 ans, beau-frère de l'époux ; Barthélemy Claissac, agriculteur, 42 ans. L'époux, Pierre et Mathieu Bretouse ne savent pas signer.",
+      "interet": "Même couple de parents que Louise Bastier, onze ans plus tôt : Jean Charles serait son frère. Le père est déjà mort. L'acte montre aussi des Bastier et des Bretouze alliés à La Voulte, et un Mathieu Bretouse qui pourrait être le père de Pierre.",
+      "doutes": [
+        "« dans les [isles] » : mot écrit « jsles », abrégé.",
+        "Nom du beau-frère : [Chouvet].",
+        "L'acte ne nomme pas Louise."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-ec-1793-1802",
+          "image": 106,
+          "page": "seule",
+          "rang": 1,
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106"
+        },
+        {
+          "registre": "la-voulte-ec-1793-1802",
+          "image": 107,
+          "page": "seule",
+          "rang": 1,
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/107"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bastier-jean-charles-1767", "bretouse-anne-marie-1771"]
+    },
+    {
       "id": "deces-1803-mathieu",
       "type": "décès",
       "date": "1803-12-29",

@@ -64,6 +64,48 @@
       "cote": "table décennale",
       "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p",
       "periode_affichee": "1813-1822 (table décennale)"
+    },
+    "la-voulte-ec-1793-1802": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 3",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/1",
+      "periode_affichee": "1793-1802 (naissances, mariages, décès)"
+    },
+    "la-voulte-tables-deces-1792-1802": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 0",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta2390d90e62daae72/daogrp/0/1",
+      "periode_affichee": "1792-1802 (table des décès)"
+    },
+    "la-voulte-tables-mariages-1792-1802": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 0",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtad87cc07622073f2e/daogrp/0/1",
+      "periode_affichee": "1792-1802 (table des mariages)"
+    },
+    "la-voulte-tables-deces-omis-1800-1802": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 4",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta8b899b10df1783d2/daogrp/0/1",
+      "periode_affichee": "1800-1802 (table des décès omis)"
+    },
+    "la-voulte-tables-deces-1802-1812": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 6",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta9cee9d96eaa0edcd/daogrp/0/1",
+      "periode_affichee": "1802-1812 (table des décès)"
+    },
+    "la-voulte-bms-1761-1772": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "BMS 1761-1772",
+      "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/1",
+      "periode_affichee": "1761-1772 (paroisse catholique)"
     }
   }
 }

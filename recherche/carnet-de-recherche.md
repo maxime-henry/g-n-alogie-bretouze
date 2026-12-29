@@ -21,17 +21,24 @@ Une conversation par enquête. Partir d'une question ouverte ci-dessous, puis no
 
 Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et ses parents.
 
+### Jean Pierre Bastier et Constance [Mezent]
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Charles Bastier | 5 janvier 1767, « dans les [îles] », La Voulte-sur-Rhône |  | prouvé | [1794](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106) |
+| Louise Bastier |  |  | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) |
+
+### Pierre Bretouse et Magdelaine Nas
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Anne Marie Bretouse | novembre 1771 (acte du 26), La Voulte-sur-Rhône |  | prouvé | [1794](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106) |
+
 ### Mathieu Bretouze et Marianne [Desenfants]
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Jean Pierre Bretouze | entre 1781 et 1785 environ, Saint-Michel (Ardèche) | 21 avril 1836, Livron-sur-Drôme, quartier de Giton | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb), [1803](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9) |
-
-### Jean Pierre Bastier et Constance [Mezent]
-
-| Enfant | Naissance | Décès | Lien | Actes |
-|---|---|---|---|---|
-| Louise Bastier |  |  | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) |
 
 ### Jean Pierre Bretouze et Louise Bastier
 
@@ -90,6 +97,26 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Jean Pierre est un prénom courant : un autre couple Bretouze à Livron n'est pas exclu, car la page de la table des naissances qui le dirait manque.
 - Antoine Bretouze serait alors le frère de Pierre, et sans doute un fils de Mathieu.
 
+**Jean Charles Bastier, marié à La Voulte en 1794, est-il le frère de Louise ?** (probable)
+
+- Pour : Leurs parents portent les mêmes noms : Jean Pierre Bastier et Constance Mesen, prénom et nom peu courants.
+- Pour : Le père est mort et la mère vivante dans les deux actes, en 1794 et en 1805.
+- Pour : L'acte de décès du père de Louise a été délivré à La Voulte, où vit Jean Charles.
+- Pour : Jean Charles épouse une Bretouse, Louise un Bretouze.
+- Contre : Aucun acte lu ne dit que Louise est née à La Voulte, ni ne les nomme ensemble.
+- Contre : Le nom de la mère est de lecture incertaine en 1805.
+- Les parents de Louise vivaient à La Voulte dès janvier 1767.
+
+**Mathieu Bretouse, témoin à La Voulte en 1794, est-il Mathieu, mort à Livron en 1803 ?** (piste)
+
+- Pour : Même prénom et même nom, tous deux travaillent la terre.
+- Pour : Il est l'oncle de l'épouse de Jean Charles Bastier, frère probable de Louise, qui épouse le fils de Mathieu : les deux familles seraient alliées deux fois.
+- Pour : Aucun Mathieu Bretouze dans les tables des décès de La Voulte de 1792 à 1812.
+- Contre : Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.
+- Contre : Pierre, le fils de Mathieu, est dit natif de Saint-Michel, pas de La Voulte.
+- Contre : L'acte de 1794 ne nomme pas l'épouse de Mathieu.
+- Mathieu serait l'oncle d'Anne Marie Bretouse, sans doute le frère de Pierre, époux de Magdelaine Nas.
+
 **Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?** (prouvé, confirmé le 29 décembre 2026)
 
 - Pour : Le père a 31 ans dans l'acte du 30 mars 1878 : exactement l'âge de Louis Joseph, né le 7 décembre 1846.
@@ -121,15 +148,17 @@ Ouverte. Priorité haute.
 Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'après ses âges et son acte de décès. L'acte de décès de Mathieu, son père, ne dit pas d'où il vient. Le lieu exact et la paroisse restent inconnus.
 
 - Pour : L'acte de décès de 1836 dit « St Michel (Ardèche) ».
-- Pour : Des arbres en ligne, non vérifiés, donnent une famille Bretouze à La Voulte-sur-Rhône au XVIIIe siècle : un Jean Pierre né en 1775 ou 1783, un Pierre marié en 1769 à Magdelaine Nas, une Anne Marie mariée en 1794 à Jean Charles Bastier.
+- Pour : Une famille Bretouse vit à La Voulte : Pierre et Magdelaine Nas ont une fille en novembre 1771, mariée en 1794 à Jean Charles Bastier. Un Mathieu Bretouse, 62 ans, est l'oncle de la mariée (acte lu).
 - Pour : Le père de Louise Bastier a un acte de décès délivré à La Voulte : les deux familles pouvaient se connaître là-bas.
-- Contre : Mathieu n'apparaît pas dans ce qu'on a relevé de ces arbres (fait avant de connaître son nom).
+- Pour : Table des mariages de La Voulte, 1792-1802 : Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII. Table des décès : Marie Anne Bretouse, 10 juillet 1793. Actes non lus.
+- Contre : Le lien entre Mathieu de La Voulte et Mathieu de Livron n'est pas prouvé.
 - Contre : La Voulte n'est pas Saint-Michel.
 
 À faire :
 
 - Chercher Antoine Bretouze, vivant à Livron en 1807 (question « antoine-livron ») : son mariage ou son décès peut nommer une paroisse d'Ardèche.
-- Aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Aucun registre de l'Ardèche n'a encore été ouvert, et l'accès en ligne n'a pas été vérifié.
+- Aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Les registres de l'Ardèche se lisent en ligne, sans inscription.
+- La Voulte, mariage de Jean Bretouse et de Marguerite Boissier, 10 ventôse an VIII (1er mars 1800) : l'acte peut nommer Mathieu parmi les parents. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/1)
 
 ### Quand et où est mort Mathieu Bretouze ?
 
@@ -186,6 +215,23 @@ Desenfants, ou Desenfans, selon toute apparence. « desenfans » en un mot dans 
 - Lire la vue 23 de la table 1813-1822 (début des décès à la lettre B), au cas où elle serait inscrite sous Bretouze, puis la table 1823-1832. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p)
 - Chercher le nom sur Geneanet : l'index demande une connexion, il n'a pas pu être consulté le 29 décembre 2026.
 
+### D'où viennent Jean Pierre Bastier et Constance Mesen, parents de Louise ?
+
+Ouverte. Priorité moyenne.
+
+De La Voulte, très probablement. Un couple du même nom y a un fils, Jean Charles, né le 5 janvier 1767 « dans les [îles] ». Jean Pierre est mort avant avril 1794, sans doute avant septembre 1792. Le baptême de Louise reste à trouver.
+
+- Pour : Le mariage de Jean Charles Bastier à La Voulte, en 1794, nomme les deux parents.
+- Pour : Aucun Bastier dans les tables des décès de La Voulte de septembre 1792 à 1812 : le père de Louise serait mort avant, sous l'Ancien Régime.
+- Contre : Le baptême de Jean Charles, daté du 6 janvier 1767, n'est pas à sa place dans le registre catholique : la page de janvier 1767 (vue 130) passe du 5 au 7 janvier.
+
+À faire :
+
+- Registre paroissial de La Voulte, 1773-1782 (287 vues) : baptême de Louise et sépulture de Jean Pierre, d'après les noms en marge. Continuer dans 1783-1792 (295 vues). [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/1)
+- Registre 1761-1772 (295 vues) : baptêmes de 1767 à 1772. Vues 128, 130 à 133, 140 et 151 déjà lues. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/1)
+- Si rien ne vient, regarder les paroisses voisines et les registres protestants. « Les îles » peuvent être celles du Rhône.
+- Mariage de Jean Pierre Bastier et de Constance Mesen, avant 1767 : registres 1747-1760, puis 1761-1772.
+
 ### Qui sont les parents de Marie Arthaud ?
 
 Ouverte. Priorité moyenne.
@@ -216,16 +262,6 @@ D'après un article du journal Le Crestois de mars 2015, cité dans un arbre en 
 
 - Retrouver l'article, et demander à la famille si le carnet peut être montré.
 
-### D'où viennent Jean Pierre Bastier et Constance [Mezent], parents de Louise ?
-
-Ouverte. Priorité basse.
-
-Jean Pierre est mort avant le 5 février 1805. Son acte de décès a été délivré à La Voulte (Ardèche) le 14 pluviôse an XIII. Constance est veuve et vivante à cette date.
-
-À faire :
-
-- Aux Archives de l'Ardèche, La Voulte : décès de Jean Pierre Bastier avant février 1805, puis baptême de Louise avant 1784, car elle est majeure en 1805.
-
 ### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
 
 Résolue. Priorité basse.
@@ -239,6 +275,22 @@ De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La fam
 ## Les actes
 
 Les mots entre crochets sont incertains, […] marque un mot illisible.
+
+### 4 floréal an II (23 avril 1794) : Mariage de Jean Charles Bastier et d'Anne Marie Bretouse
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> aujourdhui quatre floreal Segonde année de la republique française une et indivisible, et democratique […] Sont Comparus En la Sale publique, de la maison Com̃une pour Contracter mariage dune part Le Citoyen jean charle bastier, agriculteur, agé de vingt Sept ans habitant de la Commune de lavoulte fils de defunt jean pierre bastier, et de Constance mesen, domicilié dans ladite Com̃une dautre part La Citoyene anne marie brethouse agée de vingt deus ans et cinq mois, fille legitime au citoyen pierre bretouse, et a magdelaine nas habitans de ladite Commune […] mathieu brethouse agriculteur agé de soixante deus ans, oncle de la future, jacob [chouvet] agriculteur age de quarante ans beaufrere du futur conjoint […] lacte de nessance dudit jean charle bastier En date du six janvier mile sept cent soixante sept, qui constate quil est né le cinq dudit mois de jeanvier dans les [isles] Com̃une de la voulte, du mariage legitime Entre jean pierre bastier et constance mesen
+
+Jean Charles Bastier, agriculteur de 27 ans, né le 5 janvier 1767 dans les [îles] de La Voulte, fils de feu Jean Pierre Bastier et de Constance Mesen, épouse Anne Marie Bretouse, 22 ans, née à La Voulte (acte du 26 novembre 1771), fille de Pierre Bretouse et de Magdelaine Nas. Témoins : Jacques Crépin, agriculteur à Royas, 55 ans, oncle maternel par alliance de l'épouse ; Mathieu Bretouse, agriculteur, 62 ans, oncle de l'épouse ; Jacob [Chouvet], agriculteur, 40 ans, beau-frère de l'époux ; Barthélemy Claissac, agriculteur, 42 ans. L'époux, Pierre et Mathieu Bretouse ne savent pas signer.
+
+Pourquoi il compte : Même couple de parents que Louise Bastier, onze ans plus tôt : Jean Charles serait son frère. Le père est déjà mort. L'acte montre aussi des Bastier et des Bretouze alliés à La Voulte, et un Mathieu Bretouse qui pourrait être le père de Pierre.
+
+Doutes : « dans les [isles] » : mot écrit « jsles », abrégé. Nom du beau-frère : [Chouvet]. L'acte ne nomme pas Louise.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 106, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106) et avancer jusqu'à la vue 106.
+
+Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 107, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/107) et avancer jusqu'à la vue 107.
 
 ### 7 nivôse an XII (29 décembre 1803) : Décès de Mathieu Bretouze
 
@@ -406,3 +458,9 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | Livron-sur-Drôme, table décennale | 2-4, 17, 18, 22-26 | an XI-1812 (mariages ; décès aux lettres A (fin), B, C et D, de l'an XI à 1812. Naissances à la lettre B : rien entre pluviôse an XI (fin de la vue 2) et juillet 1806 (début de la vue 3), une page semble manquer ; la vue 4 seulement parcourue) |
 | Livron-sur-Drôme, 5 Mi 66/R9 | 80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 190, 196-198, 200, 292, 298, 301-303 | an XII à 1807 (décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114. Les décès de 1807 commencent à la vue 292. Lieu-dit : « Champagna », commune de Livron (décès de Jean Rolland, vue 114, à gauche). Curiosité : entre fin août et début octobre 1807, beaucoup de défunts sont des enfants de moins de deux ans. Naissances de brumaire et frimaire an XIV aux vues 196 à 198, de janvier 1806 à la vue 200. Lieu-dit : Giton, où la famille demeure de 1803 à 1836, dit « domaine » en 1805. Curiosité : Étienne Chambon, voisin de Mathieu, déclare deux morts en deux jours, les 7 et 8 nivôse an XII (vue 114)) |
 | Livron-sur-Drôme, table décennale | 24-28 | 1813-1822 (décès à la lettre B, du courant de 1813 à 1822 (le début, vue 23, reste à lire), et à la lettre D en entier. Bretouze : Jean et Pierre, tous deux le 17 janvier 1816, et Pierre, le 27 février 1821) |
+| La Voulte-sur-Rhône, NC 0 | 1, 2 | 1792-1802 (lettres A et B en entier : aucun Bastier ; Marie Anne Bretouse, 10 juillet 1793) |
+| La Voulte-sur-Rhône, NC 4 | 1 | 1800-1802 (lettres A et B : ni Bastier ni Bretouze) |
+| La Voulte-sur-Rhône, NC 6 | 1, 2 | 1802-1812 (lettres A et B : ni Bastier ni Bretouze) |
+| La Voulte-sur-Rhône, NC 0 | 1, 2 | 1792-1802 (lettres A et B : Jean Charles Bastier et Anne Marie Bretouse, 4 floréal an II ; Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII) |
+| La Voulte-sur-Rhône, NC 3 | 100, 103, 105, 106, 107, 109, 250, 400, 600 | an II à an VII (mariage du 4 floréal an II (vues 106 et 107). Repères : mariages de l'an II aux vues 100 à 109, décès de brumaire an III à la vue 250, publications de frimaire an V à la vue 400, naissances de ventôse an VII à la vue 600. Curiosité : un divorce prononcé en l'an II entre Louise Élisabeth Bertheau Duchesne et Louis François Duparquet, qui ne vient pas (vue 105)) |
+| La Voulte-sur-Rhône, BMS 1761-1772 | 128, 130-133, 140, 151 | 1766-1767 (une page par vue ; baptêmes et mariages d'une année ensemble, puis sépultures. L'année 1767 commence à la vue 130, ses sépultures d'octobre et de novembre sont à la vue 151. Noms en marge. Le numéro écrit sur la page est celui de la vue moins un. Lieux-dits : « domaine de [Lentier] », paroisse de La Voulte (vue 140) ; les « îles de Beauchastel » (vue 130). Curiosité : le curé note en marge des baptêmes la date de mort des enfants (vues 130, 132, 140)) |

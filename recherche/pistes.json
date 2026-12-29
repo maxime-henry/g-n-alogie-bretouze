@@ -41,11 +41,12 @@
       "candidats": [],
       "indices_pour": [
         "L'acte de décès de 1836 dit « St Michel (Ardèche) ».",
-        "Des arbres en ligne, non vérifiés, donnent une famille Bretouze à La Voulte-sur-Rhône au XVIIIe siècle : un Jean Pierre né en 1775 ou 1783, un Pierre marié en 1769 à Magdelaine Nas, une Anne Marie mariée en 1794 à Jean Charles Bastier.",
-        "Le père de Louise Bastier a un acte de décès délivré à La Voulte : les deux familles pouvaient se connaître là-bas."
+        "Une famille Bretouse vit à La Voulte : Pierre et Magdelaine Nas ont une fille en novembre 1771, mariée en 1794 à Jean Charles Bastier. Un Mathieu Bretouse, 62 ans, est l'oncle de la mariée (acte lu).",
+        "Le père de Louise Bastier a un acte de décès délivré à La Voulte : les deux familles pouvaient se connaître là-bas.",
+        "Table des mariages de La Voulte, 1792-1802 : Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII. Table des décès : Marie Anne Bretouse, 10 juillet 1793. Actes non lus."
       ],
       "indices_contre": [
-        "Mathieu n'apparaît pas dans ce qu'on a relevé de ces arbres (fait avant de connaître son nom).",
+        "Le lien entre Mathieu de La Voulte et Mathieu de Livron n'est pas prouvé.",
         "La Voulte n'est pas Saint-Michel."
       ],
       "actes_lus": [
@@ -53,7 +54,8 @@
         "mariage-1836-bretouze-favet",
         "mariage-1805-bretouze-bastier",
         "naissance-1808-jean-pierre",
-        "deces-1803-mathieu"
+        "deces-1803-mathieu",
+        "mariage-1794-bastier-bretouse"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
@@ -61,7 +63,11 @@
           "texte": "Chercher Antoine Bretouze, vivant à Livron en 1807 (question « antoine-livron ») : son mariage ou son décès peut nommer une paroisse d'Ardèche."
         },
         {
-          "texte": "Aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Aucun registre de l'Ardèche n'a encore été ouvert, et l'accès en ligne n'a pas été vérifié."
+          "texte": "Aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Les registres de l'Ardèche se lisent en ligne, sans inscription."
+        },
+        {
+          "texte": "La Voulte, mariage de Jean Bretouse et de Marguerite Boissier, 10 ventôse an VIII (1er mars 1800) : l'acte peut nommer Mathieu parmi les parents.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/1"
         }
       ]
     },
@@ -140,18 +146,34 @@
     },
     {
       "id": "bastier-la-voulte",
-      "question": "D'où viennent Jean Pierre Bastier et Constance [Mezent], parents de Louise ?",
-      "priorite": "basse",
+      "question": "D'où viennent Jean Pierre Bastier et Constance Mesen, parents de Louise ?",
+      "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Jean Pierre est mort avant le 5 février 1805. Son acte de décès a été délivré à La Voulte (Ardèche) le 14 pluviôse an XIII. Constance est veuve et vivante à cette date.",
+      "reponse_actuelle": "De La Voulte, très probablement. Un couple du même nom y a un fils, Jean Charles, né le 5 janvier 1767 « dans les [îles] ». Jean Pierre est mort avant avril 1794, sans doute avant septembre 1792. Le baptême de Louise reste à trouver.",
       "candidats": [],
-      "indices_pour": [],
-      "indices_contre": [],
-      "actes_lus": ["mariage-1805-bretouze-bastier"],
+      "indices_pour": [
+        "Le mariage de Jean Charles Bastier à La Voulte, en 1794, nomme les deux parents.",
+        "Aucun Bastier dans les tables des décès de La Voulte de septembre 1792 à 1812 : le père de Louise serait mort avant, sous l'Ancien Régime."
+      ],
+      "indices_contre": [
+        "Le baptême de Jean Charles, daté du 6 janvier 1767, n'est pas à sa place dans le registre catholique : la page de janvier 1767 (vue 130) passe du 5 au 7 janvier."
+      ],
+      "actes_lus": ["mariage-1805-bretouze-bastier", "mariage-1794-bastier-bretouse"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Aux Archives de l'Ardèche, La Voulte : décès de Jean Pierre Bastier avant février 1805, puis baptême de Louise avant 1784, car elle est majeure en 1805."
+          "texte": "Registre paroissial de La Voulte, 1773-1782 (287 vues) : baptême de Louise et sépulture de Jean Pierre, d'après les noms en marge. Continuer dans 1783-1792 (295 vues).",
+          "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/1"
+        },
+        {
+          "texte": "Registre 1761-1772 (295 vues) : baptêmes de 1767 à 1772. Vues 128, 130 à 133, 140 et 151 déjà lues.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/1"
+        },
+        {
+          "texte": "Si rien ne vient, regarder les paroisses voisines et les registres protestants. « Les îles » peuvent être celles du Rhône."
+        },
+        {
+          "texte": "Mariage de Jean Pierre Bastier et de Constance Mesen, avant 1767 : registres 1747-1760, puis 1761-1772."
         }
       ]
     },

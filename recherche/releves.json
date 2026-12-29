@@ -50,6 +50,42 @@
       "images": "24-28",
       "periode": "1813-1822",
       "note": "décès à la lettre B, du courant de 1813 à 1822 (le début, vue 23, reste à lire), et à la lettre D en entier. Bretouze : Jean et Pierre, tous deux le 17 janvier 1816, et Pierre, le 27 février 1821"
+    },
+    {
+      "registre": "la-voulte-tables-deces-1792-1802",
+      "images": "1, 2",
+      "periode": "1792-1802",
+      "note": "lettres A et B en entier : aucun Bastier ; Marie Anne Bretouse, 10 juillet 1793"
+    },
+    {
+      "registre": "la-voulte-tables-deces-omis-1800-1802",
+      "images": "1",
+      "periode": "1800-1802",
+      "note": "lettres A et B : ni Bastier ni Bretouze"
+    },
+    {
+      "registre": "la-voulte-tables-deces-1802-1812",
+      "images": "1, 2",
+      "periode": "1802-1812",
+      "note": "lettres A et B : ni Bastier ni Bretouze"
+    },
+    {
+      "registre": "la-voulte-tables-mariages-1792-1802",
+      "images": "1, 2",
+      "periode": "1792-1802",
+      "note": "lettres A et B : Jean Charles Bastier et Anne Marie Bretouse, 4 floréal an II ; Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII"
+    },
+    {
+      "registre": "la-voulte-ec-1793-1802",
+      "images": "100, 103, 105, 106, 107, 109, 250, 400, 600",
+      "periode": "an II à an VII",
+      "note": "mariage du 4 floréal an II (vues 106 et 107). Repères : mariages de l'an II aux vues 100 à 109, décès de brumaire an III à la vue 250, publications de frimaire an V à la vue 400, naissances de ventôse an VII à la vue 600. Curiosité : un divorce prononcé en l'an II entre Louise Élisabeth Bertheau Duchesne et Louis François Duparquet, qui ne vient pas (vue 105)"
+    },
+    {
+      "registre": "la-voulte-bms-1761-1772",
+      "images": "128, 130-133, 140, 151",
+      "periode": "1766-1767",
+      "note": "une page par vue ; baptêmes et mariages d'une année ensemble, puis sépultures. L'année 1767 commence à la vue 130, ses sépultures d'octobre et de novembre sont à la vue 151. Noms en marge. Le numéro écrit sur la page est celui de la vue moins un. Lieux-dits : « domaine de [Lentier] », paroisse de La Voulte (vue 140) ; les « îles de Beauchastel » (vue 130). Curiosité : le curé note en marge des baptêmes la date de mort des enfants (vues 130, 132, 140)"
     }
   ],
   "mentions": []

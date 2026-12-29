@@ -101,6 +101,26 @@
       "actes": ["naissance-1805-jean-pierre"],
       "documents_de_la_page": [],
       "confirme": false
+    },
+    {
+      "id": "bastier-jean-charles-1767",
+      "enfant": "bastier-jean-charles-1767",
+      "pere": "bastier-jean-pierre",
+      "mere": "mezent-constance",
+      "niveau": "prouvé",
+      "actes": ["mariage-1794-bastier-bretouse"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouse-anne-marie-1771",
+      "enfant": "bretouse-anne-marie-1771",
+      "pere": "bretouse-pierre-la-voulte",
+      "mere": "nas-magdelaine",
+      "niveau": "prouvé",
+      "actes": ["mariage-1794-bastier-bretouse"],
+      "documents_de_la_page": [],
+      "confirme": false
     }
   ],
   "rapprochements": [
@@ -151,6 +171,48 @@
       "documents_de_la_page": [],
       "confirme": false,
       "consequence": "Antoine Bretouze serait alors le frère de Pierre, et sans doute un fils de Mathieu."
+    },
+    {
+      "id": "jean-charles-louise-bastier",
+      "question": "Jean Charles Bastier, marié à La Voulte en 1794, est-il le frère de Louise ?",
+      "personne_a": "bastier-jean-charles-1767",
+      "personne_b": "bastier-louise",
+      "niveau": "probable",
+      "pour": [
+        "Leurs parents portent les mêmes noms : Jean Pierre Bastier et Constance Mesen, prénom et nom peu courants.",
+        "Le père est mort et la mère vivante dans les deux actes, en 1794 et en 1805.",
+        "L'acte de décès du père de Louise a été délivré à La Voulte, où vit Jean Charles.",
+        "Jean Charles épouse une Bretouse, Louise un Bretouze."
+      ],
+      "contre": [
+        "Aucun acte lu ne dit que Louise est née à La Voulte, ni ne les nomme ensemble.",
+        "Le nom de la mère est de lecture incertaine en 1805."
+      ],
+      "actes": ["mariage-1805-bretouze-bastier", "mariage-1794-bastier-bretouse"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Les parents de Louise vivaient à La Voulte dès janvier 1767."
+    },
+    {
+      "id": "mathieu-la-voulte-livron",
+      "question": "Mathieu Bretouse, témoin à La Voulte en 1794, est-il Mathieu, mort à Livron en 1803 ?",
+      "personne_a": "bretouse-mathieu-la-voulte",
+      "personne_b": "bretouze-mathieu",
+      "niveau": "piste",
+      "pour": [
+        "Même prénom et même nom, tous deux travaillent la terre.",
+        "Il est l'oncle de l'épouse de Jean Charles Bastier, frère probable de Louise, qui épouse le fils de Mathieu : les deux familles seraient alliées deux fois.",
+        "Aucun Mathieu Bretouze dans les tables des décès de La Voulte de 1792 à 1812."
+      ],
+      "contre": [
+        "Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.",
+        "Pierre, le fils de Mathieu, est dit natif de Saint-Michel, pas de La Voulte.",
+        "L'acte de 1794 ne nomme pas l'épouse de Mathieu."
+      ],
+      "actes": ["mariage-1794-bastier-bretouse", "deces-1803-mathieu", "deces-1836-bretouze"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Mathieu serait l'oncle d'Anne Marie Bretouse, sans doute le frère de Pierre, époux de Magdelaine Nas."
     }
   ]
 }
