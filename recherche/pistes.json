@@ -197,15 +197,49 @@
       "id": "arthaud",
       "question": "Qui sont les parents de Marie Arthaud ?",
       "priorite": "moyenne",
-      "statut": "ouverte",
-      "reponse_actuelle": "Aucun acte lu. La marge de l'acte de 1912 la nomme Marie Marcelle. Un arbre en ligne la dit née en 1916 à Gigors-et-Lozeron, fille de Joseph Élie Arthaud et de Marie Rosalie Mazard.",
+      "statut": "résolue",
+      "reponse_actuelle": "Prouvé par les actes : Joseph Élie Arthaud (1882) et Maria Rosalie Mazard (1893), mariés à Upie en 1913. La lignée remonte jusqu'à André Arthaud et Marguerite, fille d'Antoine Arthaud et de Marguerite Gautier.",
       "candidats": [],
-      "indices_pour": [],
+      "indices_pour": ["Actes lus, voir la liste."],
       "indices_contre": [],
-      "actes_lus": ["naissance-1912-martial"],
-      "documents_de_la_page": [],
+      "actes_lus": [
+        "naissance-1916-marie",
+        "mariage-1913-arthaud-mazard",
+        "naissance-1882-joseph-elie",
+        "naissance-1841-jean-pierre-arthaud",
+        "mariage-1874-arthaud-blache",
+        "deces-1917-jean-pierre-arthaud",
+        "naissance-1854-blache",
+        "mariage-1831-arthaud-liotard",
+        "deces-1816-andre-arthaud",
+        "deces-1823-jean-liotard",
+        "deces-1849-marguerite-arthaud",
+        "deces-1880-pierre-arthaud",
+        "deces-1880-francoise-liotard",
+        "naissance-1893-maria-mazard",
+        "mariage-1873-mazard-bret",
+        "deces-1897-marie-bret"
+      ],
+      "documents_de_la_page": [
+        "naissance-1916-marie",
+        "mariage-1913-arthaud-mazard",
+        "naissance-1882-joseph-elie",
+        "naissance-1841-jean-pierre-arthaud",
+        "mariage-1874-arthaud-blache",
+        "deces-1917-jean-pierre-arthaud",
+        "naissance-1854-blache",
+        "mariage-1831-arthaud-liotard",
+        "deces-1816-andre-arthaud",
+        "deces-1823-jean-liotard",
+        "deces-1849-marguerite-arthaud",
+        "deces-1880-pierre-arthaud",
+        "deces-1880-francoise-liotard",
+        "naissance-1893-maria-mazard",
+        "mariage-1873-mazard-bret",
+        "deces-1897-marie-bret"
+      ],
       "prochaines_etapes": [
-        { "texte": "Lire l'acte de mariage de 1936, puis l'acte de naissance." }
+        { "texte": "Demander la copie intégrale de l'acte de mariage de 1936 reste utile pour les témoins." }
       ]
     },
     {
@@ -213,7 +247,7 @@
       "question": "Quand Martial Bretouze et Marie Arthaud sont-ils morts ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Martial : 1989 à Montmeyran, d'après le fichier des décès de l'Insee. Des arbres en ligne précisent le 29 juin. Marie : juin 2019, d'après un relevé de cimetière à Montmeyran et un arbre en ligne, à confirmer.",
+      "reponse_actuelle": "Martial : 1989 à Montmeyran, d'après le fichier des décès de l'Insee. Marie : 4 juin 2019 à Marsanne, à 103 ans, d'après le fichier des décès de l'Insee.",
       "candidats": [],
       "indices_pour": [],
       "indices_contre": [],
@@ -320,6 +354,63 @@
       "documents_de_la_page": [],
       "prochaines_etapes": [
         { "texte": "Lire le décès de Jean Bretouze et de Marguerite Reboul après 1822." }
+      ]
+    },
+    {
+      "id": "arthaud-avant-1793",
+      "question": "Qui sont les parents d'André Arthaud et d'Antoine Arthaud, père de Marguerite ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": ["deces-1816-andre-arthaud", "deces-1849-marguerite-arthaud"],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "Tables décennales de Gigors 1792-an X (Archives de la Drôme) pour le mariage d'André et Marguerite."
+        },
+        {
+          "texte": "Registres paroissiaux de Gigors 1693-1792 (5 Mi 206/R1) : baptêmes vers 1753 et 1763, mariage vers 1790."
+        },
+        { "texte": "Déclarations protestantes de Gigors 1788-1789 (6 E 18)." }
+      ]
+    },
+    {
+      "id": "arthaud-fratrie",
+      "question": "Quels sont les autres enfants des Arthaud de la Rivière ?",
+      "priorite": "basse",
+      "statut": "ouverte",
+      "reponse_actuelle": "Les tables de Gigors donnent Léon Jean Pierre (1876), Henri Gustave (1877), Louis Isidore (1879), et le recensement de 1881 les montre chez Jean Pierre et Marie Blache. Gustave Pierre Arthaud (né en 1889, fils d'Henri Antoine), soldat du 159e régiment d'infanterie, est tué en octobre 1914 ; aucun lien avec la famille n'est établi.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "Lire les actes des frères de Joseph Élie, et chercher la date de décès de Joseph Élie (fiche matricule)."
+        }
+      ]
+    },
+    {
+      "id": "blache-mazard-bret",
+      "question": "Jusqu'où remontent les Blache, les Mazard, les Bret et les Liotard ?",
+      "priorite": "basse",
+      "statut": "ouverte",
+      "reponse_actuelle": "Blache et Bonnet à Eygluy, Mazard et Hugon puis Bret et Fumat à Montoison et Upie, Liotard et Eynard venus de Plan-de-Baix.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": ["mariage-1873-mazard-bret", "mariage-1874-arthaud-blache", "deces-1823-jean-liotard"],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        { "texte": "Mariage Blache-Bonnet (vers 1845-1854) à Eygluy ou alentour." },
+        { "texte": "Mariages Mazard-Hugon et Bret-Fumat dans les tables de Montoison et d'Upie (1843-1852)." },
+        {
+          "texte": "Le domaine « Blache » de Gigors, où meurt Jean Liotard, est peut-être « les Blaches » d'aujourd'hui : à vérifier au cadastre."
+        }
       ]
     }
   ]

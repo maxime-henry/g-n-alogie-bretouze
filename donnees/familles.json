@@ -9,5 +9,16 @@
     "carte": "rhone",
     "designation": "la famille Bretouze",
     "recit": "recits/bretouze.json"
+  },
+  {
+    "id": "arthaud",
+    "titre": "Les Arthaud",
+    "nom": "Arthaud",
+    "teinte": "corail",
+    "racine": ["marie-arthaud", "martial-joseph-bretouze-1912"],
+    "regions": ["France", "Drôme"],
+    "carte": "rhone",
+    "designation": "la famille Arthaud",
+    "recit": "recits/arthaud.json"
   }
 ]

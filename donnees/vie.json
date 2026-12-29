@@ -86,6 +86,28 @@
           "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 105"
         }
       ]
+    },
+    {
+      "id": "gigors",
+      "titre": "À Gigors, autour des Arthaud",
+      "court": "Gigors",
+      "blocs": [
+        { "type": "texte", "texte": "Le hameau de la Rivière et son voisinage, d'après les actes des Arthaud." },
+        {
+          "type": "trouvaille",
+          "titre": "Qui sait écrire ?",
+          "date": "1831-1880",
+          "texte": "Pierre Arthaud ne sait pas signer en 1831 ni en 1841. Son fils signe à son mariage de 1874 puis aux décès de 1880.",
+          "source": "Actes de Gigors et d'Eygluy"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Fabricant d'huiles et débitant de tabac",
+          "date": "20 juin 1873, Montoison",
+          "texte": "Les témoins du mariage Mazard et Bret : un garde champêtre, un propriétaire, un fabricant d'huiles et un débitant de tabac.",
+          "source": "Acte de mariage de Montoison"
+        }
+      ]
     }
   ]
 }

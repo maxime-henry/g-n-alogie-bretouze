@@ -84,5 +84,78 @@
     "preuve": "acte",
     "vivant": false,
     "aChercher": "Tout, sauf son nom, donné au mariage de sa fille en 1779."
-  }
+  },
+  "marie-arthaud": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Marie Marcelle naît à la Rivière, hameau de Gigors, le 8 mai 1916, pendant que son père est mobilisé. Elle épouse Martial à Montoison en 1936 et meurt à Marsanne le 4 juin 2019, à 103 ans (fichier des décès de l'Insee)."
+  },
+  "joseph-elie-arthaud-1882": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à la Rivière en 1882, cultivateur, il épouse Maria Rosalie Mazard à Upie en 1913. En 1916, l'acte de naissance de sa fille le dit mobilisé.",
+    "aChercher": "Sa date de décès."
+  },
+  "maria-rosalie-mazard-1893": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née au hameau des Picous, à Vaunaveys, en 1893, chez un métayer. La marge de son acte de naissance la dit morte à Montoison en février 1952."
+  },
+  "jean-pierre-arthaud-1841": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à la Rivière en 1841, il épouse Marie Émilie Blache à Eygluy en 1874 et meurt à la Rivière en 1917. Il sait signer, ce que son père ne savait pas."
+  },
+  "marie-emilie-blache-1854": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Eygluy le 28 décembre 1854, inscrite « Marie Mélie ».",
+    "aChercher": "Son décès."
+  },
+  "joseph-mazard-1851": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur, puis métayer à Vaunaveys. En 1873, un certificat du préfet le dit exempté du service militaire « pour défaut de taille ».",
+    "aChercher": "Sa date de décès."
+  },
+  "marie-adelaide-bret-1854": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Montoison en 1854, mariée à 18 ans. Elle meurt à 43 ans au quartier des Picous."
+  },
+  "pierre-arthaud-1800": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à la Rivière le 1er janvier 1800, d'après un acte de notoriété de 1825. Veuf de Marie Ducros, morte à Montmeyran, il épouse Françoise Liotard en 1831. Il meurt huit jours avant elle, en février 1880. Des actes l'appellent aussi Jean Pierre."
+  },
+  "francoise-liotard-1810": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Plan-de-Baix, elle meurt à la Rivière le 21 février 1880, huit jours après son mari."
+  },
+  "andre-arthaud-1753": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à la Rivière, mort en 1816 à environ 63 ans. Son frère Antoine, 75 ans, déclare le décès.",
+    "aChercher": "Ses parents, avant 1793."
+  },
+  "marguerite-arthaud-1763": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Gigors, fille d'Antoine Arthaud et de Marguerite Gautier. Veuve d'André, elle meurt à 86 ans chez son gendre, à la Rivière."
+  },
+  "jean-liotard-1778": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fermier au domaine appelé Blache, à Gigors, mort en 1823 à 45 ans."
+  },
+  "jean-blache": { "preuve": "acte", "vivant": false },
+  "marie-bonnet": { "preuve": "acte", "vivant": false, "aChercher": "Son nom est à relire : « Bonnet » ou « Bouvet »." },
+  "joseph-mazard-pere": { "preuve": "acte", "vivant": false },
+  "rosalie-hugon": { "preuve": "acte", "vivant": false },
+  "jean-frederic-bret": { "preuve": "acte", "vivant": false, "aChercher": "En 1897, le décès de sa fille le prénomme « Victor »." },
+  "marie-fumat": { "preuve": "acte", "vivant": false },
+  "catherine-eynard": { "preuve": "acte", "vivant": false },
+  "antoine-arthaud": { "preuve": "acte", "vivant": false },
+  "marguerite-gautier": { "preuve": "acte", "vivant": false }
 }

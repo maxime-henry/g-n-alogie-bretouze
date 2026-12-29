@@ -140,6 +140,43 @@
       "images": "136, 146, 147, 173, 175, 191, 193, 200-203, 214, 233, 234, 236, 280, 300, 311, 312",
       "periode": "1819-1821",
       "note": "Jugement Marie Magdeleine (vues 200-202), mariage Évêque (vues 233-234), décès de Pierre à 85 ans (vue 311), mariage Jean Pierre Bastier × Marie Anne Béranger du 6 janvier 1819 (vue 146, Jean Pierre né à La Voulte le 8 messidor an III, fils de Jean Charles Bastier et de Marianne Bretouze)."
+    },
+    {
+      "registre": "gigors-1903-1952",
+      "images": "118, 127, 137",
+      "periode": "1914-1917",
+      "note": "Vue 118 : décès de Gustave Pierre Arthaud, tué par l'ennemi le 4 octobre 1914."
+    },
+    {
+      "registre": "gigors-1853-1902",
+      "images": "70-86, 318-331",
+      "periode": "1858-1882",
+      "note": "Vue 85 : Marguerite Arthaud (veuve Terrail, fille d'Antoine et de Louise Arthaud), morte en 1859 au quartier des Combes : pas celle d'André. Recensements de Gigors lus : 1881 et 1911 (6 M 291)."
+    },
+    {
+      "registre": "gigors-1843-1852",
+      "images": "84-93",
+      "periode": "1849-1850",
+      "note": "Table des mariages de 1849."
+    },
+    {
+      "registre": "vaunaveys-1884-1905",
+      "images": "104-105, 163, 218",
+      "periode": "1893-1902",
+      "note": "Vue 218 : Joseph Mazard fils, né à Upie le 11 janvier 1875, frère de Maria Rosalie, épouse Marie Augustine Catherine Brun le 4 octobre 1902 ; contrat chez Me Martin à Crest."
+    },
+    {
+      "registre": "montoison-1844-1874",
+      "images": "735-760",
+      "periode": "1872-1873",
+      "note": "Tables décennales de Montoison 1843-1882 parcourues."
+    },
+    { "registre": "eygluy-1833-1874", "images": "233, 438-439", "periode": "1854-1874", "note": "" },
+    {
+      "registre": "gigors-1813-1822",
+      "images": "80",
+      "periode": "1816",
+      "note": "Sur la même page, Marie Arthaud est déclarée morte le 17 juillet 1816."
     }
   ],
   "mentions": []

@@ -23,10 +23,24 @@
 1 FAMC @F2@
 1 FAMS @F1@
 0 @I2@ INDI
-1 NAME Marie /Arthaud/
-2 GIVN Marie
+1 NAME Marie Marcelle /Arthaud/
+2 GIVN Marie Marcelle
 2 SURN Arthaud
 1 SEX F
+1 REFN marie-arthaud
+1 BIRT
+2 DATE 8 MAY 1916
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 DEAT
+2 DATE 4 JUN 2019
+2 PLAC Marsanne, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.6439
+4 LONG E4.8735
+1 FAMC @F13@
 1 FAMS @F1@
 0 @I3@ INDI
 1 NAME Émile Joseph /Bretouze/
@@ -266,6 +280,274 @@
 1 SEX F
 1 REFN marianne-payot
 1 FAMS @F12@
+0 @I25@ INDI
+1 NAME Joseph Élie /Arthaud/
+2 GIVN Joseph Élie
+2 SURN Arthaud
+1 SEX M
+1 REFN joseph-elie-arthaud-1882
+1 BIRT
+2 DATE 28 NOV 1882
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 OCCU Cultivateur
+1 FAMC @F14@
+1 FAMS @F13@
+0 @I26@ INDI
+1 NAME Maria Rosalie /Mazard/
+2 GIVN Maria Rosalie
+2 SURN Mazard
+1 SEX F
+1 REFN maria-rosalie-mazard-1893
+1 BIRT
+2 DATE 8 JUL 1893
+2 PLAC Les Picoux, Vaunaveys-la-Rochette, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7596
+4 LONG E5.0037
+1 DEAT
+2 DATE FEB 1952
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 FAMC @F15@
+1 FAMS @F13@
+0 @I27@ INDI
+1 NAME Jean Pierre /Arthaud/
+2 GIVN Jean Pierre
+2 SURN Arthaud
+1 SEX M
+1 REFN jean-pierre-arthaud-1841
+1 BIRT
+2 DATE 22 AUG 1841
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 DEAT
+2 DATE 12 OCT 1917
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 OCCU Cultivateur
+1 FAMC @F16@
+1 FAMS @F14@
+0 @I28@ INDI
+1 NAME Marie Émilie /Blache/
+2 GIVN Marie Émilie
+2 SURN Blache
+1 SEX F
+1 REFN marie-emilie-blache-1854
+1 BIRT
+2 DATE 28 DEC 1854
+2 PLAC Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7895
+4 LONG E5.1954
+1 FAMC @F17@
+1 FAMS @F14@
+0 @I29@ INDI
+1 NAME Joseph /Mazard/
+2 GIVN Joseph
+2 SURN Mazard
+1 SEX M
+1 REFN joseph-mazard-1851
+1 BIRT
+2 DATE 15 JUL 1851
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 OCCU Cultivateur
+1 FAMC @F18@
+1 FAMS @F15@
+0 @I30@ INDI
+1 NAME Marie Adélaïde /Bret/
+2 GIVN Marie Adélaïde
+2 SURN Bret
+1 SEX F
+1 REFN marie-adelaide-bret-1854
+1 BIRT
+2 DATE 21 SEP 1854
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 DEAT
+2 DATE 5 NOV 1897
+2 PLAC Les Picoux, Vaunaveys-la-Rochette, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7596
+4 LONG E5.0037
+1 FAMC @F19@
+1 FAMS @F15@
+0 @I31@ INDI
+1 NAME Pierre /Arthaud/
+2 GIVN Pierre
+2 SURN Arthaud
+1 SEX M
+1 REFN pierre-arthaud-1800
+1 BIRT
+2 DATE 1 JAN 1800
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 DEAT
+2 DATE 13 FEB 1880
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 OCCU Cultivateur
+1 FAMC @F20@
+1 FAMS @F16@
+0 @I32@ INDI
+1 NAME Françoise /Liotard/
+2 GIVN Françoise
+2 SURN Liotard
+1 SEX F
+1 REFN francoise-liotard-1810
+1 BIRT
+2 DATE ABT 1810
+2 PLAC Plan-de-Baix, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8135
+4 LONG E5.1651
+1 DEAT
+2 DATE 21 FEB 1880
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 FAMC @F21@
+1 FAMS @F16@
+0 @I33@ INDI
+1 NAME Jean /Blache/
+2 GIVN Jean
+2 SURN Blache
+1 SEX M
+1 REFN jean-blache
+1 BIRT
+2 DATE ABT 1826
+1 OCCU Cultivateur
+1 FAMS @F17@
+0 @I34@ INDI
+1 NAME Marie /Bonnet/
+2 GIVN Marie
+2 SURN Bonnet
+1 SEX F
+1 REFN marie-bonnet
+1 BIRT
+2 DATE ABT 1822
+1 FAMS @F17@
+0 @I35@ INDI
+1 NAME Joseph /Mazard/
+2 GIVN Joseph
+2 SURN Mazard
+1 SEX M
+1 REFN joseph-mazard-pere
+1 OCCU Cultivateur
+1 FAMS @F18@
+0 @I36@ INDI
+1 NAME Rosalie /Hugon/
+2 GIVN Rosalie
+2 SURN Hugon
+1 SEX F
+1 REFN rosalie-hugon
+1 FAMS @F18@
+0 @I37@ INDI
+1 NAME Jean Frédéric /Bret/
+2 GIVN Jean Frédéric
+2 SURN Bret
+1 SEX M
+1 REFN jean-frederic-bret
+1 OCCU Cultivateur
+1 FAMS @F19@
+0 @I38@ INDI
+1 NAME Marie /Fumat/
+2 GIVN Marie
+2 SURN Fumat
+1 SEX F
+1 REFN marie-fumat
+1 FAMS @F19@
+0 @I39@ INDI
+1 NAME André /Arthaud/
+2 GIVN André
+2 SURN Arthaud
+1 SEX M
+1 REFN andre-arthaud-1753
+1 BIRT
+2 DATE ABT 1753
+1 DEAT
+2 DATE 10 JUL 1816
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 OCCU Cultivateur
+1 FAMS @F20@
+0 @I40@ INDI
+1 NAME Marguerite /Arthaud/
+2 GIVN Marguerite
+2 SURN Arthaud
+1 SEX F
+1 REFN marguerite-arthaud-1763
+1 BIRT
+2 DATE ABT 1763
+2 PLAC Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7939
+4 LONG E5.1085
+1 DEAT
+2 DATE 26 APR 1849
+2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7979
+4 LONG E5.0928
+1 FAMC @F22@
+1 FAMS @F20@
+0 @I41@ INDI
+1 NAME Jean /Liotard/
+2 GIVN Jean
+2 SURN Liotard
+1 SEX M
+1 REFN jean-liotard-1778
+1 BIRT
+2 DATE ABT 1778
+1 DEAT
+2 DATE 25 JAN 1823
+2 PLAC Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7939
+4 LONG E5.1085
+1 OCCU Fermier
+1 FAMS @F21@
+0 @I42@ INDI
+1 NAME Catherine /Eynard/
+2 GIVN Catherine
+2 SURN Eynard
+1 SEX F
+1 REFN catherine-eynard
+1 FAMS @F21@
+0 @I43@ INDI
+1 NAME Antoine /Arthaud/
+2 GIVN Antoine
+2 SURN Arthaud
+1 SEX M
+1 REFN antoine-arthaud
+1 FAMS @F22@
+0 @I44@ INDI
+1 NAME Marguerite /Gautier/
+2 GIVN Marguerite
+2 SURN Gautier
+1 SEX F
+1 REFN marguerite-gautier
+1 FAMS @F22@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -340,4 +622,68 @@
 1 HUSB @I23@
 1 WIFE @I24@
 1 CHIL @I18@
+0 @F13@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I2@
+1 MARR
+2 DATE 25 NOV 1913
+2 PLAC Upie, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8042
+4 LONG E4.9785
+0 @F14@ FAM
+1 HUSB @I27@
+1 WIFE @I28@
+1 CHIL @I25@
+1 MARR
+2 DATE 18 OCT 1874
+2 PLAC Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7895
+4 LONG E5.1954
+0 @F15@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 CHIL @I26@
+1 MARR
+2 DATE 20 JUN 1873
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+0 @F16@ FAM
+1 HUSB @I31@
+1 WIFE @I32@
+1 CHIL @I27@
+1 MARR
+2 DATE 14 MAY 1831
+2 PLAC Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7939
+4 LONG E5.1085
+0 @F17@ FAM
+1 HUSB @I33@
+1 WIFE @I34@
+1 CHIL @I28@
+0 @F18@ FAM
+1 HUSB @I35@
+1 WIFE @I36@
+1 CHIL @I29@
+0 @F19@ FAM
+1 HUSB @I37@
+1 WIFE @I38@
+1 CHIL @I30@
+0 @F20@ FAM
+1 HUSB @I39@
+1 WIFE @I40@
+1 CHIL @I31@
+0 @F21@ FAM
+1 HUSB @I41@
+1 WIFE @I42@
+1 CHIL @I32@
+0 @F22@ FAM
+1 HUSB @I43@
+1 WIFE @I44@
+1 CHIL @I40@
 0 TRLR

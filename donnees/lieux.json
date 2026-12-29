@@ -88,5 +88,56 @@
     "texte": "Grange, domaine ou mas, selon les actes. [[personne:mathieu-bretouze|Mathieu Bretouze]] y vit de 1769 à 1786 au moins, et son père [[personne:jean-bretouze-d1779|Jean]] y meurt en 1779. C'est le « St Michel (Ardèche) » de l'acte de 1836.",
     "maison": ["bretouze"],
     "familles": ["bretouze"]
+  },
+  "gigors": {
+    "nom": "Gigors-et-Lozeron",
+    "commune": "Gigors-et-Lozeron",
+    "genre": "bourg",
+    "lat": 44.7939,
+    "lon": 5.1085,
+    "familles": ["bretouze", "arthaud"]
+  },
+  "riviere": {
+    "nom": "La Rivière",
+    "commune": "Gigors-et-Lozeron",
+    "genre": "hameau",
+    "lat": 44.797853,
+    "lon": 5.09281,
+    "texte": "Les Arthaud y vivent au moins de 1800 à 1917. Au recensement de 1881, ce secteur s'appelle « quartier des Arthauds » ; l'IGN a encore un lieu-dit « les Arthauds » tout à côté.",
+    "maison": ["arthaud"],
+    "familles": ["bretouze", "arthaud"]
+  },
+  "eygluy": {
+    "nom": "Eygluy",
+    "commune": "Eygluy-Escoulin",
+    "genre": "bourg",
+    "lat": 44.7895,
+    "lon": 5.1954,
+    "familles": ["bretouze", "arthaud"]
+  },
+  "upie": {
+    "nom": "Upie",
+    "commune": "Upie",
+    "genre": "bourg",
+    "lat": 44.8042,
+    "lon": 4.9785,
+    "familles": ["bretouze", "arthaud"]
+  },
+  "picous": {
+    "nom": "Les Picous",
+    "commune": "Vaunaveys-la-Rochette",
+    "genre": "hameau",
+    "lat": 44.759587,
+    "lon": 5.003713,
+    "texte": "Joseph Mazard y est métayer en 1893, dans la maison Meurier.",
+    "familles": ["bretouze", "arthaud"]
+  },
+  "plan-de-baix": {
+    "nom": "Plan-de-Baix",
+    "commune": "Plan-de-Baix",
+    "genre": "bourg",
+    "lat": 44.8135,
+    "lon": 5.1651,
+    "familles": ["bretouze", "arthaud"]
   }
 }

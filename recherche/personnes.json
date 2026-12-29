@@ -797,6 +797,297 @@
       "variantes": [],
       "note": "Femme Bastier, témoin en 1820, sans doute Anne Marie Bretouse (mariée en 1794).",
       "actes": ["jugement-1820-marie-magdeleine"]
+    },
+    {
+      "id": "arthaud-marie-1916",
+      "prenom": "Marie Marcelle",
+      "nom": "Arthaud",
+      "sexe": "F",
+      "naissance": "8 mai 1916",
+      "deces": "4 juin 2019",
+      "lieux": ["La Rivière, Gigors-et-Lozeron", "Marsanne"],
+      "variantes": [],
+      "note": "Marie Marcelle naît à la Rivière, hameau de Gigors, le 8 mai 1916, pendant que son père est mobilisé. Elle épouse Martial à Montoison en 1936 et meurt à Marsanne le 4 juin 2019, à 103 ans (fichier des décès de l'Insee).",
+      "actes": ["naissance-1916-marie"]
+    },
+    {
+      "id": "joseph-elie-arthaud-1882",
+      "prenom": "Joseph Élie",
+      "nom": "Arthaud",
+      "sexe": "M",
+      "naissance": "28 novembre 1882",
+      "deces": null,
+      "lieux": ["La Rivière, Gigors-et-Lozeron"],
+      "variantes": [],
+      "note": "Né à la Rivière en 1882, cultivateur, il épouse Maria Rosalie Mazard à Upie en 1913. En 1916, l'acte de naissance de sa fille le dit mobilisé.",
+      "actes": [
+        "naissance-1882-joseph-elie",
+        "mariage-1913-arthaud-mazard",
+        "naissance-1916-marie",
+        "deces-1917-jean-pierre-arthaud"
+      ]
+    },
+    {
+      "id": "maria-rosalie-mazard-1893",
+      "prenom": "Maria Rosalie",
+      "nom": "Mazard",
+      "sexe": "F",
+      "naissance": "8 juillet 1893",
+      "deces": "février 1952",
+      "lieux": ["Les Picoux, Vaunaveys-la-Rochette", "Montoison"],
+      "variantes": [],
+      "note": "Née au hameau des Picous, à Vaunaveys, en 1893, chez un métayer. La marge de son acte de naissance la dit morte à Montoison en février 1952.",
+      "actes": ["naissance-1893-maria-mazard", "mariage-1913-arthaud-mazard", "naissance-1916-marie"]
+    },
+    {
+      "id": "jean-pierre-arthaud-1841",
+      "prenom": "Jean Pierre",
+      "nom": "Arthaud",
+      "sexe": "M",
+      "naissance": "22 août 1841",
+      "deces": "12 octobre 1917",
+      "lieux": ["La Rivière, Gigors-et-Lozeron", "La Rivière, Gigors-et-Lozeron"],
+      "variantes": [],
+      "note": "Né à la Rivière en 1841, il épouse Marie Émilie Blache à Eygluy en 1874 et meurt à la Rivière en 1917. Il sait signer, ce que son père ne savait pas.",
+      "actes": [
+        "naissance-1841-jean-pierre-arthaud",
+        "mariage-1874-arthaud-blache",
+        "deces-1880-pierre-arthaud",
+        "deces-1880-francoise-liotard",
+        "naissance-1882-joseph-elie",
+        "mariage-1913-arthaud-mazard",
+        "deces-1917-jean-pierre-arthaud"
+      ]
+    },
+    {
+      "id": "marie-emilie-blache-1854",
+      "prenom": "Marie Émilie",
+      "nom": "Blache",
+      "sexe": "F",
+      "naissance": "28 décembre 1854",
+      "deces": null,
+      "lieux": ["Eygluy-Escoulin"],
+      "variantes": [],
+      "note": "Née à Eygluy le 28 décembre 1854, inscrite « Marie Mélie ».",
+      "actes": [
+        "naissance-1854-blache",
+        "mariage-1874-arthaud-blache",
+        "naissance-1882-joseph-elie",
+        "mariage-1913-arthaud-mazard"
+      ]
+    },
+    {
+      "id": "joseph-mazard-1851",
+      "prenom": "Joseph",
+      "nom": "Mazard",
+      "sexe": "M",
+      "naissance": "15 juillet 1851",
+      "deces": null,
+      "lieux": ["Montoison"],
+      "variantes": [],
+      "note": "Cultivateur, puis métayer à Vaunaveys. En 1873, un certificat du préfet le dit exempté du service militaire « pour défaut de taille ».",
+      "actes": [
+        "mariage-1873-mazard-bret",
+        "naissance-1893-maria-mazard",
+        "deces-1897-marie-bret",
+        "mariage-1913-arthaud-mazard"
+      ]
+    },
+    {
+      "id": "marie-adelaide-bret-1854",
+      "prenom": "Marie Adélaïde",
+      "nom": "Bret",
+      "sexe": "F",
+      "naissance": "21 septembre 1854",
+      "deces": "5 novembre 1897",
+      "lieux": ["Montoison", "Les Picoux, Vaunaveys-la-Rochette"],
+      "variantes": [],
+      "note": "Née à Montoison en 1854, mariée à 18 ans. Elle meurt à 43 ans au quartier des Picous.",
+      "actes": [
+        "mariage-1873-mazard-bret",
+        "naissance-1893-maria-mazard",
+        "deces-1897-marie-bret",
+        "mariage-1913-arthaud-mazard"
+      ]
+    },
+    {
+      "id": "pierre-arthaud-1800",
+      "prenom": "Pierre",
+      "nom": "Arthaud",
+      "sexe": "M",
+      "naissance": "1 janvier 1800",
+      "deces": "13 février 1880",
+      "lieux": ["La Rivière, Gigors-et-Lozeron", "La Rivière, Gigors-et-Lozeron"],
+      "variantes": [],
+      "note": "Né à la Rivière le 1er janvier 1800, d'après un acte de notoriété de 1825. Veuf de Marie Ducros, morte à Montmeyran, il épouse Françoise Liotard en 1831. Il meurt huit jours avant elle, en février 1880. Des actes l'appellent aussi Jean Pierre.",
+      "actes": [
+        "deces-1816-andre-arthaud",
+        "mariage-1831-arthaud-liotard",
+        "naissance-1841-jean-pierre-arthaud",
+        "mariage-1874-arthaud-blache",
+        "deces-1880-pierre-arthaud"
+      ]
+    },
+    {
+      "id": "francoise-liotard-1810",
+      "prenom": "Françoise",
+      "nom": "Liotard",
+      "sexe": "F",
+      "naissance": "vers 1810",
+      "deces": "21 février 1880",
+      "lieux": ["Plan-de-Baix", "La Rivière, Gigors-et-Lozeron"],
+      "variantes": [],
+      "note": "Née à Plan-de-Baix, elle meurt à la Rivière le 21 février 1880, huit jours après son mari.",
+      "actes": [
+        "mariage-1831-arthaud-liotard",
+        "naissance-1841-jean-pierre-arthaud",
+        "mariage-1874-arthaud-blache",
+        "deces-1880-francoise-liotard"
+      ]
+    },
+    {
+      "id": "jean-blache",
+      "prenom": "Jean",
+      "nom": "Blache",
+      "sexe": "M",
+      "naissance": "vers 1826",
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["naissance-1854-blache", "mariage-1874-arthaud-blache"]
+    },
+    {
+      "id": "marie-bonnet",
+      "prenom": "Marie",
+      "nom": "Bonnet",
+      "sexe": "F",
+      "naissance": "vers 1822",
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["naissance-1854-blache", "mariage-1874-arthaud-blache"]
+    },
+    {
+      "id": "joseph-mazard-pere",
+      "prenom": "Joseph",
+      "nom": "Mazard",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1873-mazard-bret"]
+    },
+    {
+      "id": "rosalie-hugon",
+      "prenom": "Rosalie",
+      "nom": "Hugon",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1873-mazard-bret"]
+    },
+    {
+      "id": "jean-frederic-bret",
+      "prenom": "Jean Frédéric",
+      "nom": "Bret",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1873-mazard-bret"]
+    },
+    {
+      "id": "marie-fumat",
+      "prenom": "Marie",
+      "nom": "Fumat",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1873-mazard-bret"]
+    },
+    {
+      "id": "andre-arthaud-1753",
+      "prenom": "André",
+      "nom": "Arthaud",
+      "sexe": "M",
+      "naissance": "vers 1753",
+      "deces": "10 juillet 1816",
+      "lieux": ["La Rivière, Gigors-et-Lozeron"],
+      "variantes": [],
+      "note": "Cultivateur à la Rivière, mort en 1816 à environ 63 ans. Son frère Antoine, 75 ans, déclare le décès.",
+      "actes": ["deces-1816-andre-arthaud", "mariage-1831-arthaud-liotard", "deces-1849-marguerite-arthaud"]
+    },
+    {
+      "id": "marguerite-arthaud-1763",
+      "prenom": "Marguerite",
+      "nom": "Arthaud",
+      "sexe": "F",
+      "naissance": "vers 1763",
+      "deces": "26 avril 1849",
+      "lieux": ["Gigors-et-Lozeron", "La Rivière, Gigors-et-Lozeron"],
+      "variantes": [],
+      "note": "Née à Gigors, fille d'Antoine Arthaud et de Marguerite Gautier. Veuve d'André, elle meurt à 86 ans chez son gendre, à la Rivière.",
+      "actes": ["mariage-1831-arthaud-liotard", "deces-1849-marguerite-arthaud"]
+    },
+    {
+      "id": "jean-liotard-1778",
+      "prenom": "Jean",
+      "nom": "Liotard",
+      "sexe": "M",
+      "naissance": "vers 1778",
+      "deces": "25 janvier 1823",
+      "lieux": ["Gigors-et-Lozeron"],
+      "variantes": [],
+      "note": "Fermier au domaine appelé Blache, à Gigors, mort en 1823 à 45 ans.",
+      "actes": ["deces-1823-jean-liotard", "mariage-1831-arthaud-liotard"]
+    },
+    {
+      "id": "catherine-eynard",
+      "prenom": "Catherine",
+      "nom": "Eynard",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["deces-1823-jean-liotard", "mariage-1831-arthaud-liotard"]
+    },
+    {
+      "id": "antoine-arthaud",
+      "prenom": "Antoine",
+      "nom": "Arthaud",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["deces-1849-marguerite-arthaud"]
+    },
+    {
+      "id": "marguerite-gautier",
+      "prenom": "Marguerite",
+      "nom": "Gautier",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "",
+      "actes": ["deces-1849-marguerite-arthaud"]
     }
   ]
 }

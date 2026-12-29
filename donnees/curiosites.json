@@ -143,6 +143,96 @@
         "texte": "Livron, 5 Mi 66/R10, vue 233",
         "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/5d104152-0ba5-4e65-a737-e40644bc0088"
       }
+    },
+    {
+      "id": "defaut-de-taille",
+      "annee": 1873,
+      "date": "14 juin 1873, Montoison",
+      "titre": "Trop petit pour être soldat",
+      "theme": "guerre",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["joseph-mazard-1851"],
+      "note": "Pour se marier, [[personne:joseph-mazard-1851|Joseph Mazard]] présente un certificat du préfet : il est exempté du service militaire « pour défaut de taille ».",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Montoison, 2 Mi 919/R1, vue 759, page gauche puis droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0"
+      }
+    },
+    {
+      "id": "bret-braie",
+      "annee": 1913,
+      "date": "25 novembre 1913, Upie",
+      "titre": "« Braie » au lieu de « Bret »",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["maria-rosalie-mazard-1893", "joseph-mazard-1851"],
+      "note": "Le père de la mariée jure devant l'adjoint que « Braie » et les mauvais prénoms sur les actes de naissance et de décès sont des erreurs. Il s'agit bien de Marie Adélaïde Bret.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Upie, 4 E 6081, vue 75, page droite puis page suivante",
+        "lien": "https://archives.ladrome.fr/ark:/24626/nlfq58sp4mcr/26aa6ad4-9c7a-4e2f-88e7-6df8c560f726"
+      }
+    },
+    {
+      "id": "notoriete-1800",
+      "annee": 1825,
+      "date": "14 février 1825, Die",
+      "titre": "Né sans acte le 1er janvier 1800",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-arthaud-1800"],
+      "note": "[[personne:pierre-arthaud-1800|Pierre Arthaud]] fait établir sa naissance par un acte de notoriété, homologué par le tribunal de Die. On ne sait pas pourquoi l'acte de naissance manquait.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 131, page droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec"
+      }
+    },
+    {
+      "id": "huit-jours",
+      "annee": 1880,
+      "date": "février 1880, Gigors",
+      "titre": "Huit jours l'un après l'autre",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-arthaud-1800", "francoise-liotard-1810"],
+      "note": "Pierre meurt le 13 février 1880, Françoise le 21. Leur fils et leur gendre déclarent les deux décès.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 319, page gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/83dfafbc-1058-461a-a7ed-05d6fe440f92"
+      }
+    },
+    {
+      "id": "deux-arthaud",
+      "annee": 1849,
+      "date": "26 avril 1849, Gigors",
+      "titre": "Deux Arthaud mariés ensemble",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["marguerite-arthaud-1763", "andre-arthaud-1753"],
+      "note": "[[personne:marguerite-arthaud-1763|Marguerite]] et [[personne:andre-arthaud-1753|André]] portent tous deux le nom d'Arthaud. Un lien de parenté entre eux n'est pas établi.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R8, vue 89, page droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/pm7w2r451s6f/e5f48b24-b12f-406f-9a73-39cd4022189d"
+      }
+    },
+    {
+      "id": "mobilise",
+      "annee": 1916,
+      "date": "8 mai 1916, Gigors",
+      "titre": "Cultivateur « mobilisé »",
+      "theme": "guerre",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["joseph-elie-arthaud-1882"],
+      "note": "En pleine guerre, le maire écrit « cultivateur mobilisé » pour le père, qui déclare pourtant lui-même la naissance : il est sans doute en permission, mais rien ne le dit.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 127, page gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40"
+      }
     }
   ]
 }

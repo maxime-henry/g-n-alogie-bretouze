@@ -35,6 +35,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Marianne Desenfants | vers 1752, Saint-Maurice (paroisse à situer) |  | prouvé | [1779](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) |
 
+### Antoine Arthaud et Marguerite Gautier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marguerite Arthaud | vers 1763 | 26 avril 1849 | prouvé | [1849](https://archives.ladrome.fr/ark:/24626/pm7w2r451s6f/e5f48b24-b12f-406f-9a73-39cd4022189d) |
+
 ### Jean Pierre Bastier et Constance [Mezent]
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -76,6 +82,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Marie Magdeleine Bretouze | 31 janvier 1800, Livron-sur-Drôme, domaine de Pommeau |  | prouvé | [1820](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/1db81874-e83f-495d-8b15-fb3e3bc2675b) |
 
+### André Arthaud et Marguerite Arthaud
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Pierre Arthaud | 1 janvier 1800 | 13 février 1880 | prouvé | [1831](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec), [1816](https://archives.ladrome.fr/ark:/24626/9rgf6js2bqt1/f4cde833-8b54-4b5c-81ff-10d494214d0c) |
+
 ### Jean Pierre Bretouze et Louise Bastier
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -87,11 +99,23 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Pierre Bretouze | 16 janvier 1816, Livron-sur-Drôme | 17 janvier 1816, près du hameau des Robins | prouvé | [1816](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/744abcac-b6e7-4819-aed4-45c387e4e1cc) |
 | Jean Bretouze | 16 janvier 1816, Livron-sur-Drôme | 17 janvier 1816, près du hameau des Robins | prouvé | [1816](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/744abcac-b6e7-4819-aed4-45c387e4e1cc) |
 
+### Jean Liotard et Catherine Eynard
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Françoise Liotard | vers 1810 | 21 février 1880 | prouvé | [1831](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec) |
+
 ### François Favet et Marie [Liou]
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Jeanne Favet | 2 mars 1812, Livron-sur-Drôme |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) |
+
+### Pierre Arthaud et Françoise Liotard
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Pierre Arthaud | 22 août 1841 | 12 octobre 1917 | prouvé | [1841](https://archives.ladrome.fr/ark:/24626/5t9gfxc10rq3/afd6ce12-4974-4ba6-8044-461f1870034f), [1874](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/9e88f255-5aba-471d-acb0-75e75baa8cdb), [1880](https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/83dfafbc-1058-461a-a7ed-05d6fe440f92), [1880](https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/83dfafbc-1058-461a-a7ed-05d6fe440f92) |
 
 ### Jean Pierre Bretouze et Jeanne Favet
 
@@ -105,6 +129,24 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Marie Émilie Courbier | 4 mai 1850, Mirmande |  | prouvé | [1876](https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/a28e0d3a-2ea0-4b62-90cf-fc133782157e) |
 
+### Joseph Mazard et Rosalie Hugon
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Joseph Mazard | 15 juillet 1851 |  | prouvé | [1873](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0) |
+
+### Jean Blache et Marie Bonnet
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Émilie Blache | 28 décembre 1854 |  | prouvé | [1874](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/9e88f255-5aba-471d-acb0-75e75baa8cdb), [1854](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/01e68577-454b-4c57-bc05-418faa90f302) |
+
+### Jean Frédéric Bret et Marie Fumat
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Adélaïde Bret | 21 septembre 1854 | 5 novembre 1897 | prouvé | [1873](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0) |
+
 ### Louis Imbert et Eugénie Bertrand
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -117,11 +159,29 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Émile Joseph Bretouze | 28 mars 1878, Livron-sur-Drôme | 22 juillet 1948, Montmeyran (marge de l'acte de naissance) | prouvé | [1902](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5), [1878](https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7) |
 
+### Jean Pierre Arthaud et Marie Émilie Blache
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Joseph Élie Arthaud | 28 novembre 1882 |  | prouvé | [1913](https://archives.ladrome.fr/ark:/24626/nlfq58sp4mcr/26aa6ad4-9c7a-4e2f-88e7-6df8c560f726), [1882](https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/4e9fa662-9c01-4078-a2a7-82d289dcdb1e), [1917](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/d84338ee-92f2-4a76-b71d-940dc315b33d) |
+
+### Joseph Mazard et Marie Adélaïde Bret
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Maria Rosalie Mazard | 8 juillet 1893 | février 1952 | prouvé | [1913](https://archives.ladrome.fr/ark:/24626/nlfq58sp4mcr/26aa6ad4-9c7a-4e2f-88e7-6df8c560f726), [1893](https://archives.ladrome.fr/ark:/24626/0vcbdslrjm6f/2104b8ec-4f29-476c-b32d-51c6651548a1) |
+
 ### Émile Joseph Bretouze et Marie Victoire Flavie Imbert
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Martial Joseph Bretouze | 20 novembre 1912, Livron-sur-Drôme | 1989, Montmeyran (fichier des décès de l'Insee) | prouvé | [1912](https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c) |
+
+### Joseph Élie Arthaud et Maria Rosalie Mazard
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Marcelle Arthaud | 8 mai 1916 | 4 juin 2019 | prouvé | [1916](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40) |
 
 ## Les liens à confirmer
 
@@ -316,19 +376,21 @@ Des îles du Rhône, paroisse de La Voulte, côté Dauphiné. Ils vivent à la g
 
 ### Qui sont les parents de Marie Arthaud ?
 
-Ouverte. Priorité moyenne.
+Résolue. Priorité moyenne.
 
-Aucun acte lu. La marge de l'acte de 1912 la nomme Marie Marcelle. Un arbre en ligne la dit née en 1916 à Gigors-et-Lozeron, fille de Joseph Élie Arthaud et de Marie Rosalie Mazard.
+Prouvé par les actes : Joseph Élie Arthaud (1882) et Maria Rosalie Mazard (1893), mariés à Upie en 1913. La lignée remonte jusqu'à André Arthaud et Marguerite, fille d'Antoine Arthaud et de Marguerite Gautier.
+
+- Pour : Actes lus, voir la liste.
 
 À faire :
 
-- Lire l'acte de mariage de 1936, puis l'acte de naissance.
+- Demander la copie intégrale de l'acte de mariage de 1936 reste utile pour les témoins.
 
 ### Quand Martial Bretouze et Marie Arthaud sont-ils morts ?
 
 Ouverte. Priorité moyenne.
 
-Martial : 1989 à Montmeyran, d'après le fichier des décès de l'Insee. Des arbres en ligne précisent le 29 juin. Marie : juin 2019, d'après un relevé de cimetière à Montmeyran et un arbre en ligne, à confirmer.
+Martial : 1989 à Montmeyran, d'après le fichier des décès de l'Insee. Marie : 4 juin 2019 à Marsanne, à 103 ans, d'après le fichier des décès de l'Insee.
 
 À faire :
 
@@ -372,6 +434,18 @@ Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées.
 
 - Lire la lettre B (et F) des tables 1823-1832 à 1893-1902 : décès de Louise Bastier (vivante en décembre 1836), mariages de Louise, Marie et de Marie Magdeleine, décès de Jeanne Favet (vivante en 1876). [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct)
 
+### Qui sont les parents d'André Arthaud et d'Antoine Arthaud, père de Marguerite ?
+
+Ouverte. Priorité moyenne.
+
+André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793.
+
+À faire :
+
+- Tables décennales de Gigors 1792-an X (Archives de la Drôme) pour le mariage d'André et Marguerite.
+- Registres paroissiaux de Gigors 1693-1792 (5 Mi 206/R1) : baptêmes vers 1753 et 1763, mariage vers 1790.
+- Déclarations protestantes de Gigors 1788-1789 (6 E 18).
+
 ### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
 
 Résolue. Priorité basse.
@@ -393,6 +467,28 @@ Peut-être un fils de Pierre et de Magdelaine Nas (Jean Pierre, né en décembre
 À faire :
 
 - Lire le décès de Jean Bretouze et de Marguerite Reboul après 1822.
+
+### Quels sont les autres enfants des Arthaud de la Rivière ?
+
+Ouverte. Priorité basse.
+
+Les tables de Gigors donnent Léon Jean Pierre (1876), Henri Gustave (1877), Louis Isidore (1879), et le recensement de 1881 les montre chez Jean Pierre et Marie Blache. Gustave Pierre Arthaud (né en 1889, fils d'Henri Antoine), soldat du 159e régiment d'infanterie, est tué en octobre 1914 ; aucun lien avec la famille n'est établi.
+
+À faire :
+
+- Lire les actes des frères de Joseph Élie, et chercher la date de décès de Joseph Élie (fiche matricule).
+
+### Jusqu'où remontent les Blache, les Mazard, les Bret et les Liotard ?
+
+Ouverte. Priorité basse.
+
+Blache et Bonnet à Eygluy, Mazard et Hugon puis Bret et Fumat à Montoison et Upie, Liotard et Eynard venus de Plan-de-Baix.
+
+À faire :
+
+- Mariage Blache-Bonnet (vers 1845-1854) à Eygluy ou alentour.
+- Mariages Mazard-Hugon et Bret-Fumat dans les tables de Montoison et d'Upie (1843-1852).
+- Le domaine « Blache » de Gigors, où meurt Jean Liotard, est peut-être « les Blaches » d'aujourd'hui : à vérifier au cadastre.
 
 ## Les actes
 
@@ -801,6 +897,18 @@ Pourquoi il compte : La famille habite alors près des Robins, le quartier où M
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R11, vue 285, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/c67f59b1-ea13-4845-a930-6abac3f17634) et avancer jusqu'à la vue 285.
 
+### 10 juillet 1816 : Décès d'André Arthaud
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> L'an mil huit cent seize et le onzième jour du mois de juillet, pardevant nous Maire officier de l'état civil de la commune de Gigors, canton de Crest nord, département de la Drôme, sont comparus Pierre Arthaud, âgé de seize ans, demeurant à Rivière hameau de Gigors, fils au décédé ci après nommé, sieur Moyze Deffaisse, âgé de trente six ans, voisin et non parent au défunt, Antoine Arthaud âgé de septante cinq ans, frère audit décédé […] lesquels nous ont déclaré que le dixième jour du présent mois de juillet à cinq heures du matin, André Arthaud, âgé d'environ soixante trois ans, agriculteur habitant au hameau précité, est décédé en sa maison d'habitation sise audit Rivière […]
+
+André meurt à la Rivière, vers 63 ans. Son fils de 16 ans et son frère de 75 ans le déclarent.
+
+Pourquoi il compte : Il donne un frère, Antoine, né vers 1741.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R5, vue 80, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/9rgf6js2bqt1/f4cde833-8b54-4b5c-81ff-10d494214d0c) et avancer jusqu'à la vue 80.
+
 ### 25 septembre 1820 : Marie Magdeleine Bretouze épouse Jean Louis Évêque
 
 Livron-sur-Drôme. Lecture bonne.
@@ -841,6 +949,32 @@ Doutes : Le lien de parenté avec Mathieu n’est pas confirmé.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R12, vue 311, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/2e3f587f-fe9d-4611-9f33-1bbaf0141114) et avancer jusqu'à la vue 311.
 
+### 25 janvier 1823 : Décès de Jean Liotard
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> L'an mil huit cent vingt trois, le vingt sixième jour du mois de janvier, pardevant nous Maire officier de l'état civil de la commune de Gigors […] sont comparus sieurs Joseph Liotard âgé de trente neuf ans, et Antoine Eynard, âgé de quarante trois ans, propriétaires cultivateurs, demeurant sur la commune de Plan de Baix […] le premier frère et le second beau-frère au décédé ci après nommé, lesquels nous ont déclaré que le vingt cinquième jour du présent mois de janvier à une heure du matin, Jean Liotard âgé de quarante cinq ans, cultivateur, fermier, demeurant au domaine appellé Blache, terroir de Gigors, époux de Catherine Eynard, est décédé dans ledit domaine […]
+
+Jean Liotard meurt à 45 ans au domaine appelé Blache, où il est fermier.
+
+Pourquoi il compte : Il montre d'où viennent les Liotard : Plan-de-Baix.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 15, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/c76b62ff-9ab0-4d47-8f66-a700d1f232e1) et avancer jusqu'à la vue 15.
+
+### 14 mai 1831 : Mariage de Pierre Arthaud et Françoise Liotard
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> L'an mil huit cent trente un, quatorzième jour du mois de mai à onze heures du matin […] sont comparus sieur Pierre Arthaud, âgé de trente ans révolus, étant né le premier janvier mil huit cent, ainsi qu'il résulte de l'acte de notoriété dressé par le juge de paix dudit canton, homologué par le tribunal civil de Die le quatorze février mil huit cent vingt cinq, né et demeurant à la Rivière hameau de Gigors, cultivateur, fils majeur et légitime de André Arthaud, décédé au terroir de Gigors le onze du mois de juillet de l'année mil huit cent seize […] et de Marguerite Arthaud, demeurante au hameau susdit, ici présente et consentante, et demoiselle Françoise Liotard, âgée de vingt un an, née au Plan de Baix […] fille majeure de Jean Liotard, décédé à Gigors le vingt cinq janvier mil huit cent vingt trois […] et de Catherine Eynard […] [Renvoi :] Veuf de Marie Ducros, décédée sur la commune de Montmeyran […]
+
+Pierre, veuf de Marie Ducros, épouse Françoise Liotard. Sa naissance est établie par un acte de notoriété.
+
+Pourquoi il compte : Il nomme ses parents et ceux de Françoise.
+
+Doutes : Les actes de 1841, 1874 et 1917 l'appellent « Jean Pierre » : même âge, même épouse, même hameau.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 131, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec) et avancer jusqu'à la vue 131.
+
 ### 21 avril 1836 : Décès de Pierre Bretouze, époux de Louise Bastier
 
 Livron-sur-Drôme. Lecture bonne.
@@ -869,6 +1003,70 @@ Doutes : Le nom de la mère de Jeanne Favet, [Liou], et les deux domaines, [Gito
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 226, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) et avancer jusqu'à la vue 226.
 
+### 22 août 1841 : Naissance de Jean Pierre Arthaud
+
+Gigors-et-Lozeron. Lecture bonne.
+
+> L'an mil huit cent quarante un et le vingt deuxième jour du mois d'Août à quatre heures du soir pardevant nous Antoine Gresse Maire officier de l'état civil de la commune de Gigors canton de Crest nord département de la Drôme. Est comparu sieur Jean Pierre Arthaud âgé de quarante un ans propriétaire cultivateur demeurant à Rivière hameau de Gigors. Lequel nous a présenté un enfant du sexe masculin […] de Françoise Liotard son épouse […] le père de l'enfant [a déclaré] ne le savoir [signer].
+
+Jean Pierre naît à la Rivière, fils de Jean Pierre Arthaud, 41 ans, et de Françoise Liotard. Le père ne sait pas signer.
+
+Pourquoi il compte : Il relie Jean Pierre à la génération d'avant.
+
+Doutes : La fin de l'acte, sur la page suivante, n'est transcrite qu'en partie.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R7, vue 140, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/5t9gfxc10rq3/afd6ce12-4974-4ba6-8044-461f1870034f) et avancer jusqu'à la vue 140.
+
+### 26 avril 1849 : Décès de Marguerite Arthaud
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> L'an mil huit cent quarante neuf et le vingt sixième jour du mois d'avril à six heures du soir, pardevant nous Antoine Gresse maire officier de l'état civil, de la commune de Gigors […] sont comparus en la mairie le sieur Joseph Allier âgé de cinquante sept ans et Etienne Morin âgé de quarante six ans […] lesquels nous ont déclaré que Marguerite Arthaud ménagère âgée de quatre vingt six ans, domiciliée et née à Gigors fille de Antoine Arthaud et de Marguerite Gautier cultivateurs décédés à Gigors et veuve de André Arthaud propriétaire, cultivateur, est décédée ce matin à dix heures dans la maison d'habitation de son gendre située au hameau de Rivière […]
+
+Marguerite, veuve d'André, meurt à 86 ans chez son gendre.
+
+Pourquoi il compte : Il nomme ses parents : une génération de plus.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R8, vue 89, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pm7w2r451s6f/e5f48b24-b12f-406f-9a73-39cd4022189d) et avancer jusqu'à la vue 89.
+
+### 28 décembre 1854 : Naissance de Marie Mélie Blache
+
+Eygluy-Escoulin. Lecture bonne.
+
+> L'an mil huit cent cinquante quatre et le vingt neuf du mois de décembre à dix heures du matin, pardevant nous Joseph Pinat Maire et officier de l'état civil de la commune d'Eygluy canton de Saillans arrondissement de Die, est comparu le sieur Jean Blache âgé de vingt huit ans propriétaire cultivateur domicilié en cette commune, lequel nous a présenté un enfant du sexe féminin, qu'[il] a déclaré être né hier à deux heures du soir, de lui déclarant, en sa maison à Eygluy, et de son épouse Marie Bonnet âgée de trente deux ans cultivatrice […] les prénoms de Marie Mélie ; […] en présence du sieur Jean Mathieu Blache […] et du sieur Joseph André Pinat […] non le sieur Jean Blache qui a déclaré ne savoir signer.
+
+Marie Mélie naît à Eygluy le 28 décembre 1854.
+
+Pourquoi il compte : Elle explique les prénoms « Milie » ou « Mélie » des actes suivants.
+
+Source : Archives départementales de la Drôme, Eygluy-Escoulin, 2 Mi 889/R1, vue 233, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/01e68577-454b-4c57-bc05-418faa90f302) et avancer jusqu'à la vue 233.
+
+### 20 juin 1873 : Mariage de Joseph Mazard et Marie Adélaïde Bret
+
+Montoison. Lecture sûre.
+
+> L'an mil huit cent soixante treize et le vingt du mois de juin à six heures du soir, par devant nous Venance Rousset maire […] de la commune de Montoison […] le sieur Joseph Mazard âgé de vingt un ans révolus cultivateur domicilié et né en cette commune le quinze juillet mil huit cent cinquante un, fils légitime de sieur Joseph Mazard et de Rosalie Hugon, propriétaires cultivateurs domiciliés à Upie, d'une part ; et demoiselle Marie Adélaïde Bret âgée de dix huit ans révolus ménagère domiciliée à Upie née en cette commune le vingt un septembre mil huit cent cinquante quatre, fille légitime de sieur Jean Frédéric Bret et de Marie Fumat, cultivateurs domiciliés à Upie, d'autre part. […] certificat délivré au futur époux par monsieur le Préfet de la Drôme le quatorze juin courant, constatant qu'il a été libéré du service militaire et exempté de ce service pour défaut de taille ; […] contrat reçu Me Morin notaire à Montoison le sept juin courant […] en présence des sieurs Joseph Bourelly […] garde champêtre, Hipolite Evêque […] propriétaire, Casimir Lagier […] fabriquant d'huiles et Alexandre Boigeol […] débitant de tabac […]
+
+Joseph, 21 ans, épouse Marie Adélaïde, 18 ans, à Montoison. Les époux et les pères signent, les mères ne savent pas.
+
+Pourquoi il compte : Il remonte d'une génération chez les Mazard et les Bret.
+
+Source : Archives départementales de la Drôme, Montoison, 2 Mi 919/R1, vue 759, page de gauche puis droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0) et avancer jusqu'à la vue 759.
+
+### 18 octobre 1874 : Mariage de Jean Pierre Arthaud et Marie Émilie Blache
+
+Eygluy-Escoulin. Lecture bonne.
+
+> L'an mil huit cent soixante et quatorze et le dix huit du mois d'octobre, pardevant nous Bouvat Jean Pierre fils maire officier de l'état civil de la commune d'Eygluy, […] sont comparus à la mairie le sieur Arthaud Jean Pierre âgé de trente trois ans révolus né à Gigors le vingt deux août mil huit cent quarante un […] fils légitime et majeur de sieur Jean Pierre Arthaud, propriétaire cultivateur, et de dame Françoise Liotard, ménagère demeurant tous ensemble dans la commune de Gigors ; et demoiselle Marie Emélie Blache âgée de dix neuf ans né en cette commune à Eygluy le vingt huit du mois de décembre mil huit cent cinquante quatre […] fille légitime et mineure de sieur Jean Blache, propriétaire cultivateur, et de dame Marie Bonnet ménagère demeurant tous ensemble à Eygluy […] contrat de mariage reçu par Me Gustave Gresse notaire à Aouste le trois octobre […] en présence des sieurs Duc Joseph, âgé de cinquante quatre ans, adjoint au Chaffal, Bouvat Jean Pierre âgé de cinquante neuf ans, Vieux Justin, âgé de trente deux ans, Colomb François âgé de soixante quatre ans […] non la future épouse, le père du futur, la mère du futur, ni le père de la future et la mère de la future qui nous ont tous déclarés ne savoir le faire.
+
+Jean Pierre, 33 ans, épouse Marie Émilie, 19 ans. Seul le marié sait signer, avec les témoins.
+
+Pourquoi il compte : Il nomme les deux couples de parents.
+
+Doutes : Le nom de la mère se lit « Bonnet », à confirmer.
+
+Source : Archives départementales de la Drôme, Eygluy-Escoulin, 2 Mi 889/R1, vue 438, page de droite puis page suivante. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/9e88f255-5aba-471d-acb0-75e75baa8cdb) et avancer jusqu'à la vue 438.
+
 ### 27 mai 1876 : Mariage de Louis Joseph Bretouze et de Marie Émilie Courbier
 
 Mirmande. Lecture sûre.
@@ -896,6 +1094,72 @@ Pourquoi il compte : Le père a 31 ans, l'âge exact de Louis Joseph. La marge d
 Doutes : Le père est nommé Joseph, pas Louis Joseph. La mère a 29 ans selon l'acte, 27 selon son acte de mariage. Nom du quartier : [Pommier] ; un quartier Pommier existe bien à Livron, au bord du Rhône (IGN).
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 71, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7) et avancer jusqu'à la vue 71.
+
+### 13 février 1880 : Décès de Pierre Arthaud
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> L'an mil huit cent quatre vingt et le quatorzième jour du mois de février […] sont comparus […] Jean Pierre Arthaud, âgé de trente huit ans, fils du décédé ci après désigné et le sieur Henri Terrail, âgé de quarante huit ans, gendre du défunt […] que Pierre Arthaud, âgé de quatre vingts ans, propriétaire cultivateur, né et domicilié à Gigors, veuf en premières noces de Marie Ducros ménagère décédée à Montmeyran, époux de Françoise Liotard […] fils de défunts André Arthaud et de Marguerite Arthaud […] est décédé […] en sa maison d'habitation située au hameau de Rivière […]
+
+Pierre meurt à 80 ans à la Rivière.
+
+Pourquoi il compte : Il rappelle ses deux mariages et ses parents.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 319, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/83dfafbc-1058-461a-a7ed-05d6fe440f92) et avancer jusqu'à la vue 319.
+
+### 21 février 1880 : Décès de Françoise Liotard
+
+Gigors-et-Lozeron. Lecture bonne.
+
+> L'an mil huit cent quatre vingt et le vingt et unième jour du mois de février, à midi […] que Françoise Liotard, âgée de soixante dix ans, ménagère, née à Plan de Baix et domiciliée à Gigors, veuve de Pierre Arthaud […] fille de défunt Jean Liotard […] et de défunte Catherine Eynard ménagère décédée à [Beaune] est décédée ce jour d'hui à huit heures du matin, en sa maison d'habitation située au hameau de Rivière […]
+
+Françoise meurt huit jours après son mari.
+
+Pourquoi il compte : Il confirme ses parents et sa naissance à Plan-de-Baix.
+
+Doutes : Le lieu de décès de sa mère est mal lu.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 319, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/83dfafbc-1058-461a-a7ed-05d6fe440f92) et avancer jusqu'à la vue 319.
+
+### 28 novembre 1882 : Naissance de Joseph Élie Arthaud
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> L'an mil huit cent quatre vingt deux et le vingt huit du mois de novembre, à deux heures du soir, par devant nous Louis Oullier maire et officier de l'état civil de la commune de Gigors, canton de Crest-nord, département de la Drôme, est comparu à la mairie le sieur Jean Pierre Arthaud, âgé de quarante et un ans, propriétaire cultivateur demeurant en cette commune, lequel nous a présenté un enfant du sexe masculin qu'il a déclaré être né aujourd'hui, à une heure du matin, de lui déclarant en sa maison d'habitation située au hameau de Rivière et de Marie Emilie Blache, son épouse, âgée de vingt huit ans, ménagère demeurant au même lieu et auquel il donne les prénoms de Joseph Elie. […] en présence des sieurs Constant Deffaisse, âgé de vingt six ans et de Auguste Terrail, âgé de quarante et un ans […]
+
+Joseph Élie naît le 28 novembre 1882 à une heure du matin, à la Rivière.
+
+Pourquoi il compte : Il prouve ses parents.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 331, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/4e9fa662-9c01-4078-a2a7-82d289dcdb1e) et avancer jusqu'à la vue 331.
+
+### 8 juillet 1893 : Naissance de Maria Rosalie Mazard
+
+Vaunaveys-la-Rochette. Lecture bonne.
+
+> […] est comparu à la mairie le sieur Joseph Mazard, âgé de quarante deux ans, fermier cultivateur, domicilié à Vaunaveys, lequel nous a présenté un enfant du sexe féminin, né le huit du présent mois, à dix heures du matin, dans la maison Meurier, sise au hameau des Picous, terroir de cette commune, où le dit Mazard habite en qualité de métayer, de lui déclarant et de Marie Louise Adélaïde Braie, son épouse, âgée de quarante [ans], ménagère […] auquel enfant il donne les prénoms de Maria Rosalie. […] Jean François Michel Chancel […] instituteur public et Joseph Paul Gelliment […] instituteur suppléant […] En marge : Mariée à Upie le 25 9bre 1913 avec Arthaud Joseph Élie. Décédée à Montoison le [18] février 1952.
+
+Maria Rosalie naît dans une métairie des Picous. Les témoins sont les deux instituteurs.
+
+Pourquoi il compte : La marge donne son mariage et son décès.
+
+Doutes : La mère est écrite « Braie » avec de mauvais prénoms : erreurs corrigées au mariage de 1913. Jour du décès à relire.
+
+Source : Archives départementales de la Drôme, Vaunaveys-la-Rochette, 2 Mi 2765/R2, vue 104, page de droite puis page suivante. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/0vcbdslrjm6f/2104b8ec-4f29-476c-b32d-51c6651548a1) et avancer jusqu'à la vue 104.
+
+### 5 novembre 1897 : Décès de Marie Adélaïde Bret
+
+Vaunaveys-la-Rochette. Lecture sûre.
+
+> L'an mil huit cent quatre vingt dix sept et le cinq du mois de novembre, à midi […] sont comparus […] Chantre Célestin, âgé de quarante six ans, cultivateur fermier, domicilié en cette commune, au quartier rural des Picous, voisin de la décédée […] et Rambaud Casimir âgé de quarante trois ans, garde champêtre […] que la nommée Bret Marie, âgée de quarante cinq ans, ménagère, domiciliée au quartier des Picous, commune de Vaunaveys, native de Montoison, fille de défunt Bret Victor, et de vivante Fumat Marie, dite Mariette, ménagère, domiciliée à Upie, épouse de Mazard Joseph, cultivateur fermier […] est décédée, dans son susdit domicile, maison Meurier, ce jour d'hui, à dix heures du matin […]
+
+Marie meurt chez elle, à la maison Meurier.
+
+Pourquoi il compte : Sa mère, dite « Mariette », vit encore à Upie.
+
+Doutes : Son père est dit « Victor » ici et « Jean Frédéric » au mariage. L'âge donné (45 ans) diffère aussi : née en 1854, elle en avait 43.
+
+Source : Archives départementales de la Drôme, Vaunaveys-la-Rochette, 2 Mi 2765/R2, vue 163, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/0vcbdslrjm6f/b7eb5844-8932-4d79-b645-9fa5612c005e) et avancer jusqu'à la vue 163.
 
 ### 4 avril 1902 : Mariage d'Émile Joseph Bretouze et de Marie Victoire Flavie Imbert
 
@@ -926,6 +1190,42 @@ Doutes : La famille situait le mariage à Montmeyran, le 19 mai 1936. Le respons
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vue 91, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c) et avancer jusqu'à la vue 91.
 
+### 25 novembre 1913 : Mariage de Joseph Élie Arthaud et Maria Rosalie Mazard
+
+Upie. Lecture sûre.
+
+> Le vingt cinq novembre mil neuf cent treize, neuf heures du matin, devant nous Auguste Faure, adjoint au Maire d'Upie, […] ont comparu […] Joseph Elie Arthaud, cultivateur, né à Gigors (Drôme) le vingt huit novembre mil huit cent quatre vingt deux, domicilié et résidant à Gigors, fils majeur de Jean Pierre Arthaud cultivateur, et de Marie Emilie Blache, sans profession, domiciliés à Gigors, présents et consentants. D'une part. Et Maria Rosalie Mazard, sans profession, née à Vaunaveys (Drôme) le huit juillet mil huit cent quatre vingt treize, domiciliée et résidant à Upie, fille mineure de Joseph Mazard cultivateur, domicilié à Upie, présent et consentant, et de Marie Adélaïde Bret, décédée. D'autre part. Le père de la future atteste sous serment qu'on doit attribuer à une erreur le fait que dans l'acte de naissance de la future épouse, le nom de Bret, a été orthographié Braie, que, dans le même acte les prénoms portés Marie Louise Adélaïde devraient être Marie Adélaïde ; à une autre erreur, le fait que, dans l'acte de décès, le prénom Marie devrait être Marie Adélaïde […] un contrat de mariage a été reçu le quinze novembre mil neuf cent treize par Me André Gresse, notaire à Aouste (Drôme) […] en présence de Joseph Court, soixante cinq ans, marchand tailleur, Antoine Lambert, cinquante huit ans, épicier, Achille Mially, cinquante six ans, cultivateur, et Germain Moulin, cinquante sept ans, rentier.
+
+Joseph Élie, de Gigors, épouse Maria Rosalie, née à Vaunaveys et domiciliée à Upie. Son père jure que « Braie » et les prénoms des actes précédents sont des erreurs.
+
+Pourquoi il compte : Il nomme les quatre grands-parents de Marie.
+
+Source : Archives départementales de la Drôme, Upie, 4 E 6081, vue 75, page de droite puis page suivante. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/nlfq58sp4mcr/26aa6ad4-9c7a-4e2f-88e7-6df8c560f726) et avancer jusqu'à la vue 75.
+
+### 8 mai 1916 : Naissance de Marie Marcelle Arthaud
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> Le huit mai mil neuf cent seize quatre heures du matin, est né au hameau de la Rivière, Marie, Marcelle, Arthaud, du sexe féminin, de Joseph, Elie, Arthaud, trente trois ans cultivateur mobilisé et de Maria, Rosalie Mazard vingt deux ans, sans profession, son épouse, domiciliés au hameau de la Rivière en cette commune. Dressé par nous le huit mai mil neuf cent seize, deux heures du soir, sur présentation de l'enfant et déclaration faite par le père, en présence de Jules Bertrand, garde champêtre et de Eugène Vieux, cultivateur, l'un et l'autre domiciliés à Gigors, qui, lecture faite ont signé avec nous Auguste Oullier, maire de Gigors.
+
+Marie Marcelle naît le 8 mai 1916 à quatre heures du matin, à la Rivière. Son père, cultivateur, est mobilisé ; il déclare lui-même la naissance.
+
+Pourquoi il compte : Il prouve les parents de Marie.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 127, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40) et avancer jusqu'à la vue 127.
+
+### 12 octobre 1917 : Décès de Jean Pierre Arthaud
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> Le douze octobre mil neuf cent dix sept, dix heures du soir, Jean, Pierre, Arthaud, né à Gigors le vingt deux août mil huit cent quarante un, fils de Jean Pierre, Arthaud, et de Françoise Liotard décédés, époux de Marie, Milie, Blache, sans profession, domiciliée à Gigors, est décédé en son domicile au quartier de Rivière. Dressé le treize octobre mil neuf cent dix sept, dix heures du matin, sur la déclaration de Elie Arthaud, trente quatre ans, cultivateur, fils du défunt, et de Jules Bertrand, cinquante deux ans, garde champêtre […]
+
+Jean Pierre meurt à la Rivière à dix heures du soir. Son fils Élie le déclare.
+
+Pourquoi il compte : Il confirme ses parents. Le greffier avait d'abord écrit « Roussière », puis corrigé.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 137, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/d84338ee-92f2-4a76-b71d-940dc315b33d) et avancer jusqu'à la vue 137.
+
 ## Les pages déjà lues
 
 | Registre | Images | Contenu |
@@ -954,3 +1254,10 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | Livron-sur-Drôme, 5 Mi 66/R10 | 190, 204, 227, 233, 234 | 1811-1812 (Actes Louise Bretouze (n° 46), mariage Metiffiot × Bretouze, naissance de Jeanne Favet. Lieu-dit « aux petits Robins » dès juillet 1811 (naissance de Thérèse Delaye, vue 190).) |
 | Livron-sur-Drôme, 5 Mi 66/R11 | 25, 26, 216, 233, 234, 236, 240, 284, 285 | 1813-1816 (Marie (vue 25), jumeaux (vue 234), leurs décès (vue 285). Curiosités : Adelle Garrido, fille d’un capitaine de la Légion royale étrangère né à Malaga et d’une mère de Forlì (vue 240) ; Jean Antoine Phocion Agrel (vue 26).) |
 | Livron-sur-Drôme, 5 Mi 66/R12 | 136, 146, 147, 173, 175, 191, 193, 200-203, 214, 233, 234, 236, 280, 300, 311, 312 | 1819-1821 (Jugement Marie Magdeleine (vues 200-202), mariage Évêque (vues 233-234), décès de Pierre à 85 ans (vue 311), mariage Jean Pierre Bastier × Marie Anne Béranger du 6 janvier 1819 (vue 146, Jean Pierre né à La Voulte le 8 messidor an III, fils de Jean Charles Bastier et de Marianne Bretouze).) |
+| Gigors-et-Lozeron, 4 E 7520 | 118, 127, 137 | 1914-1917 (Vue 118 : décès de Gustave Pierre Arthaud, tué par l'ennemi le 4 octobre 1914.) |
+| Gigors-et-Lozeron, 2 Mi 1115/R1 | 70-86, 318-331 | 1858-1882 (Vue 85 : Marguerite Arthaud (veuve Terrail, fille d'Antoine et de Louise Arthaud), morte en 1859 au quartier des Combes : pas celle d'André. Recensements de Gigors lus : 1881 et 1911 (6 M 291).) |
+| Gigors-et-Lozeron, 5 Mi 12/R8 | 84-93 | 1849-1850 (Table des mariages de 1849.) |
+| Vaunaveys-la-Rochette, 2 Mi 2765/R2 | 104-105, 163, 218 | 1893-1902 (Vue 218 : Joseph Mazard fils, né à Upie le 11 janvier 1875, frère de Maria Rosalie, épouse Marie Augustine Catherine Brun le 4 octobre 1902 ; contrat chez Me Martin à Crest.) |
+| Montoison, 2 Mi 919/R1 | 735-760 | 1872-1873 (Tables décennales de Montoison 1843-1882 parcourues.) |
+| Eygluy-Escoulin, 2 Mi 889/R1 | 233, 438-439 | 1854-1874 |
+| Gigors-et-Lozeron, 5 Mi 206/R5 | 80 | 1816 (Sur la même page, Marie Arthaud est déclarée morte le 17 juillet 1816.) |

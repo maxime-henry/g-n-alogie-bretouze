@@ -916,5 +916,369 @@
     },
     "lieu": "livron",
     "lien": "a-prouver"
+  },
+  {
+    "id": "naissance-1916-marie",
+    "genre": "acte",
+    "annee": 1916,
+    "date": "8 mai 1916",
+    "titre": "Naissance de Marie Marcelle Arthaud",
+    "personnes": ["marie-arthaud", "joseph-elie-arthaud-1882", "maria-rosalie-mazard-1893"],
+    "texte": "Le huit mai mil neuf cent seize quatre heures du matin, est né au hameau de la Rivière, Marie, Marcelle, Arthaud, du sexe féminin, de Joseph, Elie, Arthaud, trente trois ans cultivateur mobilisé et de Maria, Rosalie Mazard vingt deux ans, sans profession, son épouse, domiciliés au hameau de la Rivière en cette commune. Dressé par nous le huit mai mil neuf cent seize, deux heures du soir, sur présentation de l'enfant et déclaration faite par le père, en présence de Jules Bertrand, garde champêtre et de Eugène Vieux, cultivateur, l'un et l'autre domiciliés à Gigors, qui, lecture faite ont signé avec nous Auguste Oullier, maire de Gigors.",
+    "aujourdhui": "Marie Marcelle naît le 8 mai 1916 à quatre heures du matin, à la Rivière. Son père, cultivateur, est mobilisé ; il déclare lui-même la naissance.",
+    "note": "Il prouve les parents de Marie.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 127, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "4 E 7520",
+      "vue": 127,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "mariage-1913-arthaud-mazard",
+    "genre": "acte",
+    "annee": 1913,
+    "date": "25 novembre 1913",
+    "titre": "Mariage de Joseph Élie Arthaud et Maria Rosalie Mazard",
+    "personnes": [
+      "joseph-elie-arthaud-1882",
+      "maria-rosalie-mazard-1893",
+      "jean-pierre-arthaud-1841",
+      "marie-emilie-blache-1854",
+      "joseph-mazard-1851",
+      "marie-adelaide-bret-1854"
+    ],
+    "texte": "Le vingt cinq novembre mil neuf cent treize, neuf heures du matin, devant nous Auguste Faure, adjoint au Maire d'Upie, […] ont comparu […] Joseph Elie Arthaud, cultivateur, né à Gigors (Drôme) le vingt huit novembre mil huit cent quatre vingt deux, domicilié et résidant à Gigors, fils majeur de Jean Pierre Arthaud cultivateur, et de Marie Emilie Blache, sans profession, domiciliés à Gigors, présents et consentants. D'une part. Et Maria Rosalie Mazard, sans profession, née à Vaunaveys (Drôme) le huit juillet mil huit cent quatre vingt treize, domiciliée et résidant à Upie, fille mineure de Joseph Mazard cultivateur, domicilié à Upie, présent et consentant, et de Marie Adélaïde Bret, décédée. D'autre part. Le père de la future atteste sous serment qu'on doit attribuer à une erreur le fait que dans l'acte de naissance de la future épouse, le nom de Bret, a été orthographié Braie, que, dans le même acte les prénoms portés Marie Louise Adélaïde devraient être Marie Adélaïde ; à une autre erreur, le fait que, dans l'acte de décès, le prénom Marie devrait être Marie Adélaïde […] un contrat de mariage a été reçu le quinze novembre mil neuf cent treize par Me André Gresse, notaire à Aouste (Drôme) […] en présence de Joseph Court, soixante cinq ans, marchand tailleur, Antoine Lambert, cinquante huit ans, épicier, Achille Mially, cinquante six ans, cultivateur, et Germain Moulin, cinquante sept ans, rentier.",
+    "aujourdhui": "Joseph Élie, de Gigors, épouse Maria Rosalie, née à Vaunaveys et domiciliée à Upie. Son père jure que « Braie » et les prénoms des actes précédents sont des erreurs.",
+    "note": "Il nomme les quatre grands-parents de Marie.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Upie, 4 E 6081, vue 75, page droite puis page suivante",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "4 E 6081",
+      "vue": 75,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/nlfq58sp4mcr/26aa6ad4-9c7a-4e2f-88e7-6df8c560f726"
+    },
+    "lieu": "upie"
+  },
+  {
+    "id": "naissance-1882-joseph-elie",
+    "genre": "acte",
+    "annee": 1882,
+    "date": "28 novembre 1882",
+    "titre": "Naissance de Joseph Élie Arthaud",
+    "personnes": ["joseph-elie-arthaud-1882", "jean-pierre-arthaud-1841", "marie-emilie-blache-1854"],
+    "texte": "L'an mil huit cent quatre vingt deux et le vingt huit du mois de novembre, à deux heures du soir, par devant nous Louis Oullier maire et officier de l'état civil de la commune de Gigors, canton de Crest-nord, département de la Drôme, est comparu à la mairie le sieur Jean Pierre Arthaud, âgé de quarante et un ans, propriétaire cultivateur demeurant en cette commune, lequel nous a présenté un enfant du sexe masculin qu'il a déclaré être né aujourd'hui, à une heure du matin, de lui déclarant en sa maison d'habitation située au hameau de Rivière et de Marie Emilie Blache, son épouse, âgée de vingt huit ans, ménagère demeurant au même lieu et auquel il donne les prénoms de Joseph Elie. […] en présence des sieurs Constant Deffaisse, âgé de vingt six ans et de Auguste Terrail, âgé de quarante et un ans […]",
+    "aujourdhui": "Joseph Élie naît le 28 novembre 1882 à une heure du matin, à la Rivière.",
+    "note": "Il prouve ses parents.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 331, page droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "2 Mi 1115/R1",
+      "vue": 331,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/4e9fa662-9c01-4078-a2a7-82d289dcdb1e"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "naissance-1841-jean-pierre-arthaud",
+    "genre": "acte",
+    "annee": 1841,
+    "date": "22 août 1841",
+    "titre": "Naissance de Jean Pierre Arthaud",
+    "personnes": ["jean-pierre-arthaud-1841", "pierre-arthaud-1800", "francoise-liotard-1810"],
+    "texte": "L'an mil huit cent quarante un et le vingt deuxième jour du mois d'Août à quatre heures du soir pardevant nous Antoine Gresse Maire officier de l'état civil de la commune de Gigors canton de Crest nord département de la Drôme. Est comparu sieur Jean Pierre Arthaud âgé de quarante un ans propriétaire cultivateur demeurant à Rivière hameau de Gigors. Lequel nous a présenté un enfant du sexe masculin […] de Françoise Liotard son épouse […] le père de l'enfant [a déclaré] ne le savoir [signer].",
+    "aujourdhui": "Jean Pierre naît à la Rivière, fils de Jean Pierre Arthaud, 41 ans, et de Françoise Liotard. Le père ne sait pas signer.",
+    "note": "Il relie Jean Pierre à la génération d'avant. La fin de l'acte, sur la page suivante, n'est transcrite qu'en partie.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R7, vue 140, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 12/R7",
+      "vue": 140,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/5t9gfxc10rq3/afd6ce12-4974-4ba6-8044-461f1870034f"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "mariage-1874-arthaud-blache",
+    "genre": "acte",
+    "annee": 1874,
+    "date": "18 octobre 1874",
+    "titre": "Mariage de Jean Pierre Arthaud et Marie Émilie Blache",
+    "personnes": [
+      "jean-pierre-arthaud-1841",
+      "marie-emilie-blache-1854",
+      "pierre-arthaud-1800",
+      "francoise-liotard-1810",
+      "jean-blache",
+      "marie-bonnet"
+    ],
+    "texte": "L'an mil huit cent soixante et quatorze et le dix huit du mois d'octobre, pardevant nous Bouvat Jean Pierre fils maire officier de l'état civil de la commune d'Eygluy, […] sont comparus à la mairie le sieur Arthaud Jean Pierre âgé de trente trois ans révolus né à Gigors le vingt deux août mil huit cent quarante un […] fils légitime et majeur de sieur Jean Pierre Arthaud, propriétaire cultivateur, et de dame Françoise Liotard, ménagère demeurant tous ensemble dans la commune de Gigors ; et demoiselle Marie Emélie Blache âgée de dix neuf ans né en cette commune à Eygluy le vingt huit du mois de décembre mil huit cent cinquante quatre […] fille légitime et mineure de sieur Jean Blache, propriétaire cultivateur, et de dame Marie Bonnet ménagère demeurant tous ensemble à Eygluy […] contrat de mariage reçu par Me Gustave Gresse notaire à Aouste le trois octobre […] en présence des sieurs Duc Joseph, âgé de cinquante quatre ans, adjoint au Chaffal, Bouvat Jean Pierre âgé de cinquante neuf ans, Vieux Justin, âgé de trente deux ans, Colomb François âgé de soixante quatre ans […] non la future épouse, le père du futur, la mère du futur, ni le père de la future et la mère de la future qui nous ont tous déclarés ne savoir le faire.",
+    "aujourdhui": "Jean Pierre, 33 ans, épouse Marie Émilie, 19 ans. Seul le marié sait signer, avec les témoins.",
+    "note": "Il nomme les deux couples de parents. Le nom de la mère se lit « Bonnet », à confirmer.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Eygluy-Escoulin, 2 Mi 889/R1, vue 438, page droite puis page suivante",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "2 Mi 889/R1",
+      "vue": 438,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/phft59v2snw6/9e88f255-5aba-471d-acb0-75e75baa8cdb"
+    },
+    "lieu": "eygluy"
+  },
+  {
+    "id": "deces-1917-jean-pierre-arthaud",
+    "genre": "acte",
+    "annee": 1917,
+    "date": "12 octobre 1917",
+    "titre": "Décès de Jean Pierre Arthaud",
+    "personnes": ["jean-pierre-arthaud-1841", "joseph-elie-arthaud-1882"],
+    "texte": "Le douze octobre mil neuf cent dix sept, dix heures du soir, Jean, Pierre, Arthaud, né à Gigors le vingt deux août mil huit cent quarante un, fils de Jean Pierre, Arthaud, et de Françoise Liotard décédés, époux de Marie, Milie, Blache, sans profession, domiciliée à Gigors, est décédé en son domicile au quartier de Rivière. Dressé le treize octobre mil neuf cent dix sept, dix heures du matin, sur la déclaration de Elie Arthaud, trente quatre ans, cultivateur, fils du défunt, et de Jules Bertrand, cinquante deux ans, garde champêtre […]",
+    "aujourdhui": "Jean Pierre meurt à la Rivière à dix heures du soir. Son fils Élie le déclare.",
+    "note": "Il confirme ses parents. Le greffier avait d'abord écrit « Roussière », puis corrigé.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 137, page droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "4 E 7520",
+      "vue": 137,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/d84338ee-92f2-4a76-b71d-940dc315b33d"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "naissance-1854-blache",
+    "genre": "acte",
+    "annee": 1854,
+    "date": "28 décembre 1854",
+    "titre": "Naissance de Marie Mélie Blache",
+    "personnes": ["marie-emilie-blache-1854", "jean-blache", "marie-bonnet"],
+    "texte": "L'an mil huit cent cinquante quatre et le vingt neuf du mois de décembre à dix heures du matin, pardevant nous Joseph Pinat Maire et officier de l'état civil de la commune d'Eygluy canton de Saillans arrondissement de Die, est comparu le sieur Jean Blache âgé de vingt huit ans propriétaire cultivateur domicilié en cette commune, lequel nous a présenté un enfant du sexe féminin, qu'[il] a déclaré être né hier à deux heures du soir, de lui déclarant, en sa maison à Eygluy, et de son épouse Marie Bonnet âgée de trente deux ans cultivatrice […] les prénoms de Marie Mélie ; […] en présence du sieur Jean Mathieu Blache […] et du sieur Joseph André Pinat […] non le sieur Jean Blache qui a déclaré ne savoir signer.",
+    "aujourdhui": "Marie Mélie naît à Eygluy le 28 décembre 1854.",
+    "note": "Elle explique les prénoms « Milie » ou « Mélie » des actes suivants.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Eygluy-Escoulin, 2 Mi 889/R1, vue 233, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "2 Mi 889/R1",
+      "vue": 233,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/phft59v2snw6/01e68577-454b-4c57-bc05-418faa90f302"
+    },
+    "lieu": "eygluy"
+  },
+  {
+    "id": "mariage-1831-arthaud-liotard",
+    "genre": "acte",
+    "annee": 1831,
+    "date": "14 mai 1831",
+    "titre": "Mariage de Pierre Arthaud et Françoise Liotard",
+    "personnes": [
+      "pierre-arthaud-1800",
+      "francoise-liotard-1810",
+      "andre-arthaud-1753",
+      "marguerite-arthaud-1763",
+      "jean-liotard-1778",
+      "catherine-eynard"
+    ],
+    "texte": "L'an mil huit cent trente un, quatorzième jour du mois de mai à onze heures du matin […] sont comparus sieur Pierre Arthaud, âgé de trente ans révolus, étant né le premier janvier mil huit cent, ainsi qu'il résulte de l'acte de notoriété dressé par le juge de paix dudit canton, homologué par le tribunal civil de Die le quatorze février mil huit cent vingt cinq, né et demeurant à la Rivière hameau de Gigors, cultivateur, fils majeur et légitime de André Arthaud, décédé au terroir de Gigors le onze du mois de juillet de l'année mil huit cent seize […] et de Marguerite Arthaud, demeurante au hameau susdit, ici présente et consentante, et demoiselle Françoise Liotard, âgée de vingt un an, née au Plan de Baix […] fille majeure de Jean Liotard, décédé à Gigors le vingt cinq janvier mil huit cent vingt trois […] et de Catherine Eynard […] [Renvoi :] Veuf de Marie Ducros, décédée sur la commune de Montmeyran […]",
+    "aujourdhui": "Pierre, veuf de Marie Ducros, épouse Françoise Liotard. Sa naissance est établie par un acte de notoriété.",
+    "note": "Il nomme ses parents et ceux de Françoise. Les actes de 1841, 1874 et 1917 l'appellent « Jean Pierre » : même âge, même épouse, même hameau.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 131, page droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 12/R6",
+      "vue": 131,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec"
+    },
+    "lieu": "gigors"
+  },
+  {
+    "id": "deces-1816-andre-arthaud",
+    "genre": "acte",
+    "annee": 1816,
+    "date": "10 juillet 1816",
+    "titre": "Décès d'André Arthaud",
+    "personnes": ["andre-arthaud-1753", "pierre-arthaud-1800"],
+    "texte": "L'an mil huit cent seize et le onzième jour du mois de juillet, pardevant nous Maire officier de l'état civil de la commune de Gigors, canton de Crest nord, département de la Drôme, sont comparus Pierre Arthaud, âgé de seize ans, demeurant à Rivière hameau de Gigors, fils au décédé ci après nommé, sieur Moyze Deffaisse, âgé de trente six ans, voisin et non parent au défunt, Antoine Arthaud âgé de septante cinq ans, frère audit décédé […] lesquels nous ont déclaré que le dixième jour du présent mois de juillet à cinq heures du matin, André Arthaud, âgé d'environ soixante trois ans, agriculteur habitant au hameau précité, est décédé en sa maison d'habitation sise audit Rivière […]",
+    "aujourdhui": "André meurt à la Rivière, vers 63 ans. Son fils de 16 ans et son frère de 75 ans le déclarent.",
+    "note": "Il donne un frère, Antoine, né vers 1741.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R5, vue 80, page droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 206/R5",
+      "vue": 80,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/9rgf6js2bqt1/f4cde833-8b54-4b5c-81ff-10d494214d0c"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "deces-1823-jean-liotard",
+    "genre": "acte",
+    "annee": 1823,
+    "date": "25 janvier 1823",
+    "titre": "Décès de Jean Liotard",
+    "personnes": ["jean-liotard-1778", "catherine-eynard"],
+    "texte": "L'an mil huit cent vingt trois, le vingt sixième jour du mois de janvier, pardevant nous Maire officier de l'état civil de la commune de Gigors […] sont comparus sieurs Joseph Liotard âgé de trente neuf ans, et Antoine Eynard, âgé de quarante trois ans, propriétaires cultivateurs, demeurant sur la commune de Plan de Baix […] le premier frère et le second beau-frère au décédé ci après nommé, lesquels nous ont déclaré que le vingt cinquième jour du présent mois de janvier à une heure du matin, Jean Liotard âgé de quarante cinq ans, cultivateur, fermier, demeurant au domaine appellé Blache, terroir de Gigors, époux de Catherine Eynard, est décédé dans ledit domaine […]",
+    "aujourdhui": "Jean Liotard meurt à 45 ans au domaine appelé Blache, où il est fermier.",
+    "note": "Il montre d'où viennent les Liotard : Plan-de-Baix.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 15, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 12/R6",
+      "vue": 15,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/c76b62ff-9ab0-4d47-8f66-a700d1f232e1"
+    },
+    "lieu": "gigors"
+  },
+  {
+    "id": "deces-1849-marguerite-arthaud",
+    "genre": "acte",
+    "annee": 1849,
+    "date": "26 avril 1849",
+    "titre": "Décès de Marguerite Arthaud",
+    "personnes": ["marguerite-arthaud-1763", "antoine-arthaud", "marguerite-gautier", "andre-arthaud-1753"],
+    "texte": "L'an mil huit cent quarante neuf et le vingt sixième jour du mois d'avril à six heures du soir, pardevant nous Antoine Gresse maire officier de l'état civil, de la commune de Gigors […] sont comparus en la mairie le sieur Joseph Allier âgé de cinquante sept ans et Etienne Morin âgé de quarante six ans […] lesquels nous ont déclaré que Marguerite Arthaud ménagère âgée de quatre vingt six ans, domiciliée et née à Gigors fille de Antoine Arthaud et de Marguerite Gautier cultivateurs décédés à Gigors et veuve de André Arthaud propriétaire, cultivateur, est décédée ce matin à dix heures dans la maison d'habitation de son gendre située au hameau de Rivière […]",
+    "aujourdhui": "Marguerite, veuve d'André, meurt à 86 ans chez son gendre.",
+    "note": "Il nomme ses parents : une génération de plus.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R8, vue 89, page droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 12/R8",
+      "vue": 89,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/pm7w2r451s6f/e5f48b24-b12f-406f-9a73-39cd4022189d"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "deces-1880-pierre-arthaud",
+    "genre": "acte",
+    "annee": 1880,
+    "date": "13 février 1880",
+    "titre": "Décès de Pierre Arthaud",
+    "personnes": ["pierre-arthaud-1800", "jean-pierre-arthaud-1841"],
+    "texte": "L'an mil huit cent quatre vingt et le quatorzième jour du mois de février […] sont comparus […] Jean Pierre Arthaud, âgé de trente huit ans, fils du décédé ci après désigné et le sieur Henri Terrail, âgé de quarante huit ans, gendre du défunt […] que Pierre Arthaud, âgé de quatre vingts ans, propriétaire cultivateur, né et domicilié à Gigors, veuf en premières noces de Marie Ducros ménagère décédée à Montmeyran, époux de Françoise Liotard […] fils de défunts André Arthaud et de Marguerite Arthaud […] est décédé […] en sa maison d'habitation située au hameau de Rivière […]",
+    "aujourdhui": "Pierre meurt à 80 ans à la Rivière.",
+    "note": "Il rappelle ses deux mariages et ses parents.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 319, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "2 Mi 1115/R1",
+      "vue": 319,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/83dfafbc-1058-461a-a7ed-05d6fe440f92"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "deces-1880-francoise-liotard",
+    "genre": "acte",
+    "annee": 1880,
+    "date": "21 février 1880",
+    "titre": "Décès de Françoise Liotard",
+    "personnes": ["francoise-liotard-1810", "jean-pierre-arthaud-1841"],
+    "texte": "L'an mil huit cent quatre vingt et le vingt et unième jour du mois de février, à midi […] que Françoise Liotard, âgée de soixante dix ans, ménagère, née à Plan de Baix et domiciliée à Gigors, veuve de Pierre Arthaud […] fille de défunt Jean Liotard […] et de défunte Catherine Eynard ménagère décédée à [Beaune] est décédée ce jour d'hui à huit heures du matin, en sa maison d'habitation située au hameau de Rivière […]",
+    "aujourdhui": "Françoise meurt huit jours après son mari.",
+    "note": "Il confirme ses parents et sa naissance à Plan-de-Baix. Le lieu de décès de sa mère est mal lu.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 319, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "2 Mi 1115/R1",
+      "vue": 319,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/83dfafbc-1058-461a-a7ed-05d6fe440f92"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "naissance-1893-maria-mazard",
+    "genre": "acte",
+    "annee": 1893,
+    "date": "8 juillet 1893",
+    "titre": "Naissance de Maria Rosalie Mazard",
+    "personnes": ["maria-rosalie-mazard-1893", "joseph-mazard-1851", "marie-adelaide-bret-1854"],
+    "texte": "[…] est comparu à la mairie le sieur Joseph Mazard, âgé de quarante deux ans, fermier cultivateur, domicilié à Vaunaveys, lequel nous a présenté un enfant du sexe féminin, né le huit du présent mois, à dix heures du matin, dans la maison Meurier, sise au hameau des Picous, terroir de cette commune, où le dit Mazard habite en qualité de métayer, de lui déclarant et de Marie Louise Adélaïde Braie, son épouse, âgée de quarante [ans], ménagère […] auquel enfant il donne les prénoms de Maria Rosalie. […] Jean François Michel Chancel […] instituteur public et Joseph Paul Gelliment […] instituteur suppléant […] En marge : Mariée à Upie le 25 9bre 1913 avec Arthaud Joseph Élie. Décédée à Montoison le [18] février 1952.",
+    "aujourdhui": "Maria Rosalie naît dans une métairie des Picous. Les témoins sont les deux instituteurs.",
+    "note": "La marge donne son mariage et son décès. La mère est écrite « Braie » avec de mauvais prénoms : erreurs corrigées au mariage de 1913. Jour du décès à relire.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Vaunaveys-la-Rochette, 2 Mi 2765/R2, vue 104, page droite puis page suivante",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "2 Mi 2765/R2",
+      "vue": 104,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/0vcbdslrjm6f/2104b8ec-4f29-476c-b32d-51c6651548a1"
+    },
+    "lieu": "picous"
+  },
+  {
+    "id": "mariage-1873-mazard-bret",
+    "genre": "acte",
+    "annee": 1873,
+    "date": "20 juin 1873",
+    "titre": "Mariage de Joseph Mazard et Marie Adélaïde Bret",
+    "personnes": [
+      "joseph-mazard-1851",
+      "marie-adelaide-bret-1854",
+      "joseph-mazard-pere",
+      "rosalie-hugon",
+      "jean-frederic-bret",
+      "marie-fumat"
+    ],
+    "texte": "L'an mil huit cent soixante treize et le vingt du mois de juin à six heures du soir, par devant nous Venance Rousset maire […] de la commune de Montoison […] le sieur Joseph Mazard âgé de vingt un ans révolus cultivateur domicilié et né en cette commune le quinze juillet mil huit cent cinquante un, fils légitime de sieur Joseph Mazard et de Rosalie Hugon, propriétaires cultivateurs domiciliés à Upie, d'une part ; et demoiselle Marie Adélaïde Bret âgée de dix huit ans révolus ménagère domiciliée à Upie née en cette commune le vingt un septembre mil huit cent cinquante quatre, fille légitime de sieur Jean Frédéric Bret et de Marie Fumat, cultivateurs domiciliés à Upie, d'autre part. […] certificat délivré au futur époux par monsieur le Préfet de la Drôme le quatorze juin courant, constatant qu'il a été libéré du service militaire et exempté de ce service pour défaut de taille ; […] contrat reçu Me Morin notaire à Montoison le sept juin courant […] en présence des sieurs Joseph Bourelly […] garde champêtre, Hipolite Evêque […] propriétaire, Casimir Lagier […] fabriquant d'huiles et Alexandre Boigeol […] débitant de tabac […]",
+    "aujourdhui": "Joseph, 21 ans, épouse Marie Adélaïde, 18 ans, à Montoison. Les époux et les pères signent, les mères ne savent pas.",
+    "note": "Il remonte d'une génération chez les Mazard et les Bret.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Montoison, 2 Mi 919/R1, vue 759, page gauche puis droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "2 Mi 919/R1",
+      "vue": 759,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0"
+    },
+    "lieu": "montoison"
+  },
+  {
+    "id": "deces-1897-marie-bret",
+    "genre": "acte",
+    "annee": 1897,
+    "date": "5 novembre 1897",
+    "titre": "Décès de Marie Adélaïde Bret",
+    "personnes": ["marie-adelaide-bret-1854", "joseph-mazard-1851"],
+    "texte": "L'an mil huit cent quatre vingt dix sept et le cinq du mois de novembre, à midi […] sont comparus […] Chantre Célestin, âgé de quarante six ans, cultivateur fermier, domicilié en cette commune, au quartier rural des Picous, voisin de la décédée […] et Rambaud Casimir âgé de quarante trois ans, garde champêtre […] que la nommée Bret Marie, âgée de quarante cinq ans, ménagère, domiciliée au quartier des Picous, commune de Vaunaveys, native de Montoison, fille de défunt Bret Victor, et de vivante Fumat Marie, dite Mariette, ménagère, domiciliée à Upie, épouse de Mazard Joseph, cultivateur fermier […] est décédée, dans son susdit domicile, maison Meurier, ce jour d'hui, à dix heures du matin […]",
+    "aujourdhui": "Marie meurt chez elle, à la maison Meurier.",
+    "note": "Sa mère, dite « Mariette », vit encore à Upie. Son père est dit « Victor » ici et « Jean Frédéric » au mariage. L'âge donné (45 ans) diffère aussi : née en 1854, elle en avait 43.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Vaunaveys-la-Rochette, 2 Mi 2765/R2, vue 163, page droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "2 Mi 2765/R2",
+      "vue": 163,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/0vcbdslrjm6f/b7eb5844-8932-4d79-b645-9fa5612c005e"
+    },
+    "lieu": "picous"
   }
 ]

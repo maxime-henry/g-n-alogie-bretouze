@@ -197,6 +197,76 @@
       "cote": "BMS 1783-1792",
       "lien": "https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/1",
       "periode_affichee": "1783-1792 (paroisse catholique)"
+    },
+    "gigors-1813-1822": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Gigors-et-Lozeron",
+      "cote": "5 Mi 206/R5",
+      "lien": "https://archives.ladrome.fr/ark:/24626/9rgf6js2bqt1",
+      "periode_affichee": "1813-1822"
+    },
+    "gigors-1823-1832": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Gigors-et-Lozeron",
+      "cote": "5 Mi 12/R6",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3g796cz81f2t",
+      "periode_affichee": "1823-1832"
+    },
+    "gigors-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Gigors-et-Lozeron",
+      "cote": "5 Mi 12/R7",
+      "lien": "https://archives.ladrome.fr/ark:/24626/5t9gfxc10rq3",
+      "periode_affichee": "1833-1842"
+    },
+    "gigors-1843-1852": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Gigors-et-Lozeron",
+      "cote": "5 Mi 12/R8",
+      "lien": "https://archives.ladrome.fr/ark:/24626/pm7w2r451s6f",
+      "periode_affichee": "1843-1852"
+    },
+    "gigors-1853-1902": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Gigors-et-Lozeron",
+      "cote": "2 Mi 1115/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n",
+      "periode_affichee": "1853-1902"
+    },
+    "gigors-1903-1952": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Gigors-et-Lozeron",
+      "cote": "4 E 7520",
+      "lien": "https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8",
+      "periode_affichee": "1903-1952"
+    },
+    "eygluy-1833-1874": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Eygluy-Escoulin",
+      "cote": "2 Mi 889/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/phft59v2snw6",
+      "periode_affichee": "1833-1874"
+    },
+    "upie-1909-1914": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Upie",
+      "cote": "4 E 6081",
+      "lien": "https://archives.ladrome.fr/ark:/24626/nlfq58sp4mcr",
+      "periode_affichee": "1909-1914"
+    },
+    "vaunaveys-1884-1905": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Vaunaveys-la-Rochette",
+      "cote": "2 Mi 2765/R2",
+      "lien": "https://archives.ladrome.fr/ark:/24626/0vcbdslrjm6f",
+      "periode_affichee": "1884-1905"
+    },
+    "montoison-1844-1874": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Montoison",
+      "cote": "2 Mi 919/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8",
+      "periode_affichee": "1844-1874"
     }
   }
 }

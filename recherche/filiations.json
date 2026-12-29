@@ -321,6 +321,116 @@
       "actes": ["mariage-1820-eveque-bretouze"],
       "documents_de_la_page": [],
       "confirme": false
+    },
+    {
+      "id": "joseph-elie-arthaud-1882",
+      "enfant": "joseph-elie-arthaud-1882",
+      "pere": "jean-pierre-arthaud-1841",
+      "mere": "marie-emilie-blache-1854",
+      "niveau": "prouvé",
+      "actes": ["mariage-1913-arthaud-mazard", "naissance-1882-joseph-elie", "deces-1917-jean-pierre-arthaud"],
+      "documents_de_la_page": ["mariage-1913-arthaud-mazard", "naissance-1882-joseph-elie", "deces-1917-jean-pierre-arthaud"],
+      "confirme": false
+    },
+    {
+      "id": "maria-rosalie-mazard-1893",
+      "enfant": "maria-rosalie-mazard-1893",
+      "pere": "joseph-mazard-1851",
+      "mere": "marie-adelaide-bret-1854",
+      "niveau": "prouvé",
+      "actes": ["mariage-1913-arthaud-mazard", "naissance-1893-maria-mazard"],
+      "documents_de_la_page": ["mariage-1913-arthaud-mazard", "naissance-1893-maria-mazard"],
+      "confirme": false
+    },
+    {
+      "id": "jean-pierre-arthaud-1841",
+      "enfant": "jean-pierre-arthaud-1841",
+      "pere": "pierre-arthaud-1800",
+      "mere": "francoise-liotard-1810",
+      "niveau": "prouvé",
+      "actes": [
+        "naissance-1841-jean-pierre-arthaud",
+        "mariage-1874-arthaud-blache",
+        "deces-1880-pierre-arthaud",
+        "deces-1880-francoise-liotard"
+      ],
+      "documents_de_la_page": [
+        "naissance-1841-jean-pierre-arthaud",
+        "mariage-1874-arthaud-blache",
+        "deces-1880-pierre-arthaud",
+        "deces-1880-francoise-liotard"
+      ],
+      "confirme": false
+    },
+    {
+      "id": "marie-emilie-blache-1854",
+      "enfant": "marie-emilie-blache-1854",
+      "pere": "jean-blache",
+      "mere": "marie-bonnet",
+      "niveau": "prouvé",
+      "actes": ["mariage-1874-arthaud-blache", "naissance-1854-blache"],
+      "documents_de_la_page": ["mariage-1874-arthaud-blache", "naissance-1854-blache"],
+      "confirme": false
+    },
+    {
+      "id": "joseph-mazard-1851",
+      "enfant": "joseph-mazard-1851",
+      "pere": "joseph-mazard-pere",
+      "mere": "rosalie-hugon",
+      "niveau": "prouvé",
+      "actes": ["mariage-1873-mazard-bret"],
+      "documents_de_la_page": ["mariage-1873-mazard-bret"],
+      "confirme": false
+    },
+    {
+      "id": "marie-adelaide-bret-1854",
+      "enfant": "marie-adelaide-bret-1854",
+      "pere": "jean-frederic-bret",
+      "mere": "marie-fumat",
+      "niveau": "prouvé",
+      "actes": ["mariage-1873-mazard-bret"],
+      "documents_de_la_page": ["mariage-1873-mazard-bret"],
+      "confirme": false
+    },
+    {
+      "id": "pierre-arthaud-1800",
+      "enfant": "pierre-arthaud-1800",
+      "pere": "andre-arthaud-1753",
+      "mere": "marguerite-arthaud-1763",
+      "niveau": "prouvé",
+      "actes": ["mariage-1831-arthaud-liotard", "deces-1816-andre-arthaud"],
+      "documents_de_la_page": ["mariage-1831-arthaud-liotard", "deces-1816-andre-arthaud"],
+      "confirme": false
+    },
+    {
+      "id": "francoise-liotard-1810",
+      "enfant": "francoise-liotard-1810",
+      "pere": "jean-liotard-1778",
+      "mere": "catherine-eynard",
+      "niveau": "prouvé",
+      "actes": ["mariage-1831-arthaud-liotard"],
+      "documents_de_la_page": ["mariage-1831-arthaud-liotard"],
+      "confirme": false
+    },
+    {
+      "id": "marguerite-arthaud-1763",
+      "enfant": "marguerite-arthaud-1763",
+      "pere": "antoine-arthaud",
+      "mere": "marguerite-gautier",
+      "niveau": "prouvé",
+      "actes": ["deces-1849-marguerite-arthaud"],
+      "documents_de_la_page": ["deces-1849-marguerite-arthaud"],
+      "confirme": false
+    },
+    {
+      "id": "arthaud-marie-1916",
+      "enfant": "arthaud-marie-1916",
+      "pere": "joseph-elie-arthaud-1882",
+      "mere": "maria-rosalie-mazard-1893",
+      "niveau": "prouvé",
+      "actes": ["naissance-1916-marie"],
+      "documents_de_la_page": ["naissance-1916-marie"],
+      "confirme": false
     }
   ],
   "rapprochements": [
