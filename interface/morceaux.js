@@ -46,8 +46,11 @@ export function precisionLieu(l) {
   return l.genre === 'chateau' ? `${l.commune}, le château` : l.commune;
 }
 
-/** La petite image d'un document. Sans vignette, l'image entière la remplace. */
-export const vignette = d => image(d.vignette ?? d.image?.fichier ?? d.images?.aujourdhui);
+/** La petite image d'un document. Sans vignette, l'image entière la remplace. Un acte transcrit sans image montre son année. */
+export const vignette = d => {
+  const fichier = d.vignette ?? d.image?.fichier ?? d.images?.aujourdhui;
+  return fichier ? image(fichier) : `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420"><rect width="560" height="420" fill="#efe8d8"/><path d="M120 110h320M120 300h320M120 340h220" stroke="#b9ab8c" stroke-width="6"/><text x="280" y="240" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="110" fill="#5a4c33">${d.annee}</text></svg>`)}`;
+};
 
 /** Une carte ancienne s'ouvre dans l'onglet Lieux, les autres documents dans la visionneuse. */
 export const lienDocument = d => ({ carte: `lieux-${d.fond}`, curiosite: `c-${d.id}` })[d.genre] ?? `d-${d.id}`;

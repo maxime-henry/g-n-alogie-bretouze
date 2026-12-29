@@ -136,7 +136,7 @@ export function verifie() {
     x.personnes?.forEach(id => existe.personne(ou, id));
     x.familles?.forEach(id => existe.famille(ou, id));
     if (x.lieu) existe.lieu(ou, x.lieu);
-    if (x.genre === 'vue-du-ciel' ? !x.images || !x.lieu || !x.epoques : x.genre === 'carte' ? !d.cartes.some(c => c.fonds.some(f => f.id === x.fond)) : !x.image) erreur(ou, 'l\'image manque.');
+    if (x.genre === 'vue-du-ciel' ? !x.images || !x.lieu || !x.epoques : x.genre === 'carte' ? !d.cartes.some(c => c.fonds.some(f => f.id === x.fond)) : x.genre === 'acte' && x.texte ? false : !x.image) erreur(ou, 'l\'image manque.');
     if (Boolean(x.texte) !== Boolean(x.aujourdhui)) erreur(ou, '« texte » et « aujourdhui » vont ensemble.');
     for (const [i, m] of (x.mots ?? []).entries()) if (x.image) cadre(`${ou}, mot ${i + 1}`, m.cadre, x.image);
     if (x.page?.cadre) cadre(`${ou}, page`, x.page.cadre, x.page);

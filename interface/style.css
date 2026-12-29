@@ -930,3 +930,7 @@ img { display: block; filter: var(--image); }
 .bulle-chiffre b { display: block; font-weight: 600; }
 .bulle-chiffre small { font-size: 13px; color: var(--encre-2); }
 @media (min-width: 820px) { .saisons { grid-template-columns: repeat(3, 1fr); } .prenom summary, .prenom.echelle { grid-template-columns: 150px minmax(0, 1fr) 40px; } }
+
+/* Un acte transcrit sans image : une seule colonne, le texte et le lien vers les archives. */
+#visionneuse.sans-image { grid-template: 64px minmax(0, 1fr) / minmax(0, 1fr); }
+#visionneuse.sans-image .lecture { width: 100%; max-width: 720px; justify-self: center; }

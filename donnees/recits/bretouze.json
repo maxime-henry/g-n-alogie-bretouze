@@ -1,6 +1,6 @@
 {
   "court": "Les Bretouze",
-  "chapeau": "Huit actes, de 1912 à 1805, pour remonter des bords de la Drôme jusqu'à l'Ardèche. Les mots entre crochets sont de lecture incertaine.",
+  "chapeau": "Dix actes, de 1912 à 1803, pour remonter des bords de la Drôme jusqu'à l'Ardèche. Les mots entre crochets sont de lecture incertaine.",
   "chapitres": [
     {
       "id": "petits-robins",
@@ -164,6 +164,39 @@
         {
           "type": "source",
           "texte": "Naissance de Jean Pierre : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 15, page de droite."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Jean Pierre Bretouze",
+          "date": "23 avril 1808",
+          "nature": "epoque",
+          "textes": [
+            "L'an Mille huit Cent huit et le Vingt trois avril [à] Cinq heures du Soir, Pardevant nous humbert Izaac Cartier La fauchetière adjoint en l'absence de Mr. Le maire officier de l'etat Civil de la commune de Livron Canton de Loriol Dépt. de la Drôme est Comparu Jean Pierre Bretouze Cultivateur agé de Vingt Six ans domicilié a Livron, lequel nous à presenté un Enfant du Sexe masculin Né Ce Jourd'hui à Dix heures du ma[tin], de lui declarant et de louize Bastier son epouse, auquel Il a de[claré] Vouloir donner le prenom de Jean pierre, les dittes declarations et presentations faites en presence des Sieurs Charles pourchaille fabriquant de Bas agé de quarante un an, et Simon morel Secrétaire de la mairie agé de quarante deux ans, domiciliés a livron, et o[nt] les temoins Signés avec nous le present acte de naissance apr[ès] que lecture leur en a été faite non le pere pour ne Savoir."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 15, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/97b58fde-8776-4e1e-a567-062c1bd15bc5"
+        }
+      ]
+    },
+    {
+      "id": "mathieu",
+      "titre": "Mathieu, au domaine de Giton",
+      "date": "7 nivôse an XII",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:mathieu-bretouze|Mathieu Bretouze]] meurt à Livron le 29 décembre 1803, à 76 ans. Il demeure à Giton. Son fils [[personne:pierre-bretouze-1785|Pierre]] et un voisin déclarent le décès."
+        },
+        {
+          "type": "piece",
+          "titre": "Décès de Mathieu Bretouze",
+          "date": "7 nivôse an XII (29 décembre 1803)",
+          "nature": "epoque",
+          "textes": [
+            "Du Septieme Nivose an Douze de la Republique française acte de decès de mathieu Bretouze, decedé aujourdhui à minuit, Cultivateur demeurant à Giton agé de Soixante Seize ans mari de Marianne [desenfans], Sur la déclaration a moi faite par Pierre Bretouze qui a dit être son fils Cultivateur, et par Etienne Chambon Cultivateur qui a dit être voisin du deffunt, et n'ont Signé Pour ne savoir. Constaté Suivant la Loi par moi Jean Peyre adjoint au Maire de Livron faisant les fonctions d'officier Public de l'etat Civil Soussigné. Peyre"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 114, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9"
         }
       ]
     }

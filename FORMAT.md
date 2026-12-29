@@ -120,7 +120,7 @@ Sans `texte`, la fiche raconte la vie en quelques phrases, d'après les dates de
 | `id`, `genre` | `acte`, `photo`, `souvenir` (lettre, objet), `carte-postale`, `vue` (gravure ou photo d'un lieu), `vue-du-ciel` ou `carte` |
 | `annee`, `date`, `titre` | `1747`, « 26 octobre 1747 », « Jean Martin épouse Julie Durand » |
 | `personnes`, `lieu` | des identifiants |
-| `image` | `fichier` dans `images/`, `largeur`, `hauteur` |
+| `image` | `fichier` dans `images/`, `largeur`, `hauteur`. Facultative pour un `acte` qui a son `texte` : la page montre alors la transcription et le lien vers les archives |
 | `vignette` | une image de 560 × 420. Facultative : sinon, la page recadre l'image |
 | `page` | la page entière du registre, avec le `cadre` de l'acte |
 | `texte`, `aujourdhui` | le texte d'époque et sa version en français d'aujourd'hui, toujours ensemble |

@@ -18,8 +18,10 @@ export function ouvreDocument(d) {
     pareil = x => personnel(d) ? personnel(x) : x.genre === d.genre, memes = famille.documents.filter(pareil);
   const freres = (d.genre === 'curiosite' ? [...donnees.curiosites.curiosites] : memes.includes(d) ? memes : donnees.documents.filter(pareil)).sort((a, b) => a.annee - b.annee), i = freres.indexOf(d);
   if (!ouvert) retourFocus = document.activeElement;
-  zone.innerHTML = `<div class="champ" ${d.images ? '' : 'tabindex="0" role="application" aria-label="Image. Flèches pour se déplacer, plus et moins pour zoomer."'}>
-      ${d.images ? `<div class="plein-ciel">${vueDuCiel(d.lieu)}</div>` : `<div class="toile"><img alt="${ecrit(d.titre)}, ${ecrit(d.date)}"></div><div class="cadres"></div>`}
+  const sansImage = !d.image && !d.images;
+  zone.classList.toggle('sans-image', sansImage);
+  zone.innerHTML = `<div class="champ" ${d.images || sansImage ? '' : 'tabindex="0" role="application" aria-label="Image. Flèches pour se déplacer, plus et moins pour zoomer."'}>
+      ${sansImage ? '' : d.images ? `<div class="plein-ciel">${vueDuCiel(d.lieu)}</div>` : `<div class="toile"><img alt="${ecrit(d.titre)}, ${ecrit(d.date)}"></div><div class="cadres"></div>`}
       <div class="commandes"><div><button class="noir" data-voir="fermer" aria-label="Fermer le document">${icone('ferme')}</button></div>
         <div>${mots.length ? `<button class="noir" data-voir="reperes" aria-pressed="true" aria-label="Montrer ou cacher les repères">${icone('reperes')}</button>` : ''}${d.page ? '<button class="noir mots-longs" data-voir="page">Page entière</button>' : ''}</div></div></div>
     <div class="lecture sur-fiche"><h2 tabindex="-1">${ecrit(d.titre)}<small>${ecrit(majuscule(d.date))}</small></h2>
@@ -39,7 +41,7 @@ export function ouvreDocument(d) {
   document.body.classList.add('document-ouvert');
   for (const x of [$('#tete'), $('#vues'), $('#fiche')]) x.inert = true;
   ouvert = { d, surPage: false, cadres: [], largeur: 0, hauteur: 0, main: null };
-  if (!d.images) {
+  if (d.image) {
     const champ = $('.champ', zone);
     ouvert.main = geste(champ, {
       max: 7, peint, monde: () => [0, 0, ouvert.largeur, ouvert.hauteur],
