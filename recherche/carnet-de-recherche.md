@@ -34,7 +34,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Anne Marie Bretouse | novembre 1771 (acte du 26), La Voulte-sur-Rhône |  | prouvé | [1794](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106) |
 
-### Mathieu Bretouze et Marianne [Desenfants]
+### Mathieu Bretouze et Marianne Desenfants
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
@@ -196,11 +196,11 @@ Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de nais
 
 - Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud.
 
-### Comment s'appelait vraiment la mère de Pierre, Marianne « Desenfants » ?
+### D'où venait Marianne Desenfants, mère de Pierre ?
 
 Ouverte. Priorité moyenne.
 
-Desenfants, ou Desenfans, selon toute apparence. « desenfans » en un mot dans le décès de Mathieu (1803), « des enfants » en deux mots dans le mariage de Pierre (1805). L'orthographe à retenir attend la confirmation du responsable. Ses parents, son origine et son décès restent inconnus.
+Le nom Desenfants est retenu par le responsable depuis le 29 décembre 2026, avec la variante Desenfans. « desenfans » en un mot dans le décès de Mathieu (1803), « des enfants » en deux mots dans le mariage de Pierre (1805). Ses parents, son origine et son décès restent inconnus.
 
 - Pour : Deux actes différents, à treize mois d'écart, donnent le même nom.
 - Pour : La relecture agrandie de l'acte de 1805 donne nettement « des enfants », sans autre lecture plausible.
@@ -312,9 +312,9 @@ Autre exemplaire : Archives départementales de la Drôme, Livron-sur-Drôme, ta
 
 Livron-sur-Drôme. Lecture bonne.
 
-> L'an treize et le Seize Pluviose Pardevant Nous Jean [Peyre] adjoint au Maire, officier de l'Etat Civil de la commune de Livron […] Pierre Bretouze fils mineur, assisté de Marianne [Desenfants] Veuve de Mathieu Bretouze sa Mere seulement, son Pere étant décédé comme il est constaté par acte de décès délivré par nous, le quinze Pluviose present mois, et Louise Bastier fille majeure assistée de sa Mere seulement [née] Constance [Mezent] Veuve de Jean Pierre Bastier, son Pere étant décédé comme il est constaté par l'acte de décès délivré à la Voulte Departement de l'Ardeche le quatorze Pluviose an treize.
+> L'an treize et le Seize Pluviose Pardevant Nous Jean [Peyre] adjoint au Maire, officier de l'Etat Civil de la commune de Livron […] Pierre Bretouze fils mineur, assisté de Marianne des enfants Veuve de Mathieu Bretouze sa Mere seulement, son Pere étant décédé comme il est constaté par acte de décès délivré par nous, le quinze Pluviose present mois, et Louise Bastier fille majeure assistée de sa Mere seulement [née] Constance [Mezent] Veuve de Jean Pierre Bastier, son Pere étant décédé comme il est constaté par l'acte de décès délivré à la Voulte Departement de l'Ardeche le quatorze Pluviose an treize.
 
-Pierre Bretouze, mineur, fils de Mathieu, mort, et de Marianne [Desenfants], épouse Louise Bastier, majeure, fille de Jean Pierre, mort, et de Constance [Mezent]. Les mères consentent. Les époux ne savent pas signer.
+Pierre Bretouze, mineur, fils de Mathieu, mort, et de Marianne Desenfants, épouse Louise Bastier, majeure, fille de Jean Pierre, mort, et de Constance [Mezent]. Les mères consentent. Les époux ne savent pas signer.
 
 Pourquoi il compte : Nomme les parents des deux époux. L'acte de décès de Mathieu a été délivré à Livron : il doit être dans les registres de la commune.
 
