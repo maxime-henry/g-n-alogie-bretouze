@@ -86,6 +86,42 @@
       "images": "128, 130-133, 140, 151",
       "periode": "1766-1767",
       "note": "une page par vue ; baptêmes et mariages d'une année ensemble, puis sépultures. L'année 1767 commence à la vue 130, ses sépultures d'octobre et de novembre sont à la vue 151. Noms en marge. Le numéro écrit sur la page est celui de la vue moins un. Lieux-dits : « domaine de [Lentier] », paroisse de La Voulte (vue 140) ; les « îles de Beauchastel » (vue 130). Curiosité : le curé note en marge des baptêmes la date de mort des enfants (vues 130, 132, 140)"
+    },
+    {
+      "registre": "livron-tables-1792-1802",
+      "images": "2-5, 18-26",
+      "periode": "1792-an X",
+      "note": "Aucune naissance, aucun mariage, aucun décès Bretouze. Curiosités : prénoms révolutionnaires (Souveraine, Octidie, Marat, Floréal), une vingtaine de mariages du 12 au 18 novembre 1792."
+    },
+    {
+      "registre": "livron-tables-1802-1812",
+      "images": "3, 4, 17-22",
+      "periode": "an XI-1812",
+      "note": "Mariages B : Pierre Bretouze × Louise Bastier (an XIII). Lettre M : Metiffiot × Marie « Bertouze », 3 septembre 1811."
+    },
+    {
+      "registre": "livron-tables-1813-1822",
+      "images": "2-5, 8, 16, 18-23",
+      "periode": "1813-1822",
+      "note": "Naissances Bretouze : Marie (1813), Pierre et Jean (1816), Marie Magdeleine (1820, en fait transcription d’un jugement). Mariage Évêque × Bretouze (1820). Curiosité : un mariage daté du « 30 février 1821 » (Vey × Plot, vue 23), Jean Broussard né en 1794 enregistré en 1817 (vue 4)."
+    },
+    {
+      "registre": "livron-1808-1812",
+      "images": "190, 204, 227, 233, 234",
+      "periode": "1811-1812",
+      "note": "Actes Louise Bretouze (n° 46), mariage Metiffiot × Bretouze, naissance de Jeanne Favet. Lieu-dit « aux petits Robins » dès juillet 1811 (naissance de Thérèse Delaye, vue 190)."
+    },
+    {
+      "registre": "livron-1813-1817",
+      "images": "25, 26, 216, 233, 234, 236, 240, 284, 285",
+      "periode": "1813-1816",
+      "note": "Marie (vue 25), jumeaux (vue 234), leurs décès (vue 285). Curiosités : Adelle Garrido, fille d’un capitaine de la Légion royale étrangère né à Malaga et d’une mère de Forlì (vue 240) ; Jean Antoine Phocion Agrel (vue 26)."
+    },
+    {
+      "registre": "livron-1818-1822",
+      "images": "136, 146, 147, 173, 175, 191, 193, 200-203, 214, 233, 234, 236, 280, 300, 311, 312",
+      "periode": "1819-1821",
+      "note": "Jugement Marie Magdeleine (vues 200-202), mariage Évêque (vues 233-234), décès de Pierre à 85 ans (vue 311), mariage Jean Pierre Bastier × Marie Anne Béranger du 6 janvier 1819 (vue 146, Jean Pierre né à La Voulte le 8 messidor an III, fils de Jean Charles Bastier et de Marianne Bretouze)."
     }
   ],
   "mentions": []

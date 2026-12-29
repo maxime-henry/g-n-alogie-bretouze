@@ -89,7 +89,7 @@
       "question": "Qui est Antoine Bretouze, cultivateur à Livron en 1807 ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé.",
+      "reponse_actuelle": "Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé. Aucun mariage d’Antoine à Livron de 1792 à 1822 (tables lues). Aucun Bretouze à Livron de 1792 à l’an X dans les tables.",
       "candidats": [],
       "indices_pour": ["Voir le rapprochement « jean-pierre-1807-pierre »."],
       "indices_contre": [],
@@ -97,16 +97,8 @@
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Mariage d'Antoine : lire la lettre B des mariages dans la table an XI-1812 (vues 17 et 18, déjà lues pour Pierre seulement), puis les tables suivantes. Son acte de mariage nommerait ses parents.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8"
-        },
-        {
-          "texte": "Décès d'Antoine à Livron. Aucun décès à son nom de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822. Deux Bretouze, Jean et Pierre, y meurent le même jour, le 17 janvier 1816, et un Pierre le 27 février 1821 : lire ces actes, qui peuvent nommer leurs parents.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p"
-        },
-        {
-          "texte": "Naissance d'un enfant Bretouze, Louis ou Louise, en juillet 1811 (table an XI-1812, vue 4, page de droite, première ligne) : lire l'acte dans 5 Mi 66/R10. Il dira s'il est de Pierre, ou d'un autre couple comme celui d'Antoine.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx"
+          "texte": "Chercher son mariage ou son décès hors de Livron (La Voulte, Loriol), et les tables de 1823 à 1902 de Livron.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct"
         }
       ]
     },
@@ -269,6 +261,39 @@
         {
           "texte": "Chercher Giton et Jeton dans le Dictionnaire topographique de la Drôme de J. Brun-Durand (1891), pas encore ouvert."
         }
+      ]
+    },
+    {
+      "id": "suite-livron-1823-1902",
+      "question": "Que deviennent Louise Bastier, Jean Pierre, Jeanne Favet et les enfants après 1822 ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "Lire la lettre B (et F) des tables 1823-1832 à 1893-1902 : décès de Louise Bastier (vivante en décembre 1836), mariages de Louise, Marie et de Marie Magdeleine, décès de Jeanne Favet (vivante en 1876).",
+          "lien": "https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct"
+        }
+      ]
+    },
+    {
+      "id": "bretouze-pommeau",
+      "question": "Qui est Jean Bretouze, granger à Pommeau en 1800, et quel lien avec Pierre et Mathieu ?",
+      "priorite": "basse",
+      "statut": "ouverte",
+      "reponse_actuelle": "Peut-être un fils de Pierre et de Magdelaine Nas (Jean Pierre, né en décembre 1775 à La Voulte). Pas prouvé.",
+      "candidats": [],
+      "indices_pour": ["Pierre, veuf de Magdelaine Nas, meurt à Pommeau en 1821."],
+      "indices_contre": [],
+      "actes_lus": ["jugement-1820-marie-magdeleine", "mariage-1820-eveque-bretouze", "deces-1821-pierre"],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        { "texte": "Lire le décès de Jean Bretouze et de Marguerite Reboul après 1822." }
       ]
     }
   ]

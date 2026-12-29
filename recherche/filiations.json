@@ -121,6 +121,66 @@
       "actes": ["mariage-1794-bastier-bretouse"],
       "documents_de_la_page": [],
       "confirme": false
+    },
+    {
+      "id": "bretouze-marie-1786",
+      "enfant": "bretouze-marie-1786",
+      "pere": "bretouze-mathieu",
+      "mere": "desenfants-marianne",
+      "niveau": "prouvé",
+      "actes": ["mariage-1811-metifiot-bretouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-louise-1811",
+      "enfant": "bretouze-louise-1811",
+      "pere": "bretouze-pierre-d1836",
+      "mere": "bastier-louise",
+      "niveau": "prouvé",
+      "actes": ["naissance-1811-louise"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-marie-1813",
+      "enfant": "bretouze-marie-1813",
+      "pere": "bretouze-pierre-d1836",
+      "mere": "bastier-louise",
+      "niveau": "prouvé",
+      "actes": ["naissance-1813-marie"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-pierre-1816",
+      "enfant": "bretouze-pierre-1816",
+      "pere": "bretouze-pierre-d1836",
+      "mere": "bastier-louise",
+      "niveau": "prouvé",
+      "actes": ["naissance-1816-jumeaux"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-jean-1816",
+      "enfant": "bretouze-jean-1816",
+      "pere": "bretouze-pierre-d1836",
+      "mere": "bastier-louise",
+      "niveau": "prouvé",
+      "actes": ["naissance-1816-jumeaux"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-marie-magdeleine-1800",
+      "enfant": "bretouze-marie-magdeleine-1800",
+      "pere": "bretouze-jean-pommeau",
+      "mere": "reboul-marguerite",
+      "niveau": "prouvé",
+      "actes": ["mariage-1820-eveque-bretouze"],
+      "documents_de_la_page": [],
+      "confirme": false
     }
   ],
   "rapprochements": [
@@ -213,6 +273,22 @@
       "documents_de_la_page": [],
       "confirme": false,
       "consequence": "Mathieu serait l'oncle d'Anne Marie Bretouse, sans doute le frère de Pierre, époux de Magdelaine Nas."
+    },
+    {
+      "id": "pierre-1821-la-voulte",
+      "question": "Le Pierre Bretouze mort à Pommeau en 1821 est-il le Pierre Bretouse de La Voulte, père d’Anne Marie ?",
+      "personne_a": "bretouze-pierre-d1821",
+      "personne_b": "bretouse-pierre-la-voulte",
+      "niveau": "probable",
+      "pour": [
+        "Il est veuf de Magdelaine Nas, la femme du Pierre de La Voulte.",
+        "Il est le beau-père de Jean Bastier, et Anne Marie Bretouse a épousé Jean Charles Bastier."
+      ],
+      "contre": ["Aucun acte lu ne dit sa naissance."],
+      "actes": ["deces-1821-pierre", "mariage-1794-bastier-bretouse"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Pierre et sa famille sont venus de La Voulte à Livron. Qu’il soit le frère de Mathieu reste à confirmer."
     }
   ]
 }

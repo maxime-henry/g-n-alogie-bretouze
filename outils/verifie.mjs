@@ -270,7 +270,7 @@ export function verifie() {
     const ou = `curiosites.json, ${x.id}`;
     champs(ou, x, 'curiosites');
     parmi(ou, x.theme, d.curiosites.themes.map(([id]) => id));
-    for (const c of ['annee', 'date', 'titre', 'qui', 'note', 'image']) if (!x[c]) erreur(ou, `« ${c} » manque.`);
+    for (const c of ['annee', 'date', 'titre', 'qui', 'note']) if (!x[c]) erreur(ou, `« ${c} » manque.`);
     if (!x.source?.texte || (x.autour && !x.autour.source)) erreur(ou, 'une source manque.');
     for (const id of x.personnes ?? []) { existe.personne(ou, id); if (caches.has(id)) erreur(ou, `« ${id} » est peut-être en vie.`); }
     for (const i of [x.image, x.page, x.autour?.image].filter(Boolean)) if (fs.existsSync(chemin('images', i.fichier)) && String(taille(chemin('images', i.fichier))) !== String([i.largeur, i.hauteur])) erreur(ou, `« ${i.fichier} » n'a pas la taille annoncée.`);

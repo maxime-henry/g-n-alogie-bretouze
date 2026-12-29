@@ -1,6 +1,11 @@
 {
   "titre": "Curiosités",
-  "themes": [["fleuve","Le fleuve"], ["guerre","La guerre"]],
+  "themes": [
+    ["fleuve", "Le fleuve"],
+    ["guerre", "La guerre"],
+    ["prenoms", "Les prénoms"],
+    ["registres", "Les registres"]
+  ],
   "curiosites": [
     {
       "id": "crue-pommier",
@@ -32,6 +37,111 @@
       "source": {
         "texte": "Ville de Livron-sur-Drôme, « Livron Infos » n° 69, 2015 ; carte de Cassini, BnF et IGN, Géoplateforme",
         "lien": "https://www.livron-sur-drome.fr/upload/elfinder/publication/documents/Livron-infos-2015/livron-info-69.pdf"
+      }
+    },
+    {
+      "id": "prenoms-revolution",
+      "annee": 1794,
+      "date": "1793-1795, Livron",
+      "titre": "Souveraine, Octidie, Marat et Floréal",
+      "theme": "prenoms",
+      "qui": "Des voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "Pendant la Révolution, les registres de Livron accueillent Souveraine Brun (1793), Octidie Boissonnat (née un octidi, huitième jour de la décade, en 1794), Marat Blache (1794) et Marguerite Louise Floréal Boissonnat (1795).",
+      "source": {
+        "texte": "Table décennale de Livron, naissances 1792-an X, Archives de la Drôme",
+        "lien": "https://archives.ladrome.fr/ark:/24626/2gpr0sxqwzk8/4c1f9ea1-d0e3-417f-95e8-7d4eacd7724b"
+      }
+    },
+    {
+      "id": "mariages-1792",
+      "annee": 1792,
+      "date": "Novembre 1792, Livron",
+      "titre": "Vingt mariages en une semaine",
+      "theme": "registres",
+      "qui": "La commune",
+      "famille": false,
+      "personnes": [],
+      "note": "La loi du 20 septembre 1792 crée le mariage civil, appliqué dans la Drôme à partir du 8 octobre. À Livron, une vingtaine de couples se marient du 12 au 18 novembre.",
+      "source": {
+        "texte": "Table décennale de Livron, mariages et divorces 1792-an X",
+        "lien": "https://archives.ladrome.fr/ark:/24626/2gpr0sxqwzk8"
+      }
+    },
+    {
+      "id": "trente-fevrier",
+      "annee": 1821,
+      "date": "30 février 1821, Livron",
+      "titre": "Un mariage le 30 février",
+      "theme": "registres",
+      "qui": "Des voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "La table des mariages inscrit Joseph Vey et Marie Plot au « 30 février 1821 ». Ce jour n'existe pas.",
+      "source": {
+        "texte": "Table décennale de Livron 1813-1822, vue 23",
+        "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p/7deda404-3ef5-4868-adcc-3d2fa80ab5bc"
+      }
+    },
+    {
+      "id": "broussard-23-ans",
+      "annee": 1817,
+      "date": "17 octobre 1817, Livron",
+      "titre": "Enregistré avec vingt-trois ans de retard",
+      "theme": "registres",
+      "qui": "Des voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "Jean Broussard, né le 30 août 1794, n'entre dans les registres que le 17 octobre 1817.",
+      "source": {
+        "texte": "Table décennale de Livron 1813-1822, vue 4",
+        "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p/103c016c-e3dc-43cd-bece-867cc0336063"
+      }
+    },
+    {
+      "id": "garrido",
+      "annee": 1816,
+      "date": "14 mai 1816, Livron",
+      "titre": "Une petite fille de Malaga et de Forlì",
+      "theme": "registres",
+      "qui": "Des voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "Adelle Garrido naît à Livron. Son père, Vincent Garrido, capitaine de voltigeurs de la Légion royale étrangère, est né à Malaga ; sa mère, Louise Prati Golfarelli, à Forlì, en Italie. En 1829, le tribunal d'Uzès complète leurs prénoms.",
+      "source": {
+        "texte": "Livron, 5 Mi 66/R11, vue 240, n° 29",
+        "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/b7308a4e-efc0-42d5-8098-a0f1e062d553"
+      }
+    },
+    {
+      "id": "jumeaux-1816",
+      "annee": 1816,
+      "date": "16 et 17 janvier 1816, Livron, près du hameau des Robins",
+      "titre": "Les jumeaux d’un jour",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-bretouze-1785", "louise-bastier"],
+      "note": "Louise Bastier met au monde Pierre et Jean, à une heure d'intervalle. Jean meurt le lendemain à trois heures du matin, Pierre à huit heures et demie. Un voisin, Étienne Chambon, et un autre, Jean Louis Gratot, déclarent les morts.",
+      "source": {
+        "texte": "Livron, 5 Mi 66/R11, vues 234 et 285",
+        "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/c67f59b1-ea13-4845-a930-6abac3f17634"
+      }
+    },
+    {
+      "id": "dix-jours",
+      "annee": 1812,
+      "date": "2 mars 1812, Livron",
+      "titre": "Une naissance qui avance de dix jours",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["jeanne-favet-1812"],
+      "note": "En 1836, au mariage de Jeanne Favet, on lit qu'elle est née le 12 mars 1812. Son acte de naissance et la table décennale disent le 2 mars. L'acte fait foi.",
+      "source": {
+        "texte": "Livron, 5 Mi 66/R10, vue 233",
+        "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/5d104152-0ba5-4e65-a737-e40644bc0088"
       }
     }
   ]
