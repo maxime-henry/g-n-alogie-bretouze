@@ -31,5 +31,13 @@
     "lon": 4.3194,
     "familles": ["bretouze"],
     "precision": "Ardèche"
+  },
+  "montoison": {
+    "nom": "Montoison",
+    "commune": "Montoison",
+    "genre": "bourg",
+    "lat": 44.7965,
+    "lon": 4.9419,
+    "familles": ["bretouze"]
   }
 }

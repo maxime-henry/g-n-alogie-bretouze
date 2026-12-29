@@ -28,5 +28,23 @@
     "lieu": "livron",
     "preuve": "acte",
     "demeure": true
+  },
+  {
+    "annee": 1936,
+    "date": "20 mai 1936",
+    "titre": "Martial épouse Marie Arthaud",
+    "texte": "Le mariage est noté en marge de l'acte de naissance de Martial.",
+    "personnes": ["martial-joseph-bretouze-1912", "marie-arthaud"],
+    "lieu": "montoison",
+    "preuve": "acte"
+  },
+  {
+    "annee": 1977,
+    "date": "1977",
+    "titre": "Martial devient maire de Montmeyran",
+    "texte": "Il succède à Roger Marty et reste maire jusqu'en 1983, d'après la liste des maires publiée par la commune.",
+    "personnes": ["martial-joseph-bretouze-1912"],
+    "lieu": "montmeyran",
+    "demeure": true
   }
 ]

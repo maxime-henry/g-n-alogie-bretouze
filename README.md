@@ -1,6 +1,6 @@
 # Généalogie Bretouze
 
-Une page pour explorer l'arbre, les actes, les lieux et l'histoire de la famille Bretouze. Point de départ : le mariage de Martial Joseph Bretouze et de Marie Arthaud, le 19 mai 1936 à Montmeyran (Drôme).
+Une page pour explorer l'arbre, les actes, les lieux et l'histoire de la famille Bretouze. Point de départ : le mariage de Martial Joseph Bretouze et de Marie Arthaud, le 20 mai 1936 à Montoison (Drôme).
 
 > **Ce dépôt est public.** Tout ce qu'on y envoie est lisible par tous, et reste dans l'historique même après suppression. Voir « Les règles ».
 
@@ -29,7 +29,7 @@ Ouvrir `index.html` d'un double-clic ne suffit pas : le navigateur refuse alors 
 
 Les premières pistes sont dans [recherche/carnet-de-recherche.md](recherche/carnet-de-recherche.md) :
 
-1. L'acte de mariage de 1936, à la mairie de Montmeyran : il nomme les parents des deux époux.
+1. L'acte de mariage de 1936, à la mairie de Montoison : il nomme les parents des deux époux.
 2. L'acte de naissance de Martial, en 1912 à la mairie de Livron-sur-Drôme, avec ses mentions marginales.
 
 Ces deux actes ont plus de 75 ans : on peut en demander la copie intégrale. Pour les générations d'avant, les [Archives départementales de la Drôme](https://archives.ladrome.fr/) mettent des registres en ligne. Les années couvertes pour Livron et Montmeyran n'ont pas été vérifiées.

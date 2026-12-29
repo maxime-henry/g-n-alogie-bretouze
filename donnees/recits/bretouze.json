@@ -9,7 +9,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "[[personne:martial-joseph-bretouze-1912|Martial]] est le fils d'[[personne:emile-joseph-bretouze-1878|Émile Joseph Bretouze]], cultivateur, et de [[personne:marie-victoire-flavie-imbert-1875|Flavie Imbert]]. La marge de l'acte place son mariage à Montoison le 20 mai 1936. La famille dit [[lieu:montmeyran|Montmeyran]], le 19 mai : l'acte de mariage tranchera."
+          "texte": "[[personne:martial-joseph-bretouze-1912|Martial]] est le fils d'[[personne:emile-joseph-bretouze-1878|Émile Joseph Bretouze]], cultivateur, et de [[personne:marie-victoire-flavie-imbert-1875|Flavie Imbert]]. La marge de l'acte place son mariage à Montoison le 20 mai 1936. La famille le situait à Montmeyran, le 19 mai."
         },
         {
           "type": "piece",
@@ -22,7 +22,13 @@
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vue 91, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c"
-        }
+        },
+        {
+          "type": "encadre",
+          "titre": "Maire de Montmeyran",
+          "textes": ["Martial est maire de [[lieu:montmeyran|Montmeyran]] de 1977 à 1983."]
+        },
+        { "type": "source", "texte": "Source : commune de Montmeyran, « Les maires », montmeyran.fr." }
       ]
     },
     {

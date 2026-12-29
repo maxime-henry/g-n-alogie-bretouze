@@ -6,7 +6,8 @@ Une information transmise par la famille, sans acte :
 
 - Martial Joseph Bretouze, né le 20 novembre 1912 à Livron-sur-Drôme ;
 - Marie Bretouze, née Arthaud ;
-- leur mariage, le 19 mai 1936 à Montmeyran (Drôme).
+- leur mariage, d'abord donné le 19 mai 1936 à Montmeyran. Le responsable retient depuis le 29 décembre 2026 la version de l'acte de naissance de Martial : Montoison, le 20 mai 1936 ;
+- Martial a été maire de Montmeyran.
 
 ## Les familles
 
@@ -68,18 +69,6 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 
 ## Les pistes et la suite
 
-### Où et quand Martial Bretouze et Marie Arthaud se sont-ils mariés ?
-
-Ouverte. Priorité haute.
-
-La famille dit Montmeyran, le 19 mai 1936. La marge de l'acte de naissance de Martial dit Montoison, le 20 mai 1936.
-
-- Pour : Deux arbres en ligne disent Montoison, le 19 mai.
-
-À faire :
-
-- Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud. S'il n'y est pas, la demander à Montmeyran.
-
 ### Émile Joseph Bretouze est-il bien le fils de Louis Joseph et de Marie Émilie Courbier ?
 
 Ouverte. Priorité haute.
@@ -103,6 +92,19 @@ Il est né vers 1785 à « St Michel (Ardèche) ». Ses fils ne savaient pas nom
 
 - Chercher le mariage de Pierre Bretouze et de Louise Bastier, avant 1808, à Livron et dans les communes voisines.
 - Chercher le baptême vers 1785 à Saint-Michel-de-Chabrillanoux, aux Archives de l'Ardèche.
+
+### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
+
+Ouverte. Priorité moyenne.
+
+Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de naissance de Martial. Choix confirmé par le responsable le 29 décembre 2026.
+
+- Pour : Deux arbres en ligne disent Montoison, le 19 mai.
+- Contre : La famille disait Montmeyran, le 19 mai. Deux arbres en ligne disent Montoison, le 19 mai.
+
+À faire :
+
+- Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud.
 
 ### Qui sont les parents de Marie Arthaud ?
 
@@ -133,6 +135,16 @@ D'après un article du journal Le Crestois de mars 2015, cité dans un arbre en 
 À faire :
 
 - Retrouver l'article, et demander à la famille si le carnet peut être montré.
+
+### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
+
+Résolue. Priorité basse.
+
+De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La famille le disait aussi. Son successeur commence en 1983.
+
+À faire :
+
+- Retrouver les délibérations du conseil municipal pour les dates exactes. Liste : https://www.montmeyran.fr/commune/histoire-et-patrimoine/les-maires/
 
 ## Les actes
 
@@ -205,7 +217,7 @@ Martial Joseph naît le 20 novembre 1912, à neuf heures du soir, au quartier de
 
 Pourquoi il compte : Il prouve ses parents et confirme la date de naissance donnée par la famille.
 
-Doutes : La marge place le mariage à Montoison le 20 mai 1936. La famille dit Montmeyran, le 19 mai 1936. À trancher avec l'acte de mariage.
+Doutes : La famille situait le mariage à Montmeyran, le 19 mai 1936. Le responsable a retenu la version de la marge.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vue 91, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c) et avancer jusqu'à la vue 91.
 

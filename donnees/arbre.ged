@@ -17,6 +17,9 @@
 1 DEAT
 2 DATE 1989
 2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8362
+4 LONG E4.9821
 1 FAMC @F2@
 1 FAMS @F1@
 0 @I2@ INDI
@@ -171,11 +174,11 @@
 1 HUSB @I1@
 1 WIFE @I2@
 1 MARR
-2 DATE 19 MAY 1936
-2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
+2 DATE 20 MAY 1936
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
 3 MAP
-4 LATI N44.8362
-4 LONG E4.9821
+4 LATI N44.7965
+4 LONG E4.9419
 0 @F2@ FAM
 1 HUSB @I3@
 1 WIFE @I4@

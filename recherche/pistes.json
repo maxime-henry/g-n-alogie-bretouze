@@ -4,18 +4,18 @@
   "pistes": [
     {
       "id": "mariage-1936",
-      "question": "Où et quand Martial Bretouze et Marie Arthaud se sont-ils mariés ?",
-      "priorite": "haute",
+      "question": "Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?",
+      "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "La famille dit Montmeyran, le 19 mai 1936. La marge de l'acte de naissance de Martial dit Montoison, le 20 mai 1936.",
+      "reponse_actuelle": "Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de naissance de Martial. Choix confirmé par le responsable le 29 décembre 2026.",
       "candidats": [],
       "indices_pour": ["Deux arbres en ligne disent Montoison, le 19 mai."],
-      "indices_contre": [],
+      "indices_contre": ["La famille disait Montmeyran, le 19 mai. Deux arbres en ligne disent Montoison, le 19 mai."],
       "actes_lus": ["naissance-1912-martial"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud. S'il n'y est pas, la demander à Montmeyran."
+          "texte": "Demander à la mairie de Montoison la copie intégrale de l'acte de mariage de 1936, qui nomme aussi les parents de Marie Arthaud."
         }
       ]
     },
@@ -99,6 +99,23 @@
       "documents_de_la_page": [],
       "prochaines_etapes": [
         { "texte": "Retrouver l'article, et demander à la famille si le carnet peut être montré." }
+      ]
+    },
+    {
+      "id": "maire-montmeyran",
+      "question": "Quand Martial Bretouze a-t-il été maire de Montmeyran ?",
+      "priorite": "basse",
+      "statut": "résolue",
+      "reponse_actuelle": "De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La famille le disait aussi. Son successeur commence en 1983.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "Retrouver les délibérations du conseil municipal pour les dates exactes. Liste : https://www.montmeyran.fr/commune/histoire-et-patrimoine/les-maires/"
+        }
       ]
     }
   ]
