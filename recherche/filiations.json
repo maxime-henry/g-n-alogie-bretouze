@@ -78,7 +78,7 @@
       "pere": "bretouze-mathieu",
       "mere": "desenfants-marianne",
       "niveau": "prouvé",
-      "actes": ["mariage-1805-bretouze-bastier"],
+      "actes": ["mariage-1805-bretouze-bastier", "deces-1803-mathieu"],
       "documents_de_la_page": [],
       "confirme": false
     },
@@ -115,6 +115,27 @@
       "confirme": true,
       "consequence": "Émile Joseph est le fils de Louis Joseph et de Marie Émilie Courbier : lien confirmé par le responsable le 29 décembre 2026.",
       "confirmation": { "date": "2026-12-29" }
+    },
+    {
+      "id": "jean-pierre-1807-pierre",
+      "question": "Le Jean Pierre Bretouze qui perd un fils de 22 mois en 1807 est-il Pierre, époux de Louise Bastier ?",
+      "personne_a": "bretouze-jean-pierre-livron-1807",
+      "personne_b": "bretouze-pierre-d1836",
+      "niveau": "piste",
+      "pour": [
+        "Pierre est lui aussi nommé Jean Pierre dans l'acte de naissance de 1808 et dans le mariage de décembre 1836.",
+        "L'enfant est né vers décembre 1805, dix mois après le mariage de Pierre et Louise Bastier.",
+        "Pierre et Louise nomment leur fils suivant Jean Pierre, en avril 1808, comme on le faisait après la mort d'un aîné.",
+        "Même commune, même métier, et aucun des deux ne sait signer."
+      ],
+      "contre": [
+        "L'acte de 1807 ne nomme pas la mère, ni le quartier.",
+        "Jean Pierre est un prénom courant chez les Bretouze : des arbres en ligne en donnent un autre à La Voulte."
+      ],
+      "actes": ["deces-1807-jean-pierre", "naissance-1808-jean-pierre", "mariage-1805-bretouze-bastier"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Antoine Bretouze serait alors le frère de Pierre, et sans doute un fils de Mathieu."
     }
   ]
 }
