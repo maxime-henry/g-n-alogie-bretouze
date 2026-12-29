@@ -6,7 +6,7 @@
   "emile-joseph-bretouze-1878": {
     "preuve": "acte",
     "vivant": false,
-    "aChercher": "Son acte de naissance, le 28 mars 1878 à Livron, pour confirmer que son père « Joseph » est bien Louis Joseph."
+    "texte": "Il naît à Livron le 28 mars 1878, à dix heures du soir, et meurt à Montmeyran le 22 juillet 1948."
   },
   "marie-victoire-flavie-imbert-1875": { "preuve": "acte", "vivant": false },
   "louis-joseph-bretouze-1846": { "preuve": "acte", "vivant": false },
@@ -20,7 +20,7 @@
   "pierre-bretouze-1785": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Le plus ancien Bretouze trouvé jusqu'ici. Né vers 1785 à « St Michel (Ardèche) », il meurt à 51 ans au quartier de Giton, à Livron. Son fils Pierre, 25 ans, déclare le décès sans pouvoir nommer ses grands-parents.",
+    "texte": "Fils de Mathieu Bretouze, né à « St Michel (Ardèche) » entre 1781 et 1785 environ : les âges varient d'un acte à l'autre. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton en 1836.",
     "enfantsConnus": "Jean Pierre, né en 1808, et Pierre, né vers 1811."
   },
   "louise-bastier": { "preuve": "acte", "vivant": false },
@@ -29,5 +29,22 @@
     "preuve": "acte",
     "vivant": false,
     "aChercher": "L'orthographe de son nom, difficile à lire dans l'acte de 1836."
+  },
+  "mathieu-bretouze": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Le plus ancien Bretouze trouvé jusqu'ici. Il est déjà mort quand son fils Pierre se marie, en février 1805.",
+    "aChercher": "Son acte de décès, à Livron."
+  },
+  "marianne-desenfants": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "L'orthographe de son nom, difficile à lire dans l'acte de 1805."
+  },
+  "jean-pierre-bastier": { "preuve": "acte", "vivant": false, "aChercher": "Son acte de décès, délivré à La Voulte, en Ardèche." },
+  "constance-mezent": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "L'orthographe de son nom, difficile à lire dans l'acte de 1805."
   }
 }

@@ -29,6 +29,34 @@
       "cote": "4 E 5370",
       "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx",
       "periode_affichee": "1911-1912"
+    },
+    "livron-1877-1888": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "2 Mi 878/R3",
+      "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5",
+      "periode_affichee": "1877-1888"
+    },
+    "livron-1808-1812": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "5 Mi 66/R10",
+      "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx",
+      "periode_affichee": "1808-1812"
+    },
+    "livron-1803-1807": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "5 Mi 66/R9",
+      "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl",
+      "periode_affichee": "1803-1807"
+    },
+    "livron-tables-1802-1812": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8",
+      "periode_affichee": "an XI-1812 (table décennale)"
     }
   }
 }

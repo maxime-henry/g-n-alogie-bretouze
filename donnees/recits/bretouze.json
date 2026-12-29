@@ -1,6 +1,6 @@
 {
   "court": "Les Bretouze",
-  "chapeau": "Cinq actes, de 1912 à 1836, pour remonter des bords de la Drôme jusqu'à l'Ardèche. Les mots entre crochets sont de lecture incertaine.",
+  "chapeau": "Huit actes, de 1912 à 1805, pour remonter des bords de la Drôme jusqu'à l'Ardèche. Les mots entre crochets sont de lecture incertaine.",
   "chapitres": [
     {
       "id": "petits-robins",
@@ -54,13 +54,35 @@
       ]
     },
     {
+      "id": "emile",
+      "titre": "Naissance d'Émile",
+      "date": "30 mars 1878",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:emile-joseph-bretouze-1878|Émile Joseph]] naît à dix heures du soir. Son père a 31 ans, l'âge exact de [[personne:louis-joseph-bretouze-1846|Louis Joseph]]. La marge de l'acte donne la fin de l'histoire : un mariage en 1902, un décès à [[lieu:montmeyran|Montmeyran]] le 22 juillet 1948."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance d'Émile Joseph Bretouze",
+          "date": "30 mars 1878",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante dix huit, et le trente mars à onze heures du matin […] A comparu Sieur Bretouze Joseph propriétaire cultivateur, agé de trente un ans domicilié sur la commune de Livron, lequel nous a déclaré que Emilie Courbier, son épouse, ménagère âgée de vingt neuf ans, demeurant avec lui est accouchée le vingt huit courant à dix heures du soir dans leur domicile conjugal situé quartier d[e] [Pommier] d'un enfant du sexe masculin qu'il nous a présenté, et auquel il a dit vouloir donner les prénoms de Emile Joseph."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 71, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7"
+        }
+      ]
+    },
+    {
       "id": "mirmande",
       "titre": "Un mariage à Mirmande",
       "date": "27 mai 1876",
       "blocs": [
         {
           "type": "texte",
-          "texte": "[[personne:louis-joseph-bretouze-1846|Louis Joseph]] vit à Livron, chez ses parents. [[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] est couturière à [[lieu:mirmande|Mirmande]], au quartier des Fougères. L'acte de 1902 appelle le père du marié « Joseph » : c'est très probablement lui, mais ce lien reste à confirmer."
+          "texte": "[[personne:louis-joseph-bretouze-1846|Louis Joseph]] vit à Livron, chez ses parents. [[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] est couturière à [[lieu:mirmande|Mirmande]], au quartier des Fougères. Les actes de 1878 et de 1902 appellent le père d'Émile « Joseph », sans dire Louis. L'âge et le nom de l'épouse montrent que c'est bien lui."
         },
         {
           "type": "piece",
@@ -104,7 +126,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "[[personne:pierre-bretouze-1785|Pierre Bretouze]] meurt à 51 ans au quartier de Giton. L'acte le dit né à « St Michel (Ardèche) », sans doute Saint-Michel-de-Chabrillanoux. Son fils Pierre déclare le décès, et ne sait pas nommer ses grands-parents. La lignée s'arrête là pour l'instant, sur l'autre rive du Rhône."
+          "texte": "[[personne:pierre-bretouze-1785|Pierre Bretouze]] meurt à 51 ans au quartier de Giton. L'acte le dit né à « St Michel (Ardèche) », sans doute Saint-Michel-de-Chabrillanoux. Son fils Pierre déclare le décès, et ne sait pas nommer ses grands-parents. C'est l'acte de mariage de 1805 qui les nomme."
         },
         {
           "type": "piece",
@@ -116,6 +138,32 @@
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 235, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5"
+        }
+      ]
+    },
+    {
+      "id": "pluviose",
+      "titre": "Un mariage de pluviôse",
+      "date": "16 pluviôse an XIII",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Le 5 février 1805, [[personne:pierre-bretouze-1785|Pierre]] épouse [[personne:louise-bastier|Louise Bastier]] à Livron. Il est encore mineur, elle est majeure. Leurs pères, [[personne:mathieu-bretouze|Mathieu Bretouze]] et [[personne:jean-pierre-bastier|Jean Pierre Bastier]], sont morts : ce sont leurs mères qui les assistent. Trois ans plus tard, le 23 avril 1808, naît leur fils [[personne:jean-pierre-bretouze-1808|Jean Pierre]]."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Pierre Bretouze et de Louise Bastier",
+          "date": "16 pluviôse an XIII",
+          "nature": "epoque",
+          "textes": [
+            "L'an treize et le Seize Pluviose Pardevant Nous Jean [Peyre] adjoint au Maire, officier de l'Etat Civil de la commune de Livron […] Pierre Bretouze fils mineur, assisté de Marianne [Desenfants] Veuve de Mathieu Bretouze sa Mere seulement, son Pere étant décédé comme il est constaté par acte de décès délivré par nous, le quinze Pluviose present mois, et Louise Bastier fille majeure assistée de sa Mere seulement [née] Constance [Mezent] Veuve de Jean Pierre Bastier, son Pere étant décédé comme il est constaté par l'acte de décès délivré à la Voulte Departement de l'Ardeche le quatorze Pluviose an treize."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 166, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb"
+        },
+        {
+          "type": "source",
+          "texte": "Naissance de Jean Pierre : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 15, page de droite."
         }
       ]
     }

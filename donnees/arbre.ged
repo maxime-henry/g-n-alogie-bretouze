@@ -37,9 +37,11 @@
 1 BIRT
 2 DATE 28 MAR 1878
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 22 JUL 1948
+2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
 1 OCCU Cultivateur
 1 FAMC @F3@
-2 STAT challenged
 1 FAMS @F2@
 0 @I4@ INDI
 1 NAME Marie Victoire Flavie /Imbert/
@@ -146,6 +148,7 @@
 2 DATE 21 APR 1836
 2 PLAC Giton, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 OCCU Cultivateur
+1 FAMC @F9@
 1 FAMS @F7@
 0 @I14@ INDI
 1 NAME Louise /Bastier/
@@ -154,6 +157,7 @@
 1 SEX F
 1 REFN louise-bastier
 1 OCCU Ménagère
+1 FAMC @F10@
 1 FAMS @F7@
 0 @I15@ INDI
 1 NAME François /Favet/
@@ -170,6 +174,38 @@
 1 SEX F
 1 REFN marie-liou
 1 FAMS @F8@
+0 @I17@ INDI
+1 NAME Mathieu /Bretouze/
+2 GIVN Mathieu
+2 SURN Bretouze
+1 SEX M
+1 REFN mathieu-bretouze
+1 DEAT
+2 DATE BEF 5 FEB 1805
+1 FAMS @F9@
+0 @I18@ INDI
+1 NAME Marianne /Desenfants/
+2 GIVN Marianne
+2 SURN Desenfants
+1 SEX F
+1 REFN marianne-desenfants
+1 FAMS @F9@
+0 @I19@ INDI
+1 NAME Jean Pierre /Bastier/
+2 GIVN Jean Pierre
+2 SURN Bastier
+1 SEX M
+1 REFN jean-pierre-bastier
+1 DEAT
+2 DATE BEF 5 FEB 1805
+1 FAMS @F10@
+0 @I20@ INDI
+1 NAME Constance /Mezent/
+2 GIVN Constance
+2 SURN Mezent
+1 SEX F
+1 REFN constance-mezent
+1 FAMS @F10@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -212,8 +248,19 @@
 1 HUSB @I13@
 1 WIFE @I14@
 1 CHIL @I9@
+1 MARR
+2 DATE 5 FEB 1805
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 0 @F8@ FAM
 1 HUSB @I15@
 1 WIFE @I16@
 1 CHIL @I10@
+0 @F9@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I13@
+0 @F10@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I14@
 0 TRLR

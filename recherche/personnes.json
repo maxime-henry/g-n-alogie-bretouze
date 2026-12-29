@@ -20,11 +20,11 @@
       "nom": "Bretouze",
       "sexe": "M",
       "naissance": "28 mars 1878, Livron-sur-Drôme",
-      "deces": null,
-      "lieux": ["Livron-sur-Drôme"],
+      "deces": "22 juillet 1948, Montmeyran (marge de l'acte de naissance)",
+      "lieux": ["Livron-sur-Drôme, quartier de [Pommier]", "Montmeyran"],
       "variantes": ["Joseph Émile (1912)"],
       "note": "Cultivateur.",
-      "actes": ["mariage-1902-bretouze-imbert", "naissance-1912-martial"]
+      "actes": ["naissance-1878-emile", "mariage-1902-bretouze-imbert", "naissance-1912-martial"]
     },
     {
       "id": "imbert-flavie-1875",
@@ -46,9 +46,9 @@
       "naissance": "7 décembre 1846, Livron-sur-Drôme",
       "deces": null,
       "lieux": ["Livron-sur-Drôme"],
-      "variantes": ["Joseph (1902)"],
+      "variantes": ["Joseph (1878, 1902)"],
       "note": "Cultivateur.",
-      "actes": ["mariage-1876-bretouze-courbier", "mariage-1902-bretouze-imbert"]
+      "actes": ["mariage-1876-bretouze-courbier", "naissance-1878-emile", "mariage-1902-bretouze-imbert"]
     },
     {
       "id": "courbier-emilie-1850",
@@ -60,7 +60,7 @@
       "lieux": ["Mirmande, quartier des Fougères", "Livron-sur-Drôme"],
       "variantes": ["Émilie (1902)"],
       "note": "Couturière en 1876. Elle signe « Emilie Bretouze » en 1902.",
-      "actes": ["mariage-1876-bretouze-courbier", "mariage-1902-bretouze-imbert"]
+      "actes": ["mariage-1876-bretouze-courbier", "naissance-1878-emile", "mariage-1902-bretouze-imbert"]
     },
     {
       "id": "imbert-louis",
@@ -120,7 +120,7 @@
       "lieux": ["Livron-sur-Drôme, domaine de Giton"],
       "variantes": [],
       "note": "Cultivateur en 1836, propriétaire en 1876. Il ne sait pas signer.",
-      "actes": ["mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
+      "actes": ["naissance-1808-jean-pierre", "mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
     },
     {
       "id": "favet-jeanne-1812",
@@ -139,12 +139,17 @@
       "prenom": "Jean Pierre",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "vers 1785, Saint-Michel (Ardèche)",
+      "naissance": "entre 1781 et 1785 environ, Saint-Michel (Ardèche)",
       "deces": "21 avril 1836, Livron-sur-Drôme, quartier de Giton",
       "lieux": ["Livron-sur-Drôme, quartier de Giton"],
-      "variantes": ["Pierre (acte de décès)"],
-      "note": "Cultivateur.",
-      "actes": ["deces-1836-bretouze", "mariage-1836-bretouze-favet"]
+      "variantes": ["Pierre (mariage de 1805, décès de 1836)"],
+      "note": "Cultivateur. Mineur au mariage de 1805, 26 ans en 1808, 51 ans en 1836. Il ne sait pas signer.",
+      "actes": [
+        "mariage-1805-bretouze-bastier",
+        "naissance-1808-jean-pierre",
+        "deces-1836-bretouze",
+        "mariage-1836-bretouze-favet"
+      ]
     },
     {
       "id": "bastier-louise",
@@ -155,8 +160,13 @@
       "deces": null,
       "lieux": ["Livron-sur-Drôme, domaine de Giton"],
       "variantes": [],
-      "note": "Ménagère, vivante en décembre 1836.",
-      "actes": ["deces-1836-bretouze", "mariage-1836-bretouze-favet"]
+      "note": "Majeure en 1805. Ménagère, vivante en décembre 1836.",
+      "actes": [
+        "mariage-1805-bretouze-bastier",
+        "naissance-1808-jean-pierre",
+        "deces-1836-bretouze",
+        "mariage-1836-bretouze-favet"
+      ]
     },
     {
       "id": "favet-francois",
@@ -181,6 +191,54 @@
       "variantes": [],
       "note": "Nom de lecture incertaine.",
       "actes": ["mariage-1836-bretouze-favet"]
+    },
+    {
+      "id": "bretouze-mathieu",
+      "prenom": "Mathieu",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant le 5 février 1805",
+      "lieux": [],
+      "variantes": [],
+      "note": "Son acte de décès a été délivré par la mairie de Livron.",
+      "actes": ["mariage-1805-bretouze-bastier"]
+    },
+    {
+      "id": "desenfants-marianne",
+      "prenom": "Marianne",
+      "nom": "[Desenfants]",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Veuve, vivante en février 1805. Nom de lecture incertaine.",
+      "actes": ["mariage-1805-bretouze-bastier"]
+    },
+    {
+      "id": "bastier-jean-pierre",
+      "prenom": "Jean Pierre",
+      "nom": "Bastier",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant le 5 février 1805",
+      "lieux": [],
+      "variantes": [],
+      "note": "Son acte de décès a été délivré à La Voulte (Ardèche).",
+      "actes": ["mariage-1805-bretouze-bastier"]
+    },
+    {
+      "id": "mezent-constance",
+      "prenom": "Constance",
+      "nom": "[Mezent]",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Veuve, vivante en février 1805. Nom de lecture incertaine.",
+      "actes": ["mariage-1805-bretouze-bastier"]
     }
   ]
 }
