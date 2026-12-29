@@ -3,6 +3,73 @@
   "mode_d_emploi": "LISEZMOI.md",
   "actes": [
     {
+      "id": "mariage-1805-bretouze-bastier",
+      "type": "mariage",
+      "date": "1805-02-05",
+      "date_affichee": "16 pluviôse an XIII (5 février 1805)",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Mariage de Pierre Bretouze et de Louise Bastier",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-pierre-d1836" },
+        { "role": "épouse", "personne": "bastier-louise" },
+        { "role": "père de l'époux", "personne": "bretouze-mathieu" },
+        { "role": "mère de l'époux", "personne": "desenfants-marianne" },
+        { "role": "père de l'épouse", "personne": "bastier-jean-pierre" },
+        { "role": "mère de l'épouse", "personne": "mezent-constance" }
+      ],
+      "transcription": "L'an treize et le Seize Pluviose Pardevant Nous Jean [Peyre] adjoint au Maire, officier de l'Etat Civil de la commune de Livron […] Pierre Bretouze fils mineur, assisté de Marianne [Desenfants] Veuve de Mathieu Bretouze sa Mere seulement, son Pere étant décédé comme il est constaté par acte de décès délivré par nous, le quinze Pluviose present mois, et Louise Bastier fille majeure assistée de sa Mere seulement [née] Constance [Mezent] Veuve de Jean Pierre Bastier, son Pere étant décédé comme il est constaté par l'acte de décès délivré à la Voulte Departement de l'Ardeche le quatorze Pluviose an treize.",
+      "francais": "Pierre Bretouze, mineur, fils de Mathieu, mort, et de Marianne [Desenfants], épouse Louise Bastier, majeure, fille de Jean Pierre, mort, et de Constance [Mezent]. Les mères consentent. Les époux ne savent pas signer.",
+      "interet": "Nomme les parents des deux époux. L'acte de décès de Mathieu a été délivré à Livron : il doit être dans les registres de la commune.",
+      "doutes": [
+        "Nom de la mère de l'époux : [Desenfants], écrit en deux morceaux.",
+        "Nom de la mère de l'épouse : [Mezent].",
+        "L'acte ne dit pas où les époux sont nés."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1803-1807",
+          "image": 166,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-pierre-d1836", "bastier-louise"]
+    },
+    {
+      "id": "naissance-1808-jean-pierre",
+      "type": "naissance",
+      "date": "1808-04-23",
+      "date_affichee": "23 avril 1808",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Jean Pierre Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "père", "personne": "bretouze-pierre-d1836" },
+        { "role": "mère", "personne": "bastier-louise" }
+      ],
+      "transcription": null,
+      "francais": "Le 23 avril 1808 à Livron, Jean Pierre Bretouze, cultivateur de 26 ans, déclare la naissance de son fils Jean Pierre, né le jour même à dix heures du matin de Louise Bastier, son épouse. Le père ne sait pas signer. Témoins : Charles Pourchaille, fabricant de bas, 41 ans, et Simon Morel, secrétaire de la mairie, 42 ans.",
+      "interet": "Confirme les parents de Jean Pierre. Le père aurait 26 ans : né vers 1782, et non vers 1785.",
+      "doutes": ["Le père est nommé Jean Pierre, comme dans l'acte de mariage de décembre 1836."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1808-1812",
+          "image": 15,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/97b58fde-8776-4e1e-a567-062c1bd15bc5"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-jean-pierre-1808"]
+    },
+    {
       "id": "deces-1836-bretouze",
       "type": "décès",
       "date": "1836-04-21",
@@ -108,6 +175,40 @@
       "scans": [],
       "document_de_la_page": null,
       "filiations": ["bretouze-louis-joseph-1846", "courbier-emilie-1850"]
+    },
+    {
+      "id": "naissance-1878-emile",
+      "type": "naissance",
+      "date": "1878-03-30",
+      "date_affichee": "30 mars 1878",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance d'Émile Joseph Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-emile-1878" },
+        { "role": "père", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "mère", "personne": "courbier-emilie-1850" }
+      ],
+      "transcription": "L'an mil huit cent soixante dix huit, et le trente mars à onze heures du matin […] A comparu Sieur Bretouze Joseph propriétaire cultivateur, agé de trente un ans domicilié sur la commune de Livron, lequel nous a déclaré que Emilie Courbier, son épouse, ménagère âgée de vingt neuf ans, demeurant avec lui est accouchée le vingt huit courant à dix heures du soir dans leur domicile conjugal situé quartier d[e] [Pommier] d'un enfant du sexe masculin qu'il nous a présenté, et auquel il a dit vouloir donner les prénoms de Emile Joseph.",
+      "francais": "Joseph Bretouze, propriétaire cultivateur de 31 ans, déclare la naissance de son fils Émile Joseph, né le 28 mars à dix heures du soir d'Émilie Courbier, son épouse, 29 ans. Le père signe.",
+      "interet": "Le père a 31 ans, l'âge exact de Louis Joseph. La marge donne le mariage du 4 avril 1902 et le décès à Montmeyran le 22 juillet 1948.",
+      "doutes": [
+        "Le père est nommé Joseph, pas Louis Joseph.",
+        "La mère a 29 ans selon l'acte, 27 selon son acte de mariage.",
+        "Nom du quartier : [Pommier]."
+      ],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1877-1888",
+          "image": 71,
+          "page": "gauche",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-emile-1878"]
     },
     {
       "id": "mariage-1902-bretouze-imbert",

@@ -20,6 +20,30 @@
       "images": "90, 91, 98",
       "periode": "1912",
       "note": "naissances de novembre et décembre"
+    },
+    {
+      "registre": "livron-1877-1888",
+      "images": "52, 71",
+      "periode": "1878",
+      "note": "naissance du 30 mars 1878"
+    },
+    {
+      "registre": "livron-1808-1812",
+      "images": "10, 15, 17",
+      "periode": "1808",
+      "note": "naissance du 23 avril 1808"
+    },
+    {
+      "registre": "livron-tables-1802-1812",
+      "images": "17, 18",
+      "periode": "an XI-1812",
+      "note": "table des mariages"
+    },
+    {
+      "registre": "livron-1803-1807",
+      "images": "105, 134, 159, 165-167",
+      "periode": "an XIII",
+      "note": "mariage du 16 pluviôse an XIII"
     }
   ],
   "mentions": []

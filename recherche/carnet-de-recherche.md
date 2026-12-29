@@ -13,11 +13,23 @@ Une information transmise par la famille, sans acte :
 
 Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et ses parents.
 
+### Mathieu Bretouze et Marianne [Desenfants]
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Pierre Bretouze | entre 1781 et 1785 environ, Saint-Michel (Ardèche) | 21 avril 1836, Livron-sur-Drôme, quartier de Giton | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) |
+
+### Jean Pierre Bastier et Constance [Mezent]
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Louise Bastier |  |  | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) |
+
 ### Jean Pierre Bretouze et Louise Bastier
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Jean Pierre Bretouze | 23 avril 1808, Livron-sur-Drôme |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016), [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5) |
+| Jean Pierre Bretouze | 23 avril 1808, Livron-sur-Drôme |  | prouvé | [1808](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/97b58fde-8776-4e1e-a567-062c1bd15bc5), [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016), [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5) |
 
 ### François Favet et Marie [Liou]
 
@@ -47,7 +59,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Émile Joseph Bretouze | 28 mars 1878, Livron-sur-Drôme |  | probable | [1902](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5) |
+| Émile Joseph Bretouze | 28 mars 1878, Livron-sur-Drôme | 22 juillet 1948, Montmeyran (marge de l'acte de naissance) | probable | [1902](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5), [1878](https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7) |
 
 ### Émile Joseph Bretouze et Marie Victoire Flavie Imbert
 
@@ -59,13 +71,15 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est l'adulte retrouvé vingt ans plus tard. Ces rapprochements sont donc notés à part.
 
-**Joseph Bretouze, père du marié de 1902, est-il Louis Joseph, marié à Mirmande en 1876 ?** (probable)
+**Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?** (probable)
 
+- Pour : Le père a 31 ans dans l'acte du 30 mars 1878 : exactement l'âge de Louis Joseph, né le 7 décembre 1846.
 - Pour : L'épouse porte le même nom, Émilie Courbier, et sait signer dans les deux actes.
 - Pour : Louis Joseph vit à Livron, et Émile Joseph y naît moins de deux ans après ce mariage.
 - Pour : Plusieurs arbres en ligne donnent la même filiation, sans qu'on les ait vérifiés.
-- Contre : L'acte de 1902 dit Joseph, pas Louis Joseph.
-- L'acte de naissance d'Émile Joseph, le 28 mars 1878 à Livron, peut le prouver.
+- Contre : Les actes de 1878 et de 1902 disent Joseph, pas Louis Joseph.
+- Contre : En 1878 la mère a 29 ans selon l'acte ; Marie Émilie Courbier en avait 27.
+- Il reste au responsable à confirmer ce lien. L'acte de naissance de 1878 le renforce sans nommer Louis.
 
 ## Les pistes et la suite
 
@@ -73,25 +87,28 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 
 Ouverte. Priorité haute.
 
-Très probable. L'acte de 1902 appelle son père Joseph.
+Presque certain. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph. En attente de la confirmation du responsable.
+
+- Pour : L'âge du père en 1878.
+- Contre : L'âge de la mère : 29 ans dans l'acte, 27 attendus.
 
 À faire :
 
-- Lire l'acte de naissance du 28 mars 1878 à Livron, registre 1877-1888.
+- Demander la confirmation du responsable.
 
-### Qui sont les parents du Pierre Bretouze mort à Livron en 1836 ?
+### D'où viennent Mathieu Bretouze et Marianne [Desenfants], parents de Pierre ?
 
 Ouverte. Priorité haute.
 
-Il est né vers 1785 à « St Michel (Ardèche) ». Ses fils ne savaient pas nommer ses parents.
+Le mariage de 1805 à Livron nomme les parents de Pierre : Mathieu Bretouze, mort avant cette date, et Marianne [Desenfants]. Pierre est né à « St Michel (Ardèche) » selon son acte de décès.
 
 - Pour : Des arbres en ligne donnent une famille Bretouze nombreuse à La Voulte-sur-Rhône au XVIIIe siècle, dont un Jean Pierre né en 1783.
 - Contre : Ce Jean Pierre serait né à La Voulte, pas à Saint-Michel.
 
 À faire :
 
-- Chercher le mariage de Pierre Bretouze et de Louise Bastier, avant 1808, à Livron et dans les communes voisines.
-- Chercher le baptême vers 1785 à Saint-Michel-de-Chabrillanoux, aux Archives de l'Ardèche.
+- Lire l'acte de décès de Mathieu Bretouze à Livron, avant février 1805 : tables décennales, puis registre.
+- Chercher le baptême de Pierre, entre 1780 et 1785, à Saint-Michel-de-Chabrillanoux, et le mariage de ses parents, aux Archives de l'Ardèche.
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -150,6 +167,32 @@ De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La fam
 
 Les mots entre crochets sont incertains, […] marque un mot illisible.
 
+### 16 pluviôse an XIII (5 février 1805) : Mariage de Pierre Bretouze et de Louise Bastier
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L'an treize et le Seize Pluviose Pardevant Nous Jean [Peyre] adjoint au Maire, officier de l'Etat Civil de la commune de Livron […] Pierre Bretouze fils mineur, assisté de Marianne [Desenfants] Veuve de Mathieu Bretouze sa Mere seulement, son Pere étant décédé comme il est constaté par acte de décès délivré par nous, le quinze Pluviose present mois, et Louise Bastier fille majeure assistée de sa Mere seulement [née] Constance [Mezent] Veuve de Jean Pierre Bastier, son Pere étant décédé comme il est constaté par l'acte de décès délivré à la Voulte Departement de l'Ardeche le quatorze Pluviose an treize.
+
+Pierre Bretouze, mineur, fils de Mathieu, mort, et de Marianne [Desenfants], épouse Louise Bastier, majeure, fille de Jean Pierre, mort, et de Constance [Mezent]. Les mères consentent. Les époux ne savent pas signer.
+
+Pourquoi il compte : Nomme les parents des deux époux. L'acte de décès de Mathieu a été délivré à Livron : il doit être dans les registres de la commune.
+
+Doutes : Nom de la mère de l'époux : [Desenfants], écrit en deux morceaux. Nom de la mère de l'épouse : [Mezent]. L'acte ne dit pas où les époux sont nés.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 166, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) et avancer jusqu'à la vue 166.
+
+### 23 avril 1808 : Naissance de Jean Pierre Bretouze
+
+Livron-sur-Drôme. Lecture bonne.
+
+Le 23 avril 1808 à Livron, Jean Pierre Bretouze, cultivateur de 26 ans, déclare la naissance de son fils Jean Pierre, né le jour même à dix heures du matin de Louise Bastier, son épouse. Le père ne sait pas signer. Témoins : Charles Pourchaille, fabricant de bas, 41 ans, et Simon Morel, secrétaire de la mairie, 42 ans.
+
+Pourquoi il compte : Confirme les parents de Jean Pierre. Le père aurait 26 ans : né vers 1782, et non vers 1785.
+
+Doutes : Le père est nommé Jean Pierre, comme dans l'acte de mariage de décembre 1836.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 15, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/97b58fde-8776-4e1e-a567-062c1bd15bc5) et avancer jusqu'à la vue 15.
+
 ### 21 avril 1836 : Décès de Pierre Bretouze, époux de Louise Bastier
 
 Livron-sur-Drôme. Lecture bonne.
@@ -192,6 +235,20 @@ Source : Archives départementales de la Drôme, Mirmande, 2 Mi 900/R2, vue 60, 
 
 Suite : Archives départementales de la Drôme, Mirmande, 2 Mi 900/R2, vue 61, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/0efa5bb1-f47b-48fd-833e-418cff31f6dc) et avancer jusqu'à la vue 61.
 
+### 30 mars 1878 : Naissance d'Émile Joseph Bretouze
+
+Livron-sur-Drôme. Lecture sûre.
+
+> L'an mil huit cent soixante dix huit, et le trente mars à onze heures du matin […] A comparu Sieur Bretouze Joseph propriétaire cultivateur, agé de trente un ans domicilié sur la commune de Livron, lequel nous a déclaré que Emilie Courbier, son épouse, ménagère âgée de vingt neuf ans, demeurant avec lui est accouchée le vingt huit courant à dix heures du soir dans leur domicile conjugal situé quartier d[e] [Pommier] d'un enfant du sexe masculin qu'il nous a présenté, et auquel il a dit vouloir donner les prénoms de Emile Joseph.
+
+Joseph Bretouze, propriétaire cultivateur de 31 ans, déclare la naissance de son fils Émile Joseph, né le 28 mars à dix heures du soir d'Émilie Courbier, son épouse, 29 ans. Le père signe.
+
+Pourquoi il compte : Le père a 31 ans, l'âge exact de Louis Joseph. La marge donne le mariage du 4 avril 1902 et le décès à Montmeyran le 22 juillet 1948.
+
+Doutes : Le père est nommé Joseph, pas Louis Joseph. La mère a 29 ans selon l'acte, 27 selon son acte de mariage. Nom du quartier : [Pommier].
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 71, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7) et avancer jusqu'à la vue 71.
+
 ### 4 avril 1902 : Mariage d'Émile Joseph Bretouze et de Marie Victoire Flavie Imbert
 
 Livron-sur-Drôme. Lecture sûre.
@@ -229,3 +286,7 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | Mirmande, 2 Mi 900/R2 | 40, 59-61 | 1876 (début des naissances, mariages d'avril à juin) |
 | Livron-sur-Drôme, 2 Mi 1467/R1 | 81 | avril 1902 |
 | Livron-sur-Drôme, 4 E 5370 | 90, 91, 98 | 1912 (naissances de novembre et décembre) |
+| Livron-sur-Drôme, 2 Mi 878/R3 | 52, 71 | 1878 (naissance du 30 mars 1878) |
+| Livron-sur-Drôme, 5 Mi 66/R10 | 10, 15, 17 | 1808 (naissance du 23 avril 1808) |
+| Livron-sur-Drôme, table décennale | 17, 18 | an XI-1812 (table des mariages) |
+| Livron-sur-Drôme, 5 Mi 66/R9 | 105, 134, 159, 165-167 | an XIII (mariage du 16 pluviôse an XIII) |

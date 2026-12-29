@@ -18,7 +18,7 @@
       "pere": "bretouze-louis-joseph-1846",
       "mere": "courbier-emilie-1850",
       "niveau": "probable",
-      "actes": ["mariage-1902-bretouze-imbert"],
+      "actes": ["mariage-1902-bretouze-imbert", "naissance-1878-emile"],
       "documents_de_la_page": [],
       "confirme": false
     },
@@ -58,7 +58,7 @@
       "pere": "bretouze-pierre-d1836",
       "mere": "bastier-louise",
       "niveau": "prouvé",
-      "actes": ["mariage-1836-bretouze-favet", "deces-1836-bretouze"],
+      "actes": ["naissance-1808-jean-pierre", "mariage-1836-bretouze-favet", "deces-1836-bretouze"],
       "documents_de_la_page": [],
       "confirme": false
     },
@@ -71,25 +71,49 @@
       "actes": ["mariage-1836-bretouze-favet"],
       "documents_de_la_page": [],
       "confirme": false
+    },
+    {
+      "id": "bretouze-pierre-d1836",
+      "enfant": "bretouze-pierre-d1836",
+      "pere": "bretouze-mathieu",
+      "mere": "desenfants-marianne",
+      "niveau": "prouvé",
+      "actes": ["mariage-1805-bretouze-bastier"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bastier-louise",
+      "enfant": "bastier-louise",
+      "pere": "bastier-jean-pierre",
+      "mere": "mezent-constance",
+      "niveau": "prouvé",
+      "actes": ["mariage-1805-bretouze-bastier"],
+      "documents_de_la_page": [],
+      "confirme": false
     }
   ],
   "rapprochements": [
     {
       "id": "joseph-louis-joseph",
-      "question": "Joseph Bretouze, père du marié de 1902, est-il Louis Joseph, marié à Mirmande en 1876 ?",
+      "question": "Joseph Bretouze, père d'Émile Joseph, est-il Louis Joseph, marié à Mirmande en 1876 ?",
       "personne_a": "bretouze-emile-1878",
       "personne_b": "bretouze-louis-joseph-1846",
       "niveau": "probable",
       "pour": [
+        "Le père a 31 ans dans l'acte du 30 mars 1878 : exactement l'âge de Louis Joseph, né le 7 décembre 1846.",
         "L'épouse porte le même nom, Émilie Courbier, et sait signer dans les deux actes.",
         "Louis Joseph vit à Livron, et Émile Joseph y naît moins de deux ans après ce mariage.",
         "Plusieurs arbres en ligne donnent la même filiation, sans qu'on les ait vérifiés."
       ],
-      "contre": ["L'acte de 1902 dit Joseph, pas Louis Joseph."],
-      "actes": ["mariage-1876-bretouze-courbier", "mariage-1902-bretouze-imbert"],
+      "contre": [
+        "Les actes de 1878 et de 1902 disent Joseph, pas Louis Joseph.",
+        "En 1878 la mère a 29 ans selon l'acte ; Marie Émilie Courbier en avait 27."
+      ],
+      "actes": ["mariage-1876-bretouze-courbier", "mariage-1902-bretouze-imbert", "naissance-1878-emile"],
       "documents_de_la_page": [],
       "confirme": false,
-      "consequence": "L'acte de naissance d'Émile Joseph, le 28 mars 1878 à Livron, peut le prouver."
+      "consequence": "Il reste au responsable à confirmer ce lien. L'acte de naissance de 1878 le renforce sans nommer Louis."
     }
   ]
 }

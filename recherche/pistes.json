@@ -24,35 +24,40 @@
       "question": "Émile Joseph Bretouze est-il bien le fils de Louis Joseph et de Marie Émilie Courbier ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Très probable. L'acte de 1902 appelle son père Joseph.",
+      "reponse_actuelle": "Presque certain. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph. En attente de la confirmation du responsable.",
       "candidats": [],
-      "indices_pour": [],
-      "indices_contre": [],
-      "actes_lus": ["mariage-1902-bretouze-imbert", "mariage-1876-bretouze-courbier"],
+      "indices_pour": ["L'âge du père en 1878."],
+      "indices_contre": ["L'âge de la mère : 29 ans dans l'acte, 27 attendus."],
+      "actes_lus": ["mariage-1902-bretouze-imbert", "mariage-1876-bretouze-courbier", "naissance-1878-emile"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
-        { "texte": "Lire l'acte de naissance du 28 mars 1878 à Livron, registre 1877-1888." }
+        { "texte": "Demander la confirmation du responsable." }
       ]
     },
     {
       "id": "origine-ardeche",
-      "question": "Qui sont les parents du Pierre Bretouze mort à Livron en 1836 ?",
+      "question": "D'où viennent Mathieu Bretouze et Marianne [Desenfants], parents de Pierre ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Il est né vers 1785 à « St Michel (Ardèche) ». Ses fils ne savaient pas nommer ses parents.",
+      "reponse_actuelle": "Le mariage de 1805 à Livron nomme les parents de Pierre : Mathieu Bretouze, mort avant cette date, et Marianne [Desenfants]. Pierre est né à « St Michel (Ardèche) » selon son acte de décès.",
       "candidats": [],
       "indices_pour": [
         "Des arbres en ligne donnent une famille Bretouze nombreuse à La Voulte-sur-Rhône au XVIIIe siècle, dont un Jean Pierre né en 1783."
       ],
       "indices_contre": ["Ce Jean Pierre serait né à La Voulte, pas à Saint-Michel."],
-      "actes_lus": ["deces-1836-bretouze", "mariage-1836-bretouze-favet"],
+      "actes_lus": [
+        "deces-1836-bretouze",
+        "mariage-1836-bretouze-favet",
+        "mariage-1805-bretouze-bastier",
+        "naissance-1808-jean-pierre"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Chercher le mariage de Pierre Bretouze et de Louise Bastier, avant 1808, à Livron et dans les communes voisines."
+          "texte": "Lire l'acte de décès de Mathieu Bretouze à Livron, avant février 1805 : tables décennales, puis registre."
         },
         {
-          "texte": "Chercher le baptême vers 1785 à Saint-Michel-de-Chabrillanoux, aux Archives de l'Ardèche."
+          "texte": "Chercher le baptême de Pierre, entre 1780 et 1785, à Saint-Michel-de-Chabrillanoux, et le mariage de ses parents, aux Archives de l'Ardèche."
         }
       ]
     },
