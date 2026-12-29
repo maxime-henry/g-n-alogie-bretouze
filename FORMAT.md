@@ -62,7 +62,7 @@ Personne n'écrit où chacun vivait chaque année : `interface/presence.js` le d
 
 ## `site.json`
 
-`titre`, `sousTitre` et `description` de la page, `arbre` (nom du fichier GEDCOM), `familleDepart` (l'arbre que montre la page), `focus` (la lignée mise en avant : bleue sur la carte, filtre de la frise, fil de l'accueil), `branches` (une ligne à ajouter sous une branche de la page « Branches », par identifiant de branche), `prenoms` (les orthographes à réunir dans « En chiffres » : `"Jan": "Jean"`). Tout le reste de cette page se calcule.
+`titre`, `sousTitre` et `description` de la page, `arbre` (nom du fichier GEDCOM), `familleDepart` (l'arbre que montre la page), `focus` (la lignée mise en avant : bleue sur la carte, filtre de la frise, fil de l'accueil), `branches` (une ligne à ajouter sous une branche de la page « Branches », par identifiant de branche), `prenoms` (les orthographes à réunir dans « En chiffres » : `"Jan": "Jean"`), `motifs` (le dessin des cases d'ancêtres à trouver, par département où vivait leur enfant : `"Drôme": "lavande"`, `"Ardèche": "chataigne"` ; chaque dessin est un `symbol` d'`index.html`, `i-lavande` ; un département absent laisse la case nue). Tout le reste de cette page se calcule.
 
 ### « En chiffres »
 

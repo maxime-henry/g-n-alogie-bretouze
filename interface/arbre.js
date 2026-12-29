@@ -151,11 +151,19 @@ function dessineCase(n, trace) {
     + `${preuve === 'lien-a-prouver' ? `<path class="hachures" d="${trace}"/>` : ''}<path class="contour" d="${trace}"/></g>`;
 }
 
-/** Un ancêtre à trouver : une case vide, avec une hermine. */
-function dessineVide(g, a0, a1) {
-  const r = rayon(g) + ANNEAU / 2, [x, y] = polaire(r, (a0 + a1) / 2), t = Math.min(13, (a1 - a0) * r * 0.4);
+/** Le motif du pays où vivait l'enfant `n`, ou à défaut son propre enfant. `site.json` donne un motif par département. */
+function motifDe(n, motifs = etat.donnees.site.motifs ?? {}) {
+  for (; n >= 1; n >>= 1) {
+    const p = famille.cases.get(n), pays = p && etat.donnees.presence.departement(communeDe(p));
+    if (pays) return motifs[pays];
+  }
+}
+
+/** Un ancêtre à trouver, père ou mère de `n` : une case vide, avec le motif de son pays. */
+function dessineVide(n, g, a0, a1) {
+  const r = rayon(g) + ANNEAU / 2, [x, y] = polaire(r, (a0 + a1) / 2), t = Math.min(16, (a1 - a0) * r * 0.4), motif = t > 4 && motifDe(n);
   return `<path d="${part(rayon(g), rayon(g + 1), a0, a1)}"/>`
-    + (t > 4 ? `<use href="#i-hermine" x="${fixe(x - t / 3)}" y="${fixe(y - t / 2)}" width="${fixe(t * 2 / 3)}" height="${fixe(t)}"/>` : '');
+    + (motif ? `<use href="#i-${motif}" x="${fixe(x - t / 2)}" y="${fixe(y - t / 2)}" width="${fixe(t)}" height="${fixe(t)}"/>` : '');
 }
 
 function dessine() {
@@ -170,9 +178,9 @@ function dessine() {
   for (const [n, [a0, a1]] of angles) {
     const g = generation(n);
     if (g < 1) continue;
-    if (!famille.cases.has(n) && !famille.anonymes.has(n)) { vides += dessineVide(g, a0, a1); continue; }
+    if (!famille.cases.has(n) && !famille.anonymes.has(n)) { vides += dessineVide(n >> 1, g, a0, a1); continue; }
     cases += dessineCase(n, part(rayon(g), rayon(g + 1), a0, a1));
-    if (!angles.has(2 * n) && !angles.has(2 * n + 1)) vides += dessineVide(g + 1, a0, (a0 + a1) / 2) + dessineVide(g + 1, (a0 + a1) / 2, a1);
+    if (!angles.has(2 * n) && !angles.has(2 * n + 1)) vides += dessineVide(n, g + 1, a0, (a0 + a1) / 2) + dessineVide(n, g + 1, (a0 + a1) / 2, a1);
   }
   fond.innerHTML = `<defs><pattern id="hachures" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6"/></pattern><g id="arcs"></g></defs>`
     + `<g id="camera"><g class="cercles">${cercles}</g><g class="vides">${vides}</g><g class="cases">${cases}</g><path class="double"/><g class="noms"></g><g class="grands"></g></g>`;

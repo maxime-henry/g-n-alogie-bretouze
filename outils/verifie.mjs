@@ -11,7 +11,7 @@ import { PRUDENCE, retire } from '../interface/vivants.js';
 
 /* Les champs connus. Un autre nom est sans doute une faute de frappe : la page l'ignorerait sans rien dire. */
 const CHAMPS = {
-  site: 'titre description arbre familleDepart sousTitre focus branches prenoms recits',
+  site: 'titre description arbre familleDepart sousTitre focus branches prenoms recits motifs',
   familles: 'id titre nom designation teinte racine reunit lignees recit carte regions frise etapes chemin presences',
   personnes: 'preuve nomAffiche court datesAffichees ecriture texte enfantsConnus fratrie aChercher alias vivant',
   documents: 'id genre annee date titre lieu personnes familles image images page fond vignette texte aujourdhui note mots motDepart comparaison epoques legende lien lecture source',
@@ -103,6 +103,7 @@ export function verifie() {
   champs('site.json', d.site, 'site');
   existe.famille('site.json', d.site.familleDepart);
   existe.famille('site.json', d.site.focus);
+  for (const m of Object.values(d.site.motifs ?? {})) if (!fs.readFileSync(chemin('index.html'), 'utf8').includes(`id="i-${m}"`)) erreur('site.json', `le motif « ${m} » n'est pas dessiné dans index.html.`);
   if (d.accueil.image?.document) existe.document('accueil.json', d.accueil.image.document);
   for (const c of d.accueil.couches) {
     const ou = `accueil.json, ${c.annee}`;
