@@ -37,7 +37,7 @@
       "question": "D'où viennent les Bretouze, en Ardèche ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'après ses âges et son acte de décès. Le lieu exact et la paroisse de ses parents restent inconnus.",
+      "reponse_actuelle": "Pierre est né à « St Michel (Ardèche) » entre 1781 et 1785 environ, d'après ses âges et son acte de décès. L'acte de décès de Mathieu, son père, ne dit pas d'où il vient. Le lieu exact et la paroisse restent inconnus.",
       "candidats": [],
       "indices_pour": [
         "L'acte de décès de 1836 dit « St Michel (Ardèche) ».",
@@ -52,40 +52,50 @@
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet",
         "mariage-1805-bretouze-bastier",
-        "naissance-1808-jean-pierre"
+        "naissance-1808-jean-pierre",
+        "deces-1803-mathieu"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Commencer par le décès de Mathieu (question suivante) : l'acte peut nommer son lieu de naissance."
+          "texte": "Chercher Antoine Bretouze, vivant à Livron en 1807 (question « antoine-livron ») : son mariage ou son décès peut nommer une paroisse d'Ardèche."
         },
         {
-          "texte": "Ensuite, aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Aucun registre de l'Ardèche n'a encore été ouvert, et l'accès en ligne n'a pas été vérifié."
+          "texte": "Aux Archives de l'Ardèche : baptême de Pierre, 1780-1785, à Saint-Michel-de-Chabrillanoux, puis le mariage de ses parents. Aucun registre de l'Ardèche n'a encore été ouvert, et l'accès en ligne n'a pas été vérifié."
         }
       ]
     },
     {
       "id": "deces-mathieu",
-      "question": "Quand et où est mort Mathieu Bretouze, et d'où venait-il ?",
+      "question": "Quand et où est mort Mathieu Bretouze ?",
+      "priorite": "haute",
+      "statut": "résolue",
+      "reponse_actuelle": "À Livron, à minuit, d'après l'acte du 7 nivôse an XII (29 décembre 1803). Il demeurait à Giton et avait 76 ans, donc né vers 1727. L'acte ne dit pas d'où il venait : voir la question sur l'Ardèche.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": ["mariage-1805-bretouze-bastier", "deces-1803-mathieu"],
+      "documents_de_la_page": [],
+      "prochaines_etapes": []
+    },
+    {
+      "id": "antoine-livron",
+      "question": "Qui est Antoine Bretouze, cultivateur à Livron en 1807 ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Mort avant le 5 février 1805. Son acte de décès a été délivré par le maire de Livron le 15 pluviôse an XIII (4 février 1805) : c'est la date de la copie, pas forcément celle du décès.",
+      "reponse_actuelle": "Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. Peut-être le frère de Pierre, et un fils de Mathieu : hypothèse, pas prouvée.",
       "candidats": [],
-      "indices_pour": ["Un acte délivré à Livron : le décès doit être dans les registres de la commune."],
+      "indices_pour": ["Voir le rapprochement « jean-pierre-1807-pierre »."],
       "indices_contre": [],
-      "actes_lus": ["mariage-1805-bretouze-bastier"],
+      "actes_lus": ["deces-1807-jean-pierre"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Livron, table décennale an XI-1812 : lire la partie des décès, à la lettre B. Seules les vues 17 et 18, des mariages, ont été lues.",
+          "texte": "Naissance de l'enfant, vers décembre 1805 (an XIV) : lire la lettre B des naissances dans la table an XI-1812, puis l'acte dans 5 Mi 66/R9. Il nomme la mère : si c'est Louise Bastier, Antoine est le frère de Pierre ou son demi-frère.",
           "lien": "https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8"
         },
         {
-          "texte": "S'il y est : ouvrir l'acte dans le registre 1803-1807, 5 Mi 66/R9 (305 vues ; vues 105, 134, 159 et 165 à 167 déjà vues).",
-          "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl"
-        },
-        {
-          "texte": "S'il n'y est pas, il est mort avant septembre 1802 : chercher la table 1792-an X, puis les registres d'avant."
+          "texte": "Mariage ou décès d'Antoine à Livron, par les tables décennales. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23)."
         }
       ]
     },

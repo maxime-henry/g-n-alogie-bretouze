@@ -3,6 +3,46 @@
   "mode_d_emploi": "LISEZMOI.md",
   "actes": [
     {
+      "id": "deces-1803-mathieu",
+      "type": "décès",
+      "date": "1803-12-29",
+      "date_affichee": "7 nivôse an XII (29 décembre 1803)",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Décès de Mathieu Bretouze",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-mathieu" },
+        { "role": "épouse", "personne": "desenfants-marianne" },
+        { "role": "fils, déclarant", "personne": "bretouze-pierre-d1836" }
+      ],
+      "transcription": "Du Septieme Nivose an Douze de la Republique française acte de decès de mathieu Bretouze, decedé aujourdhui à minuit, Cultivateur demeurant à Giton agé de Soixante Seize ans mari de Marianne [desenfans], Sur la déclaration a moi faite par Pierre Bretouze qui a dit être son fils Cultivateur, et par Etienne Chambon Cultivateur qui a dit être voisin du deffunt, et n'ont Signé Pour ne savoir. Constaté Suivant la Loi par moi Jean Peyre adjoint au Maire de Livron faisant les fonctions d'officier Public de l'etat Civil Soussigné. Peyre",
+      "francais": "Mathieu Bretouze, cultivateur, demeurant à Giton, meurt à minuit, à 76 ans. Son fils Pierre et un voisin, Étienne Chambon, cultivateur, déclarent le décès. Ils ne savent pas signer.",
+      "interet": "Mathieu serait né vers 1727. La famille est déjà à Giton, où Pierre mourra en 1836. L'acte confirme le lien entre Pierre et Mathieu, et nomme l'épouse. Il ne dit rien du lieu de naissance ni des parents de Mathieu.",
+      "doutes": [
+        "La table décennale donne le 6 nivôse, l'acte est du 7 : « aujourd'hui à minuit » peut désigner la nuit du 6 au 7.",
+        "La fin du nom de l'épouse, [desenfans], est surchargée. Le début est net, écrit en un seul mot."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1803-1807",
+          "image": 114,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9"
+        },
+        {
+          "registre": "livron-tables-1802-1812",
+          "image": 22,
+          "page": "droite",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8/8bac82ad-5977-4908-85f9-1c404e501707"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["bretouze-pierre-d1836"]
+    },
+    {
       "id": "mariage-1805-bretouze-bastier",
       "type": "mariage",
       "date": "1805-02-05",
@@ -38,6 +78,36 @@
       "scans": [],
       "document_de_la_page": null,
       "filiations": ["bretouze-pierre-d1836", "bastier-louise"]
+    },
+    {
+      "id": "deces-1807-jean-pierre",
+      "type": "décès",
+      "date": "1807-10-03",
+      "date_affichee": "3 octobre 1807",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Décès de Jean Pierre Bretouze, 22 mois",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-jean-pierre-1805" },
+        { "role": "père, déclarant", "personne": "bretouze-jean-pierre-livron-1807" },
+        { "role": "oncle, déclarant", "personne": "bretouze-antoine-livron-1807" }
+      ],
+      "transcription": "L'an Mille huit Cent Sept et le trois octobre à Dix heures du Matin […] Sont Comparu Jean Pierre Bretouze, et antoine Bretouze Cultivateurs Domiciliés à Livron, lesquels nous ont Déclaré que Jean Pierre Bretouze agé de Vingt deux Mois, fils audit Jean Pierre, et neveu d'antoine, est decedé Ce Jourdhui à Cinq heures du Matin, dans la Maison de Son Pere, et n'ont lesdits Déclarants Signés […] Pour ne Savoir.",
+      "francais": "Jean Pierre Bretouze, 22 mois, meurt dans la maison de son père, aussi nommé Jean Pierre. Le père et Antoine Bretouze, oncle de l'enfant, tous deux cultivateurs à Livron, déclarent le décès. Ils ne savent pas signer.",
+      "interet": "Un Antoine Bretouze vit à Livron en 1807. Si le père est notre Pierre, Antoine est sans doute son frère, donc une nouvelle voie vers l'origine de la famille.",
+      "doutes": ["La mère n'est pas nommée : rien ne prouve que le père soit Pierre, époux de Louise Bastier."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1803-1807",
+          "image": 303,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/26e285ca-a31e-44df-9538-bb4c95cc02e0"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
     },
     {
       "id": "naissance-1808-jean-pierre",
