@@ -35,15 +35,21 @@
     },
     {
       "registre": "livron-tables-1802-1812",
-      "images": "2-4, 17, 18, 22-24",
+      "images": "2-4, 17, 18, 22-26",
       "periode": "an XI-1812",
-      "note": "mariages ; décès à la lettre B, de l'an XI à novembre 1810. Naissances à la lettre B : rien entre pluviôse an XI (fin de la vue 2) et juillet 1806 (début de la vue 3), une page semble manquer"
+      "note": "mariages ; décès aux lettres A (fin), B, C et D, de l'an XI à 1812. Naissances à la lettre B : rien entre pluviôse an XI (fin de la vue 2) et juillet 1806 (début de la vue 3), une page semble manquer ; la vue 4 seulement parcourue"
     },
     {
       "registre": "livron-1803-1807",
-      "images": "80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 190, 196-198, 200, 298, 302, 303",
+      "images": "80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 190, 196-198, 200, 292, 298, 301-303",
       "periode": "an XII à 1807",
-      "note": "décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114 ; naissances de brumaire et frimaire an XIV aux vues 196 à 198, de janvier 1806 à la vue 200"
+      "note": "décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114. Les décès de 1807 commencent à la vue 292. Lieu-dit : « Champagna », commune de Livron (décès de Jean Rolland, vue 114, à gauche). Curiosité : entre fin août et début octobre 1807, beaucoup de défunts sont des enfants de moins de deux ans. Naissances de brumaire et frimaire an XIV aux vues 196 à 198, de janvier 1806 à la vue 200. Lieu-dit : Giton, où la famille demeure de 1803 à 1836, dit « domaine » en 1805. Curiosité : Étienne Chambon, voisin de Mathieu, déclare deux morts en deux jours, les 7 et 8 nivôse an XII (vue 114)"
+    },
+    {
+      "registre": "livron-tables-1813-1822",
+      "images": "24-28",
+      "periode": "1813-1822",
+      "note": "décès à la lettre B, du courant de 1813 à 1822 (le début, vue 23, reste à lire), et à la lettre D en entier. Bretouze : Jean et Pierre, tous deux le 17 janvier 1816, et Pierre, le 27 février 1821"
     }
   ],
   "mentions": []

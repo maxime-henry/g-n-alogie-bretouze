@@ -151,7 +151,8 @@ Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très
 À faire :
 
 - Mariage d'Antoine : lire la lettre B des mariages dans la table an XI-1812 (vues 17 et 18, déjà lues pour Pierre seulement), puis les tables suivantes. Son acte de mariage nommerait ses parents. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
-- Décès d'Antoine à Livron, par les tables d'après 1812. Il n'est pas parmi les décès à la lettre B de l'an XI à novembre 1810 (vues 22 et 23).
+- Décès d'Antoine à Livron. Aucun décès à son nom de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822. Deux Bretouze, Jean et Pierre, y meurent le même jour, le 17 janvier 1816, et un Pierre le 27 février 1821 : lire ces actes, qui peuvent nommer leurs parents. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p)
+- Naissance d'un enfant Bretouze, Louis ou Louise, en juillet 1811 (table an XI-1812, vue 4, page de droite, première ligne) : lire l'acte dans 5 Mi 66/R10. Il dira s'il est de Pierre, ou d'un autre couple comme celui d'Antoine. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx)
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -170,15 +171,20 @@ Mariage retenu à Montoison, le 20 mai 1936, d'après la marge de l'acte de nais
 
 Ouverte. Priorité moyenne.
 
-Lecture incertaine : « d[es] enfants », en deux morceaux, sous une tache de l'acte de 1805. Elle est veuve et vivante en février 1805.
+Desenfants, ou Desenfans, selon toute apparence. « desenfans » en un mot dans le décès de Mathieu (1803), « des enfants » en deux mots dans le mariage de Pierre (1805). L'orthographe à retenir attend la confirmation du responsable. Ses parents, son origine et son décès restent inconnus.
 
-- Contre : Aucun autre acte lu ne la nomme.
+- Pour : Deux actes différents, à treize mois d'écart, donnent le même nom.
+- Pour : La relecture agrandie de l'acte de 1805 donne nettement « des enfants », sans autre lecture plausible.
+- Contre : Les deux actes sont écrits par le même adjoint, Jean Peyre : il a pu noter deux fois le nom comme il l'entendait.
+- Contre : La fin du nom est surchargée dans l'acte de 1803.
+- Contre : Aucun décès Desenfants à la lettre D des tables de Livron, de l'an XI à 1822. Elle a pu mourir ailleurs, plus tard, ou être inscrite sous un autre nom.
 
 À faire :
 
-- Comparer avec l'acte de décès de Mathieu, qui devrait nommer son épouse.
-- Chercher son décès à Livron après février 1805, dans la partie des décès de la table an XI-1812. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
-- Relire au besoin l'acte de 1805 : 5 Mi 66/R9, vue 166, page de droite, 4e et 5e lignes. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb)
+- Chercher le mariage d'Antoine Bretouze (question « antoine-livron ») : s'il est le fils de Mathieu, l'acte nomme aussi sa mère, peut-être sous une autre orthographe et avec un lieu.
+- En Ardèche, chercher le mariage Bretouze-Desenfants avant 1785 environ, autour de Saint-Michel-de-Chabrillanoux et de La Voulte, sous Desenfants, Desenfans, Dezenfans ou Enfant.
+- Lire la vue 23 de la table 1813-1822 (début des décès à la lettre B), au cas où elle serait inscrite sous Bretouze, puis la table 1823-1832. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p)
+- Chercher le nom sur Geneanet : l'index demande une connexion, il n'a pas pu être consulté le 29 décembre 2026.
 
 ### Qui sont les parents de Marie Arthaud ?
 
@@ -260,7 +266,7 @@ Pierre Bretouze, mineur, fils de Mathieu, mort, et de Marianne [Desenfants], ép
 
 Pourquoi il compte : Nomme les parents des deux époux. L'acte de décès de Mathieu a été délivré à Livron : il doit être dans les registres de la commune.
 
-Doutes : Nom de la mère de l'époux : [Desenfants], écrit en deux morceaux. Nom de la mère de l'épouse : [Mezent]. L'acte ne dit pas où les époux sont nés.
+Doutes : Nom de la mère de l'époux : « des enfants », écrit en deux mots. L'acte de 1803 donne [desenfans], en un mot. Nom de la mère de l'épouse : [Mezent]. L'acte ne dit pas où les époux sont nés.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 166, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) et avancer jusqu'à la vue 166.
 
@@ -397,5 +403,6 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | Livron-sur-Drôme, 4 E 5370 | 90, 91, 98 | 1912 (naissances de novembre et décembre) |
 | Livron-sur-Drôme, 2 Mi 878/R3 | 52, 71 | 1878 (naissance du 30 mars 1878) |
 | Livron-sur-Drôme, 5 Mi 66/R10 | 10, 15, 17 | 1808 (naissance du 23 avril 1808) |
-| Livron-sur-Drôme, table décennale | 2-4, 17, 18, 22-24 | an XI-1812 (mariages ; décès à la lettre B, de l'an XI à novembre 1810. Naissances à la lettre B : rien entre pluviôse an XI (fin de la vue 2) et juillet 1806 (début de la vue 3), une page semble manquer) |
-| Livron-sur-Drôme, 5 Mi 66/R9 | 80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 190, 196-198, 200, 298, 302, 303 | an XII à 1807 (décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114 ; naissances de brumaire et frimaire an XIV aux vues 196 à 198, de janvier 1806 à la vue 200) |
+| Livron-sur-Drôme, table décennale | 2-4, 17, 18, 22-26 | an XI-1812 (mariages ; décès aux lettres A (fin), B, C et D, de l'an XI à 1812. Naissances à la lettre B : rien entre pluviôse an XI (fin de la vue 2) et juillet 1806 (début de la vue 3), une page semble manquer ; la vue 4 seulement parcourue) |
+| Livron-sur-Drôme, 5 Mi 66/R9 | 80, 92, 100, 105, 109, 112, 114, 134, 159, 165-167, 190, 196-198, 200, 292, 298, 301-303 | an XII à 1807 (décès du 7 nivôse an XII et du 3 octobre 1807, mariage du 16 pluviôse an XIII. Repères : décès de vendémiaire an XII à la vue 109, de nivôse à la vue 114. Les décès de 1807 commencent à la vue 292. Lieu-dit : « Champagna », commune de Livron (décès de Jean Rolland, vue 114, à gauche). Curiosité : entre fin août et début octobre 1807, beaucoup de défunts sont des enfants de moins de deux ans. Naissances de brumaire et frimaire an XIV aux vues 196 à 198, de janvier 1806 à la vue 200. Lieu-dit : Giton, où la famille demeure de 1803 à 1836, dit « domaine » en 1805. Curiosité : Étienne Chambon, voisin de Mathieu, déclare deux morts en deux jours, les 7 et 8 nivôse an XII (vue 114)) |
+| Livron-sur-Drôme, table décennale | 24-28 | 1813-1822 (décès à la lettre B, du courant de 1813 à 1822 (le début, vue 23, reste à lire), et à la lettre D en entier. Bretouze : Jean et Pierre, tous deux le 17 janvier 1816, et Pierre, le 27 février 1821) |
