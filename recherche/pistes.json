@@ -238,6 +238,39 @@
           "texte": "Retrouver les délibérations du conseil municipal pour les dates exactes. Liste : https://www.montmeyran.fr/commune/histoire-et-patrimoine/les-maires/"
         }
       ]
+    },
+    {
+      "id": "situer-giton",
+      "question": "Où étaient le domaine de Giton et celui du [Couol], à Livron ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », près du Rhône ; [Couol] serait « Couthiol », au nord du bourg.",
+      "candidats": [],
+      "indices_pour": [
+        "Jeton est un lieu-dit habité de Livron (IGN, 44.8057, 4.8113), déjà sur la carte de 1950, à 700 m environ des Petits Robins où naît Martial en 1912. Giton et Jeton se prononcent presque pareil.",
+        "Couthiol est un lieu-dit habité de Livron (IGN, 44.7845, 4.8417). La carte de Cassini écrit à cet endroit un nom lu « Couthole »."
+      ],
+      "indices_contre": [
+        "Aucun « Giton » dans les noms de lieux de l'IGN autour de Livron, ni sur les extraits de Cassini et d'état-major regardés.",
+        "Le nom écrit près de Jeton sur la carte d'état-major est différent, et mal lisible.",
+        "Pour [Couol], la lecture de l'acte de 1836 est elle-même incertaine."
+      ],
+      "actes_lus": [
+        "deces-1803-mathieu",
+        "naissance-1805-jean-pierre",
+        "deces-1836-bretouze",
+        "mariage-1836-bretouze-favet"
+      ],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "Chercher Giton dans le cadastre ancien de Livron (premier plan en 1809, d'après la commune) et dans son état des sections, aux Archives de la Drôme."
+        },
+        {
+          "texte": "Chercher Giton et Jeton dans le Dictionnaire topographique de la Drôme de J. Brun-Durand (1891), pas encore ouvert."
+        },
+        { "texte": "Relire le nom [Couol] dans l'acte de 1836, en pensant à Couthiol." }
+      ]
     }
   ]
 }

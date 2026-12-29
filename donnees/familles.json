@@ -5,7 +5,7 @@
     "nom": "Bretouze",
     "teinte": "bleu",
     "racine": ["martial-joseph-bretouze-1912", "marie-arthaud"],
-    "regions": ["France", "Drôme"],
+    "regions": ["France", "Drôme", "Ardèche"],
     "carte": "rhone",
     "designation": "la famille Bretouze",
     "recit": "recits/bretouze.json"

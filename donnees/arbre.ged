@@ -10,10 +10,10 @@
 1 SEX M
 1 BIRT
 2 DATE 20 NOV 1912
-2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 3 MAP
-4 LATI N44.7912
-4 LONG E4.8257
+4 LATI N44.8014
+4 LONG E4.8182
 1 DEAT
 2 DATE 1989
 2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
@@ -36,7 +36,10 @@
 1 REFN emile-joseph-bretouze-1878
 1 BIRT
 2 DATE 28 MAR 1878
-2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+2 PLAC Pommier, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7790
+4 LONG E4.7763
 1 DEAT
 2 DATE 22 JUL 1948
 2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
@@ -228,6 +231,9 @@
 1 MARR
 2 DATE 4 APR 1902
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7912
+4 LONG E4.8257
 0 @F3@ FAM
 1 HUSB @I5@
 1 WIFE @I6@

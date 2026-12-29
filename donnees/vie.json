@@ -1,5 +1,45 @@
 {
   "titre": "La vie quotidienne",
-  "chapeau": "Ce que vivaient les ancêtres, au fil des registres.",
-  "chapitres": []
+  "chapeau": "Ce que vivaient les ancêtres et leurs voisins.",
+  "chapitres": [
+    {
+      "id": "livron",
+      "titre": "À Livron, autour des Bretouze",
+      "court": "Livron",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Ces faits touchent la commune, pas la famille. Les Bretouze y vivent au moins de 1803 à 1912."
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Un tapage pour un ouvrier du pont",
+          "date": "9 décembre 1771, Livron",
+          "texte": "Les habitants font un charivari, un concert de casseroles et de cris, à un journalier du chantier du pont.",
+          "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron »"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "L'arbre de la Liberté",
+          "date": "17 juin 1792, Livron",
+          "texte": "La commune plante un orme. Il tient presque deux siècles : on l'abat en 1988, et un tilleul le remplace l'année suivante.",
+          "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron »"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Le télégraphe sur la colline",
+          "date": "début du XIXe siècle, Livron",
+          "texte": "Un télégraphe Chappe, à bras articulés, relaie les messages entre Paris et Toulon. Un lieu-dit de Livron s'appelle encore le Télégraphe.",
+          "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron » ; IGN, BD Topo"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "La tour du Diable",
+          "date": "1211, Livron",
+          "texte": "Gervais de Tilbury rapporte déjà des récits étranges sur cette tour. En 1623, le roi fait raser les murailles de Livron, mais elle est épargnée.",
+          "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron »"
+        }
+      ]
+    }
+  ]
 }

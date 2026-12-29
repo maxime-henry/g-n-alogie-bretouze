@@ -39,5 +39,35 @@
     "lat": 44.7965,
     "lon": 4.9419,
     "familles": ["bretouze"]
+  },
+  "petits-robins": {
+    "nom": "Les Petits Robins",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.8014,
+    "lon": 4.8182,
+    "texte": "[[personne:martial-joseph-bretouze-1912|Martial]] y naît le 20 novembre 1912. « Les Robins » figurent déjà sur la carte de Cassini, au XVIIIe siècle.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "pommier": {
+    "nom": "Pommier",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.779,
+    "lon": 4.7763,
+    "texte": "[[personne:emile-joseph-bretouze-1878|Émile]] y naît le 28 mars 1878. Le quartier est au bord du Rhône, près de l'embouchure de la Drôme. Une maison y porte les marques des crues de 1856 et de 1896.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "fougeres": {
+    "nom": "Les Fougères",
+    "commune": "Mirmande",
+    "genre": "hameau",
+    "lat": 44.6946,
+    "lon": 4.8177,
+    "texte": "Les parents de [[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] y vivent en 1876, au mariage de leur fille.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
   }
 }

@@ -1,1 +1,38 @@
-{ "titre": "Curiosités", "themes": [], "curiosites": [] }
+{
+  "titre": "Curiosités",
+  "themes": [["fleuve","Le fleuve"], ["guerre","La guerre"]],
+  "curiosites": [
+    {
+      "id": "crue-pommier",
+      "annee": 1856,
+      "date": "31 mai 1856, Livron",
+      "titre": "La maison qui se souvient des crues",
+      "theme": "fleuve",
+      "qui": "Le quartier de la famille",
+      "famille": true,
+      "personnes": ["emile-joseph-bretouze-1878"],
+      "note": "Au quartier [[lieu:pommier|Pommier]], une maison garde les marques du Rhône. En 1856, l'eau est montée à 1,70 m au-dessus du sol de référence. Elle est revenue le 1er novembre 1896. Émile est né dans ce quartier en 1878, entre les deux crues. On ne sait pas dans quelle maison. La carte montre le quartier, écrit « Pomier », au bord du fleuve.",
+      "image": { "fichier": "curiosites/pommier-etat-major.webp", "largeur": 720, "hauteur": 540 },
+      "source": {
+        "texte": "Plateforme nationale des repères de crues ; carte d'état-major, IGN, Géoplateforme",
+        "lien": "https://www.reperesdecrues.developpement-durable.gouv.fr/export/554445/repere"
+      }
+    },
+    {
+      "id": "combat-pont-1815",
+      "annee": 1815,
+      "date": "2 avril 1815, Livron",
+      "titre": "Une demi-heure de bataille au pont",
+      "theme": "guerre",
+      "qui": "La commune",
+      "famille": false,
+      "personnes": [],
+      "note": "Royalistes et partisans de Napoléon se battent pour passer la Drôme. Trois cents hommes traversent la rivière à gué, au-dessus du village. Selon les récits, les royalistes font 300 ou 800 prisonniers. Trois semaines plus tard, le 24 avril, Napoléon passe à Livron. Les actes montrent [[personne:pierre-bretouze-1785|Pierre Bretouze]] à Livron en 1808 et en 1836.",
+      "image": { "fichier": "curiosites/livron-cassini.webp", "largeur": 720, "hauteur": 540 },
+      "source": {
+        "texte": "Ville de Livron-sur-Drôme, « Livron Infos » n° 69, 2015 ; carte de Cassini, BnF et IGN, Géoplateforme",
+        "lien": "https://www.livron-sur-drome.fr/upload/elfinder/publication/documents/Livron-infos-2015/livron-info-69.pdf"
+      }
+    }
+  ]
+}

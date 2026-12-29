@@ -1,0 +1,52 @@
+# L'époque, les lieux-dits, les curiosités
+
+Relevé le 29 décembre 2026. Les dates sont dans `donnees/histoire.json`, les curiosités dans `donnees/curiosites.json` et `donnees/vie.json`. Ici : d'où elles viennent, et ce qui reste à vérifier. Ce sont des sources de seconde main, sauf les repères de crues.
+
+## D'où viennent les dates
+
+| Date | Fait | Source |
+|---|---|---|
+| 1767, 1771, 1792 | Pont, charivari, arbre de la Liberté | [Ville de Livron, brochure « Haut-Livron »](https://www.livron-sur-drome.fr/upload/elfinder/DecouvrirLivron/BrochureHautLivron.pdf) |
+| 1789 | Grande Peur, 20 juillet au 6 août | [Universalis](https://www.universalis.fr/encyclopedie/grande-peur/) |
+| 1790 | Départements : décret du 26 février ; la Drôme, 4 mars | [FranceArchives](https://francearchives.gouv.fr/article/256318841), [Geneawiki](https://fr.geneawiki.com/wiki/Historique_de_la_Drôme) |
+| 1792 | État civil et divorce | [Vie publique](https://www.vie-publique.fr/eclairage/24161-mariage-divorce-et-autorite-parentale-deux-siecles-devolution). Le jour, 20 septembre, est à recouper |
+| 1804 | Consentement au mariage, articles 148 et 149 | [Code civil de 1804, Wikisource](https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Livre_I,_Titre_V). Le jour, 21 mars, est à recouper |
+| 2 avril 1815 | Combat du pont de Livron | Brochure ci-dessus, et [Livron Infos n° 69](https://www.livron-sur-drome.fr/upload/elfinder/publication/documents/Livron-infos-2015/livron-info-69.pdf). Le nombre de prisonniers varie : 300 ou 800 |
+| Décembre 1851 | Soulèvement, colonne de Loriol, 1 600 arrestations | [Geneawiki](https://fr.geneawiki.com/wiki/Les_insurg%C3%A9s_de_1851) |
+| 1853, 1865 | Récolte de cocons, pébrine | [Meer](https://www.meer.com/fr/66091-pasteur-combat-la-maladie-des-vers-a-soie). Chiffres à recouper |
+| 1854 | Gare de Livron | [Webzine voyage](https://webzine.voyage/train/drome/gare-livron/). Jour non trouvé, source fragile |
+| 31 mai 1856 | Crue du Rhône, quartier Pommier | [Repères de crues](https://www.reperesdecrues.developpement-durable.gouv.fr/export/554445/repere) |
+| 1er novembre 1896 | Crue du Rhône, même maison | [Repères de crues](https://www.reperesdecrues.developpement-durable.gouv.fr/export/562302/repere) |
+| 1860 | Saulce séparée de Mirmande | [Geneawiki](https://fr.geneawiki.com/wiki/26185_-_Mirmande) |
+| 1862, août 1944 | Ligne Livron-Privas, viaduc de La Voulte | [Inventaire du patrimoine, Auvergne-Rhône-Alpes](https://patrimoine.auvergnerhonealpes.fr/dossier/pdf/35537c03-cf16-4819-b4cb-8461a0d06b78/pont-ferroviaire-dit-viaduc-de-la-voulte-detruit.pdf) |
+| 1863 | Phylloxéra à Roquemaure | [Inrae](https://www.Inrae.fr/sites/default/files/pdf/Extraits-AgroMots_PagesPhylloxera.pdf) |
+| 28 mars 1882 | École obligatoire | [Texte de la loi](https://mjp.univ-perp.fr/france/1882enseignement.htm) |
+| 1920 | Livron devient Livron-sur-Drôme | [Geneawiki](https://fr.geneawiki.com/wiki/26165_-_Livron-sur-Drôme) |
+| Mai et juin 1936 | Front populaire | [Hérodote](https://www.herodote.net/3_mai_1936-evenement-19360503.php) |
+| 16-17 août 1944 | Pont de Livron | Brochure ci-dessus, et [Geneawiki](https://fr.geneawiki.com/wiki/26165_-_Livron-sur-Dr%C3%B4me_-_H%C3%A9ros_de_guerre) |
+| Autres dates nationales | 1789 à 1981 | [Cours et fiches](https://cours-et-fiches.com/dates-cles-histoire-de-france/) |
+
+## Les lieux-dits
+
+| Nom dans l'acte | Commune | Acte | Aujourd'hui |
+|---|---|---|---|
+| Petits Robins | Livron | 1912, naissance de Martial | Les Petits Robins, 44.8014, 4.8182. « Les Robins » sur la carte de Cassini |
+| [Pommier] | Livron | 1878, naissance d'Émile | Pommier, 44.7790, 4.7763, au bord du Rhône. « Pomier » sur la carte d'état-major |
+| Fougères | Mirmande | 1876, mariage de Louis Joseph | Les Fougères, 44.6946, 4.8177. Un autre lieu du même nom est à Livron |
+| Giton | Livron | 1803, 1805, 1836 | **Pas situé.** Peut-être Jeton, 44.8057, 4.8113 : hypothèse, voir la piste `situer-giton` |
+| [Couol] | Livron | 1836, mariage de Jean Pierre | **Pas situé.** Peut-être Couthiol, 44.7845, 4.8417 : hypothèse |
+| Champagna | Livron | 1803, décès d'un voisin | « Champagna » sur la carte de Cassini, au nord du bourg |
+
+Coordonnées : IGN, BD Topo, Géoplateforme.
+
+## Des chiffres pour situer
+
+- Livron ([Geneawiki](https://fr.geneawiki.com/wiki/26165_-_Livron-sur-Drôme)) : 2 352 habitants en 1806, 3 457 en 1836, 4 034 en 1846, 4 386 en 1876, 3 905 en 1911.
+- Mirmande : 1 061 en 1876. Chanéac ([Geneawiki](https://fr.geneawiki.com/wiki/07054_-_Chan%C3%A9ac)) : 898 en 1876, 931 en 1901.
+
+## Pistes
+
+- **Drôme, 1851** : chercher un Bretouze parmi les personnes arrêtées. Aucun fichier nominatif n'a été ouvert.
+- **Soie** : où travaillait Flavie Imbert en 1902 ? Le recensement de Livron de 1901 ou de 1906 pourrait nommer son employeur.
+- **1914-1918** : le registre matricule d'Émile Joseph, classe 1898, aux Archives de la Drôme.
+- **1940** : retrouver le parcours du 11e régiment de zouaves. Rien de sûr trouvé en ligne ; voir la piste `carnet-de-captivite`.

@@ -262,6 +262,24 @@ D'après un article du journal Le Crestois de mars 2015, cité dans un arbre en 
 
 - Retrouver l'article, et demander à la famille si le carnet peut être montré.
 
+### Où étaient le domaine de Giton et celui du [Couol], à Livron ?
+
+Ouverte. Priorité moyenne.
+
+Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », près du Rhône ; [Couol] serait « Couthiol », au nord du bourg.
+
+- Pour : Jeton est un lieu-dit habité de Livron (IGN, 44.8057, 4.8113), déjà sur la carte de 1950, à 700 m environ des Petits Robins où naît Martial en 1912. Giton et Jeton se prononcent presque pareil.
+- Pour : Couthiol est un lieu-dit habité de Livron (IGN, 44.7845, 4.8417). La carte de Cassini écrit à cet endroit un nom lu « Couthole ».
+- Contre : Aucun « Giton » dans les noms de lieux de l'IGN autour de Livron, ni sur les extraits de Cassini et d'état-major regardés.
+- Contre : Le nom écrit près de Jeton sur la carte d'état-major est différent, et mal lisible.
+- Contre : Pour [Couol], la lecture de l'acte de 1836 est elle-même incertaine.
+
+À faire :
+
+- Chercher Giton dans le cadastre ancien de Livron (premier plan en 1809, d'après la commune) et dans son état des sections, aux Archives de la Drôme.
+- Chercher Giton et Jeton dans le Dictionnaire topographique de la Drôme de J. Brun-Durand (1891), pas encore ouvert.
+- Relire le nom [Couol] dans l'acte de 1836, en pensant à Couthiol.
+
 ### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
 
 Résolue. Priorité basse.
@@ -412,7 +430,7 @@ Joseph Bretouze, propriétaire cultivateur de 31 ans, déclare la naissance de s
 
 Pourquoi il compte : Le père a 31 ans, l'âge exact de Louis Joseph. La marge donne le mariage du 4 avril 1902 et le décès à Montmeyran le 22 juillet 1948.
 
-Doutes : Le père est nommé Joseph, pas Louis Joseph. La mère a 29 ans selon l'acte, 27 selon son acte de mariage. Nom du quartier : [Pommier].
+Doutes : Le père est nommé Joseph, pas Louis Joseph. La mère a 29 ans selon l'acte, 27 selon son acte de mariage. Nom du quartier : [Pommier] ; un quartier Pommier existe bien à Livron, au bord du Rhône (IGN).
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 71, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7) et avancer jusqu'à la vue 71.
 
