@@ -253,7 +253,7 @@
       "indices_contre": [
         "Aucun « Giton » dans les noms de lieux de l'IGN autour de Livron, ni sur les extraits de Cassini et d'état-major regardés.",
         "Le nom écrit près de Jeton sur la carte d'état-major est différent, et mal lisible.",
-        "Pour [Couol], la lecture de l'acte de 1836 est elle-même incertaine."
+        "Relu le 29 décembre 2026 : l'acte de 1836 dit bien « Giton ». L'autre nom se lit plutôt « Couol », sans le « th » de Couthiol."
       ],
       "actes_lus": [
         "deces-1803-mathieu",
@@ -268,8 +268,7 @@
         },
         {
           "texte": "Chercher Giton et Jeton dans le Dictionnaire topographique de la Drôme de J. Brun-Durand (1891), pas encore ouvert."
-        },
-        { "texte": "Relire le nom [Couol] dans l'acte de 1836, en pensant à Couthiol." }
+        }
       ]
     }
   ]

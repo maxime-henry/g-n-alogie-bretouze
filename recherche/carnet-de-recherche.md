@@ -272,13 +272,12 @@ Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », pr
 - Pour : Couthiol est un lieu-dit habité de Livron (IGN, 44.7845, 4.8417). La carte de Cassini écrit à cet endroit un nom lu « Couthole ».
 - Contre : Aucun « Giton » dans les noms de lieux de l'IGN autour de Livron, ni sur les extraits de Cassini et d'état-major regardés.
 - Contre : Le nom écrit près de Jeton sur la carte d'état-major est différent, et mal lisible.
-- Contre : Pour [Couol], la lecture de l'acte de 1836 est elle-même incertaine.
+- Contre : Relu le 29 décembre 2026 : l'acte de 1836 dit bien « Giton ». L'autre nom se lit plutôt « Couol », sans le « th » de Couthiol.
 
 À faire :
 
 - Chercher Giton dans le cadastre ancien de Livron (premier plan en 1809, d'après la commune) et dans son état des sections, aux Archives de la Drôme.
 - Chercher Giton et Jeton dans le Dictionnaire topographique de la Drôme de J. Brun-Durand (1891), pas encore ouvert.
-- Relire le nom [Couol] dans l'acte de 1836, en pensant à Couthiol.
 
 ### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
 
