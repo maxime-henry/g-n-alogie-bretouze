@@ -10,7 +10,7 @@ let choix = 'tout', derniere = null;
 export const autour = a => `<aside class="autour"><small>${ecrit(majuscule(a.date))}</small><h4>${ecrit(a.titre)}</h4><p>${enrichi(a.texte)}</p>${a.image ? `<img loading="lazy" decoding="async" src="${image(a.image.fichier)}" width="${a.image.largeur}" height="${a.image.hauteur}" alt="${ecrit(a.titre)}">` : ''}
   <p class="source">${ecrit(a.source)}.${a.lien ? ` <a href="${ecrit(a.lien)}" target="_blank" rel="noopener">Ouvrir la source</a>` : ''}</p></aside>`;
 
-const carte = c => `<article class="trouvaille curiosite"><a href="#c-${c.id}" aria-label="${ecrit(`Ouvrir : ${c.titre}`)}"><img loading="lazy" decoding="async" src="${image(c.image.fichier)}" width="${c.image.largeur}" height="${c.image.hauteur}" alt=""></a>
+const carte = c => `<article class="trouvaille curiosite">${c.image ? `<a href="#c-${c.id}" aria-label="${ecrit(`Ouvrir : ${c.titre}`)}"><img loading="lazy" decoding="async" src="${image(c.image.fichier)}" width="${c.image.largeur}" height="${c.image.hauteur}" alt=""></a>` : ''}
   <div><small>${ecrit(majuscule(c.date))}<span>${ecrit(c.qui)}</span></small><h3><a href="#c-${c.id}">${ecrit(c.titre)}</a></h3><p>${enrichi(c.note)}</p>
   ${c.autour ? `<details class="repli"><summary>${ecrit(c.autour.titre)}</summary>${autour(c.autour)}</details>` : ''}</div></article>`;
 
@@ -18,7 +18,7 @@ const garde = (c, filtre) => filtre === 'tout' || (filtre === 'famille' ? c.fami
 
 /** Deux colonnes sur un grand écran : chaque carte va dans la moins remplie, et l'ordre du temps reste à peu près lisible. */
 function mur(liste) {
-  const poids = c => Math.min(0.75, c.image.hauteur / c.image.largeur) * 480 + 190 + c.note.length * 0.55, colonnes = [[], []], hauts = [0, 0];
+  const poids = c => (c.image ? Math.min(0.75, c.image.hauteur / c.image.largeur) * 480 : 0) + 190 + c.note.length * 0.55, colonnes = [[], []], hauts = [0, 0];
   for (const c of liste) {
     const i = hauts[0] <= hauts[1] ? 0 : 1;
     colonnes[i].push(c);

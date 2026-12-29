@@ -796,6 +796,281 @@
       "filiations": ["bretouze-jean-pierre-1808"]
     },
     {
+      "id": "naissance-1811-louise",
+      "type": "naissance",
+      "date": "1811-07-21",
+      "date_affichee": "21 juillet 1811",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Louise Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-louise-1811" },
+        { "role": "père", "personne": "bretouze-pierre-d1836" },
+        { "role": "mère", "personne": "bastier-louise" }
+      ],
+      "transcription": "L’an Mille huit Cent onze et le Vingt Cinq Juillet a deux heures après midy […] Est Comparu Sr. Pierre Bretouze agé de Vingt sept ans Cultivateur domicilié à Livron lequel nous à presenté un Enfant du Sexe feminin Né le Vingt un du Courant à Sept heures du matin de lui déclarant et de Louise Bastier Son Epouse […] le prenom de Louise […] en presence des Sieurs Charles Janoyer agé de quarante quatre ans Cordonnier et Simon Morel agé de quarante Six ans Secretaire de la mairie […] non le Declarant pour ne savoir",
+      "francais": "Louise naît le 21 juillet 1811 à sept heures du matin, fille de Pierre Bretouze, 27 ans, et de Louise Bastier. Son père ne signe pas.",
+      "interet": "Première fille connue de Pierre et de Louise.",
+      "doutes": [],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1808-1812",
+          "image": 190,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/0163571c-920f-4b13-8408-5aceab56bfbe"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1811-louise",
+      "filiations": ["bretouze-louise-1811"]
+    },
+    {
+      "id": "mariage-1811-metifiot-bretouze",
+      "type": "mariage",
+      "date": "1811-09-03",
+      "date_affichee": "3 septembre 1811",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Marie Bretouze épouse Jean François Metiffiot",
+      "personnes": [
+        { "role": "épouse", "personne": "bretouze-marie-1786" },
+        { "role": "époux", "personne": "metifiot-jean-francois" },
+        { "role": "père de l’épouse", "personne": "bretouze-mathieu" },
+        { "role": "mère de l’épouse", "personne": "desenfants-marianne" }
+      ],
+      "transcription": "L’an Mille huit Cent onze, et le trois septembre […] Sont Comparu, Jean françois Metiffiot agé de Vingt six ans né à Loriol, Cultivateur, habitant à Livron, fils de Jean Claude Metiffiot Cultivateur habitant à Loriol, et de deffunte Catherine Jursu, décédée audit Loriol […] et Marie Bretouze, née à Lavoulte département de l’ardeche, agée de Vingt Cinq ans, fille majeure de feu Mathieu Bretouze decedé à Livron, et de Vivante Marianne desenfants, ici presente et consentante, habitante à Livron […] non les parties Contractantes ni leur pere et mere pour ne savoir.",
+      "francais": "Marie Bretouze, 25 ans, née à La Voulte (Ardèche), fille de feu Mathieu et de Marianne Desenfants, épouse Jean François Metiffiot, 26 ans, cultivateur, né à Loriol. Ni les mariés ni les parents ne savent signer. Le métier à l’époque est écrit « Cultivateur ».",
+      "interet": "C’est la sœur de Pierre : l’acte dit sa naissance à La Voulte et confirme les noms de ses parents.",
+      "doutes": ["Le nom du marié se lit « Metiffiot »."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1808-1812",
+          "image": 204,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/c9cc9549-e536-4489-8582-52016a478a3e"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1811-metifiot-bretouze",
+      "filiations": ["bretouze-marie-1786"]
+    },
+    {
+      "id": "naissance-1812-jeanne-favet",
+      "type": "naissance",
+      "date": "1812-03-02",
+      "date_affichee": "2 mars 1812",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Jeanne Favet",
+      "personnes": [
+        { "role": "enfant", "personne": "favet-jeanne-1812" },
+        { "role": "père", "personne": "favet-francois" },
+        { "role": "mère", "personne": "liou-marie" }
+      ],
+      "transcription": "L’an Mille huit Cent Douze et le deux mars a [trois] heures apres midy […] est comparu françois favet agé de trente Six ans cultivateur domicilié à Livron lequel nous a présenté un enfant du Sexe feminin né ce Jourdhui à huit heures du matin de lui declarant et de Marie [Lioux] Son Epouse […] le prenom de Jeanne […] ainsi que le declarant. favet",
+      "francais": "Jeanne naît le 2 mars 1812 à huit heures du matin, fille de François Favet, 36 ans, qui signe, et de Marie Lioux.",
+      "interet": "Il corrige la date de naissance de Jeanne : le mariage de 1836 disait 12 mars, l’acte de naissance et la table décennale disent 2 mars.",
+      "doutes": ["Le nom de la mère se lit « Lioux » ou « Liou »."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1808-1812",
+          "image": 233,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/5d104152-0ba5-4e65-a737-e40644bc0088"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1812-jeanne-favet",
+      "filiations": []
+    },
+    {
+      "id": "naissance-1813-marie",
+      "type": "naissance",
+      "date": "1813-12-02",
+      "date_affichee": "2 décembre 1813",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Marie Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-marie-1813" },
+        { "role": "père", "personne": "bretouze-pierre-d1836" },
+        { "role": "mère", "personne": "bastier-louise" }
+      ],
+      "transcription": "L’an mil huit Cent treize et le deux decembre a Midy […] est Comparu Jean Pierre Bretouze agé de trente ans Cultivateur domicilié à Livron lequel nous à presenté un Enfant du Sexe feminin né ce Jourdhui à deux heures du Matin de lui declarant et de louise Bastier son Epouse auquel Il a declaré Vouloir donner le prenom de Marie […] Jean louis Marchand agé de trente ans, tailleur d’habits et Simon Morel agé de quarante Sept ans […] non le declarant pour ne savoir",
+      "francais": "Marie naît le 2 décembre 1813 à deux heures du matin. Le père est écrit « Jean Pierre » Bretouze, 30 ans.",
+      "interet": "Le père est appelé Jean Pierre : Pierre porte bien les deux prénoms selon les actes.",
+      "doutes": [],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1813-1817",
+          "image": 25,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/7edff49b-0d3c-4540-b676-cd91dfc9d8d2"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1813-marie",
+      "filiations": ["bretouze-marie-1813"]
+    },
+    {
+      "id": "naissance-1816-jumeaux",
+      "type": "naissance",
+      "date": "1816-01-16",
+      "date_affichee": "16 janvier 1816",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance des jumeaux Pierre et Jean",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-pierre-1816" },
+        { "role": "enfant", "personne": "bretouze-jean-1816" },
+        { "role": "père", "personne": "bretouze-pierre-d1836" },
+        { "role": "mère", "personne": "bastier-louise" }
+      ],
+      "transcription": "L’an Mil huit Cent Seize et le Seize Janvier a onze heures du matin […] Est Comparu Pierre Bretouze agé de trente Deux ans Cultivateur […] deux Enfants du Sexe Masculin, nés Cejourdhui a trois heures et à quatre heures du Matin de lui declarant et de Louise Bastier son Epouse […] Celui né à trois heures de Pierre et Celui né a quatre heures de Jean […] Simon Morel agé de cinquante ans et Claude Rasclard agé de trente Cinq ans militaire Retraité",
+      "francais": "Louise accouche de deux garçons le 16 janvier 1816 : Pierre à trois heures, Jean à quatre heures.",
+      "interet": "Des jumeaux.",
+      "doutes": [],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1813-1817",
+          "image": 234,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/744abcac-b6e7-4819-aed4-45c387e4e1cc"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1816-jumeaux",
+      "filiations": ["bretouze-pierre-1816", "bretouze-jean-1816"]
+    },
+    {
+      "id": "deces-1816-jumeaux",
+      "type": "deces",
+      "date": "1816-01-17",
+      "date_affichee": "17 janvier 1816",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Mort des jumeaux Jean et Pierre, à un jour",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-jean-1816" },
+        { "role": "défunt", "personne": "bretouze-pierre-1816" },
+        { "role": "père", "personne": "bretouze-pierre-d1836" },
+        { "role": "mère", "personne": "bastier-louise" }
+      ],
+      "transcription": "L’an Mil huit Cent Seize et le Dix Sept Janvier à huit heures du Matin […] Sont Comparus Pierre Bretouze, agé de trente deux ans, et Etienne Chambon agé de Cinquante ans, Cultivateurs […] que Jean Bretouze agé d’un Jour, fils dudit Pierre et de Louise Bastier est decedé Cejourdhui à trois heures du matin dans la Maison d’habitation de Son dit Père Située près le hameau des Robins Commune de Livron […]\nL’an mil huit Cent Seize et le Dix Sept Janvier à neuf heures du Matin […] Pierre Bretouze agé de trente Deux ans, et Jean Louis Gratot agé de Cinquante quatre ans Cultivateurs […] que Pierre Bretouze agé d’un Jour fils dudit Pierre et de Louise Bastier est decedé Cejourdhui à huit heure et demie du Matin […]",
+      "francais": "Jean meurt à trois heures du matin, Pierre à huit heures et demie, le lendemain de leur naissance, dans la maison près du hameau des Robins.",
+      "interet": "La famille habite alors près des Robins, le quartier où Martial naît en 1912.",
+      "doutes": [],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1813-1817",
+          "image": 285,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/c67f59b1-ea13-4845-a930-6abac3f17634"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "deces-1816-jumeaux",
+      "filiations": []
+    },
+    {
+      "id": "mariage-1820-eveque-bretouze",
+      "type": "mariage",
+      "date": "1820-09-25",
+      "date_affichee": "25 septembre 1820",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Marie Magdeleine Bretouze épouse Jean Louis Évêque",
+      "personnes": [
+        { "role": "époux", "personne": "eveque-jean-louis" },
+        { "role": "épouse", "personne": "bretouze-marie-magdeleine-1800" },
+        { "role": "père de l’épouse", "personne": "bretouze-jean-pommeau" },
+        { "role": "mère de l’épouse", "personne": "reboul-marguerite" }
+      ],
+      "transcription": "L’an mille huit Cent Vingt et le Vingt-Cinq du mois de septembre […] Jean Louis Évêque, âgé de Vingt Sept ans, cultivateur, domicilié sur la commune de Roche sur-Grane […] et demoiselle Marie Magdelaine Bretouze, âgée de Vingt ans […] fille majeure de Jean Bretouze, cultivateur ici présent et consentant, et de Marguerite Reboul […] née au domaine de pommeau commune de Livron le Trente et un Janvier mille huit Cent, demeurant au domaine de pommeau",
+      "francais": "Marie Magdeleine, 20 ans, née et demeurant à Pommeau, épouse Jean Louis Évêque, 27 ans, cultivateur à La Roche-sur-Grane. Le marié jure ignorer le lieu de décès de ses grands-parents.",
+      "interet": "Le seul mariage d’une Bretouze trouvé à Livron entre 1813 et 1822.",
+      "doutes": [],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1818-1822",
+          "image": 233,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/g5znxw92v310/1db81874-e83f-495d-8b15-fb3e3bc2675b"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1820-eveque-bretouze",
+      "filiations": ["bretouze-marie-magdeleine-1800"]
+    },
+    {
+      "id": "jugement-1820-marie-magdeleine",
+      "type": "autre",
+      "date": "1820-10-14",
+      "date_affichee": "Transcrit le 14 octobre 1820",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Jugement qui établit la naissance de Marie Magdeleine Bretouze (1800)",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-marie-magdeleine-1800" },
+        { "role": "père", "personne": "bretouze-jean-pommeau" },
+        { "role": "mère", "personne": "reboul-marguerite" },
+        { "role": "témoin", "personne": "bretouze-anne-marie-bastier-temoin" },
+        { "role": "témoin", "personne": "bastier-jean-temoin" }
+      ],
+      "transcription": "[Extrait : jugement du 18 septembre 1820 transcrit le 14 octobre 1820, acte n° 69, non transcrit mot à mot.]",
+      "francais": "Un jugement établit que Marie Magdeleine Bretouze, fille de Jean Bretouze, granger de M. Dupin, et de Marguerite Reboul, est née le 31 janvier 1800 au domaine de Pommeau, à Livron. Parmi les sept témoins : « Jean Bastier, cultivateur, 56 ans » et « Marie Anne Bretouze femme Bastier, 48 ans ».",
+      "interet": "Des Bretouze sont à Livron dès janvier 1800, au domaine de Pommeau.",
+      "doutes": ["Texte résumé, pas transcrit : à reprendre."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1818-1822",
+          "image": 200,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/g5znxw92v310/75973dde-142c-4fdd-8b76-0caa57b222ef"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "deces-1821-pierre",
+      "type": "deces",
+      "date": "1821-02-27",
+      "date_affichee": "27 février 1821",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Mort de Pierre Bretouze, 85 ans, à Pommeau",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-pierre-d1821" },
+        { "role": "déclarant", "personne": "bastier-jean-temoin" }
+      ],
+      "transcription": "L’an mil huit Cent Vingt-un et le Vingt-Sept du mois de Fevrier […] Sont Comparus les Sieurs Jean Bastier cultivateur, âgé de Cinquante-Cinq ans et Etienne Lezai, maréchal ferrant âgé de Vingt-Six […] que Pierre Bretouze Cultivateur, âgé de quatre-Vingt Cinq ans, Veuf de Magdelaine Nas, Beau-père dudit Bastier et Voisin dudit Lezai, est décédé hier à quatre heures du soir, à son domicile au Domaine de pommeau Commune dudit Livron […] s’étant déclaré illitérés",
+      "francais": "Pierre Bretouze, 85 ans, veuf de Magdeleine Nas et beau-père de Jean Bastier, meurt le 26 février 1821 à Pommeau.",
+      "interet": "Il relie les Bretouze de Pommeau à la famille Bastier mariée à La Voulte en 1794 : c’est sans doute le même Pierre, peut-être le frère de Mathieu (à confirmer).",
+      "doutes": ["Le lien de parenté avec Mathieu n’est pas confirmé."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1818-1822",
+          "image": 311,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/g5znxw92v310/2e3f587f-fe9d-4611-9f33-1bbaf0141114"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "deces-1821-pierre",
+      "filiations": []
+    },
+    {
       "id": "deces-1836-bretouze",
       "type": "décès",
       "date": "1836-04-21",

@@ -127,12 +127,12 @@
       "prenom": "Jeanne",
       "nom": "Favet",
       "sexe": "F",
-      "naissance": "12 mars 1812, Livron-sur-Drôme",
+      "naissance": "2 mars 1812, Livron-sur-Drôme",
       "deces": null,
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Elle ne sait pas signer.",
-      "actes": ["mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
+      "actes": ["naissance-1812-jeanne-favet", "mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
     },
     {
       "id": "bretouze-pierre-d1836",
@@ -149,6 +149,10 @@
         "mariage-1805-bretouze-bastier",
         "naissance-1805-jean-pierre",
         "naissance-1808-jean-pierre",
+        "naissance-1811-louise",
+        "naissance-1813-marie",
+        "naissance-1816-jumeaux",
+        "deces-1816-jumeaux",
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet"
       ]
@@ -167,6 +171,10 @@
         "mariage-1805-bretouze-bastier",
         "naissance-1805-jean-pierre",
         "naissance-1808-jean-pierre",
+        "naissance-1811-louise",
+        "naissance-1813-marie",
+        "naissance-1816-jumeaux",
+        "deces-1816-jumeaux",
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet"
       ]
@@ -181,7 +189,7 @@
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Cultivateur, vivant en décembre 1836. Il signe.",
-      "actes": ["mariage-1836-bretouze-favet"]
+      "actes": ["naissance-1812-jeanne-favet", "mariage-1836-bretouze-favet"]
     },
     {
       "id": "liou-marie",
@@ -193,7 +201,7 @@
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Nom de lecture incertaine.",
-      "actes": ["mariage-1836-bretouze-favet"]
+      "actes": ["naissance-1812-jeanne-favet", "mariage-1836-bretouze-favet"]
     },
     {
       "id": "bretouze-mathieu",
@@ -216,7 +224,8 @@
         "bapteme-1789-marianne-giton",
         "bapteme-1790-jacques",
         "deces-1803-mathieu",
-        "mariage-1805-bretouze-bastier"
+        "mariage-1805-bretouze-bastier",
+        "mariage-1811-metifiot-bretouze"
       ]
     },
     {
@@ -278,7 +287,8 @@
         "bapteme-1789-marianne-giton",
         "bapteme-1790-jacques",
         "deces-1803-mathieu",
-        "mariage-1805-bretouze-bastier"
+        "mariage-1805-bretouze-bastier",
+        "mariage-1811-metifiot-bretouze"
       ]
     },
     {
@@ -615,10 +625,10 @@
       "sexe": "F",
       "naissance": "15 juillet 1786, Saint-Michel, La Voulte-sur-Rhône",
       "deces": null,
-      "lieux": ["Saint-Michel, La Voulte-sur-Rhône"],
+      "lieux": ["Saint-Michel, La Voulte-sur-Rhône", "La Voulte-sur-Rhône", "Livron-sur-Drôme"],
       "variantes": [],
-      "note": "",
-      "actes": ["bapteme-1786-marie"]
+      "note": "Mariée à Livron en 1811 à Jean François Metiffiot.",
+      "actes": ["bapteme-1786-marie", "mariage-1811-metifiot-bretouze"]
     },
     {
       "id": "bretouze-marianne-1789",
@@ -643,6 +653,150 @@
       "variantes": [],
       "note": "",
       "actes": ["bapteme-1790-jacques"]
+    },
+    {
+      "id": "metifiot-jean-francois",
+      "prenom": "Jean François",
+      "nom": "Metiffiot",
+      "sexe": "M",
+      "naissance": "vers 1785, Loriol",
+      "deces": null,
+      "lieux": ["Loriol", "Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Cultivateur.",
+      "actes": ["mariage-1811-metifiot-bretouze"]
+    },
+    {
+      "id": "bretouze-louise-1811",
+      "prenom": "Louise",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "21 juillet 1811, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1811-louise"]
+    },
+    {
+      "id": "bretouze-marie-1813",
+      "prenom": "Marie",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "2 décembre 1813, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1813-marie"]
+    },
+    {
+      "id": "bretouze-pierre-1816",
+      "prenom": "Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "16 janvier 1816, Livron-sur-Drôme",
+      "deces": "17 janvier 1816, près du hameau des Robins",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1816-jumeaux", "deces-1816-jumeaux"]
+    },
+    {
+      "id": "bretouze-jean-1816",
+      "prenom": "Jean",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "16 janvier 1816, Livron-sur-Drôme",
+      "deces": "17 janvier 1816, près du hameau des Robins",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1816-jumeaux", "deces-1816-jumeaux"]
+    },
+    {
+      "id": "bretouze-pierre-d1821",
+      "prenom": "Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1736",
+      "deces": "26 février 1821, Livron-sur-Drôme, domaine de Pommeau",
+      "lieux": ["Livron-sur-Drôme, domaine de Pommeau"],
+      "variantes": [],
+      "note": "Veuf de Magdelaine Nas, beau-père de Jean Bastier.",
+      "actes": ["deces-1821-pierre"]
+    },
+    {
+      "id": "bretouze-jean-pommeau",
+      "prenom": "Jean",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme, domaine de Pommeau"],
+      "variantes": [],
+      "note": "Granger de M. Dupin à Pommeau en 1800.",
+      "actes": ["mariage-1820-eveque-bretouze", "jugement-1820-marie-magdeleine"]
+    },
+    {
+      "id": "reboul-marguerite",
+      "prenom": "Marguerite",
+      "nom": "Reboul",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1820-eveque-bretouze", "jugement-1820-marie-magdeleine"]
+    },
+    {
+      "id": "bretouze-marie-magdeleine-1800",
+      "prenom": "Marie Magdeleine",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "31 janvier 1800, Livron-sur-Drôme, domaine de Pommeau",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme, domaine de Pommeau"],
+      "variantes": [],
+      "note": "Mariée en 1820 à Jean Louis Évêque.",
+      "actes": ["mariage-1820-eveque-bretouze", "jugement-1820-marie-magdeleine"]
+    },
+    {
+      "id": "eveque-jean-louis",
+      "prenom": "Jean Louis",
+      "nom": "Évêque",
+      "sexe": "M",
+      "naissance": "25 octobre 1793, La Roche-sur-Grane",
+      "deces": null,
+      "lieux": ["La Roche-sur-Grane"],
+      "variantes": [],
+      "note": "Cultivateur.",
+      "actes": ["mariage-1820-eveque-bretouze"]
+    },
+    {
+      "id": "bastier-jean-temoin",
+      "prenom": "Jean",
+      "nom": "Bastier",
+      "sexe": "M",
+      "naissance": "vers 1765",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Témoin en 1820 et déclarant en 1821, sans doute Jean Charles Bastier (marié à La Voulte en 1794).",
+      "actes": ["jugement-1820-marie-magdeleine", "deces-1821-pierre"]
+    },
+    {
+      "id": "bretouze-anne-marie-bastier-temoin",
+      "prenom": "Marie Anne",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "vers 1772",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Femme Bastier, témoin en 1820, sans doute Anne Marie Bretouse (mariée en 1794).",
+      "actes": ["jugement-1820-marie-magdeleine"]
     }
   ]
 }

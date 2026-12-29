@@ -21,7 +21,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Fils de Mathieu Bretouze et de Marianne Desenfants, né à « St Michel (Ardèche) » : le domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Un Jean Pierre, fils du même couple, y naît le 12 février 1783. C'est sans doute lui, mais ce n'est pas encore confirmé. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton en 1836.",
-    "enfantsConnus": "Jean Pierre, né en 1808, et Pierre, né vers 1811."
+    "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés et morts en janvier 1816. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808)."
   },
   "louise-bastier": {
     "preuve": "acte",
@@ -33,15 +33,15 @@
   "marie-liou": {
     "preuve": "acte",
     "vivant": false,
-    "aChercher": "L'orthographe de son nom, difficile à lire dans l'acte de 1836."
+    "aChercher": "Son nom s'écrit « Lioux » dans l'acte de 1812 et « Liou » dans celui de 1836. Son mariage avec François Favet n'est pas à Livron."
   },
   "mathieu-bretouze": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Laboureur au domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Il épouse Marguerite Usson le 24 janvier 1769, le jour où son frère et sa sœur se marient aussi. Veuf en 1778, il épouse Marianne Desenfants en juin 1779. La famille passe le Rhône : elle est à la grange de Giton en mars 1789. Il y meurt fin décembre 1803, à 76 ans d'après l'acte.",
     "aChercher": "Son baptême. Il serait né vers 1727 ou vers 1732, selon les actes.",
-    "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas.",
-    "enfantsConnus": "Avec Marianne : Antoine (1779), Marie Catherine (1781-1782), Jean Pierre (1783), Marie (1786), Marianne (1789, morte le lendemain) et Jacques (1790)."
+    "enfantsConnus": "Avec Marianne : Antoine (1779), Marie Catherine (1781-1782), Jean Pierre (1783), Marie (1786, mariée à Livron en 1811 à Jean François Metiffiot), Marianne (1789, morte le lendemain) et Jacques (1790).",
+    "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas."
   },
   "marianne-desenfants": {
     "preuve": "acte",

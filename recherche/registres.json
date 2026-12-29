@@ -107,6 +107,83 @@
       "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/1",
       "periode_affichee": "1761-1772 (paroisse catholique)"
     },
+    "livron-1813-1817": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "5 Mi 66/R11",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv",
+      "periode_affichee": "1813-1817"
+    },
+    "livron-1818-1822": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "5 Mi 66/R12",
+      "lien": "https://archives.ladrome.fr/ark:/24626/g5znxw92v310",
+      "periode_affichee": "1818-1822"
+    },
+    "livron-tables-1792-1802": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/2gpr0sxqwzk8",
+      "periode_affichee": "1792-an X"
+    },
+    "livron-tables-1823-1832": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct",
+      "periode_affichee": "1823-1832"
+    },
+    "livron-tables-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/l1sbxwfph63m",
+      "periode_affichee": "1833-1842"
+    },
+    "livron-tables-1843-1852": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/c1vqgmwh5643",
+      "periode_affichee": "1843-1852"
+    },
+    "livron-tables-1853-1862": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/2qnh9tmd0l41",
+      "periode_affichee": "1853-1862"
+    },
+    "livron-tables-1863-1872": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/8ndsfp5gc0l9",
+      "periode_affichee": "1863-1872"
+    },
+    "livron-tables-1873-1882": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/2cj7qk8nzpvt",
+      "periode_affichee": "1873-1882"
+    },
+    "livron-tables-1883-1892": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/7p1b2zr0vqnw",
+      "periode_affichee": "1883-1892"
+    },
+    "livron-tables-1893-1902": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/mg1fx5vkbhdw",
+      "periode_affichee": "1893-1902"
+    },
     "la-voulte-bms-1773-1782": {
       "depot": "Archives départementales de l'Ardèche",
       "commune": "La Voulte-sur-Rhône",

@@ -42,7 +42,7 @@ export function imagesUtiles({ documents, cartes, vie, accueil, curiosites }, re
   }
   for (const r of [vie, ...Object.values(recits)]) for (const c of r.chapitres) for (const b of c.blocs) liste.push(b.image?.fichier);
   for (const c of accueil.couches) liste.push(c.image?.fichier);
-  for (const c of curiosites.curiosites) liste.push(c.image.fichier, c.page?.fichier, c.autour?.image?.fichier);
+  for (const c of curiosites.curiosites) liste.push(c.image?.fichier, c.page?.fichier, c.autour?.image?.fichier);
   return new Set(liste.filter(Boolean));
 }
 

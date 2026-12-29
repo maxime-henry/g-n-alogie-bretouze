@@ -60,7 +60,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Jean Pierre Bretouze | entre 1781 et 1785 environ, Saint-Michel (Ardèche) | 21 avril 1836, Livron-sur-Drôme, quartier de Giton | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb), [1803](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9) |
 | Marie Catherine Bretouze | 12 juillet 1781, Saint-Michel, La Voulte-sur-Rhône | 20 avril 1782, Saint-Michel, La Voulte-sur-Rhône | prouvé | [1781](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/243) |
 | Jean Pierre Bretouze | 12 février 1783, Saint-Michel, La Voulte-sur-Rhône |  | prouvé | [1783](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/3) |
-| Marie Bretouze | 15 juillet 1786, Saint-Michel, La Voulte-sur-Rhône |  | prouvé | [1786](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/95) |
+| Marie Bretouze | 15 juillet 1786, Saint-Michel, La Voulte-sur-Rhône |  | prouvé | [1786](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/95), [1811](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/c9cc9549-e536-4489-8582-52016a478a3e) |
 | Marianne Bretouze | 19 mars 1789, grange de Giton | 20 mars 1789 | prouvé | [1789](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/185) |
 | Jacques Bretouze | 18 octobre 1790, domaine de [Donzol] |  | prouvé | [1790](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/221) |
 
@@ -70,18 +70,28 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Jean Jacques Chauvet | 26 octobre 1790, îles de La Voulte, côté Dauphiné |  | prouvé | [1790](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/222) |
 
+### Jean Bretouze et Marguerite Reboul
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Magdeleine Bretouze | 31 janvier 1800, Livron-sur-Drôme, domaine de Pommeau |  | prouvé | [1820](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/1db81874-e83f-495d-8b15-fb3e3bc2675b) |
+
 ### Jean Pierre Bretouze et Louise Bastier
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Jean Pierre Bretouze | 27 novembre 1805 (6 frimaire an XIV), Livron-sur-Drôme, domaine de Giton | sans doute le 3 octobre 1807, Livron-sur-Drôme | prouvé | [1805](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/0af5a565-1edd-4241-a4cc-4ab8778c9c33) |
 | Jean Pierre Bretouze | 23 avril 1808, Livron-sur-Drôme |  | prouvé | [1808](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/97b58fde-8776-4e1e-a567-062c1bd15bc5), [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016), [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/65cf2a64-ff48-431a-907e-9d5875876ff5) |
+| Louise Bretouze | 21 juillet 1811, Livron-sur-Drôme |  | prouvé | [1811](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/0163571c-920f-4b13-8408-5aceab56bfbe) |
+| Marie Bretouze | 2 décembre 1813, Livron-sur-Drôme |  | prouvé | [1813](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/7edff49b-0d3c-4540-b676-cd91dfc9d8d2) |
+| Pierre Bretouze | 16 janvier 1816, Livron-sur-Drôme | 17 janvier 1816, près du hameau des Robins | prouvé | [1816](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/744abcac-b6e7-4819-aed4-45c387e4e1cc) |
+| Jean Bretouze | 16 janvier 1816, Livron-sur-Drôme | 17 janvier 1816, près du hameau des Robins | prouvé | [1816](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/744abcac-b6e7-4819-aed4-45c387e4e1cc) |
 
 ### François Favet et Marie [Liou]
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Jeanne Favet | 12 mars 1812, Livron-sur-Drôme |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) |
+| Jeanne Favet | 2 mars 1812, Livron-sur-Drôme |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) |
 
 ### Jean Pierre Bretouze et Jeanne Favet
 
@@ -155,6 +165,14 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Pour : Antoine de Livron est l'oncle probable d'un fils de Pierre, lui-même fils de Mathieu.
 - Contre : L'acte de 1807 ne donne ni son âge ni ses parents.
 - Antoine serait le frère aîné de Pierre.
+
+**Le Pierre Bretouze mort à Pommeau en 1821 est-il le Pierre Bretouse de La Voulte, père d’Anne Marie ?** (probable)
+
+- Pour : Il est veuf de Magdelaine Nas, la femme du Pierre de La Voulte.
+- Pour : Il est le beau-père de Jean Bastier, et Anne Marie Bretouse a épousé Jean Charles Bastier.
+- Pour : Pierre, frère de Mathieu, épouse Magdelaine Nas en 1769 (registre de La Voulte).
+- Contre : Aucun acte lu ne dit sa naissance.
+- Pierre, sans doute le frère de Mathieu, est mort à Livron en 1821. Confirmation du responsable à obtenir.
 
 **Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?** (piste)
 
@@ -238,16 +256,14 @@ Résolue. Priorité haute.
 
 Ouverte. Priorité haute.
 
-Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé.
+Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé. Aucun mariage d’Antoine à Livron de 1792 à 1822 (tables lues). Aucun Bretouze à Livron de 1792 à l’an X dans les tables.
 
 - Pour : Voir le rapprochement « jean-pierre-1807-pierre ».
 - Pour : Un Antoine, fils de Mathieu et de Marianne Desenfants, est baptisé à La Voulte le 21 septembre 1779.
 
 À faire :
 
-- Mariage d'Antoine : lire la lettre B des mariages dans la table an XI-1812 (vues 17 et 18, déjà lues pour Pierre seulement), puis les tables suivantes. Son acte de mariage nommerait ses parents. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8)
-- Décès d'Antoine à Livron. Aucun décès à son nom de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822. Deux Bretouze, Jean et Pierre, y meurent le même jour, le 17 janvier 1816, et un Pierre le 27 février 1821 : lire ces actes, qui peuvent nommer leurs parents. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p)
-- Naissance d'un enfant Bretouze, Louis ou Louise, en juillet 1811 (table an XI-1812, vue 4, page de droite, première ligne) : lire l'acte dans 5 Mi 66/R10. Il dira s'il est de Pierre, ou d'un autre couple comme celui d'Antoine. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx)
+- Chercher son mariage ou son décès hors de Livron (La Voulte, Loriol), et les tables de 1823 à 1902 de Livron. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct)
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -346,6 +362,16 @@ Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », pr
 - Chercher Giton dans le cadastre ancien de Livron (premier plan en 1809, d'après la commune) et dans son état des sections, aux Archives de la Drôme.
 - Chercher Giton et Jeton dans le Dictionnaire topographique de la Drôme de J. Brun-Durand (1891), pas encore ouvert.
 
+### Que deviennent Louise Bastier, Jean Pierre, Jeanne Favet et les enfants après 1822 ?
+
+Ouverte. Priorité moyenne.
+
+Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées.
+
+À faire :
+
+- Lire la lettre B (et F) des tables 1823-1832 à 1893-1902 : décès de Louise Bastier (vivante en décembre 1836), mariages de Louise, Marie et de Marie Magdeleine, décès de Jeanne Favet (vivante en 1876). [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct)
+
 ### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
 
 Résolue. Priorité basse.
@@ -355,6 +381,18 @@ De 1977 à 1983, d'après la liste des maires publiée sur montmeyran.fr. La fam
 À faire :
 
 - Retrouver les délibérations du conseil municipal pour les dates exactes. Liste : https://www.montmeyran.fr/commune/histoire-et-patrimoine/les-maires/
+
+### Qui est Jean Bretouze, granger à Pommeau en 1800, et quel lien avec Pierre et Mathieu ?
+
+Ouverte. Priorité basse.
+
+Peut-être un fils de Pierre et de Magdelaine Nas (Jean Pierre, né en décembre 1775 à La Voulte). Pas prouvé.
+
+- Pour : Pierre, veuf de Magdelaine Nas, meurt à Pommeau en 1821.
+
+À faire :
+
+- Lire le décès de Jean Bretouze et de Marguerite Reboul après 1822.
 
 ## Les actes
 
@@ -686,6 +724,123 @@ Doutes : Le père est nommé Jean Pierre, comme dans l'acte de mariage de décem
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 15, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/97b58fde-8776-4e1e-a567-062c1bd15bc5) et avancer jusqu'à la vue 15.
 
+### 21 juillet 1811 : Naissance de Louise Bretouze
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L’an Mille huit Cent onze et le Vingt Cinq Juillet a deux heures après midy […] Est Comparu Sr. Pierre Bretouze agé de Vingt sept ans Cultivateur domicilié à Livron lequel nous à presenté un Enfant du Sexe feminin Né le Vingt un du Courant à Sept heures du matin de lui déclarant et de Louise Bastier Son Epouse […] le prenom de Louise […] en presence des Sieurs Charles Janoyer agé de quarante quatre ans Cordonnier et Simon Morel agé de quarante Six ans Secretaire de la mairie […] non le Declarant pour ne savoir
+
+Louise naît le 21 juillet 1811 à sept heures du matin, fille de Pierre Bretouze, 27 ans, et de Louise Bastier. Son père ne signe pas.
+
+Pourquoi il compte : Première fille connue de Pierre et de Louise.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 190, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/0163571c-920f-4b13-8408-5aceab56bfbe) et avancer jusqu'à la vue 190.
+
+### 3 septembre 1811 : Marie Bretouze épouse Jean François Metiffiot
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L’an Mille huit Cent onze, et le trois septembre […] Sont Comparu, Jean françois Metiffiot agé de Vingt six ans né à Loriol, Cultivateur, habitant à Livron, fils de Jean Claude Metiffiot Cultivateur habitant à Loriol, et de deffunte Catherine Jursu, décédée audit Loriol […] et Marie Bretouze, née à Lavoulte département de l’ardeche, agée de Vingt Cinq ans, fille majeure de feu Mathieu Bretouze decedé à Livron, et de Vivante Marianne desenfants, ici presente et consentante, habitante à Livron […] non les parties Contractantes ni leur pere et mere pour ne savoir.
+
+Marie Bretouze, 25 ans, née à La Voulte (Ardèche), fille de feu Mathieu et de Marianne Desenfants, épouse Jean François Metiffiot, 26 ans, cultivateur, né à Loriol. Ni les mariés ni les parents ne savent signer. Le métier à l’époque est écrit « Cultivateur ».
+
+Pourquoi il compte : C’est la sœur de Pierre : l’acte dit sa naissance à La Voulte et confirme les noms de ses parents.
+
+Doutes : Le nom du marié se lit « Metiffiot ».
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 204, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/c9cc9549-e536-4489-8582-52016a478a3e) et avancer jusqu'à la vue 204.
+
+### 2 mars 1812 : Naissance de Jeanne Favet
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L’an Mille huit Cent Douze et le deux mars a [trois] heures apres midy […] est comparu françois favet agé de trente Six ans cultivateur domicilié à Livron lequel nous a présenté un enfant du Sexe feminin né ce Jourdhui à huit heures du matin de lui declarant et de Marie [Lioux] Son Epouse […] le prenom de Jeanne […] ainsi que le declarant. favet
+
+Jeanne naît le 2 mars 1812 à huit heures du matin, fille de François Favet, 36 ans, qui signe, et de Marie Lioux.
+
+Pourquoi il compte : Il corrige la date de naissance de Jeanne : le mariage de 1836 disait 12 mars, l’acte de naissance et la table décennale disent 2 mars.
+
+Doutes : Le nom de la mère se lit « Lioux » ou « Liou ».
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 233, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/5d104152-0ba5-4e65-a737-e40644bc0088) et avancer jusqu'à la vue 233.
+
+### 2 décembre 1813 : Naissance de Marie Bretouze
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L’an mil huit Cent treize et le deux decembre a Midy […] est Comparu Jean Pierre Bretouze agé de trente ans Cultivateur domicilié à Livron lequel nous à presenté un Enfant du Sexe feminin né ce Jourdhui à deux heures du Matin de lui declarant et de louise Bastier son Epouse auquel Il a declaré Vouloir donner le prenom de Marie […] Jean louis Marchand agé de trente ans, tailleur d’habits et Simon Morel agé de quarante Sept ans […] non le declarant pour ne savoir
+
+Marie naît le 2 décembre 1813 à deux heures du matin. Le père est écrit « Jean Pierre » Bretouze, 30 ans.
+
+Pourquoi il compte : Le père est appelé Jean Pierre : Pierre porte bien les deux prénoms selon les actes.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R11, vue 25, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/7edff49b-0d3c-4540-b676-cd91dfc9d8d2) et avancer jusqu'à la vue 25.
+
+### 16 janvier 1816 : Naissance des jumeaux Pierre et Jean
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L’an Mil huit Cent Seize et le Seize Janvier a onze heures du matin […] Est Comparu Pierre Bretouze agé de trente Deux ans Cultivateur […] deux Enfants du Sexe Masculin, nés Cejourdhui a trois heures et à quatre heures du Matin de lui declarant et de Louise Bastier son Epouse […] Celui né à trois heures de Pierre et Celui né a quatre heures de Jean […] Simon Morel agé de cinquante ans et Claude Rasclard agé de trente Cinq ans militaire Retraité
+
+Louise accouche de deux garçons le 16 janvier 1816 : Pierre à trois heures, Jean à quatre heures.
+
+Pourquoi il compte : Des jumeaux.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R11, vue 234, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/744abcac-b6e7-4819-aed4-45c387e4e1cc) et avancer jusqu'à la vue 234.
+
+### 17 janvier 1816 : Mort des jumeaux Jean et Pierre, à un jour
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L’an Mil huit Cent Seize et le Dix Sept Janvier à huit heures du Matin […] Sont Comparus Pierre Bretouze, agé de trente deux ans, et Etienne Chambon agé de Cinquante ans, Cultivateurs […] que Jean Bretouze agé d’un Jour, fils dudit Pierre et de Louise Bastier est decedé Cejourdhui à trois heures du matin dans la Maison d’habitation de Son dit Père Située près le hameau des Robins Commune de Livron […]
+> L’an mil huit Cent Seize et le Dix Sept Janvier à neuf heures du Matin […] Pierre Bretouze agé de trente Deux ans, et Jean Louis Gratot agé de Cinquante quatre ans Cultivateurs […] que Pierre Bretouze agé d’un Jour fils dudit Pierre et de Louise Bastier est decedé Cejourdhui à huit heure et demie du Matin […]
+
+Jean meurt à trois heures du matin, Pierre à huit heures et demie, le lendemain de leur naissance, dans la maison près du hameau des Robins.
+
+Pourquoi il compte : La famille habite alors près des Robins, le quartier où Martial naît en 1912.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R11, vue 285, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/c67f59b1-ea13-4845-a930-6abac3f17634) et avancer jusqu'à la vue 285.
+
+### 25 septembre 1820 : Marie Magdeleine Bretouze épouse Jean Louis Évêque
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L’an mille huit Cent Vingt et le Vingt-Cinq du mois de septembre […] Jean Louis Évêque, âgé de Vingt Sept ans, cultivateur, domicilié sur la commune de Roche sur-Grane […] et demoiselle Marie Magdelaine Bretouze, âgée de Vingt ans […] fille majeure de Jean Bretouze, cultivateur ici présent et consentant, et de Marguerite Reboul […] née au domaine de pommeau commune de Livron le Trente et un Janvier mille huit Cent, demeurant au domaine de pommeau
+
+Marie Magdeleine, 20 ans, née et demeurant à Pommeau, épouse Jean Louis Évêque, 27 ans, cultivateur à La Roche-sur-Grane. Le marié jure ignorer le lieu de décès de ses grands-parents.
+
+Pourquoi il compte : Le seul mariage d’une Bretouze trouvé à Livron entre 1813 et 1822.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R12, vue 233, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/1db81874-e83f-495d-8b15-fb3e3bc2675b) et avancer jusqu'à la vue 233.
+
+### Transcrit le 14 octobre 1820 : Jugement qui établit la naissance de Marie Magdeleine Bretouze (1800)
+
+Livron-sur-Drôme. Lecture bonne.
+
+> [Extrait : jugement du 18 septembre 1820 transcrit le 14 octobre 1820, acte n° 69, non transcrit mot à mot.]
+
+Un jugement établit que Marie Magdeleine Bretouze, fille de Jean Bretouze, granger de M. Dupin, et de Marguerite Reboul, est née le 31 janvier 1800 au domaine de Pommeau, à Livron. Parmi les sept témoins : « Jean Bastier, cultivateur, 56 ans » et « Marie Anne Bretouze femme Bastier, 48 ans ».
+
+Pourquoi il compte : Des Bretouze sont à Livron dès janvier 1800, au domaine de Pommeau.
+
+Doutes : Texte résumé, pas transcrit : à reprendre.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R12, vue 200, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/75973dde-142c-4fdd-8b76-0caa57b222ef) et avancer jusqu'à la vue 200.
+
+### 27 février 1821 : Mort de Pierre Bretouze, 85 ans, à Pommeau
+
+Livron-sur-Drôme. Lecture bonne.
+
+> L’an mil huit Cent Vingt-un et le Vingt-Sept du mois de Fevrier […] Sont Comparus les Sieurs Jean Bastier cultivateur, âgé de Cinquante-Cinq ans et Etienne Lezai, maréchal ferrant âgé de Vingt-Six […] que Pierre Bretouze Cultivateur, âgé de quatre-Vingt Cinq ans, Veuf de Magdelaine Nas, Beau-père dudit Bastier et Voisin dudit Lezai, est décédé hier à quatre heures du soir, à son domicile au Domaine de pommeau Commune dudit Livron […] s’étant déclaré illitérés
+
+Pierre Bretouze, 85 ans, veuf de Magdeleine Nas et beau-père de Jean Bastier, meurt le 26 février 1821 à Pommeau.
+
+Pourquoi il compte : Il relie les Bretouze de Pommeau à la famille Bastier mariée à La Voulte en 1794 : c’est sans doute le même Pierre, peut-être le frère de Mathieu (à confirmer).
+
+Doutes : Le lien de parenté avec Mathieu n’est pas confirmé.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R12, vue 311, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/2e3f587f-fe9d-4611-9f33-1bbaf0141114) et avancer jusqu'à la vue 311.
+
 ### 21 avril 1836 : Décès de Pierre Bretouze, époux de Louise Bastier
 
 Livron-sur-Drôme. Lecture bonne.
@@ -793,3 +948,9 @@ Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vu
 | La Voulte-sur-Rhône, BMS 1761-1772 | 130-295 | 1767-1772 (toutes les marges lues. Autres actes Bretouze : Marie Magdeleine (2 décembre 1769, vue 197 ; morte le 9 octobre 1771, vue 261) et Jean Mathieu (3 mai 1771, vue 243 ; mort le 28 juillet 1771, vue 259), enfants de Mathieu et de Marguerite Usson ; Jean Pierre, fils de Pierre et de Magdeleine Nas (21 décembre 1769, vue 197) ; Jean Marie, fils de Jean Annet Bretouze et de Jeanne Chabert (novembre 1772, vue 285) ; Jean Annet, mort à 27 ans environ (enterré le 5 décembre 1772, vue 294). Le baptême de Jean Charles Bastier, janvier 1767, n'y est pas) |
 | La Voulte-sur-Rhône, BMS 1773-1782 | 2-287 | 1773-1782 (toutes les marges lues ; de 1779 à 1780, celles des pages de droite sont cachées par la reliure. Autres enfants de Mathieu et de Marguerite Usson : Marie Magdeleine (8 décembre 1773, vue 25), Louis (22 mars 1775, vues 66 et 67), Jean Mathieu (4 juin 1776, vue 93 ; enterré le 15 septembre 1776, vue 109), Thomas (2 août 1777, vue 126 ; enterré le 26 juillet 1779, vue 219). De Pierre et de Magdeleine Nas : Jean Pierre (3 décembre 1775, vue 76), Marie (12 juillet 1778, vue 151). Jeanne Chabert, veuve de Jean Annet Bretouze, se remarie en avril 1780 (vue 190). Constance Mezen est marraine le 25 mai 1779 (vue 172)) |
 | La Voulte-sur-Rhône, BMS 1783-1792 | 2-295 | 1783-1792 (toutes les marges lues. Ni Louise Bastier, ni autre Pierre Bretouze) |
+| Livron-sur-Drôme, table décennale | 2-5, 18-26 | 1792-an X (Aucune naissance, aucun mariage, aucun décès Bretouze. Curiosités : prénoms révolutionnaires (Souveraine, Octidie, Marat, Floréal), une vingtaine de mariages du 12 au 18 novembre 1792.) |
+| Livron-sur-Drôme, table décennale | 3, 4, 17-22 | an XI-1812 (Mariages B : Pierre Bretouze × Louise Bastier (an XIII). Lettre M : Metiffiot × Marie « Bertouze », 3 septembre 1811.) |
+| Livron-sur-Drôme, table décennale | 2-5, 8, 16, 18-23 | 1813-1822 (Naissances Bretouze : Marie (1813), Pierre et Jean (1816), Marie Magdeleine (1820, en fait transcription d’un jugement). Mariage Évêque × Bretouze (1820). Curiosité : un mariage daté du « 30 février 1821 » (Vey × Plot, vue 23), Jean Broussard né en 1794 enregistré en 1817 (vue 4).) |
+| Livron-sur-Drôme, 5 Mi 66/R10 | 190, 204, 227, 233, 234 | 1811-1812 (Actes Louise Bretouze (n° 46), mariage Metiffiot × Bretouze, naissance de Jeanne Favet. Lieu-dit « aux petits Robins » dès juillet 1811 (naissance de Thérèse Delaye, vue 190).) |
+| Livron-sur-Drôme, 5 Mi 66/R11 | 25, 26, 216, 233, 234, 236, 240, 284, 285 | 1813-1816 (Marie (vue 25), jumeaux (vue 234), leurs décès (vue 285). Curiosités : Adelle Garrido, fille d’un capitaine de la Légion royale étrangère né à Malaga et d’une mère de Forlì (vue 240) ; Jean Antoine Phocion Agrel (vue 26).) |
+| Livron-sur-Drôme, 5 Mi 66/R12 | 136, 146, 147, 173, 175, 191, 193, 200-203, 214, 233, 234, 236, 280, 300, 311, 312 | 1819-1821 (Jugement Marie Magdeleine (vues 200-202), mariage Évêque (vues 233-234), décès de Pierre à 85 ans (vue 311), mariage Jean Pierre Bastier × Marie Anne Béranger du 6 janvier 1819 (vue 146, Jean Pierre né à La Voulte le 8 messidor an III, fils de Jean Charles Bastier et de Marianne Bretouze).) |

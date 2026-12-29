@@ -1,6 +1,6 @@
 {
   "court": "Les Bretouze",
-  "chapeau": "Dix actes, de 1912 à 1803, pour remonter des bords de la Drôme jusqu'à l'Ardèche. Les mots entre crochets sont de lecture incertaine.",
+  "chapeau": "Des actes, de 1912 à 1803, pour remonter des bords de la Drôme jusqu'à l'Ardèche. Les mots entre crochets sont de lecture incertaine.",
   "chapitres": [
     {
       "id": "petits-robins",
@@ -309,6 +309,65 @@
           ],
           "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 180 et vue 181",
           "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180"
+        }
+      ]
+    },
+    {
+      "id": "enfants",
+      "titre": "Cinq naissances en onze ans",
+      "date": "1805-1816",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:pierre-bretouze-1785|Pierre]] et [[personne:louise-bastier|Louise]] ont, à notre connaissance, six enfants à Livron : deux Jean Pierre (1805 et 1808), Louise (1811), Marie (1813), et les jumeaux Pierre et Jean (1816). Le père ne sait pas signer."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Louise",
+          "date": "21 juillet 1811",
+          "nature": "epoque",
+          "textes": [
+            "L’an Mille huit Cent onze et le Vingt Cinq Juillet a deux heures après midy […] Est Comparu Sr. Pierre Bretouze agé de Vingt sept ans Cultivateur domicilié à Livron lequel nous à presenté un Enfant du Sexe feminin Né le Vingt un du Courant à Sept heures du matin de lui déclarant et de Louise Bastier Son Epouse […] le prenom de Louise […] en presence des Sieurs Charles Janoyer agé de quarante quatre ans Cordonnier et Simon Morel agé de quarante Six ans Secretaire de la mairie […] non le Declarant pour ne savoir"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 190, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/0163571c-920f-4b13-8408-5aceab56bfbe"
+        },
+        {
+          "type": "texte",
+          "texte": "Le 16 janvier 1816, Louise accouche de jumeaux. Ils meurent le lendemain, dans la maison près du hameau des Robins, le quartier où naîtra Martial un siècle plus tard."
+        },
+        {
+          "type": "piece",
+          "titre": "Décès des jumeaux",
+          "date": "17 janvier 1816",
+          "nature": "epoque",
+          "textes": [
+            "L’an Mil huit Cent Seize et le Dix Sept Janvier à huit heures du Matin […] Sont Comparus Pierre Bretouze, agé de trente deux ans, et Etienne Chambon agé de Cinquante ans, Cultivateurs […] que Jean Bretouze agé d’un Jour, fils dudit Pierre et de Louise Bastier est decedé Cejourdhui à trois heures du matin dans la Maison d’habitation de Son dit Père Située près le hameau des Robins Commune de Livron […]\nL’an mil huit Cent Seize et le Dix Sept Janvier à neuf heures du Matin […] Pierre Bretouze agé de trente Deux ans, et Jean Louis Gratot agé de Cinquante quatre ans Cultivateurs […] que Pierre Bretouze agé d’un Jour fils dudit Pierre et de Louise Bastier est decedé Cejourdhui à huit heure et demie du Matin […]"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R11, vue 285, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/c67f59b1-ea13-4845-a930-6abac3f17634"
+        }
+      ]
+    },
+    {
+      "id": "marie",
+      "titre": "Marie, la sœur de Pierre",
+      "date": "3 septembre 1811",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:mathieu-bretouze|Mathieu]] est mort en 1803. Sa fille Marie, née à La Voulte vers 1786, épouse à Livron en 1811 Jean François Metiffiot, cultivateur né à Loriol. Sa mère, Marianne Desenfants, est là et consent."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Marie Bretouze",
+          "date": "3 septembre 1811",
+          "nature": "epoque",
+          "textes": [
+            "L’an Mille huit Cent onze, et le trois septembre […] Sont Comparu, Jean françois Metiffiot agé de Vingt six ans né à Loriol, Cultivateur, habitant à Livron, fils de Jean Claude Metiffiot Cultivateur habitant à Loriol, et de deffunte Catherine Jursu, décédée audit Loriol […] et Marie Bretouze, née à Lavoulte département de l’ardeche, agée de Vingt Cinq ans, fille majeure de feu Mathieu Bretouze decedé à Livron, et de Vivante Marianne desenfants, ici presente et consentante, habitante à Livron […] non les parties Contractantes ni leur pere et mere pour ne savoir."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 204, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/c9cc9549-e536-4489-8582-52016a478a3e"
         }
       ]
     }

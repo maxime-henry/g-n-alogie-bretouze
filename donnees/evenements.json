@@ -41,6 +41,26 @@
     "demeure": true
   },
   {
+    "annee": 1811,
+    "date": "3 septembre 1811",
+    "titre": "Marie Bretouze se marie",
+    "texte": "La sœur de Pierre épouse Jean François Metiffiot.",
+    "personnes": ["mathieu-bretouze", "marianne-desenfants"],
+    "lieu": "livron",
+    "document": "mariage-1811-metifiot-bretouze",
+    "preuve": "acte"
+  },
+  {
+    "annee": 1816,
+    "date": "16 et 17 janvier 1816",
+    "titre": "Des jumeaux d’un jour",
+    "texte": "Pierre et Jean naissent et meurent près du hameau des Robins.",
+    "personnes": ["pierre-bretouze-1785", "louise-bastier"],
+    "lieu": "livron",
+    "document": "deces-1816-jumeaux",
+    "preuve": "acte"
+  },
+  {
     "annee": 1836,
     "date": "21 avril 1836",
     "titre": "Pierre Bretouze meurt à Livron",
