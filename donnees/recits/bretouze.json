@@ -208,7 +208,7 @@
         },
         {
           "type": "texte",
-          "texte": "L'acte le plus ancien est le baptême de Jean Pierre, fils de [[personne:jean-courbier|Jean Courbier]] et de [[personne:marie-vallet|Marie Vallet]]."
+          "texte": "L'acte le plus ancien est le baptême de Jean Pierre, fils de [[personne:jean-courbier|Jean Courbier]] et de [[personne:marie-vallet|Marie Vallet]]. Le marié de 1806 s'appelle Jean Pierre, le père de Joseph s'appelle Pierre. C'est probablement le même homme, car Marie Robin signe de la même main en 1806 et en 1834. Ce lien reste à confirmer."
         },
         {
           "type": "piece",
@@ -916,7 +916,7 @@
             },
             {
               "titre": "Pierre ou Jean Pierre Courbier",
-              "texte": "« Jean Pierre » en [[document:bapteme-1783-jean-pierre-courbier|1783]] et en [[document:mariage-1806-courbier-robin|1806]], « Pierre » en [[document:naissance-1814-joseph-courbier|1814]] et en [[document:mariage-1834-courbier-moulin|1834]]. Retenu : le même homme. Son épouse a la même signature en 1806 et en 1834."
+              "texte": "« Jean Pierre » en [[document:bapteme-1783-jean-pierre-courbier|1783]] et en [[document:mariage-1806-courbier-robin|1806]], « Pierre » en [[document:naissance-1814-joseph-courbier|1814]] et en [[document:mariage-1834-courbier-moulin|1834]]. Probablement le même homme : son épouse a la même signature en 1806 et en 1834. À confirmer."
             }
           ]
         }
