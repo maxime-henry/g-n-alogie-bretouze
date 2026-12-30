@@ -40,7 +40,7 @@ Un fichier GEDCOM ordinaire, 5.5, 5.5.1 ou 7, en UTF-8. La page y lit :
 - `REFN`, l'identifiant stable. S'il manque, la page le calcule avec le prénom, le nom et l'année ;
 - `STAT challenged` sous `FAMC` : ces parents sont **probables**, pas prouvés. La page écrit alors « Ses parents probables », et « Ancêtre probable » pour tous ceux qui sont au-dessus.
 
-Un ancêtre dont on descend par plusieurs de ses enfants n'a qu'une fiche dans le fichier. « Cercle » et « Points » le montrent à chacune de ses places : le toucher allume les autres, reliées par un arc. « Arbre » n'en fait qu'un point, d'où part un trait vers chacun de ces enfants. Sa fiche dit par qui l'on descend de lui.
+Un ancêtre dont on descend par plusieurs de ses enfants n'a qu'une fiche dans le fichier. « Points » et « Arbre » n'en font qu'un seul point, entouré d'un anneau, d'où part un trait vers chacun de ces enfants. « Cercle » le montre à chacune de ses places, marquées de la même lettre : le toucher allume les autres, reliées par un arc. Sa fiche dit par qui l'on descend de lui.
 
 Les dates suivent le GEDCOM : `ABT` et `CAL` donnent « vers », `EST` donne « peut-être », `BEF` « avant », `AFT` « après », `BET … AND …` « entre ». Le calendrier républicain est converti.
 
