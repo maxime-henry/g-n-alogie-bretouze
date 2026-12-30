@@ -843,11 +843,13 @@ Non prouvé, mais des indices plus forts : le même nom « De Boulliane » est p
 - Pour : En novembre 1745, un arrêt déchoit de noblesse des Richaud et des Bouillane de Quint pour avoir assisté à des assemblées protestantes, et des familles quittent la vallée ([association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/chronologie.php)). Jean Pierre est protestant et vit à La Baume.
 - Pour : D'autres porteurs des deux noms vivent tout près : Izabeau Bouillanne, du mandement de Chabeuil, en 1750 ([vue 16](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/5df319c3-7c8f-4bba-8da4-0b866c197981)), et un « Derichaud » né à Barcelonne en 1752 ([vue 26](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/83a656a8-9264-448b-b755-75dfa3b6d954)).
 - Pour : Jean Pierre et Anne font baptiser une fille, Thérèse de Bouillanne, au Désert en novembre 1757 (registre Ranc, vue 72).
+- Pour : Un Jean Pierre Bouilliane est baptisé à La Baume en 1723, fils de « Noble » Pierre de Bouilliane et de Marie Marquet, mariés en 1713 ([mariage](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa), [baptême](https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/bd63eb52-1f9e-40e7-807d-b7f4627b954e)). Probablement le père de Marie, non prouvé.
 - Contre : Aucun acte lu ne dit d'où vient Jean Pierre, ni le qualifie de noble.
 - Contre : La chronologie de l'[association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/chronologie.php) ne cite pas La Baume-Cornillane.
 
 À faire :
 
+- Prouver que ce Jean Pierre de 1723 est le père de Marie, et remonter Noble [ysüe] de Bouilliane : registre catholique 1686-1717. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6)
 - Baptême de Marie : après la vue 99 du registre Ranc (1763 et suivantes), ou un autre registre. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/r27519nfc8qs)
 - Contrat de mariage chez Me Bouchon, notaire à Charmes, en Vivarais : il reçoit beaucoup de contrats de ces mariages interdits.
 - Mémoire de Barnave sur les familles de Richaud et de Bouillanne, Archives de la Drôme, J 692/2 : une généalogie y figure peut-être.
@@ -5042,3 +5044,5 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Livron-sur-Drôme, table décennale | 30-32 | 1873-1882 (mariages, lettre R : Rousset Jean François Régis et Bretouze Jeanne Marie, février 1873) |
 | Livron-sur-Drôme, 2 Mi 878/R1 | 80, 130, 148-176 (une sur quatre), 173-175 | 1854-1855 (naissance de Jeanne Marie. Curiosité : au 13 septembre 1854, le registre en est déjà au 236e décès de l'année) |
 | Livron-sur-Drôme, 2 Mi 878/R2 | 525, 540, 550-552, 555 | 1873 (mariage de Jeanne Marie (vue 551)) |
+| La Baume-Cornillane, undefined | 55, 57-68 | 1712-1717 (mariage de Pierre de Bouilliane et Marie Marquet, leurs premiers enfants) |
+| La Baume-Cornillane, undefined | 7-24, 30-44 | 1718-1727, et déclarations tardives (baptême de Jean Pierre Bouilliane (vue 35)) |

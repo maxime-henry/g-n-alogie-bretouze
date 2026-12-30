@@ -45,6 +45,17 @@ Trois actes trouvés en chemin, sans parenté établie avec Marie :
 - 26 février 1752, pasteur Vouland ([vue 26](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/83a656a8-9264-448b-b755-75dfa3b6d954), page de gauche, n° 26) : « L'an mille Sept Cents Cinquante deux & le vingt sixieme fevrier j'ai Baptisé jean pierre Derichaud fils legitime à jean & à jeanne Bletton Mariés au lieu de Barcellonne Dioceze de Vallance ou ledit Enfant est né le Sixieme janvier Courrante année, son Parrain Pierre [Ti…] & sa marraine jeanne Sayn de monmerand. Vouland Ministre. »
 - 22 novembre 1752, pasteur Descours (5 Mi 380/R22, [vue 58](https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx/97116c4a-bc07-4718-a356-634749275baf), page de droite, n° 327) : « L'an 1752 et le 22e Novembre. j'ai beni le mariage de Sr claude De Boulliane fils legme de feu Noé et de marie Brunel du lieu de Richauds paroisse de St jullien en quin d'une part ; Et de izabeau De Richaud fille legme de David jean et de jeanne Lantheaume du lieu de la cime susde paroisse D'autre. Sans qu'il nous ait parut aucun empechement civil ni canonique. »
 
+
+### Les parents possibles de Jean Pierre (30 décembre 2026)
+
+Aux registres catholiques de La Baume, « Noble » Pierre de Bouilliane épouse Marie Marquet en 1713, et le couple a un fils Jean Pierre en 1723. Qu'il s'agisse du père de Marie Bouillanne est **probable, non prouvé** : même village, nom et prénom concordants, couple enterré ou déclaré comme protestant. Rien dans l'arbre sans confirmation.
+
+- 23 février 1713, mariage (5 Mi 25, registre 1686-1717, [vue 60](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa)) : « Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouoy] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés. » Signé : Berengier, Jaquet curé.
+- 1723, baptême (registre 1717-1746, [vue 35](https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/bd63eb52-1f9e-40e7-807d-b7f4627b954e), mois de lecture incertaine) : « Lan susd. et le 12e [f…] a été baptisé Jean pierre Bouilliane né le 8e dud. fils legitime de pierre et de Marie Marquet le parrin Jean [saign] [&] Josephe Michelet la presenté et la Marraine Louise chenebier et La Marie Eynard tout Illiteres. »
+- 1752, décès de Marie Marquet (même registre, [vue 30](https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/9db28cd9-bcd5-4404-8c6f-86a7b0fb4608)) : « Sr pierre de boulliane Mest venu declarer que [S…] Marie Marquet agee d'Environ sexstante annees est decedée le premier octobre annee 1752 et Etee Enterrée en terre profane. » Signé : Jaquet curé.
+- Autres enfants vus sans les transcrire : Suzanne (1713), Marguerite (1715), Jeanne Marie (1716), Marianne (1718), Jeanne (1721), Madeleine (1724).
+- Le grand-père, Noble [ysüe] de Bouilliane, et l'attache à Quint ne sont pas établis.
+
 - Suite : piste `bouillanne-de-quint`.
 
 ## Ce qui n'est pas retenu
