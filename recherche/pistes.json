@@ -45,7 +45,8 @@
         "Le père de Louise Bastier a un acte de décès délivré à La Voulte : les deux familles pouvaient se connaître là-bas.",
         "Table des mariages de La Voulte, 1792-1802 : Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII. Table des décès : Marie Anne Bretouse, 10 juillet 1793. Actes non lus.",
         "Mariage de Mathieu et de Marianne Desenfants, La Voulte, 8 juin 1779.",
-        "Saint-Michel et les Gonnettes, où vivent les deux frères, sont encore des lieux de La Voulte (IGN)."
+        "Saint-Michel et les Gonnettes, où vivent les deux frères, sont encore des lieux de La Voulte (IGN).",
+        "Le mariage du 10 ventôse an VIII est lu : l'époux est Jean Marie, tailleur d'habits, fils de Jean Annet et petit-fils d'un Jean Bretouze. Voir le rapprochement « jean-annet-jean-1779 »."
       ],
       "indices_contre": ["Réglé : le lieu de naissance de Mathieu manquait ; son baptême de 1732 dit La Voulte."],
       "actes_lus": [
@@ -70,7 +71,12 @@
         "bapteme-1706-jean-bretouze",
         "sepulture-1731-francois-bretouze",
         "mariage-1703-bretouze-crespin",
-        "bapteme-1732-mathieu"
+        "bapteme-1732-mathieu",
+        "bapteme-1772-jean-marie-bretouze",
+        "sepulture-1772-jean-annet-bretouze",
+        "mariage-1800-bretouze-boissier",
+        "naissance-1805-jean-baptiste-bretouze",
+        "naissance-1808-basile-cesar-bretouze"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
@@ -80,8 +86,7 @@
         },
         { "texte": "Chercher les Malaval : un « Sr. Jean Jacques Malaval » de La Voulte est parrain en 1789." },
         {
-          "texte": "La Voulte, mariage de Jean Bretouse et de Marguerite Boissier, 10 ventôse an VIII.",
-          "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/1"
+          "texte": "La Voulte, 1735-1748 : baptême de Jean Annet, vers 1745, qui nommerait ses parents. François Bretouze, tailleur, né vers 1752, peut-être de la même maison."
         }
       ]
     },
@@ -103,20 +108,21 @@
       "question": "Qui est Antoine Bretouze, cultivateur à Livron en 1807 ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé. Aucun mariage d’Antoine à Livron de 1792 à 1822 (tables lues). Aucun Bretouze à Livron de 1792 à l’an X dans les tables.",
+      "reponse_actuelle": "Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé. Aucun mariage d’Antoine à Livron de 1792 à 1822 (tables lues). Aucun Bretouze à Livron de 1792 à l’an X dans les tables. Rien non plus à La Voulte de 1802 à 1822.",
       "candidats": [],
       "indices_pour": [
         "Voir le rapprochement « jean-pierre-1807-pierre ».",
         "Un Antoine, fils de Mathieu et de Marianne Desenfants, est baptisé à La Voulte le 21 septembre 1779."
       ],
       "indices_contre": [
-        "Aucun décès à son nom à Livron, à la lettre B, de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822."
+        "Aucun décès à son nom à Livron, à la lettre B, de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822.",
+        "Aucun mariage d'un Bretouze à La Voulte de 1802 à 1822, et aucun enfant d'Antoine dans les naissances de 1802 à 1812 (tables lues le 30 décembre 2026)."
       ],
       "actes_lus": ["deces-1807-jean-pierre", "naissance-1805-jean-pierre", "bapteme-1779-antoine"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Chercher son mariage ou son décès hors de Livron (La Voulte, Loriol), et les tables de 1823 à 1902 de Livron.",
+          "texte": "Chercher son mariage ou son décès à Loriol, à Étoile ou à Grane, et les tables de 1823 à 1902 de Livron. La Voulte est faite jusqu'en 1822 pour les mariages.",
           "lien": "https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct"
         }
       ]
@@ -305,7 +311,7 @@
       "question": "Où étaient le domaine de Giton et celui du [Couol], à Livron ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », près du Rhône ; [Couol] serait « Couthiol », au nord du bourg. Ajout du 30 décembre 2026 : le plan cadastral du 25 août 1809 (section A, les Îles) porte la maison « Giton », au bord du Rhône, sur le chemin de Livron aux Gonnettes et contre le vieux chemin de halage. Sa place, au sud-ouest de Gary, est celle du lieu-dit actuel Jeton. Le même plan porte Gary, Peyrière et « Dojol », peut-être le « [Donzol] » de 1790. Le [Couol] reste à situer.",
+      "reponse_actuelle": "Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », près du Rhône ; [Couol] serait « Couthiol », au nord du bourg. Ajout du 30 décembre 2026 : le plan cadastral du 25 août 1809 (section A, les Îles) porte la maison « Giton », au bord du Rhône, sur le chemin de Livron aux Gonnettes et contre le vieux chemin de halage. Sa place, au sud-ouest de Gary, est celle du lieu-dit actuel Jeton. Le même plan porte Gary, Peyrière et « Dojol », peut-être le « [Donzol] » de 1790. Le [Couol] reste à situer. Giton = Jeton : confirmé par le responsable le 30 décembre 2026. La nuance reste : c'est une déduction d'après la place de la maison sur le plan, aucun acte lu ne le dit en toutes lettres.",
       "candidats": [],
       "indices_pour": [
         "Jeton est un lieu-dit habité de Livron (IGN, 44.8057, 4.8113), déjà sur la carte de 1950, à 700 m environ des Petits Robins où naît Martial en 1912. Giton et Jeton se prononcent presque pareil.",
