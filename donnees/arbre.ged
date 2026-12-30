@@ -2051,6 +2051,8 @@
 1 DEAT
 2 DATE AFT NOV 1799
 1 FAMS @F47@
+1 FAMC @F413@
+2 STAT challenged
 0 @I109@ INDI
 1 NAME Anne /Reynier/
 2 GIVN Anne
@@ -3121,6 +3123,26 @@
 2 DATE 18 FEB 1840
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 FAMS @F412@
+0 @I426@ INDI
+1 NAME Pierre /de Bouilliane/
+2 GIVN Pierre
+2 SURN de Bouilliane
+1 SEX M
+1 REFN pierre-de-bouilliane
+1 DEAT
+2 DATE AFT 1752
+1 FAMS @F413@
+0 @I427@ INDI
+1 NAME Marie /Marquet/
+2 GIVN Marie
+2 SURN Marquet
+1 SEX F
+1 REFN marie-marquet
+1 DEAT
+2 DATE 1 OCT 1752
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+2 SOUR deces-1752-marie-marquet
+1 FAMS @F413@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -3654,4 +3676,12 @@
 1 MARR
 2 DATE 24 FEB 1873
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+0 @F413@ FAM
+1 HUSB @I426@
+1 WIFE @I427@
+1 CHIL @I108@
+1 MARR
+2 DATE 23 FEB 1713
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+2 SOUR mariage-1713-bouilliane-marquet
 0 TRLR

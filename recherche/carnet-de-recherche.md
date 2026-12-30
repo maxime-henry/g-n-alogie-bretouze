@@ -64,6 +64,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Jean Béal | 3 août 1720 |  | prouvé | [1720](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/195) |
 | Jean Béal | 27 mai 1724 |  | prouvé | [1724](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/252) |
 
+### Pierre de Bouilliane et Marie Marquet
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Pierre de Boulliane |  | après novembre 1799 | probable | [1723](https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/bd63eb52-1f9e-40e7-807d-b7f4627b954e) |
+
 ### Jean Malaval et Anne Balain
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -1533,6 +1539,21 @@ Doutes : L'acte ne nomme ni mari ni enfants. Une homonyme est l'explication la p
 
 Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 84, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/84) et avancer jusqu'à la vue 84.
 
+### 23 février 1713 : Mariage de Pierre de Bouilliane et de Marie Marquet
+
+La Baume-Cornillane. Lecture bonne.
+
+> Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouoy] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.
+> Signé : Berengier, Jaquet curé.
+
+Noble Pierre de Bouilliane épouse Marie Marquet.
+
+Pourquoi il compte : Parents probables de Jean Pierre de Boulliane.
+
+Doutes : Mots entre crochets incertains.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 60, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) et avancer jusqu'à la vue 60.
+
 ### 4 juin 1714 : Baptême de Marie Bertouze, fille de Claude
 
 Saint-André-en-Vivarais. Lecture bonne.
@@ -1608,6 +1629,20 @@ Saint-André-en-Vivarais, Grand Vacheresse. Lecture bonne.
 Jean naît le 3 août 1720 au Grand Vacheresse.
 
 Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 195, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/195) et avancer jusqu'à la vue 195.
+
+### 1723 : Baptême de Jean Pierre Bouilliane
+
+La Baume-Cornillane. Lecture bonne.
+
+> Lan susd. et le 12e [f…] a été baptisé Jean pierre Bouilliane né le 8e dud. fils legitime de pierre et de Marie Marquet le parrin Jean [saign] [&] Josephe Michelet la presenté et la Marraine Louise chenebier et La Marie Eynard tout Illiteres.
+
+Jean Pierre, fils de Pierre et de Marie Marquet, est baptisé.
+
+Pourquoi il compte : Parents probables de Jean Pierre de Boulliane.
+
+Doutes : Mots entre crochets incertains.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 35, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/bd63eb52-1f9e-40e7-807d-b7f4627b954e) et avancer jusqu'à la vue 35.
 
 ### 28 mai 1724 : Baptême d'un second Jean Béal
 
@@ -1879,6 +1914,21 @@ Pourquoi il compte : Le couple a encore des enfants en 1748, cinq ans avant la n
 Doutes : Le bord gauche de la page est perdu : jour du baptême et débuts de lignes entre crochets.
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 203, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/021534d0-6476-4651-a60c-4d6fd29acf84) et avancer jusqu'à la vue 203.
+
+### 1 octobre 1752 : Décès de Marie Marquet
+
+La Baume-Cornillane. Lecture bonne.
+
+> Sr pierre de boulliane Mest venu declarer que [S…] Marie Marquet agee d'Environ sexstante annees est decedée le premier octobre annee 1752 et Etee Enterrée en terre profane.
+> Signé : Jaquet curé.
+
+Marie Marquet meurt et est enterrée hors du cimetière.
+
+Pourquoi il compte : Parents probables de Jean Pierre de Boulliane.
+
+Doutes : Mots entre crochets incertains.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 30, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/9db28cd9-bcd5-4404-8c6f-86a7b0fb4608) et avancer jusqu'à la vue 30.
 
 ### 18 août 1754 : Baptême d'Antoinette Arthaud
 
