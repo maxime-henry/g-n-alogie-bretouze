@@ -56,6 +56,18 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Françoise Bertouze | 21 février 1716 | fin mars 1716 | prouvé | [1716](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/125) |
 | Jacques Bertouze | 6 mars 1717 |  | prouvé | [1717](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/138) |
 
+### [Josué] de Bouilliane et Eve Allouon
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Pierre de Bouilliane |  |  | prouvé | [1713](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) |
+
+### Pierre Marquet et Marguerite Chessière
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Marquet |  | 1 octobre 1752, La Baume-Cornillane | prouvé | [1713](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) |
+
 ### Jacques Béal et Marie Bertouze
 
 | Enfant | Naissance | Décès | Lien | Actes |

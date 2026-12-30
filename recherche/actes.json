@@ -625,7 +625,11 @@
       "titre": "Mariage de Pierre de Bouilliane et de Marie Marquet",
       "personnes": [
         { "role": "époux", "personne": "bouilliane-pierre" },
-        { "role": "épouse", "personne": "marquet-marie" }
+        { "role": "épouse", "personne": "marquet-marie" },
+        { "role": "père de l'époux", "personne": "bouilliane-josue" },
+        { "role": "mère de l'époux", "personne": "allouon-eve" },
+        { "role": "père de l'épouse", "personne": "marquet-pierre" },
+        { "role": "mère de l'épouse", "personne": "chessiere-marguerite" }
       ],
       "transcription": "Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouon] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.\nSigné : Berengier, Jaquet curé.",
       "francais": "Noble Pierre de Bouilliane épouse Marie Marquet.",
@@ -643,7 +647,7 @@
       ],
       "scans": [],
       "document_de_la_page": "mariage-1713-bouilliane-marquet",
-      "filiations": []
+      "filiations": ["bouilliane-pierre", "marquet-marie"]
     },
     {
       "id": "bapteme-1714-marie-bertouze",

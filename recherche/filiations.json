@@ -1395,6 +1395,26 @@
       "actes": ["bapteme-1723-jean-pierre-bouilliane"],
       "documents_de_la_page": ["bapteme-1723-jean-pierre-bouilliane"],
       "confirme": true
+    },
+    {
+      "id": "bouilliane-pierre",
+      "enfant": "bouilliane-pierre",
+      "pere": "bouilliane-josue",
+      "mere": "allouon-eve",
+      "niveau": "prouvé",
+      "actes": ["mariage-1713-bouilliane-marquet"],
+      "documents_de_la_page": ["mariage-1713-bouilliane-marquet"],
+      "confirme": true
+    },
+    {
+      "id": "marquet-marie",
+      "enfant": "marquet-marie",
+      "pere": "marquet-pierre",
+      "mere": "chessiere-marguerite",
+      "niveau": "prouvé",
+      "actes": ["mariage-1713-bouilliane-marquet"],
+      "documents_de_la_page": ["mariage-1713-bouilliane-marquet"],
+      "confirme": true
     }
   ],
   "rapprochements": [
