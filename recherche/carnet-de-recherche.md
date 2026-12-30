@@ -483,7 +483,8 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Thérèse Louise Lydie Bertrand | 1er octobre 1917, Beaumont-lès-Valence |  | prouvé | [1917](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/9c45a123-5d26-4950-8dcc-aba0e1be52d0) |
+| Thérèse Louise Lydie Bertrand | 1er octobre 1917, Beaumont-lès-Valence | 19 janvier 1990, La Baume-Cornillane (fichier des décès de l'Insee, acte n° 1) | prouvé | [1917](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/9c45a123-5d26-4950-8dcc-aba0e1be52d0) |
+| Fernand Amédée Bertrand | 1er octobre 1917, Beaumont-lès-Valence | 15 octobre 2000, Valence (fichier des décès de l'Insee, acte n° 815) | prouvé | [1917](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/9c45a123-5d26-4950-8dcc-aba0e1be52d0) |
 
 ### Martial Joseph Bretouze et Marie Marcelle Arthaud
 
@@ -4316,7 +4317,23 @@ Beaumont-lès-Valence. Lecture bonne.
 
 Thérèse naît au quartier de la Plaine, à Beaumont-lès-Valence. Elle est la première de deux jumeaux. Son père, Louis Aimé, a 29 ans et cultive la terre. Sa mère, Marie Denise Perrier, a 30 ans. En 1940, elle épouse René Charras dans la même commune.
 
-Pourquoi il compte : L'acte prouve les parents de Thérèse, et sa marge le mariage avec René Charras. L'autre jumeau a son propre acte, juste après.
+Pourquoi il compte : L'acte prouve les parents de Thérèse, et sa marge le mariage avec René Charras. Fernand, l'autre jumeau, a son propre acte, juste après.
+
+Doutes : Le nom du second témoin : [Sivas].
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, undefined, vue 41, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/9c45a123-5d26-4950-8dcc-aba0e1be52d0) et avancer jusqu'à la vue 41.
+
+### 1er octobre 1917 : Naissance de Fernand Amédée Bertrand
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> Le premier octobre mil neuf cent dix-sept, huit heures et un quart du soir, est né au quartier de la Plaine, Fernand Amédée Bertrand, du sexe masculin, second jumeau, de Louis Aimé Bertrand, vingt-neuf ans, cultivateur, et de Marie Denise Perrier, trente ans, ménagère, son épouse, domiciliés audit quartier, commune de Beaumont. Dressé par nous le trois octobre mil neuf cent dix-sept, neuf heures du matin, sur présentation de l'enfant et déclaration faite par le père en présence d'Eugène Lacroix, cinquante-un ans, bourrelier, et d'Eugène [Sivas], soixante ans, retraité, domiciliés en cette commune qui, après lecture faite ont signé avec le déclarant et nous Alcide Chanas, Maire de Beaumont-lès-Valence. L'officier de l'état civil,
+> Signé : [Sivas], E. Lacroix, Alcide Chanas, L. Bertrand
+> En marge : N° 12. Fernand Amédée Bertrand né le 1er octobre 1917. Marié Beaumont les Valence le 20 Mars 1943 avec [nom de l'épouse non reproduit ici : son décès n'est pas établi]. Valence 2[3]/9/43. Le Greffier
+
+Fernand Amédée naît à huit heures et quart du soir, trois quarts d'heure après sa sœur Thérèse. L'acte le dit « second jumeau ». Leur père déclare les deux enfants le surlendemain, à neuf heures du matin, devant les mêmes témoins.
+
+Pourquoi il compte : L'acte prouve ses parents et le lien avec Thérèse. L'enfant reçoit les prénoms de ses deux grands-pères : Fernand Bertrand et Amédée Perrier.
 
 Doutes : Le nom du second témoin : [Sivas].
 

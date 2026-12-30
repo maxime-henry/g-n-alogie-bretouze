@@ -1407,6 +1407,12 @@
 3 MAP
 4 LATI N44.8609
 4 LONG E4.9414
+1 DEAT
+2 DATE 19 JAN 1990
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0436
 1 FAMC @F39@
 1 FAMS @F37@
 0 @I92@ INDI
@@ -2207,6 +2213,25 @@
 1 DEAT
 2 DATE AFT 30 AUG 1824
 1 FAMS @F113@
+0 @I300@ INDI
+1 NAME Fernand Amédée /Bertrand/
+2 GIVN Fernand Amédée
+2 SURN Bertrand
+1 SEX M
+1 REFN fernand-amedee-bertrand-1917
+1 BIRT
+2 DATE 1 OCT 1917
+2 PLAC La Plaine, Beaumont-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8609
+4 LONG E4.9414
+1 DEAT
+2 DATE 15 OCT 2000
+2 PLAC Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.9303
+4 LONG E4.9231
+1 FAMC @F39@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -2483,6 +2508,7 @@
 1 HUSB @I94@
 1 WIFE @I95@
 1 CHIL @I91@
+1 CHIL @I300@
 1 MARR
 2 DATE 15 APR 1916
 2 PLAC Ourches, Drôme, Auvergne-Rhône-Alpes, France
