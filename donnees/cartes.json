@@ -44,14 +44,14 @@
   },
   {
     "id": "rhone",
-    "nom": "Du Vivarais à la Drôme",
+    "nom": "Du Vivarais au Diois",
     "ouest": 4.28,
-    "est": 5.24,
+    "est": 5.46,
     "nord": 45,
-    "sud": 44.54,
+    "sud": 44.5,
     "largeur": 1640,
-    "hauteur": 1107,
-    "tuiles": [6, 5],
+    "hauteur": 979,
+    "tuiles": [8, 6],
     "fondDepart": "em",
     "fonds": [
       {

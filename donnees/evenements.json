@@ -509,5 +509,27 @@
     "document": "naissance-1906-alberta-germaine",
     "preuve": "acte",
     "demeure": true
+  },
+  {
+    "annee": 1875,
+    "date": "25 novembre 1875",
+    "titre": "Marie Bonnet meurt aux Taruelles",
+    "texte": "Sa fille Marie Émilie est mariée depuis un an à la Rivière.",
+    "personnes": ["marie-bonnet", "jean-blache"],
+    "lieu": "taruelles",
+    "document": "deces-1875-marie-bonnet",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1825,
+    "date": "1er octobre 1825",
+    "titre": "Jean Joseph Mazard naît le lendemain d'une noce",
+    "texte": "Ses parents se sont mariés le 30 septembre.",
+    "personnes": ["joseph-mazard-pere", "jean-pierre-mazard-1797", "marianne-chastaing-1791"],
+    "lieu": "montoison",
+    "document": "naissance-1825-jean-joseph-mazard",
+    "preuve": "acte",
+    "demeure": true
   }
 ]

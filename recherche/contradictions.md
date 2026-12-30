@@ -83,3 +83,11 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 - `bapteme-1781-marie-catherine` (La Voulte, BMS 1773-1782, vue 243) : pas de copie gardée, la fin manque.
 - `bapteme-1779-antoine` (même registre, vue 175) : la fin est à la vue 176, pas copiée.
 - `mariages-1769-catherine-pierre` (BMS 1761-1772, vue 181) : le texte est entier, la copie coupe les dernières signatures.
+
+## Ajouts du 30 décembre 2026, côté Arthaud
+
+- Naissance de Jean Blache (`jean-blache`) : vers 1826 d'après l'acte de 1854 (28 ans) ; 7 juillet 1824 d'après son acte de naissance. **Retenu : 1824**, l'acte de naissance, d'accord avec les âges de 1875 et de 1886.
+- Prénoms de la mère de Marie Bonnet : Marie Anne (1818), Marie Madeleine (1822), Marianne (1875). **Retenu : Marie Anne**, celui de son mariage.
+- Âge de Jean Pierre Mazard en octobre 1825 : 30 ans d'après la naissance de son fils, 28 ans d'après la date de naissance donnée la veille. **Retenu : né le 19 floréal an V (8 mai 1797).**
+- Nom Chastaing : Chastand, Chattain, Chastain, Chattaing. **Retenu : Chastaing**, forme des tables décennales.
+- Quartier de Marie Bonnet en 1875 : « Tarruelles » ou « Carruelles ». **Retenu : les Taruelles**, seul nom proche au cadastre d'Eygluy-Escoulin.

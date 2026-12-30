@@ -63,3 +63,18 @@ Vingt-deux actes lus à Beaumont-lès-Valence, Ourches et Étoile, de 1795 à 19
 | [de Lambert] | Signe l'acte d'Ourches en 1849. François Elizabeth Benoit Emond de Lambert est maire de 1848 à 1863 ([Geneawiki](https://fr.geneawiki.com/wiki/26224_-_Ourches)) | `naissance-1849-amedee-perrier` |
 
 Deux Perrier ont été maires d'Ourches : Joseph (1840-1847) et Jean (1864-1870), d'après la même liste. Un Perrier signe déjà comme maire en 1824. Leur parenté avec Amédée n'est pas établie.
+
+## Côté Arthaud (ajout du 30 décembre 2026)
+
+Treize actes lus sur les Blache, Bonnet, Mazard, Hugon et Liotard, de 1810 à 1886. **Aucun ancêtre noble** : cultivateurs, journalières, un fermier. Arthaud, Blache, Lombard ou Bonnet sont des noms courants : la ressemblance avec une famille noble du même nom ne prouve rien.
+
+| Personne | Ce que dit l'acte | Acte |
+|---|---|---|
+| Paul Daniel Alexandre Pierre de Montrond | Maire de Plan-de-Baix de 1803 à 1816 ([Geneawiki](https://fr.geneawiki.com/wiki/26240_-_Plan-de-Baix)), reçoit la naissance de Françoise Liotard | `naissance-1810-francoise-liotard` |
+| François Frédéric de Plan de Sieyès de Veynes | Président du conseil général, épouse Mélanie de Montrond en 1807 | curiosité `noce-montrond-1807` |
+| De Sinard, témoin en 1807 | Sans doute Jean-Jacques de Chevallier, comte de Sinard, maire de Livron de 1808 à 1815, déjà cité plus haut. Identité non prouvée | la même |
+
+À surveiller, sans lien établi avec la famille :
+
+- Les Bouillanne sont aussi à Gigors et à Eygluy : Martin Mulétier épouse Élisabeth Bouillanne à Gigors en novembre 1802, François Colomb épouse Virginie Bouillanne à Eygluy le 31 juillet 1842 (tables décennales).
+- Un François Colomb, 64 ans, est témoin du mariage Arthaud-Blache de 1874. Si c'est le même, un allié des Bouillanne était à la noce.

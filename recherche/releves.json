@@ -884,6 +884,18 @@
       "images": "1-20, 96-101",
       "periode": "1760-1764",
       "note": "pasteur Marcel : actes du Diois et de la Drôme voisine, aucun de La Baume-Cornillane dans les pages lues"
+    },
+    {
+      "registre": "rochefourchat-1813-1822",
+      "images": "1-128",
+      "periode": "1813-1822",
+      "note": "parcouru en image réduite ; deux actes lus en entier"
+    },
+    {
+      "registre": "plan-de-baix-an11-1812",
+      "images": "76-93, 113-136, 172-183",
+      "periode": "1807-1812",
+      "note": "années 1807, 1810 et décès de 1812, en image réduite ; quatre actes lus en entier"
     }
   ],
   "mentions": []

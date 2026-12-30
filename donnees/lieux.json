@@ -141,7 +141,7 @@
     "lat": 44.8135,
     "lon": 5.1651,
     "familles": ["bretouze", "arthaud", "charras"],
-    "texte": "[[personne:jean-lombard|Jean Lombard]] y naît en 1810."
+    "texte": "[[personne:jean-lombard|Jean Lombard]] y naît en 1810. [[personne:francoise-liotard-1810|Françoise Liotard]] y naît la même année."
   },
   "giton": {
     "nom": "Giton",
@@ -473,5 +473,41 @@
     "lon": 4.8792,
     "texte": "« Blache-Ronde » dans les actes. [[personne:marie-therese-mas-1823|Thérèse Mas]] y vit en [[document:mariage-1855-bonnet-mas|1855]], à moins d'un kilomètre des Basseaux, où travaille Louis Bonnet.",
     "familles": ["charras", "bretouze"]
+  },
+  "taruelles": {
+    "nom": "Les Taruelles",
+    "commune": "Eygluy-Escoulin",
+    "genre": "hameau",
+    "lat": 44.8041,
+    "lon": 5.2113,
+    "texte": "[[personne:marie-bonnet|Marie Bonnet]] y meurt le [[document:deces-1875-marie-bonnet|25 novembre 1875]], chez elle. L'initiale du nom se lit mal dans l'acte : c'est le cadastre, qui connaît « Taruelles », qui a permis de le situer.",
+    "familles": ["bretouze", "arthaud"]
+  },
+  "rochefourchat": {
+    "nom": "Rochefourchat",
+    "commune": "Rochefourchat",
+    "genre": "bourg",
+    "lat": 44.5979,
+    "lon": 5.2472,
+    "texte": "[[personne:marie-bonnet|Marie Bonnet]] y naît en 1822 et ses parents s'y [[document:mariage-1818-bonnet-jean|marient]] en 1818. C'est aujourd'hui l'une des plus petites communes de France : 2 habitants d'après l'API officielle des communes, consultée le 30 décembre 2026.",
+    "familles": ["bretouze", "arthaud"]
+  },
+  "bellegarde": {
+    "nom": "Bellegarde-en-Diois",
+    "commune": "Bellegarde-en-Diois",
+    "genre": "bourg",
+    "lat": 44.538,
+    "lon": 5.4274,
+    "texte": "[[personne:joseph-bonnet|Joseph Bonnet]] y est né ; son père [[personne:hippolyte-bonnet|Hippolyte]] y vit en [[document:mariage-1818-bonnet-jean|1818]].",
+    "familles": ["bretouze", "arthaud"]
+  },
+  "montrond": {
+    "nom": "Château de Montrond",
+    "commune": "Plan-de-Baix",
+    "genre": "chateau",
+    "lat": 44.8107,
+    "lon": 5.1721,
+    "texte": "Le château porte le nom du maire de Plan-de-Baix de 1803 à 1816, Paul Daniel Alexandre de Montrond, qui signe [[document:naissance-1810-francoise-liotard|la naissance de Françoise Liotard]]. Aucun lien de famille avec elle.",
+    "familles": ["bretouze", "arthaud"]
   }
 }
