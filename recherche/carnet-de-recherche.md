@@ -1543,7 +1543,7 @@ Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 
 
 La Baume-Cornillane. Lecture bonne.
 
-> Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouoy] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.
+> Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouon] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.
 > Signé : Berengier, Jaquet curé.
 
 Noble Pierre de Bouilliane épouse Marie Marquet.
