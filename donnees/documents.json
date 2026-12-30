@@ -1438,5 +1438,46 @@
       "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/b7308a4e-efc0-42d5-8098-a0f1e062d553"
     },
     "lieu": "livron"
+  },
+  {
+    "id": "gravure-livron-1854",
+    "genre": "vue",
+    "annee": 1854,
+    "date": "1er juillet 1854",
+    "titre": "Le pont de Livron, gravure de presse",
+    "personnes": [],
+    "lieu": "livron",
+    "image": { "fichier": "cartes-postales/gravure-livron-1854.webp", "largeur": 1600, "hauteur": 491 },
+    "source": {
+      "texte": "Gravure parue dans L'Illustration, attribuée avec réserve à Jules Laurens. Rijksmuseum, via Wikimedia Commons, domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_brug_van_Livron-sur-Dr%C3%B4me,_RP-P-2018-3036.jpg"
+    }
+  },
+  {
+    "id": "carte-livron-pont",
+    "genre": "carte-postale",
+    "annee": 1900,
+    "date": "vers 1900",
+    "titre": "Livron, le pont de la Drôme",
+    "personnes": [],
+    "lieu": "livron",
+    "image": { "fichier": "cartes-postales/carte-livron-pont.webp", "largeur": 1600, "hauteur": 1036 },
+    "source": {
+      "texte": "Carte postale, phototypie A.B. & Cie, Nancy. Médiathèques Valence Romans agglomération, via Wikimedia Commons, aucune restriction de droits connue",
+      "lien": "https://commons.wikimedia.org/wiki/File:Livron_-_Pont_de_la_Dr%C3%B4me_(33726925834).jpg"
+    }
+  },
+  {
+    "id": "carte-loriol-gare",
+    "genre": "carte-postale",
+    "annee": 1900,
+    "date": "vers 1900",
+    "titre": "Loriol, la gare",
+    "personnes": [],
+    "image": { "fichier": "cartes-postales/carte-loriol-gare.webp", "largeur": 1600, "hauteur": 1056 },
+    "source": {
+      "texte": "Carte postale n° 5, Poreaud photographe à Valence. Médiathèques Valence Romans agglomération, via Wikimedia Commons, aucune restriction de droits connue",
+      "lien": "https://commons.wikimedia.org/wiki/File:Loriol_(Dr%C3%B4me)_-_La_gare_(34183885430).jpg"
+    }
   }
 ]

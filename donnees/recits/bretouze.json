@@ -29,7 +29,12 @@
           "titre": "Maire de Montmeyran",
           "textes": ["Martial est maire de [[lieu:montmeyran|Montmeyran]] de 1977 à 1983."]
         },
-        { "type": "source", "texte": "Source : commune de Montmeyran, « Les maires », montmeyran.fr." }
+        { "type": "source", "texte": "Source : commune de Montmeyran, « Les maires », montmeyran.fr." },
+        {
+          "type": "image",
+          "document": "carte-livron-pont",
+          "legende": "La Drôme à sec et le pont de Livron, vers 1900, une douzaine d'années avant la naissance de Martial. Les promeneurs ne sont pas identifiés."
+        }
       ]
     },
     {
@@ -56,6 +61,11 @@
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 1467/R1, vue 81, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5"
+        },
+        {
+          "type": "image",
+          "document": "carte-loriol-gare",
+          "legende": "La gare de Loriol, la commune voisine de Livron, vers 1900, à l'époque du mariage d'Émile et de Flavie. On ne sait pas s'ils y prenaient le train."
         }
       ]
     },
@@ -80,6 +90,11 @@
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 71, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/240b6582-c265-4196-8412-234f8a91b8e7"
+        },
+        {
+          "type": "image",
+          "document": "gravure-livron-1854",
+          "legende": "Le pont de Livron en 1854, vingt-quatre ans avant la naissance d'Émile. La gravure montre la commune, pas la famille."
         }
       ]
     },

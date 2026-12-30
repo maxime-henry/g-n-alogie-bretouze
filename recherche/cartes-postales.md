@@ -1,6 +1,6 @@
 # Cartes postales et vues pour les récits
 
-Repérées le 29 décembre 2026 sur Wikimedia Commons, libres de réutilisation d'après leur page. **Pas encore dans le site** : Wikimedia a refusé le téléchargement depuis la machine de Claude (trop de requêtes, erreur 429). Il suffit de les télécharger depuis un autre ordinateur.
+Repérées le 29 décembre 2026 sur Wikimedia Commons, libres de réutilisation d'après leur page. **Trois sont dans le site** depuis le 30 décembre 2026 (pont de Livron, gravure de 1854, gare de Loriol), envoyées par le responsable : Wikimedia refuse le téléchargement depuis la machine de Claude (erreur 429).
 
 | Vue | Date | Droits | Récit visé | Page |
 |---|---|---|---|---|
