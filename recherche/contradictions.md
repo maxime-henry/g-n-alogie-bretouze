@@ -77,6 +77,7 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Jean Liotard, fermier ou propriétaire | « Cultivateur, fermier » (`deces-1823-jean-liotard`). « Propriétaire cultivateur » (`deces-1880-francoise-liotard`) | Fermier : acte de sa propre mort. Le second est écrit 57 ans plus tard |
 | Métier de Joseph Bertrand (1815) | Marchand épicier (`naissance-1860-fernand-bertrand`, `deces-1871-joseph-bertrand`). Négociant (`mariage-1883-bertrand-bonnet`, après sa mort) | Marchand épicier : actes de son vivant et de sa mort |
 | Métier de Louis Bonnet | Cultivateur (1855, 1859, 1871). Charron (`mariage-1883-bertrand-bonnet`) | Les deux, à des dates différentes |
+| Prénom du jumeau de Thérèse | Fernand Amédée (`naissance-1917-fernand-bertrand`, `recensement-1931-clairac`). François (`recensement-1936-clairac`) | Fernand Amédée : son acte de naissance |
 
 ## Actes encore incomplets
 

@@ -346,7 +346,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Victoire Bonnet | 13 juin 1823, Toulaud | 26 juin 1883, Beaumont-lès-Valence | prouvé | [1843](https://archives.ladrome.fr/ark:/24626/jgchf2t169bv/28dc6c0e-58f0-4821-84ff-73bd82f020e5) |
-| Louis Bonnet | 15 février 1829, Toulaud | après le 20 septembre 1883 | prouvé | [1855](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/616b0c6a-ed5f-44c9-89dd-13e31d174c96) |
+| Louis Bonnet | 15 février 1829, Toulaud | 2 avril 1916, Clairac, Beaumont-lès-Valence | prouvé | [1855](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/616b0c6a-ed5f-44c9-89dd-13e31d174c96) |
 
 ### Pierre Mas et Catherine Vallat
 
@@ -467,7 +467,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Louise Bonnet | 16 janvier 1859, Plaine de Clairac, Beaumont-lès-Valence | après le 15 avril 1916 | prouvé | [1883](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/e2bde126-4587-434e-9b1b-2b6d54cebffd), [1859](https://archives.ladrome.fr/ark:/24626/nd8vwcm267kl/95e1ceb5-7d4f-402a-9492-50a747f37953) |
+| Louise Bonnet | 16 janvier 1859, Plaine de Clairac, Beaumont-lès-Valence | 12 juin 1923, Clairac, Beaumont-lès-Valence | prouvé | [1883](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/e2bde126-4587-434e-9b1b-2b6d54cebffd), [1859](https://archives.ladrome.fr/ark:/24626/nd8vwcm267kl/95e1ceb5-7d4f-402a-9492-50a747f37953) |
 
 ### Joseph Bertrand et Victoire Bonnet
 
@@ -517,7 +517,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Louis Aimé Bertrand | 30 juin 1888, Plaine de Clairac, Beaumont-lès-Valence |  | prouvé | [1888](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/5623355f-1cc9-4831-8fc5-81ba7223db47), [1916](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/89d90784-10ea-4f47-b4ef-c714944e2301) |
+| Louis Aimé Bertrand | 30 juin 1888, Plaine de Clairac, Beaumont-lès-Valence | 13 mars 1919, quartier de la Plaine, Beaumont-lès-Valence | prouvé | [1888](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/5623355f-1cc9-4831-8fc5-81ba7223db47), [1916](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/89d90784-10ea-4f47-b4ef-c714944e2301) |
 
 ### Joseph Mazard et Marie Adélaïde Bret
 
@@ -1126,6 +1126,8 @@ Prouvé jusqu'à François Bertrand et Catherine Delaye (1795), Étienne Jullien
 
 À faire :
 
+- Métiers de Thérèse et de Fernand : actes de mariage du 9 novembre 1940 et du 20 mars 1943, à demander à la mairie de Beaumont-lès-Valence. Aux Archives, le registre 1933-1942 (4 E 6520) ne se lit qu'en salle, et celui de 1943-1952 n'est pas communicable avant 2028.
+- Registre matricule de Louis Aimé Bertrand, classe 1908, bureau de Valence ou de Romans.
 - Beaumont, mariage de François Bertrand et de Catherine Delaye, avant 1792 : registre catholique 1779-1790. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/jtp4zl30g59m)
 - Même recherche au registre protestant de 1790-1792. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/zd5871nlchq2)
 - Crest, naissance de Louise Peyrol, 18 thermidor an X. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/6bq03xmwsnpv)
@@ -4554,6 +4556,20 @@ Pourquoi il compte : L'acte confirme ses parents et sa naissance.
 
 Source : Archives départementales de la Drôme, Ourches, 4 E 5612, vue 83, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/d60e384e-fbf3-483f-887e-1e4bfea74420) et avancer jusqu'à la vue 83.
 
+### 2 avril 1916 : Décès de Louis Bonnet
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> Le deux avril mil neuf cent seize, sept heures du soir, Louis Bonnet, cultivateur, né à Toulaud (Ardèche) le quinze février mil huit cent vingt-neuf, fils de Jean Pierre Bonnet et de Thérèze Jourdan, décédés, veuf de Marie Thérèze Mas, est décédé dans son domicile au quartier de Clairac. Dressé le trois avril mil neuf cent seize, neuf heures du matin, sur la déclaration de Louis Aimé Bertrand, vingt-sept ans, petit-fils du défunt et d'Eugène Lacroix, cinquante ans, bourrelier, domiciliés en cette commune, qui après lecture faite ont signé avec nous Alcide Chanas, Maire de Beaumont-lès-Valence. L'officier de l'état civil,
+> Signé : E. Lacroix, Alcide Chanas, L. Bertrand
+> En marge : N° 11. Louis Bonnet, décédé le 2 avril 1916
+
+Louis Bonnet, cultivateur, meurt à sept heures du soir à Clairac. Il a 87 ans. Son petit-fils Louis Aimé Bertrand déclare le décès.
+
+Pourquoi il compte : L'acte confirme les parents de Louis et le nom de sa femme, Mas. Louis Aimé se marie treize jours plus tard.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, undefined, vue 31, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/afc47bbb-bae9-468c-9566-1493217e5c3c) et avancer jusqu'à la vue 31.
+
 ### 15 avril 1916 : Louis Aimé Bertrand épouse Marie Denise Perrier
 
 Ourches. Lecture sûre.
@@ -4602,7 +4618,7 @@ Beaumont-lès-Valence. Lecture bonne.
 
 > Le premier octobre mil neuf cent dix-sept, huit heures et un quart du soir, est né au quartier de la Plaine, Fernand Amédée Bertrand, du sexe masculin, second jumeau, de Louis Aimé Bertrand, vingt-neuf ans, cultivateur, et de Marie Denise Perrier, trente ans, ménagère, son épouse, domiciliés audit quartier, commune de Beaumont. Dressé par nous le trois octobre mil neuf cent dix-sept, neuf heures du matin, sur présentation de l'enfant et déclaration faite par le père en présence d'Eugène Lacroix, cinquante-un ans, bourrelier, et d'Eugène [Sivas], soixante ans, retraité, domiciliés en cette commune qui, après lecture faite ont signé avec le déclarant et nous Alcide Chanas, Maire de Beaumont-lès-Valence. L'officier de l'état civil,
 > Signé : [Sivas], E. Lacroix, Alcide Chanas, L. Bertrand
-> En marge : N° 12. Fernand Amédée Bertrand né le 1er octobre 1917. Marié Beaumont les Valence le 20 Mars 1943 avec [nom de l'épouse non reproduit ici : son décès n'est pas établi]. Valence 2[3]/9/43. Le Greffier
+> En marge : N° 12. Fernand Amédée Bertrand né le 1er octobre 1917. Marié Beaumont les Valence le 20 Mars 1943 avec Fraisse Marguerite Madeleine. Valence 23/9/43. Le Greffier
 
 Fernand Amédée naît à huit heures et quart du soir, trois quarts d'heure après sa sœur Thérèse. L'acte le dit « second jumeau ». Leur père déclare les deux enfants le surlendemain, à neuf heures du matin, devant les mêmes témoins.
 
@@ -4626,6 +4642,34 @@ Pourquoi il compte : Il confirme ses parents. Le greffier avait d'abord écrit �
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 137, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/d84338ee-92f2-4a76-b71d-940dc315b33d) et avancer jusqu'à la vue 137.
 
+### 13 mars 1919 : Décès de Louis Aimé Bertrand
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> Le treize mars mil neuf cent dix-neuf, cinq heures du soir, Louis Aimé Bertrand, cultivateur né à Beaumont-lès-Valence (Drôme) le trente juin mil huit cent quatre-vingt-huit, fils de Fernand Bertrand, décédé, et de Louise Bonnet, ménagère, époux de Marie Denise Perrier, est décédé dans son domicile quartier de la Plaine. Dressé le quatorze mars mil neuf cent dix-neuf, neuf heures du matin sur la déclaration d'Isaac Bertrand, charpentier, soixante-un ans, oncle du défunt et d'Eugène Sivas, soixante-deux ans, retraité, domiciliés en cette commune, lesquels après lecture ont signé avec nous Alcide Chanas, Maire de Beaumont-lès-Valence.
+> Signé : Sivas, Bertrand Isaac, Alcide Chanas
+> En marge : N° 7. Louis Aimé Bertrand décédé le 13 mars 1919
+
+Louis Aimé, cultivateur, meurt à cinq heures du soir dans sa maison du quartier de la Plaine. Il a 30 ans. Son oncle Isaac, charpentier, déclare le décès.
+
+Pourquoi il compte : L'acte confirme ses parents. Il ne dit pas la cause de la mort. Ses jumeaux ont 17 mois.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, undefined, vue 91, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/088f1da6-34e8-4769-a5ad-7954136bc46c) et avancer jusqu'à la vue 91.
+
+### 23 août 1919 : Naissance de Marguerite Madeleine Fraisse
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> Le vingt-trois août mil neuf cent dix-neuf, huit heures du matin, est née aux Granges, Marguerite Madeleine Fraisse, du sexe féminin, de Elie Fernand Fraisse, trente-huit ans, cultivateur, et de Julie Pouyet, trente-neuf ans, ménagère, son épouse, domiciliés audit quartier des Granges. Dressé par nous le même jour, quatre heures du soir, sur présentation de l'enfant et déclaration faite par le père en présence d'Eugène Sivas, soixante-deux ans, retraité, et de Maurice Biscara, vingt-neuf ans, garde champêtre, domiciliés en cette commune qui, après lecture, ont signé avec le déclarant et nous Alcide Chanas, Maire de Beaumont-lès-Valence
+> Signé : Sivas, M. Biscara, Alcide Chanas, F. Fraisse
+> En marge : N° 10. Marguerite Madeleine Fraisse née le 23 août 1919. Mariée à Beaumont-les-Valence le 20 Mars 1943 avec Bertrand Fernand Amédé. Valence, le 23/9/43. Le Greffier
+
+Marguerite Madeleine naît à huit heures du matin aux Granges. Son père, Élie Fernand Fraisse, a 38 ans et cultive la terre. Sa mère s'appelle Julie Pouyet. En 1943, elle épouse Fernand Bertrand.
+
+Pourquoi il compte : La marge prouve son mariage avec Fernand Amédée Bertrand.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, undefined, vue 77, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/c13ad460-fdf4-49c1-a2de-128e3c8cd65c) et avancer jusqu'à la vue 77.
+
 ### 3 novembre 1919 : Mort de Marie Émilie Courbier, à Allex
 
 Allex. Lecture sûre.
@@ -4639,6 +4683,52 @@ Marie Émilie meurt à trois heures du matin, à 69 ans, au quartier de Barnaire
 Pourquoi il compte : La grand-mère de Martial est morte quand il avait bientôt sept ans : il a pu la connaître. Une rue Barnaire existe encore à Allex.
 
 Source : Archives départementales de la Drôme, Allex, 4 E 4806, vue 105, page de gauche, 3e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/wj2xmsdbvn0t/870ab96b-38c4-496b-b3f9-dda757f1a7be) et avancer jusqu'à la vue 105.
+
+### 12 juin 1923 : Décès de Louise Bonnet
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> Le douze juin mil neuf cent vingt-trois, onze heures est décédée en son domicile au quartier de Clairac, Louise Bonnet, née le seize janvier mil huit cent cinquante-neuf à Beaumont-lès-Valence, ménagère, fille de Louis Bonnet et de Thérèse Mat, décédés, veuve de Fernand Bertrand, domiciliée à Beaumont-lès-Valence. Dressé le treize juin mil neuf cent vingt-trois, dix heures, sur la déclaration de Jullien Joseph, cinquante-cinq ans, cultivateur voisin de la défunte et de Maurice Biscara, garde champêtre, majeur, tous deux domiciliés en cette commune, qui, lecture faite, ont signé avec nous Alcide Chanas, Maire de Beaumont-lès-Valence.
+> Signé : Maurice Biscara, Jullien, Alcide Chanas
+> En marge : N° 11. Louise Bonnet décédée le 12 Juin 1923.
+
+Louise, veuve de Fernand Bertrand, meurt à onze heures à Clairac. Elle a 64 ans. Un voisin, Joseph Jullien, déclare le décès.
+
+Pourquoi il compte : L'acte confirme ses parents. Sa mère y redevient « Mat », comme en 1859.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 4 E 4868, vue 65, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/d9lpn1bt26z3/220f0fcd-0a6e-435c-821a-f8aaf3ded64e) et avancer jusqu'à la vue 65.
+
+### 1931 : Les Bertrand au recensement de 1931
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> Clairac. Maison 340, ménage 353.
+> 1084. Bertrand Denise, 1887, Ourches, française, chef, cultivatrice, patronne
+> 1085. Bertrand Fernand, 1917, Beaumont, française, fils
+> 1086. Bertrand Thérèse, 1917, Beaumont, française, fille
+> 1087. Julien Joseph, 1867, Montéléger, française, domestique, agriculteur, employé par Bertrand
+
+À Clairac, Denise dirige la ferme. Elle vit avec ses jumeaux, qui ont 13 ou 14 ans, et un domestique agricole, Joseph Julien.
+
+Pourquoi il compte : Veuve, Denise est cultivatrice et « patronne ». La liste ne donne pas de métier aux jumeaux.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 6 M 190, vue 20, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/x2k7dl5j0v4w/0b07c446-22e1-4f5b-959f-81f3e577b6e6) et avancer jusqu'à la vue 20.
+
+### 1936 : Les Bertrand au recensement de 1936
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> Clairac. Maison 326, ménage 335.
+> 983. Bertrand Denise, 1887, Ouche, française, chef
+> 984. Bertrand Thérèse, 1917, Beaumont, française, fille
+> 985. Bertrand François, 1917, Beaumont, française, fils
+> 986. Julien Joseph, 1887, St Marcel, française
+
+Les mêmes quatre personnes vivent ensemble à Clairac. Les jumeaux ont 18 ou 19 ans.
+
+Pourquoi il compte : La liste ne donne de métier à personne dans cette maison. Elle appelle le fils « François » : c'est Fernand, né la même année que Thérèse, dans la même commune.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 6 M 190, vue 18, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/dsh08kf6ljrw/dfa23012-e913-4023-b8b9-931f60582ce7) et avancer jusqu'à la vue 18.
 
 ### 10 mars 1962 : Mariage de Gilbert Bretouze (livret de famille)
 
@@ -4816,3 +4906,7 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | La Baume-Cornillane, undefined | 1-20, 96-101 | 1760-1764 (pasteur Marcel : actes du Diois et de la Drôme voisine, aucun de La Baume-Cornillane dans les pages lues) |
 | Rochefourchat, 5 Mi 259/R4 | 1-128 | 1813-1822 (parcouru en image réduite ; deux actes lus en entier) |
 | Plan-de-Baix, 5 Mi 212/R11 | 76-93, 113-136, 172-183 | 1807-1812 (années 1807, 1810 et décès de 1812, en image réduite ; quatre actes lus en entier) |
+| Beaumont-lès-Valence, 6 M 190 | 3-19 | 1936 (liste lue en entier, sauf les vues 1, 2, 20 et 21 : Bertrand à Clairac (vue 18), Fraisse aux Vignaux (vue 10)) |
+| Beaumont-lès-Valence, 6 M 190 | 18-20 | 1931 (Clairac : Bertrand (vue 20)) |
+| Beaumont-lès-Valence, undefined | 31, 77, 91 | 1916, 1919 (décès de Louis Bonnet et de Louis Aimé, naissance de Marguerite Fraisse) |
+| Beaumont-lès-Valence, 4 E 4868 | 65 | 1923 (décès de Louise Bonnet) |

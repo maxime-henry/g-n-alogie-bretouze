@@ -1147,7 +1147,13 @@
         "naissance-1849-amedee-perrier",
         "mariage-1824-perrier-peyrol",
         "deces-1803-jean-louis-perrier",
-        "naissance-1796-jean-louis-perrier"
+        "naissance-1796-jean-louis-perrier",
+        "deces-1916-louis-bonnet",
+        "deces-1919-louis-aime-bertrand",
+        "naissance-1919-marguerite-fraisse",
+        "deces-1923-louise-bonnet",
+        "recensement-1931-clairac",
+        "recensement-1936-clairac"
       ],
       "documents_de_la_page": [
         "mariage-1916-bertrand-perrier",
@@ -1171,9 +1177,19 @@
         "naissance-1849-amedee-perrier",
         "mariage-1824-perrier-peyrol",
         "deces-1803-jean-louis-perrier",
-        "naissance-1796-jean-louis-perrier"
+        "naissance-1796-jean-louis-perrier",
+        "deces-1916-louis-bonnet",
+        "deces-1919-louis-aime-bertrand",
+        "naissance-1919-marguerite-fraisse",
+        "deces-1923-louise-bonnet",
+        "recensement-1931-clairac",
+        "recensement-1936-clairac"
       ],
       "prochaines_etapes": [
+        {
+          "texte": "Métiers de Thérèse et de Fernand : actes de mariage du 9 novembre 1940 et du 20 mars 1943, à demander à la mairie de Beaumont-lès-Valence. Aux Archives, le registre 1933-1942 (4 E 6520) ne se lit qu'en salle, et celui de 1943-1952 n'est pas communicable avant 2028."
+        },
+        { "texte": "Registre matricule de Louis Aimé Bertrand, classe 1908, bureau de Valence ou de Romans." },
         {
           "texte": "Beaumont, mariage de François Bertrand et de Catherine Delaye, avant 1792 : registre catholique 1779-1790.",
           "lien": "https://archives.ladrome.fr/ark:/24626/jtp4zl30g59m"

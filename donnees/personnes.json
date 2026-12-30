@@ -482,7 +482,8 @@
   "therese-louise-lydie-bertrand-1917": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-therese-bertrand|1er octobre 1917]], à sept heures et demie du soir. Son jumeau [[personne:fernand-amedee-bertrand-1917|Fernand]] la suit trois quarts d'heure plus tard. Elle épouse [[personne:rene-andre-gabriel-charras-1914|René Charras]] dans la même commune le 9 novembre 1940. Elle meurt à La Baume-Cornillane le 19 janvier 1990, à 72 ans, d'après le fichier des décès de l'Insee."
+    "texte": "Elle naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-therese-bertrand|1er octobre 1917]], à sept heures et demie du soir. Son jumeau [[personne:fernand-amedee-bertrand-1917|Fernand]] la suit trois quarts d'heure plus tard. Elle a 17 mois à la mort de son père et grandit à Clairac, dans la ferme de sa mère. Les recensements de [[document:recensement-1931-clairac|1931]] et de [[document:recensement-1936-clairac|1936]] ne lui donnent pas de métier. Elle épouse [[personne:rene-andre-gabriel-charras-1914|René Charras]] dans la même commune le 9 novembre 1940. Elle meurt à La Baume-Cornillane le 19 janvier 1990, à 72 ans, d'après le fichier des décès de l'Insee.",
+    "aChercher": "Son métier : l'acte de mariage de 1940, à la mairie de Beaumont-lès-Valence, doit le dire."
   },
   "elie-auguste-charras-1872": {
     "preuve": "acte",
@@ -498,13 +499,14 @@
   "louis-aime-bertrand-1888": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à la Plaine de Clairac, à Beaumont-lès-Valence, le [[document:naissance-1888-louis-aime-bertrand|30 juin 1888]], à une heure du matin. Ses parents, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:louise-bonnet-1859|Louise Bonnet]], sont cousins germains. Il épouse [[personne:marie-denise-perrier-1887|Marie Denise Perrier]] à Ourches le [[document:mariage-1916-bertrand-perrier|15 avril 1916]], en pleine guerre. Il cultive la terre au quartier de la Plaine à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], en 1917.",
-    "aChercher": "Son registre matricule (classe 1908) : l'acte de mariage de 1916 ne dit rien de la guerre."
+    "texte": "Il naît à la Plaine de Clairac, à Beaumont-lès-Valence, le [[document:naissance-1888-louis-aime-bertrand|30 juin 1888]], à une heure du matin. Ses parents, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:louise-bonnet-1859|Louise Bonnet]], sont cousins germains. Il épouse [[personne:marie-denise-perrier-1887|Marie Denise Perrier]] à Ourches le [[document:mariage-1916-bertrand-perrier|15 avril 1916]], en pleine guerre. Il cultive la terre au quartier de la Plaine à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], en 1917. Il y meurt le [[document:deces-1919-louis-aime-bertrand|13 mars 1919]], à 30 ans. L'acte ne dit pas de quoi. Les jumeaux ont 17 mois.",
+    "aChercher": "Son registre matricule (classe 1908) : a-t-il fait la guerre, et de quoi est-il mort en 1919 ?"
   },
   "marie-denise-perrier-1887": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fille d'[[personne:amedee-perrier-1849|Amédée Perrier]] et de [[personne:victoire-adye-reynaud-1844|Lydie Reynaud]], elle naît à Ourches le [[document:naissance-1887-marie-denise-perrier|10 septembre 1887]]. Couturière, elle perd son père moins de sept mois avant son [[document:mariage-1916-bertrand-perrier|mariage]], en 1916. Elle signe « Denise Perrier ». Elle a 30 ans à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], le 1er octobre 1917."
+    "texte": "Fille d'[[personne:amedee-perrier-1849|Amédée Perrier]] et de [[personne:victoire-adye-reynaud-1844|Lydie Reynaud]], elle naît à Ourches le [[document:naissance-1887-marie-denise-perrier|10 septembre 1887]]. Couturière, elle perd son père moins de sept mois avant son [[document:mariage-1916-bertrand-perrier|mariage]], en 1916. Elle signe « Denise Perrier ». Elle a 30 ans à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], le 1er octobre 1917. Veuve à 31 ans, elle reste à Clairac et tient la ferme : en [[document:recensement-1931-clairac|1931]], elle est cultivatrice, avec ses jumeaux et un domestique.",
+    "aChercher": "Son décès, après 1936."
   },
   "elie-charras-1839": {
     "preuve": "acte",
@@ -642,8 +644,7 @@
   "louise-bonnet-1859": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle naît à la Plaine de Clairac le [[document:naissance-1859-louise-bonnet|16 janvier 1859]], à trois heures du matin, et perd sa mère à douze ans. Elle épouse en [[document:mariage-1883-bertrand-bonnet|1883]] [[personne:fernand-bertrand-1860|Fernand Bertrand]], le fils de sa tante [[personne:victoire-bonnet-1823|Victoire]]. Veuve, elle signe « Veuve Bertrand » au [[document:mariage-1916-bertrand-perrier|mariage de son fils]], en 1916.",
-    "aChercher": "Son décès, après 1916."
+    "texte": "Elle naît à la Plaine de Clairac le [[document:naissance-1859-louise-bonnet|16 janvier 1859]], à trois heures du matin, et perd sa mère à douze ans. Elle épouse en [[document:mariage-1883-bertrand-bonnet|1883]] [[personne:fernand-bertrand-1860|Fernand Bertrand]], le fils de sa tante [[personne:victoire-bonnet-1823|Victoire]]. Veuve, elle signe « Veuve Bertrand » au [[document:mariage-1916-bertrand-perrier|mariage de son fils]], en 1916. Elle survit quatre ans à son fils et meurt à Clairac le [[document:deces-1923-louise-bonnet|12 juin 1923]], à 64 ans."
   },
   "joseph-bertrand-1815": {
     "preuve": "acte",
@@ -714,8 +715,7 @@
   "louis-bonnet-1829": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Toulaud, orphelin à dix ans, il est domestique aux Basseaux, à Étoile, quand il épouse [[personne:marie-therese-mas-1823|Thérèse Mas]] en [[document:mariage-1855-bonnet-mas|1855]]. Il s'installe à la Plaine de Clairac. Il est dit cultivateur, puis charron en [[document:mariage-1883-bertrand-bonnet|1883]]. Il ne sait pas signer.",
-    "aChercher": "Son décès, après 1883."
+    "texte": "Né à Toulaud, orphelin à dix ans, il est domestique aux Basseaux, à Étoile, quand il épouse [[personne:marie-therese-mas-1823|Thérèse Mas]] en [[document:mariage-1855-bonnet-mas|1855]]. Il s'installe à la Plaine de Clairac. Il est dit cultivateur, puis charron en [[document:mariage-1883-bertrand-bonnet|1883]]. Il ne sait pas signer. Il meurt à Clairac le [[document:deces-1916-louis-bonnet|2 avril 1916]], à 87 ans, treize jours avant le mariage de son petit-fils [[personne:louis-aime-bertrand-1888|Louis Aimé]]."
   },
   "marie-therese-mas-1823": {
     "preuve": "acte",
@@ -798,7 +798,8 @@
   "fernand-amedee-bertrand-1917": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Second jumeau, il naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-fernand-bertrand|1er octobre 1917]], à huit heures et quart du soir, trois quarts d'heure après sa sœur [[personne:therese-louise-lydie-bertrand-1917|Thérèse]]. Il porte les prénoms de ses deux grands-pères, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:amedee-perrier-1849|Amédée Perrier]]. Il se marie à Beaumont le 20 mars 1943. Il meurt à Valence le 15 octobre 2000, à 83 ans, d'après le fichier des décès de l'Insee."
+    "texte": "Second jumeau, il naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-fernand-bertrand|1er octobre 1917]], à huit heures et quart du soir, trois quarts d'heure après sa sœur [[personne:therese-louise-lydie-bertrand-1917|Thérèse]]. Il porte les prénoms de ses deux grands-pères, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:amedee-perrier-1849|Amédée Perrier]]. Il grandit à Clairac, dans la ferme de sa mère. Le recensement de [[document:recensement-1931-clairac|1931]] et celui de [[document:recensement-1936-clairac|1936]] ne lui donnent pas de métier. Il épouse [[personne:marguerite-madeleine-fraisse-1919|Marguerite Fraisse]] à Beaumont le 20 mars 1943. Il meurt à Valence le 15 octobre 2000, à 83 ans, d'après le fichier des décès de l'Insee.",
+    "aChercher": "Son métier : l'acte de mariage de 1943, à la mairie de Beaumont-lès-Valence, doit le dire."
   },
   "jean-pierre-mazard-1797": {
     "preuve": "acte",
@@ -917,5 +918,10 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Veuve, elle consent au [[document:mariage-1818-bonnet-jean|mariage de sa fille]] en 1818."
+  },
+  "marguerite-madeleine-fraisse-1919": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fille d'Élie Fernand Fraisse, cultivateur, et de Julie Pouyet, elle naît aux Granges, à Beaumont, le [[document:naissance-1919-marguerite-fraisse|23 août 1919]]. Elle épouse [[personne:fernand-amedee-bertrand-1917|Fernand Bertrand]] dans la même commune le 20 mars 1943. Elle meurt à Bourg-lès-Valence le 5 janvier 2014, à 94 ans, d'après le fichier des décès de l'Insee."
   }
 }

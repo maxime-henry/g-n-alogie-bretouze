@@ -1732,6 +1732,12 @@
 3 MAP
 4 LATI N44.8874
 4 LONG E4.9202
+1 DEAT
+2 DATE 13 MAR 1919
+2 PLAC Plaine de Clairac, Beaumont-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8874
+4 LONG E4.9202
 1 FAMC @F100@
 1 FAMS @F39@
 0 @I95@ INDI
@@ -1752,6 +1758,9 @@
 3 MAP
 4 LATI N44.8047
 4 LONG E5.0407
+1 OCCU Cultivatrice
+2 DATE 1931
+2 SOUR recensement-1931-clairac
 1 FAMC @F109@
 1 FAMS @F39@
 0 @I96@ INDI
@@ -2224,7 +2233,11 @@
 4 LATI N44.8874
 4 LONG E4.9202
 1 DEAT
-2 DATE AFT 15 APR 1916
+2 DATE 12 JUN 1923
+2 PLAC Plaine de Clairac, Beaumont-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8874
+4 LONG E4.9202
 1 FAMC @F102@
 1 FAMS @F100@
 0 @I202@ INDI
@@ -2436,8 +2449,6 @@
 3 MAP
 4 LATI N44.8971
 4 LONG E4.8195
-1 DEAT
-2 DATE AFT 20 SEP 1883
 1 OCCU Domestique
 2 DATE 1855
 2 SOUR mariage-1855-bonnet-mas
@@ -2447,6 +2458,12 @@
 1 OCCU Charron
 2 DATE 1883
 2 SOUR mariage-1883-bertrand-bonnet
+1 DEAT
+2 DATE 2 APR 1916
+2 PLAC Plaine de Clairac, Beaumont-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8874
+4 LONG E4.9202
 1 FAMC @F104@
 1 FAMS @F102@
 0 @I215@ INDI
@@ -2681,6 +2698,7 @@
 4 LATI N44.9303
 4 LONG E4.9231
 1 FAMC @F39@
+1 FAMS @F300@
 0 @I400@ INDI
 1 NAME Jean Pierre /Mazard/
 2 GIVN Jean Pierre
@@ -3003,6 +3021,25 @@
 1 SEX F
 1 REFN jeanne-barnier
 1 FAMS @F410@
+0 @I301@ INDI
+1 NAME Marguerite Madeleine /Fraisse/
+2 GIVN Marguerite Madeleine
+2 SURN Fraisse
+1 SEX F
+1 REFN marguerite-madeleine-fraisse-1919
+1 BIRT
+2 DATE 23 AUG 1919
+2 PLAC Les Granges, Beaumont-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8621
+4 LONG E4.9433
+1 DEAT
+2 DATE 5 JAN 2014
+2 PLAC Bourg-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.9475
+4 LONG E4.8947
+1 FAMS @F300@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -3516,4 +3553,13 @@
 1 HUSB @I420@
 1 WIFE @I421@
 1 CHIL @I417@
+0 @F300@ FAM
+1 HUSB @I300@
+1 WIFE @I301@
+1 MARR
+2 DATE 20 MAR 1943
+2 PLAC Beaumont-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8609
+4 LONG E4.9414
 0 TRLR

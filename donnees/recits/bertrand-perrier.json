@@ -27,6 +27,77 @@
       ]
     },
     {
+      "id": "denise-clairac",
+      "titre": "Denise, patronne à Clairac",
+      "date": "1919-1936",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:louis-aime-bertrand-1888|Louis Aimé]] meurt à 30 ans. [[personne:marie-denise-perrier-1887|Denise]], l'ancienne couturière, reste avec les jumeaux, [[personne:therese-louise-lydie-bertrand-1917|Thérèse]] et [[personne:fernand-amedee-bertrand-1917|Fernand]], qui ont 17 mois. Sa belle-mère meurt quatre ans plus tard."
+        },
+        {
+          "type": "piece",
+          "titre": "Décès de Louis Aimé Bertrand",
+          "date": "13 mars 1919",
+          "nature": "epoque",
+          "textes": [
+            "Le treize mars mil neuf cent dix-neuf, cinq heures du soir, Louis Aimé Bertrand, cultivateur né à Beaumont-lès-Valence (Drôme) le trente juin mil huit cent quatre-vingt-huit, fils de Fernand Bertrand, décédé, et de Louise Bonnet, ménagère, époux de Marie Denise Perrier, est décédé dans son domicile quartier de la Plaine. Dressé le quatorze mars mil neuf cent dix-neuf, neuf heures du matin sur la déclaration d'Isaac Bertrand, charpentier, soixante-un ans, oncle du défunt et d'Eugène Sivas, soixante-deux ans, retraité, domiciliés en cette commune, lesquels après lecture ont signé avec nous Alcide Chanas, Maire de Beaumont-lès-Valence.",
+            "Signé : Sivas, Bertrand Isaac, Alcide Chanas",
+            "En marge : N° 7. Louis Aimé Bertrand décédé le 13 mars 1919"
+          ],
+          "source": "Archives départementales de la Drôme, Beaumont-lès-Valence, 4 E 4867, 1915-1920, vue 91, page droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/088f1da6-34e8-4769-a5ad-7954136bc46c"
+        },
+        {
+          "type": "piece",
+          "titre": "Décès de Louise Bonnet",
+          "date": "12 juin 1923",
+          "nature": "epoque",
+          "textes": [
+            "Le douze juin mil neuf cent vingt-trois, onze heures est décédée en son domicile au quartier de Clairac, Louise Bonnet, née le seize janvier mil huit cent cinquante-neuf à Beaumont-lès-Valence, ménagère, fille de Louis Bonnet et de Thérèse Mat, décédés, veuve de Fernand Bertrand, domiciliée à Beaumont-lès-Valence. Dressé le treize juin mil neuf cent vingt-trois, dix heures, sur la déclaration de Jullien Joseph, cinquante-cinq ans, cultivateur voisin de la défunte et de Maurice Biscara, garde champêtre, majeur, tous deux domiciliés en cette commune, qui, lecture faite, ont signé avec nous Alcide Chanas, Maire de Beaumont-lès-Valence.",
+            "Signé : Maurice Biscara, Jullien, Alcide Chanas",
+            "En marge : N° 11. Louise Bonnet décédée le 12 Juin 1923."
+          ],
+          "source": "Archives départementales de la Drôme, Beaumont-lès-Valence, 4 E 4868, 1921-1926, vue 65, page droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/d9lpn1bt26z3/220f0fcd-0a6e-435c-821a-f8aaf3ded64e"
+        },
+        {
+          "type": "texte",
+          "texte": "Elle ne quitte pas la ferme de [[lieu:plaine-de-clairac|Clairac]]. En 1931, le recensement l'inscrit comme chef de ménage, cultivatrice et « patronne ». Un domestique, Joseph Julien, travaille pour elle. Cinq ans plus tard, tous les quatre y vivent encore."
+        },
+        {
+          "type": "piece",
+          "titre": "Les Bertrand au recensement de 1931",
+          "date": "1931",
+          "nature": "epoque",
+          "textes": [
+            "Clairac. Maison 340, ménage 353.",
+            "1084. Bertrand Denise, 1887, Ourches, française, chef, cultivatrice, patronne",
+            "1085. Bertrand Fernand, 1917, Beaumont, française, fils",
+            "1086. Bertrand Thérèse, 1917, Beaumont, française, fille",
+            "1087. Julien Joseph, 1867, Montéléger, française, domestique, agriculteur, employé par Bertrand"
+          ],
+          "source": "Archives départementales de la Drôme, Beaumont-lès-Valence, 6 M 190, recensement de 1931, vue 20, page gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/x2k7dl5j0v4w/0b07c446-22e1-4f5b-959f-81f3e577b6e6"
+        },
+        {
+          "type": "piece",
+          "titre": "Les Bertrand au recensement de 1936",
+          "date": "1936",
+          "nature": "epoque",
+          "textes": [
+            "Clairac. Maison 326, ménage 335.",
+            "983. Bertrand Denise, 1887, Ouche, française, chef",
+            "984. Bertrand Thérèse, 1917, Beaumont, française, fille",
+            "985. Bertrand François, 1917, Beaumont, française, fils",
+            "986. Julien Joseph, 1887, St Marcel, française"
+          ],
+          "source": "Archives départementales de la Drôme, Beaumont-lès-Valence, 6 M 190, recensement de 1936, vue 18, page gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/dsh08kf6ljrw/dfa23012-e913-4023-b8b9-931f60582ce7"
+        }
+      ]
+    },
+    {
       "id": "cousins-germains",
       "titre": "Deux cousins germains",
       "date": "20 septembre 1883",

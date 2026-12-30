@@ -896,6 +896,30 @@
       "images": "76-93, 113-136, 172-183",
       "periode": "1807-1812",
       "note": "années 1807, 1810 et décès de 1812, en image réduite ; quatre actes lus en entier"
+    },
+    {
+      "registre": "beaumont-les-valence-recensement-1936",
+      "images": "3-19",
+      "periode": "1936",
+      "note": "liste lue en entier, sauf les vues 1, 2, 20 et 21 : Bertrand à Clairac (vue 18), Fraisse aux Vignaux (vue 10)"
+    },
+    {
+      "registre": "beaumont-les-valence-recensement-1931",
+      "images": "18-20",
+      "periode": "1931",
+      "note": "Clairac : Bertrand (vue 20)"
+    },
+    {
+      "registre": "beaumont-les-valence-1915-1920",
+      "images": "31, 77, 91",
+      "periode": "1916, 1919",
+      "note": "décès de Louis Bonnet et de Louis Aimé, naissance de Marguerite Fraisse"
+    },
+    {
+      "registre": "beaumont-les-valence-1921-1926",
+      "images": "65",
+      "periode": "1923",
+      "note": "décès de Louise Bonnet"
     }
   ],
   "mentions": []

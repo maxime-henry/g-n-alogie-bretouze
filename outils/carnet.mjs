@@ -71,7 +71,7 @@ function controle({ actes: { actes }, personnes: { personnes }, filiations: { fi
 /** « 1663-05 » ou « 1663-05-19 », et un jour qui existe : un 31 février deviendrait un 3 mars. */
 function dateJuste(texte) {
   const date = new Date(texte);
-  return /^\d{4}(-\d\d){1,2}$/.test(texte) && !Number.isNaN(+date) && date.toISOString().startsWith(texte);
+  return /^\d{4}(-\d\d){0,2}$/.test(texte) && !Number.isNaN(+date) && date.toISOString().startsWith(texte);
 }
 
 /** Ce qui se déduit du reste : les actes de chaque personne, les filiations de chaque acte. */
