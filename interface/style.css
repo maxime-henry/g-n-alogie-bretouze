@@ -365,6 +365,7 @@ img { display: block; filter: var(--image); }
 .cles-vies .suppose { width: 18px; height: 3px; border-radius: 0; background: var(--encre-2); opacity: .42; }
 .cles-vies .pointille { width: 18px; height: 3px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--encre-2) 0 3px, transparent 3px 7px); }
 .fiche-ouverte .cles-vies { display: none; }
+@media (max-width: 1460px) { .cles-vies p:has(.suppose, .pointille) { display: none; } }
 @media (max-width: 1240px) { .cles-vies { display: none; } }
 .bulle { position: absolute; z-index: 6; left: 0; top: 0; max-width: 300px; padding: 9px 14px 10px; border-radius: 14px; background: var(--releve); box-shadow: var(--ombre-douce); pointer-events: none; font-size: 14px; line-height: 1.4; }
 .bulle b { display: block; font: 500 19px/1.2 var(--livre); }

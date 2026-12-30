@@ -14,6 +14,7 @@ const entre = (x, a, b, marge) => limite(x, Math.min(a, b) - marge, Math.max(a, 
  *   hauteur(s)   l'échelle verticale quand le dessin est à l'échelle s, si ce n'est pas la même
  *   couvre       vrai si le dessin ne quitte pas les bords de la zone (la carte) ;  marge() : de combien il le peut quand même
  *   haut(), bas(), droite()   ce que cachent la barre du haut, les réglages du bas et la fiche : le dessin peut s'arrêter là
+ *   defile()     vrai si la molette fait défiler le dessin au lieu de zoomer ; avec Ctrl, ou deux doigts qui s'écartent, elle zoome toujours
  *   peint(vue)   dessine, avec vue = { x, y, s }
  *   touche(cible, point)   rend vrai si le toucher a servi à quelque chose
  */
@@ -154,6 +155,12 @@ export function geste(el, o) {
     e.preventDefault();
     arrete();
     const p = point(e);
+    if (o.defile?.() && !e.ctrlKey) {
+      const pas = e.deltaMode ? 20 : 1;
+      vue.x -= e.deltaX * pas; vue.y -= e.deltaY * pas;
+      borne();
+      return peint();
+    }
     zoomeVers(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0016)), p.x, p.y);
   }, { passive: false });
   el.addEventListener('gesturestart', e => e.preventDefault());
