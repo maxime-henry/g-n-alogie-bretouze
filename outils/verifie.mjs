@@ -104,6 +104,12 @@ export function verifie() {
   /* Ce dépôt est public : personne de vivant ne doit y entrer, même caché par la page. */
   for (const id of caches) erreur(arbre, `« ${id} » est peut-être en vie. Ce dépôt est public : retirez cette personne, ou écrivez "vivant": false dans personnes.json si son décès est certain.`);
 
+  /* Un métier peut dire de quel acte il vient : cet acte existe et cite la personne. */
+  for (const p of gens.values()) for (const { nom, document } of p.emplois.filter(x => x.document)) {
+    const acte = d.documents.find(x => x.id === document);
+    if (!acte?.personnes?.includes(p.id)) erreur(arbre, `« ${p.id} », métier « ${nom} » : ${acte ? `« ${document} » ne cite pas cette personne` : `pas de document « ${document} »`}.`);
+  }
+
   /* Une fiche anonyme ne garde que sa place dans l'arbre. */
   for (const p of [...gens.values()].filter(x => x.anonyme)) {
     const trop = racines.find(n => n.ref === p.ref).enfants.filter(e => !/^(NAME|SEX|REFN|FAMC|FAMS)$/.test(e.balise)).map(e => e.balise);
