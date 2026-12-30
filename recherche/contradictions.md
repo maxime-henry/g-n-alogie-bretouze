@@ -52,6 +52,7 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Lieu du mariage de Jean Bretouze et de Gabrielle Crespin | Saint-Laurent-du-Pape (arbre saintland). Royas (`mariage-1703-bretouze-crespin`) | Royas : l'acte est dans son registre. La date, 9 octobre 1703, est la même |
 | Date du combat de Franchassis | 23 février 1704 (Mazon). 24 février 1704 (medarus.org) | Ouvert : écrit « vers le 23 février » |
 | Prénom du tailleur de La Voulte | Jean Marie (`bapteme-1772-jean-marie-bretouze`, `mariage-1800-bretouze-boissier`). Jean (table de 1800, actes de 1805 et 1808) | Jean Marie : même épouse, même métier, âge exact |
+| Mort de Catherine Gautier, veuve de Jean Pierre Arthaud | Déjà défunte le 9 février 1789 (`mariage-1789-antoine-arthaud-teste`). Morte le 10 avril 1790 (`sepulture-1790-catherine-gautier`) | Ouvert : erreur du curé en 1789, ou deux femmes du même nom |
 
 ## Actes encore incomplets
 

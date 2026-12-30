@@ -931,6 +931,32 @@
       "filiations": ["courbier-jean-pierre-1783"]
     },
     {
+      "id": "sepulture-1784-marguerite-arthaud",
+      "type": "sépulture",
+      "date": "1784-12-05",
+      "date_affichee": "5 décembre 1784",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Marguerite Arthaud, protestante, enterrée aux champs",
+      "personnes": [],
+      "transcription": "le cinq xbre année mille sept cent quatre vingt quatre a ete enterrée aux champs, marguerite arthaud agée d'environs soixante dis ans veuve de jean claude arthaud residante au domaine de [trois pres] protestante : antoine arthaud son neveu de gigors m'a annoncé sa mort il est illiteré de ce enquis. Rouchon curé\nEn marge : Ent. de marguerite arthaud",
+      "francais": "Une veuve Arthaud d'environ 70 ans, protestante, est enterrée dans les champs et non au cimetière. Son neveu Antoine prévient le curé.",
+      "interet": "La preuve que des Arthaud de Gigors étaient protestants. Le neveu Antoine peut être le frère d'André ou le père de Marguerite, mais rien ne le prouve.",
+      "doutes": ["Nom du domaine incertain.", "« xbre » veut dire décembre."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "gigors-bms-1693-1792",
+          "image": 313,
+          "page": "droite",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/40063b1e-53a6-4c69-a53b-d9ea640fab76"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "sepulture-1784-marguerite-arthaud",
+      "filiations": []
+    },
+    {
       "id": "bapteme-1786-marie",
       "type": "baptême",
       "date": "1786-07-16",
@@ -962,6 +988,35 @@
       "filiations": ["bretouze-marie-1786"]
     },
     {
+      "id": "mariage-1787-arthaud-arthaud",
+      "type": "mariage",
+      "date": "1787-02-06",
+      "date_affichee": "6 février 1787",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Mariage d'André et de Marguerite Arthaud",
+      "personnes": [
+        { "role": "époux", "personne": "andre-arthaud-1753" },
+        { "role": "épouse", "personne": "marguerite-arthaud-1763" }
+      ],
+      "transcription": "Le sixieme fevrier mille sept cen quatrevingt sept la publication de[s] bancs faite par trois dimanches consecutifs sans empechement je soussigné [jean] gabriel [richaud] procuré de la parroisse de gigors ai begni conformement aux intentions de notre mere la sainte eglise le mariage d'andré arthaud de la riviere de gigors et d'honnete marguerite arthaud aussi de la riviere de gigors et ce du consentement de leurs plus proches parrent ici presents et en presence de jaque arthaud claude [blayn] tous deux de gigors et de francois vieux de la parroisse de [suse] temoins requis et signes les susdits epoux illiteres de ce enquis et requis\nSigné : jaque arthau[d], vieux, Blain, [richaud] procuré\nEn marge : mariage d'andré arthaud",
+      "francais": "Le vicaire de Gigors bénit le mariage d'André et de Marguerite, tous deux de la Rivière. Ils ne savent pas signer.",
+      "interet": "Un mariage catholique, à l'église, neuf mois avant l'édit de tolérance. L'acte ne nomme pas les parents.",
+      "doutes": ["Le nom du prêtre se lit « richaud » ou « ruchaud »."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "gigors-bms-1693-1792",
+          "image": 322,
+          "page": "droite, puis vue 323, page gauche",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/7c9a6b7d-617f-403c-9d76-8a1a511ec777"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1787-arthaud-arthaud",
+      "filiations": []
+    },
+    {
       "id": "sepulture-1787-jean-pierre-bastier",
       "type": "sépulture",
       "date": "1787-04-29",
@@ -985,6 +1040,90 @@
           "page": "seule",
           "rang": 1,
           "lien": "https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/140"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1787-antoine-arthaud",
+      "type": "baptême",
+      "date": "1787-11-20",
+      "date_affichee": "20 novembre 1787",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Baptême d'Antoine Arthaud",
+      "personnes": [
+        { "role": "père", "personne": "andre-arthaud-1753" },
+        { "role": "mère", "personne": "marguerite-arthaud-1763" }
+      ],
+      "transcription": "ce vintieme novembre mille sept cent [quatre] vingt sept a etté baptisé dans l'eglise de gigor [antoine arth]... fils naturel et legitime d'andré artheau, et de margue[rite] artheau mariés du lieu de gigor, né le jour [precedent] ses parrains sont antoine artheau et cathe[rine] gautier, en presence d'antoine [chastel], et de [louis] [...] temoins illiteré de cet enquis et requis [champalbert] curé comis\nEn marge : B. d'antoine artheau",
+      "francais": "André et Marguerite font baptiser leur fils Antoine à l'église de Gigors. Parrain : Antoine Arthaud. Marraine : Catherine Gautier.",
+      "interet": "Un enfant d'André et de Marguerite, inconnu jusqu'ici. La marraine Catherine Gautier est peut-être la mère d'André.",
+      "doutes": ["Le bord droit est taché : mots entre crochets."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "gigors-bms-1693-1792",
+          "image": 326,
+          "page": "gauche",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/9ac862b9-36a2-4fe5-89bd-d783869b9035"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "bapteme-1787-antoine-arthaud",
+      "filiations": []
+    },
+    {
+      "id": "declaration-1788-arthaud-chaix",
+      "type": "mariage",
+      "date": "1788-11-29",
+      "date_affichee": "29 novembre 1788",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Pierre Arthaud et Catherine Chaix déclarent leur mariage",
+      "personnes": [],
+      "transcription": "L'en mil sept cent quatre vingt huit et 29e 9bre par devant nous curé de gigors commissaire a cet effet, et en presence des temoins bas només se sont presentés pierre arthau[d] travailleur fils a feu jean, et de marie vincent, catherine chaix fille de jean chaix et de françoise [got], lesquels ont declaré que sans observer les formalités prescrittes par les loix de l'eglize, ils s'etoient unis conjugalem[en]t depuis l'année 1773 ainssi qu'ils conste par le contrat civil passé devant mt bouvet no[tai]re a crest que desirant acquerir pour eux touts les droits et privileges resultants des mariages legitimes ils nous ont fait lesdittes declarations conformement aux dispositions de l'edit du mois de 9bre 1787 de tout quoy ils nous ont requis acte que nous leurs avonts ottroyé pour leur servir et valoir a la forme du susdt edit, fait a gigors dans notre maison d'ab[itati]on en presence de sr pierre long mtre en chyrurgie de pierre alemant, sr michel gresse et de jean pierre deffaisse, temoins requis et signés et non les parties pour ne sçavoir de ce enquis et requis\nSigné : long, michel gresse, p allemand, j p deffaisses, [champalbert] curé\nEn marge : mariage de pierre arthaud et catherine chaix de riviere",
+      "francais": "Pierre et Catherine vivent mariés depuis 1773, sans l'Église. Grâce à l'édit de novembre 1787, ils font reconnaître leur union.",
+      "interet": "Un couple Arthaud de la Rivière, le hameau de la famille, marié hors de l'Église. Aucun lien prouvé avec André.",
+      "doutes": ["« 9bre » veut dire novembre."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "gigors-protestants-1788-1789",
+          "image": 11,
+          "page": "gauche",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/3f4knr9mxgtv/67810887-a8ad-4046-8875-8d19eacbc5f1"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "declaration-1788-arthaud-chaix",
+      "filiations": []
+    },
+    {
+      "id": "mariage-1789-antoine-arthaud-teste",
+      "type": "mariage",
+      "date": "1789-02-09",
+      "date_affichee": "9 février 1789",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Mariage d'Antoine Arthaud et de Marie Teste",
+      "personnes": [],
+      "transcription": "ce lundy neuvieme fevrier année mille sept cent quatre vingt neuf apres qu'il nous a apparu du contrat de mariage passé par me bouvet nre de crest entre antoine artheau fils naturel et legitime de feu jean pierre artheau et de defunte catherine gautier agé d'environ quarante neuf ans d'une part. et honnette marie teste fille naturelle et legitime de feu louis teste et de defunte marguerite aurelle agée d'environ cinquante ans d'autre ayent publié leurs bans pendent trois dimanches consecutifs sans avoir decouvert aucun empechement canonique, ny civil, du libre et mutuel consentement des parties, je leur ai donné la benediction nuptiale selons l'usage de l'eglise et les ordonances du roy en presence de sieur pierre long chirurgien, et de sieur claude berenger, de pierre allemand, de françois vincent temoins requis et soussignés, et non lesdittes parties pour ne sçavoir de ce enquis et requis\nSigné : long, f. vincent, p allemend, Berengier, [champalbert] curé\nEn marge : mariage de antoine arthaud de riviere et de marie teste de gigor",
+      "francais": "Antoine Arthaud, de la Rivière, environ 49 ans, fils de Jean Pierre Arthaud et de Catherine Gautier, épouse Marie Teste.",
+      "interet": "Cet Antoine est né vers 1740, à la Rivière. Le frère d'André, 75 ans en 1816, est né vers 1741. S'il s'agit du même homme, les parents d'André sont Jean Pierre Arthaud et Catherine Gautier.",
+      "doutes": [
+        "Le mariage est béni par l'Église, bien qu'il soit dans le cahier des déclarations protestantes.",
+        "L'acte dit Catherine Gautier défunte ; une Catherine Gautier, veuve de Jean Pierre, est enterrée en avril 1790."
+      ],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "gigors-protestants-1788-1789",
+          "image": 15,
+          "page": "droite",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/3f4knr9mxgtv/3b2203c5-45e7-4ab9-9165-7f7326b8e672"
         }
       ],
       "scans": [],
@@ -1052,6 +1191,32 @@
       "scans": [],
       "document_de_la_page": null,
       "filiations": ["bretouze-marianne-1789"]
+    },
+    {
+      "id": "sepulture-1790-catherine-gautier",
+      "type": "sépulture",
+      "date": "1790-04-11",
+      "date_affichee": "11 avril 1790",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Sépulture de Catherine Gautier",
+      "personnes": [],
+      "transcription": "ce onzieme avril mille sept cent quatre [vingt] dix a eté enterrée dans le cimetiere de gigors le corps de catherine gautier veuve de feu jean pierre artheaud de riviere paroisse de gigors decedée le jour d'auparavent, munie de tous les sacrements agée d'environ quatre vingt et un ans en presence d'antoine [chastel] et d'antoine artheau illiterés de ce enquis et requis\nSigné : [champalbert] curé\nEn marge : S. de catherine gautier de riviere paroisse de gigors",
+      "francais": "La veuve de Jean Pierre Arthaud, de la Rivière, meurt catholique vers 81 ans, avec tous les sacrements.",
+      "interet": "Peut-être la mère d'André. Née vers 1709, elle aurait eu environ 44 ans à sa naissance.",
+      "doutes": ["En février 1789, un acte la disait déjà défunte."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "gigors-bms-1693-1792",
+          "image": 348,
+          "page": "gauche, puis page droite",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/bc39cafb-0a65-4637-8755-572fe9a08593"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
     },
     {
       "id": "bapteme-1790-jacques",

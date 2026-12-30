@@ -188,6 +188,83 @@
       ]
     },
     {
+      "id": "protestants",
+      "titre": "Deux religions à la Rivière",
+      "date": "1784 à 1788",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "À Gigors, catholiques et protestants vivent côte à côte. Depuis 1685, la religion protestante est interdite. Le curé refuse le cimetière à ceux qui meurent « dans la religion protestante » et le note dans son registre."
+        },
+        {
+          "type": "texte",
+          "texte": "En décembre 1784, une veuve Arthaud d'environ 70 ans, protestante, est enterrée dans les champs. Son neveu Antoine prévient le curé."
+        },
+        {
+          "type": "piece",
+          "titre": "Marguerite Arthaud, protestante, enterrée aux champs",
+          "date": "5 décembre 1784",
+          "nature": "epoque",
+          "textes": [
+            "le cinq xbre année mille sept cent quatre vingt quatre a ete enterrée aux champs, marguerite arthaud agée d'environs soixante dis ans veuve de jean claude arthaud residante au domaine de [trois pres] protestante : antoine arthaud son neveu de gigors m'a annoncé sa mort il est illiteré de ce enquis. Rouchon curé",
+            "En marge : Ent. de marguerite arthaud"
+          ],
+          "source": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 313, page droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/40063b1e-53a6-4c69-a53b-d9ea640fab76"
+        },
+        {
+          "type": "texte",
+          "texte": "[[personne:andre-arthaud-1753|André]] et [[personne:marguerite-arthaud-1763|Marguerite]], eux, se marient à l'église le 6 février 1787. Neuf mois plus tard, ils y font baptiser leur fils Antoine."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage d'André et de Marguerite Arthaud",
+          "date": "6 février 1787",
+          "nature": "epoque",
+          "textes": [
+            "Le sixieme fevrier mille sept cen quatrevingt sept la publication de[s] bancs faite par trois dimanches consecutifs sans empechement je soussigné [jean] gabriel [richaud] procuré de la parroisse de gigors ai begni conformement aux intentions de notre mere la sainte eglise le mariage d'andré arthaud de la riviere de gigors et d'honnete marguerite arthaud aussi de la riviere de gigors et ce du consentement de leurs plus proches parrent ici presents et en presence de jaque arthaud claude [blayn] tous deux de gigors et de francois vieux de la parroisse de [suse] temoins requis et signes les susdits epoux illiteres de ce enquis et requis",
+            "Signé : jaque arthau[d], vieux, Blain, [richaud] procuré",
+            "En marge : mariage d'andré arthaud"
+          ],
+          "source": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 322, page droite, puis vue 323, page gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/7c9a6b7d-617f-403c-9d76-8a1a511ec777"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'Antoine Arthaud",
+          "date": "20 novembre 1787",
+          "nature": "epoque",
+          "textes": [
+            "ce vintieme novembre mille sept cent [quatre] vingt sept a etté baptisé dans l'eglise de gigor [antoine arth]... fils naturel et legitime d'andré artheau, et de margue[rite] artheau mariés du lieu de gigor, né le jour [precedent] ses parrains sont antoine artheau et cathe[rine] gautier, en presence d'antoine [chastel], et de [louis] [...] temoins illiteré de cet enquis et requis [champalbert] curé comis",
+            "En marge : B. d'antoine artheau"
+          ],
+          "source": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 326, page gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/9ac862b9-36a2-4fe5-89bd-d783869b9035"
+        },
+        {
+          "type": "texte",
+          "texte": "En novembre 1787, un édit de Louis XVI permet enfin aux protestants de faire reconnaître leurs mariages. Un an après, Pierre Arthaud et Catherine Chaix, de la Rivière, viennent déclarer le leur. Il date de 1773."
+        },
+        {
+          "type": "piece",
+          "titre": "Pierre Arthaud et Catherine Chaix déclarent leur mariage",
+          "date": "29 novembre 1788",
+          "nature": "epoque",
+          "textes": [
+            "L'en mil sept cent quatre vingt huit et 29e 9bre par devant nous curé de gigors commissaire a cet effet, et en presence des temoins bas només se sont presentés pierre arthau[d] travailleur fils a feu jean, et de marie vincent, catherine chaix fille de jean chaix et de françoise [got], lesquels ont declaré que sans observer les formalités prescrittes par les loix de l'eglize, ils s'etoient unis conjugalem[en]t depuis l'année 1773 ainssi qu'ils conste par le contrat civil passé devant mt bouvet no[tai]re a crest que desirant acquerir pour eux touts les droits et privileges resultants des mariages legitimes ils nous ont fait lesdittes declarations conformement aux dispositions de l'edit du mois de 9bre 1787 de tout quoy ils nous ont requis acte que nous leurs avonts ottroyé pour leur servir et valoir a la forme du susdt edit, fait a gigors dans notre maison d'ab[itati]on en presence de sr pierre long mtre en chyrurgie de pierre alemant, sr michel gresse et de jean pierre deffaisse, temoins requis et signés et non les parties pour ne sçavoir de ce enquis et requis",
+            "Signé : long, michel gresse, p allemand, j p deffaisses, [champalbert] curé",
+            "En marge : mariage de pierre arthaud et catherine chaix de riviere"
+          ],
+          "source": "Archives départementales de la Drôme, Gigors-et-Lozeron, 6 E 18, vue 11, page gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/3f4knr9mxgtv/67810887-a8ad-4046-8875-8d19eacbc5f1"
+        },
+        {
+          "type": "texte",
+          "texte": "Ces deux Arthaud protestants sont-ils de la famille ? Le nom et le lieu y font penser, mais aucun acte lu ne le prouve."
+        }
+      ]
+    },
+    {
       "id": "mazard",
       "titre": "Les Mazard et les Bret",
       "date": "1873 et 1897",

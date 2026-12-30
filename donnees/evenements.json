@@ -64,6 +64,17 @@
     "preuve": "acte"
   },
   {
+    "annee": 1787,
+    "date": "6 février 1787",
+    "titre": "André épouse Marguerite Arthaud",
+    "texte": "Tous deux sont de la Rivière. Le mariage est béni à l'église de Gigors.",
+    "personnes": ["andre-arthaud-1753", "marguerite-arthaud-1763"],
+    "lieu": "riviere",
+    "document": "mariage-1787-arthaud-arthaud",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
     "annee": 1805,
     "date": "16 pluviôse an XIII",
     "titre": "Pierre Bretouze épouse Louise Bastier",

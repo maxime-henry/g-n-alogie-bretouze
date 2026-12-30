@@ -1,0 +1,33 @@
+# Le côté protestant
+
+Recherche du 30 décembre 2026, aux Archives départementales de la Drôme.
+
+## Prouvé
+
+- Des Arthaud de Gigors étaient protestants. Marguerite Arthaud, veuve de Jean Claude, « protestante », est enterrée aux champs le 5 décembre 1784 (`sepulture-1784-marguerite-arthaud`).
+- Pierre Arthaud et Catherine Chaix, de la Rivière, déclarent le 29 novembre 1788 un mariage de 1773, fait sans l'Église (`declaration-1788-arthaud-chaix`).
+- André et Marguerite Arthaud, les ancêtres directs, se marient à l'église catholique de Gigors le 6 février 1787 et y font baptiser leur fils Antoine en novembre (`mariage-1787-arthaud-arthaud`, `bapteme-1787-antoine-arthaud`).
+
+## Possible, pas prouvé
+
+- Une parenté entre ces Arthaud protestants et André ou Marguerite : même nom, même hameau pour Pierre, un neveu nommé Antoine pour la veuve de 1784.
+- Un mariage à l'église ne prouve pas à lui seul que la famille était catholique : avant l'édit de novembre 1787, seul le mariage catholique était reconnu.
+
+## Contexte seulement
+
+- Gigors est une paroisse partagée. Le curé note de nombreux morts « dans la religion protestante », privés de sépulture à l'église (vues 207, 242 à 246). En mars 1763, un père dit son enfant baptisé « au desert » (vue 244).
+- Livron, Mirmande, Plan-de-Baix, Eygluy, Montoison, Upie et Vaunaveys figurent aussi dans les registres des pasteurs. Cela ne dit rien de nos familles tant qu'un acte n'est pas lu.
+- Les actes Bretouze lus à La Voulte et à Saint-Laurent-du-Pape sont catholiques.
+
+## Registres protestants à lire
+
+Classés par pasteur et non par commune, sans index des noms. Le registre du pasteur Ranc (1753-1792) a des tables en tête, qui commencent en 1753. Seules quelques pages en ont été vues, surtout l'année 1764 : aucun Arthaud sur les vues 103 à 107.
+
+| Commune | Familles | Registres |
+|---|---|---|
+| Gigors | Arthaud | [Ranc, 1754-1792](https://archives.ladrome.fr/ark:/24626/zm720tfrcd9w), [Reboul, 1765-1779](https://archives.ladrome.fr/ark:/24626/bhg9jnlwcrfk), [Descours, 1749-1763](https://archives.ladrome.fr/ark:/24626/vscrbql7npxj) |
+| Plan-de-Baix | Liotard, Eynard | [Reboul, 1766-1776](https://archives.ladrome.fr/ark:/24626/xjg06mlwrv4p), [Armand, 1770-1778](https://archives.ladrome.fr/ark:/24626/dflbrt8g6pnc), [Ranc, 1753-1792](https://archives.ladrome.fr/ark:/24626/p04r1vcm65lb) |
+| Eygluy | Blache, Bonnet | [Reboul, 1767-1790](https://archives.ladrome.fr/ark:/24626/2p351mnh6q0l), [Ranc, 1756-1787](https://archives.ladrome.fr/ark:/24626/xk4nlm8wqj30) |
+| Montoison | Mazard, Bret | [Ranc, 1773-1776](https://archives.ladrome.fr/ark:/24626/k6hgdrzpb7sj) |
+| Livron | Favet, Liou, Robin | [Ranc, 1753-1788](https://archives.ladrome.fr/ark:/24626/pjqzmldtwk2x), [réhabilitations, 1755-1789](https://archives.ladrome.fr/ark:/24626/t5d3gk68l271) |
+| Mirmande | Courbier, Vallet | [Registre protestant, 1614-1684](https://archives.ladrome.fr/ark:/24626/j714txv25snm), [réhabilitations, 1779-1786](https://archives.ladrome.fr/ark:/24626/7bmpwvlzc584) |

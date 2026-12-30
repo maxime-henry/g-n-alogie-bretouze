@@ -633,13 +633,17 @@ Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées. Ajout 
 
 Ouverte. Priorité moyenne.
 
-André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793.
+André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793. Ajout du 30 décembre 2026 : André et Marguerite se marient à l'église de Gigors le 6 février 1787. Les parents d'André sont peut-être Jean Pierre Arthaud et Catherine Gautier : hypothèse à confirmer par le responsable, absente de l'arbre.
+
+- Pour : Antoine Arthaud, de la Rivière, environ 49 ans en février 1789, est leur fils. Le frère d'André, Antoine, a 75 ans en juillet 1816 : même année de naissance, à un an près, et même hameau.
+- Pour : En novembre 1787, le fils d'André a pour parrain un Antoine Arthaud et pour marraine Catherine Gautier.
+- Contre : Aucun acte lu ne nomme les parents d'André. Plusieurs Antoine Arthaud vivent à Gigors à la même époque.
+- Contre : Catherine Gautier est dite défunte en février 1789, mais enterrée en avril 1790.
 
 À faire :
 
-- Tables décennales de Gigors 1792-an X (Archives de la Drôme) pour le mariage d'André et Marguerite.
-- Registres paroissiaux de Gigors 1693-1792 (5 Mi 206/R1) : baptêmes vers 1753 et 1763, mariage vers 1790.
-- Déclarations protestantes de Gigors 1788-1789 (6 E 18).
+- Gigors, registre catholique : baptême d'André vers 1753 et d'Antoine vers 1740, mariage de Jean Pierre Arthaud et de Catherine Gautier avant 1740. Déjà lu en partie sans les trouver : vues 207 à 209 (décembre 1752 à août 1753) et 242 à 246 (juillet 1762 à avril 1764), haut de certaines pages non vu. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t)
+- Gigors, 9 ventôse an 2 : décès d'une Marguerite Gautier (table décennale), peut-être la mère de Marguerite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v3nzlhtpmf09)
 
 ### Que font les Bretouze à Grane vers 1850 ?
 
@@ -717,6 +721,24 @@ De Rompon : Jean Malaval et Anne Balain y habitent, d'après le mariage de 1728.
 À faire :
 
 - Rompon, vers 1690-1710 : mariage de Jean Malaval et d'Anne Balain, baptême de Marianne. Le site des archives a deux registres pour cette paroisse, à partir de 1673.
+
+### La famille a-t-elle des ancêtres protestants ?
+
+Ouverte. Priorité moyenne.
+
+Pas prouvé pour un ancêtre direct. Des Arthaud de Gigors l'étaient : une veuve enterrée aux champs en 1784, un couple qui déclare son mariage en 1788. Leur lien avec André n'est pas établi. Détail : protestants.md.
+
+- Pour : Même nom, même hameau de la Rivière.
+- Pour : La veuve protestante de 1784 a un neveu Antoine Arthaud : le frère d'André et le père de Marguerite s'appellent Antoine.
+- Contre : André et Marguerite se marient à l'église en 1787, avant l'édit de tolérance, et y font baptiser leur fils.
+- Contre : Les actes Bretouze lus à La Voulte et à Saint-Laurent-du-Pape sont catholiques.
+
+À faire :
+
+- Plan-de-Baix, registre du pasteur Reboul, 1766-1776, puis Armand, 1770-1778 : baptême de Jean Liotard vers 1778, mariage de ses parents, famille Eynard. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/xjg06mlwrv4p)
+- Eygluy, registre du pasteur Reboul, 1767-1790 : familles Blache et Bonnet. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2p351mnh6q0l)
+- Mirmande, registre protestant de 1614 à 1684 : chercher des Courbier. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/j714txv25snm)
+- Ardèche : Saint-Julien-Boutières, familles Bertrand et Plagnas, registres protestants à repérer.
 
 ### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
 
@@ -1229,6 +1251,21 @@ Doutes : Le nom de la marraine se lit « Chiffe » ou « Cliffe ». Le lien entr
 
 Source : Archives départementales de la Drôme, Mirmande, 5 Mi 67/R3, vue 464, page de gauche, 3e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q/2cdb41c8-b702-426a-a6f5-54b1e1298725) et avancer jusqu'à la vue 464.
 
+### 5 décembre 1784 : Marguerite Arthaud, protestante, enterrée aux champs
+
+Gigors-et-Lozeron. Lecture bonne.
+
+> le cinq xbre année mille sept cent quatre vingt quatre a ete enterrée aux champs, marguerite arthaud agée d'environs soixante dis ans veuve de jean claude arthaud residante au domaine de [trois pres] protestante : antoine arthaud son neveu de gigors m'a annoncé sa mort il est illiteré de ce enquis. Rouchon curé
+> En marge : Ent. de marguerite arthaud
+
+Une veuve Arthaud d'environ 70 ans, protestante, est enterrée dans les champs et non au cimetière. Son neveu Antoine prévient le curé.
+
+Pourquoi il compte : La preuve que des Arthaud de Gigors étaient protestants. Le neveu Antoine peut être le frère d'André ou le père de Marguerite, mais rien ne le prouve.
+
+Doutes : Nom du domaine incertain. « xbre » veut dire décembre.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 313, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/40063b1e-53a6-4c69-a53b-d9ea640fab76) et avancer jusqu'à la vue 313.
+
 ### 16 juillet 1786 : Baptême de Marie Bretouze
 
 La Voulte-sur-Rhône. Lecture bonne.
@@ -1240,6 +1277,22 @@ Marie est née la veille à la grange de Saint-Michel. Son oncle Pierre est son 
 Pourquoi il compte : La famille est encore à Saint-Michel en 1786.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 95, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/95) et avancer jusqu'à la vue 95.
+
+### 6 février 1787 : Mariage d'André et de Marguerite Arthaud
+
+Gigors-et-Lozeron. Lecture bonne.
+
+> Le sixieme fevrier mille sept cen quatrevingt sept la publication de[s] bancs faite par trois dimanches consecutifs sans empechement je soussigné [jean] gabriel [richaud] procuré de la parroisse de gigors ai begni conformement aux intentions de notre mere la sainte eglise le mariage d'andré arthaud de la riviere de gigors et d'honnete marguerite arthaud aussi de la riviere de gigors et ce du consentement de leurs plus proches parrent ici presents et en presence de jaque arthaud claude [blayn] tous deux de gigors et de francois vieux de la parroisse de [suse] temoins requis et signes les susdits epoux illiteres de ce enquis et requis
+> Signé : jaque arthau[d], vieux, Blain, [richaud] procuré
+> En marge : mariage d'andré arthaud
+
+Le vicaire de Gigors bénit le mariage d'André et de Marguerite, tous deux de la Rivière. Ils ne savent pas signer.
+
+Pourquoi il compte : Un mariage catholique, à l'église, neuf mois avant l'édit de tolérance. L'acte ne nomme pas les parents.
+
+Doutes : Le nom du prêtre se lit « richaud » ou « ruchaud ».
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 322, page de droite, puis vue 323, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/7c9a6b7d-617f-403c-9d76-8a1a511ec777) et avancer jusqu'à la vue 322.
 
 ### 29 avril 1787 : Sépulture de Jean Pierre Bastier, mort aux Petits Robins
 
@@ -1254,6 +1307,53 @@ Pourquoi il compte : C'est l'acte que cite le mariage de Louise en 1805. Son pè
 Doutes : L'acte ne nomme pas sa femme. Mais c'est le seul Jean Pierre Bastier enterré à La Voulte de 1773 à 1792, et sa fille Marguerite le dit mort en 1789.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 140, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/140) et avancer jusqu'à la vue 140.
+
+### 20 novembre 1787 : Baptême d'Antoine Arthaud
+
+Gigors-et-Lozeron. Lecture difficile.
+
+> ce vintieme novembre mille sept cent [quatre] vingt sept a etté baptisé dans l'eglise de gigor [antoine arth]... fils naturel et legitime d'andré artheau, et de margue[rite] artheau mariés du lieu de gigor, né le jour [precedent] ses parrains sont antoine artheau et cathe[rine] gautier, en presence d'antoine [chastel], et de [louis] [...] temoins illiteré de cet enquis et requis [champalbert] curé comis
+> En marge : B. d'antoine artheau
+
+André et Marguerite font baptiser leur fils Antoine à l'église de Gigors. Parrain : Antoine Arthaud. Marraine : Catherine Gautier.
+
+Pourquoi il compte : Un enfant d'André et de Marguerite, inconnu jusqu'ici. La marraine Catherine Gautier est peut-être la mère d'André.
+
+Doutes : Le bord droit est taché : mots entre crochets.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 326, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/9ac862b9-36a2-4fe5-89bd-d783869b9035) et avancer jusqu'à la vue 326.
+
+### 29 novembre 1788 : Pierre Arthaud et Catherine Chaix déclarent leur mariage
+
+Gigors-et-Lozeron. Lecture bonne.
+
+> L'en mil sept cent quatre vingt huit et 29e 9bre par devant nous curé de gigors commissaire a cet effet, et en presence des temoins bas només se sont presentés pierre arthau[d] travailleur fils a feu jean, et de marie vincent, catherine chaix fille de jean chaix et de françoise [got], lesquels ont declaré que sans observer les formalités prescrittes par les loix de l'eglize, ils s'etoient unis conjugalem[en]t depuis l'année 1773 ainssi qu'ils conste par le contrat civil passé devant mt bouvet no[tai]re a crest que desirant acquerir pour eux touts les droits et privileges resultants des mariages legitimes ils nous ont fait lesdittes declarations conformement aux dispositions de l'edit du mois de 9bre 1787 de tout quoy ils nous ont requis acte que nous leurs avonts ottroyé pour leur servir et valoir a la forme du susdt edit, fait a gigors dans notre maison d'ab[itati]on en presence de sr pierre long mtre en chyrurgie de pierre alemant, sr michel gresse et de jean pierre deffaisse, temoins requis et signés et non les parties pour ne sçavoir de ce enquis et requis
+> Signé : long, michel gresse, p allemand, j p deffaisses, [champalbert] curé
+> En marge : mariage de pierre arthaud et catherine chaix de riviere
+
+Pierre et Catherine vivent mariés depuis 1773, sans l'Église. Grâce à l'édit de novembre 1787, ils font reconnaître leur union.
+
+Pourquoi il compte : Un couple Arthaud de la Rivière, le hameau de la famille, marié hors de l'Église. Aucun lien prouvé avec André.
+
+Doutes : « 9bre » veut dire novembre.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 6 E 18, vue 11, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3f4knr9mxgtv/67810887-a8ad-4046-8875-8d19eacbc5f1) et avancer jusqu'à la vue 11.
+
+### 9 février 1789 : Mariage d'Antoine Arthaud et de Marie Teste
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> ce lundy neuvieme fevrier année mille sept cent quatre vingt neuf apres qu'il nous a apparu du contrat de mariage passé par me bouvet nre de crest entre antoine artheau fils naturel et legitime de feu jean pierre artheau et de defunte catherine gautier agé d'environ quarante neuf ans d'une part. et honnette marie teste fille naturelle et legitime de feu louis teste et de defunte marguerite aurelle agée d'environ cinquante ans d'autre ayent publié leurs bans pendent trois dimanches consecutifs sans avoir decouvert aucun empechement canonique, ny civil, du libre et mutuel consentement des parties, je leur ai donné la benediction nuptiale selons l'usage de l'eglise et les ordonances du roy en presence de sieur pierre long chirurgien, et de sieur claude berenger, de pierre allemand, de françois vincent temoins requis et soussignés, et non lesdittes parties pour ne sçavoir de ce enquis et requis
+> Signé : long, f. vincent, p allemend, Berengier, [champalbert] curé
+> En marge : mariage de antoine arthaud de riviere et de marie teste de gigor
+
+Antoine Arthaud, de la Rivière, environ 49 ans, fils de Jean Pierre Arthaud et de Catherine Gautier, épouse Marie Teste.
+
+Pourquoi il compte : Cet Antoine est né vers 1740, à la Rivière. Le frère d'André, 75 ans en 1816, est né vers 1741. S'il s'agit du même homme, les parents d'André sont Jean Pierre Arthaud et Catherine Gautier.
+
+Doutes : Le mariage est béni par l'Église, bien qu'il soit dans le cahier des déclarations protestantes. L'acte dit Catherine Gautier défunte ; une Catherine Gautier, veuve de Jean Pierre, est enterrée en avril 1790.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 6 E 18, vue 15, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3f4knr9mxgtv/3b2203c5-45e7-4ab9-9165-7f7326b8e672) et avancer jusqu'à la vue 15.
 
 ### 24 février 1789 : Mariage de Jacob Chauvet et de Marguerite Bastier
 
@@ -1280,6 +1380,22 @@ Marianne naît à la grange de Giton, aux îles de La Voulte, « à la part du D
 Pourquoi il compte : La famille est passée de Saint-Michel à Giton entre juillet 1786 et mars 1789. Giton est donc près du Rhône, côté Drôme.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 185, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/185) et avancer jusqu'à la vue 185.
+
+### 11 avril 1790 : Sépulture de Catherine Gautier
+
+Gigors-et-Lozeron. Lecture bonne.
+
+> ce onzieme avril mille sept cent quatre [vingt] dix a eté enterrée dans le cimetiere de gigors le corps de catherine gautier veuve de feu jean pierre artheaud de riviere paroisse de gigors decedée le jour d'auparavent, munie de tous les sacrements agée d'environ quatre vingt et un ans en presence d'antoine [chastel] et d'antoine artheau illiterés de ce enquis et requis
+> Signé : [champalbert] curé
+> En marge : S. de catherine gautier de riviere paroisse de gigors
+
+La veuve de Jean Pierre Arthaud, de la Rivière, meurt catholique vers 81 ans, avec tous les sacrements.
+
+Pourquoi il compte : Peut-être la mère d'André. Née vers 1709, elle aurait eu environ 44 ans à sa naissance.
+
+Doutes : En février 1789, un acte la disait déjà défunte.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 348, page de gauche, puis page droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/bc39cafb-0a65-4637-8755-572fe9a08593) et avancer jusqu'à la vue 348.
 
 ### 19 octobre 1790 : Baptême de Jacques Bretouze
 
@@ -2697,3 +2813,5 @@ Source : Archives départementales de la Drôme, Allex, 4 E 4806, vue 105, page 
 | La Voulte-sur-Rhône, BMS 1747-1760 | 17-117, 119-130 | 1748 à juillet 1753 (marges et débuts d'actes lus, pour le baptême de François Bretouze : rien. Seul Bretouze vu : Antoine, enterré le 8 juin 1748 (vues 29 et 30). Beaucoup d'actes de 1751 et de 1753 n'ont pas de nom en marge et l'encre traverse : un acte a pu échapper. La vue 118 n'est pas lue) |
 | La Voulte-sur-Rhône, NC 6 | 1, 2 | 1802-1812 (lettre B relue : aucun Bretouze) |
 | La Voulte-sur-Rhône, NC 2230 | 1, 2 | 1813-1822 (lettre B : aucun Bretouze) |
+| Gigors-et-Lozeron, 5 Mi 206/R1 | 207 à 209, 242 à 246, marges de 313 à 360 | 1752-1753, 1762-1764, 1784-1792 (Arthaud : mariage de 1787, baptême de 1787, sépultures de 1784 et 1790. Bien d'autres Arthaud, non relevés.) |
+| Gigors-et-Lozeron, 6 E 18 | 1 à 22 (marges), 11 et 15 en entier | 1788-1789 (Déclarations de mariage. Pas d'acte pour André et Marguerite.) |
