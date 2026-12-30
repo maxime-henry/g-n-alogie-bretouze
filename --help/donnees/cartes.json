@@ -1,0 +1,88 @@
+[
+  {
+    "id": "valence",
+    "nom": "Autour de Livron et Montmeyran",
+    "ouest": 4.76,
+    "est": 5.06,
+    "nord": 44.9,
+    "sud": 44.72,
+    "largeur": 1300,
+    "hauteur": 1099,
+    "tuiles": [4, 4],
+    "fondDepart": "em",
+    "fonds": [
+      {
+        "id": "cassini",
+        "nom": "Cassini",
+        "detail": "XVIIIe",
+        "document": "carte-valence-cassini",
+        "image": "cartes/valence/cassini.webp",
+        "tuile": "cartes/valence/cassini_{x}_{y}.webp",
+        "credit": "Carte : BnF, IGN",
+        "avant": 1800
+      },
+      {
+        "id": "em",
+        "nom": "État-major",
+        "detail": "1820-1866",
+        "document": "carte-valence-em",
+        "image": "cartes/valence/em.webp",
+        "tuile": "cartes/valence/em_{x}_{y}.webp",
+        "credit": "Carte : IGN",
+        "avant": 1900
+      },
+      {
+        "id": "s50",
+        "nom": "1950",
+        "detail": "au 1/50 000",
+        "document": "carte-valence-s50",
+        "image": "cartes/valence/s50.webp",
+        "tuile": "cartes/valence/s50_{x}_{y}.webp",
+        "credit": "Carte : IGN"
+      }
+    ]
+  },
+  {
+    "id": "rhone",
+    "nom": "Du Vivarais à la Drôme",
+    "ouest": 4.28,
+    "est": 5.04,
+    "nord": 44.96,
+    "sud": 44.66,
+    "largeur": 1300,
+    "hauteur": 723,
+    "tuiles": [4, 4],
+    "fondDepart": "em",
+    "fonds": [
+      {
+        "id": "cassini",
+        "nom": "Cassini",
+        "detail": "XVIIIe",
+        "document": "carte-rhone-cassini",
+        "image": "cartes/rhone/cassini.webp",
+        "tuile": "cartes/rhone/cassini_{x}_{y}.webp",
+        "credit": "Carte : BnF, IGN",
+        "avant": 1800
+      },
+      {
+        "id": "em",
+        "nom": "État-major",
+        "detail": "1820-1866",
+        "document": "carte-rhone-em",
+        "image": "cartes/rhone/em.webp",
+        "tuile": "cartes/rhone/em_{x}_{y}.webp",
+        "credit": "Carte : IGN",
+        "avant": 1900
+      },
+      {
+        "id": "s50",
+        "nom": "1950",
+        "detail": "au 1/50 000",
+        "document": "carte-rhone-s50",
+        "image": "cartes/rhone/s50.webp",
+        "tuile": "cartes/rhone/s50_{x}_{y}.webp",
+        "credit": "Carte : IGN"
+      }
+    ]
+  }
+]

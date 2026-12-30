@@ -1,0 +1,137 @@
+{
+  "martial-joseph-bretouze-1912": {
+    "preuve": "acte",
+    "texte": "Fils d'un cultivateur de Livron, Martial naît au quartier des Petits Robins. Il épouse Marie Arthaud à Montoison le 20 mai 1936. Il est maire de Montmeyran de 1977 à 1983, et y meurt en 1989."
+  },
+  "emile-joseph-bretouze-1878": {
+    "preuve": "acte",
+    "texte": "Il naît à Livron le 28 mars 1878, à dix heures du soir, et meurt à Montmeyran le 22 juillet 1948."
+  },
+  "marie-victoire-flavie-imbert-1875": { "preuve": "acte" },
+  "louis-joseph-bretouze-1846": { "preuve": "acte" },
+  "marie-emilie-courbier-1850": { "preuve": "acte" },
+  "louis-imbert": { "preuve": "acte" },
+  "eugenie-bertrand-d1899": { "preuve": "acte" },
+  "joseph-courbier": { "preuve": "acte" },
+  "marie-moulin": { "preuve": "acte" },
+  "jean-pierre-bretouze-1808": { "preuve": "acte" },
+  "jeanne-favet-1812": {
+    "preuve": "acte",
+    "texte": "Née à Livron le 2 mars 1812, d'après son acte de naissance. Son acte de mariage dit le 12 mars : c'est l'acte de naissance qui est retenu. Son père signe, elle ne sait pas signer."
+  },
+  "pierre-bretouze-1785": {
+    "preuve": "acte",
+    "texte": "Fils de Mathieu Bretouze et de Marianne Desenfants, né à « St Michel (Ardèche) » : le domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Un Jean Pierre, fils du même couple, y naît le 12 février 1783. C'est sans doute lui, mais ce n'est pas encore confirmé. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton le 21 avril 1836, à 51 ans d'après l'acte. Les autres actes le font naître entre 1780 et 1785 environ.",
+    "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés et morts en janvier 1816. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808)."
+  },
+  "louise-bastier": {
+    "preuve": "acte",
+    "texte": "Fille de Jean Pierre Bastier et de Constance Mezen, qui vivent aux îles de La Voulte. Majeure à son mariage, en 1805.",
+    "aChercher": "Son baptême. Une Marie Louise, fille des mêmes parents, naît en 1768 : elle paraît trop âgée, car Louise a des enfants jusqu'en 1816."
+  },
+  "francois-favet": { "preuve": "acte" },
+  "marie-liou": {
+    "preuve": "acte",
+    "aChercher": "Son nom s'écrit « Lioux » dans l'acte de 1812 et « Liou » dans celui de 1836. Son mariage avec François Favet n'est pas à Livron."
+  },
+  "mathieu-bretouze": {
+    "preuve": "acte",
+    "texte": "Laboureur au domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Il épouse Marguerite Usson le 24 janvier 1769, le jour où son frère et sa sœur se marient aussi. Veuf en 1778, il épouse Marianne Desenfants en juin 1779. La famille passe le Rhône : elle est à la grange de Giton en mars 1789. Il y meurt fin décembre 1803, à minuit, à 76 ans d'après l'acte. Son fils Pierre et un voisin, Étienne Chambon, déclarent le décès.",
+    "aChercher": "Son baptême. Il serait né vers 1727 ou vers 1732, selon les actes.",
+    "enfantsConnus": "Avec Marianne : Antoine (1779), Marie Catherine (1781-1782), Jean Pierre (1783), Marie (1786, mariée à Livron en 1811 à Jean François Metiffiot), Marianne (1789, morte le lendemain) et Jacques (1790).",
+    "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas."
+  },
+  "marianne-desenfants": {
+    "preuve": "acte",
+    "aChercher": "Quelle paroisse de Saint-Maurice, et son décès.",
+    "texte": "Elle a 27 ans à son mariage, le 8 juin 1779, à La Voulte. Elle est née à Saint-Maurice et vit à La Voulte depuis cinq ans environ. Son nom est écrit « desenfans » en 1803 et « des enfants » en 1805."
+  },
+  "jean-pierre-bastier": {
+    "preuve": "acte",
+    "aChercher": "Son mariage, avant 1767, peut-être à Allex.",
+    "texte": "Il vit sur les îles du Rhône, à la grange de Gary, « à la part du Dauphiné ». Il meurt le 28 avril 1787 aux [[lieu:petits-robins|Petits Robins]], à environ 50 ans. Martial, son lointain descendant, naît dans ce hameau en 1912. Une copie de son acte de décès est délivrée à La Voulte en 1805, pour le mariage de Louise.",
+    "enfantsConnus": "Marie Louise (1768), Jean Jacques (1771), Jean Antoine (1777) et Marguerite, mariée en 1789. Sans doute aussi Jean Charles (1767)."
+  },
+  "constance-mezent": {
+    "preuve": "acte",
+    "aChercher": "Son baptême et son mariage, peut-être à Allex.",
+    "texte": "Son nom est écrit mesen (1794), [Mezent] (1805), mezen, mezens, mezene ou mezande dans les actes de La Voulte : Mezen est la lecture la plus sûre. Deux marraines de ses enfants, Marie et Magdeleine Mezen, viennent d'Allex, en Drôme. Veuve en 1787, elle vit encore au mariage de Louise en 1805."
+  },
+  "jean-bretouze-d1779": {
+    "preuve": "acte",
+    "texte": "Le plus ancien Bretouze trouvé. Il meurt le 23 février 1779 à la grange de [[lieu:saint-michel|Saint-Michel]], à La Voulte, à environ 71 ans.",
+    "aChercher": "Son origine et son mariage, dans les registres d'avant 1760."
+  },
+  "marianne-malaval": {
+    "preuve": "acte",
+    "texte": "Mère de Mathieu, de Pierre et de Catherine. Elle est morte avant le triple mariage de ses enfants, en janvier 1769.",
+    "aChercher": "Son décès et ses parents."
+  },
+  "jacques-desenfants": {
+    "preuve": "acte",
+    "texte": "Il assiste au mariage de sa fille Marianne, à La Voulte, en juin 1779. Il ne sait pas signer.",
+    "aChercher": "Sa paroisse, Saint-Maurice."
+  },
+  "marianne-payot": { "preuve": "acte", "aChercher": "Tout, sauf son nom, donné au mariage de sa fille en 1779." },
+  "marie-arthaud": {
+    "preuve": "acte",
+    "texte": "Marie Marcelle naît à la Rivière, hameau de Gigors, le 8 mai 1916, pendant que son père est mobilisé. Elle épouse Martial à Montoison en 1936 et meurt à Marsanne le 4 juin 2019, à 103 ans (fichier des décès de l'Insee)."
+  },
+  "joseph-elie-arthaud-1882": {
+    "preuve": "acte",
+    "texte": "Né à la Rivière en 1882, cultivateur, il épouse Maria Rosalie Mazard à Upie en 1913. En 1916, l'acte de naissance de sa fille le dit mobilisé.",
+    "aChercher": "Sa date de décès."
+  },
+  "maria-rosalie-mazard-1893": {
+    "preuve": "acte",
+    "texte": "Née au hameau des Picous, à Vaunaveys, en 1893, chez un métayer. La marge de son acte de naissance la dit morte à Montoison le 18 février, en 1954 ou en 1952 : le dernier chiffre se lit mal."
+  },
+  "jean-pierre-arthaud-1841": {
+    "preuve": "acte",
+    "texte": "Né à la Rivière en 1841, il épouse Marie Émilie Blache à Eygluy en 1874 et meurt à la Rivière en 1917. Il sait signer, ce que son père ne savait pas."
+  },
+  "marie-emilie-blache-1854": {
+    "preuve": "acte",
+    "texte": "Née à Eygluy le 28 décembre 1854, inscrite « Marie Mélie ».",
+    "aChercher": "Son décès."
+  },
+  "joseph-mazard-1851": {
+    "preuve": "acte",
+    "texte": "Cultivateur, puis métayer à Vaunaveys. En 1873, un certificat du préfet le dit exempté du service militaire « pour défaut de taille ».",
+    "aChercher": "Sa date de décès."
+  },
+  "marie-adelaide-bret-1854": {
+    "preuve": "acte",
+    "texte": "Née à Montoison en 1854, mariée à 18 ans. Elle meurt à 43 ans au quartier des Picous."
+  },
+  "pierre-arthaud-1800": {
+    "preuve": "acte",
+    "texte": "Né à la Rivière le 1er janvier 1800, d'après un acte de notoriété de 1825. Veuf de Marie Ducros, morte à Montmeyran, il épouse Françoise Liotard en 1831. Il meurt huit jours avant elle, en février 1880. Des actes l'appellent aussi Jean Pierre."
+  },
+  "francoise-liotard-1810": {
+    "preuve": "acte",
+    "texte": "Née à Plan-de-Baix, elle meurt à la Rivière le 21 février 1880, huit jours après son mari."
+  },
+  "andre-arthaud-1753": {
+    "preuve": "acte",
+    "texte": "Cultivateur à la Rivière, mort en 1816 à environ 63 ans. Son frère Antoine, 75 ans, déclare le décès.",
+    "aChercher": "Ses parents, avant 1793."
+  },
+  "marguerite-arthaud-1763": {
+    "preuve": "acte",
+    "texte": "Née à Gigors, fille d'Antoine Arthaud et de Marguerite Gautier. Veuve d'André, elle meurt à 86 ans chez son gendre, à la Rivière."
+  },
+  "jean-liotard-1778": { "preuve": "acte", "texte": "Fermier au domaine appelé Blache, à Gigors, mort en 1823 à 45 ans." },
+  "jean-blache": { "preuve": "acte" },
+  "marie-bonnet": { "preuve": "acte", "aChercher": "Son nom est à relire : « Bonnet » ou « Bouvet »." },
+  "joseph-mazard-pere": { "preuve": "acte" },
+  "rosalie-hugon": { "preuve": "acte" },
+  "jean-frederic-bret": { "preuve": "acte", "aChercher": "En 1897, le décès de sa fille le prénomme « Victor »." },
+  "marie-fumat": { "preuve": "acte" },
+  "catherine-eynard": {
+    "preuve": "acte",
+    "texte": "L'acte de décès de sa fille Françoise, en 1880, la dit morte à [Roynac], de lecture incertaine."
+  },
+  "antoine-arthaud": { "preuve": "acte" },
+  "marguerite-gautier": { "preuve": "acte" }
+}

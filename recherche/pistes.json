@@ -104,7 +104,9 @@
         "Voir le rapprochement « jean-pierre-1807-pierre ».",
         "Un Antoine, fils de Mathieu et de Marianne Desenfants, est baptisé à La Voulte le 21 septembre 1779."
       ],
-      "indices_contre": [],
+      "indices_contre": [
+        "Aucun décès à son nom à Livron, à la lettre B, de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822."
+      ],
       "actes_lus": ["deces-1807-jean-pierre", "naissance-1805-jean-pierre", "bapteme-1779-antoine"],
       "documents_de_la_page": [],
       "prochaines_etapes": [
@@ -127,7 +129,9 @@
         "Le nom est écrit de la même façon à La Voulte, de 1779 à 1790."
       ],
       "indices_contre": [
-        "Aucun décès Desenfants à la lettre D des tables de Livron, de l'an XI à 1822. Elle a pu mourir ailleurs, plus tard, ou être inscrite sous un autre nom."
+        "Aucun décès Desenfants à la lettre D des tables de Livron, de l'an XI à 1822. Elle a pu mourir ailleurs, plus tard, ou être inscrite sous un autre nom.",
+        "Les actes de 1803 et de 1805 sont écrits par le même adjoint, Jean Peyre : il a pu noter deux fois le nom comme il l'entendait.",
+        "La fin du nom est surchargée dans l'acte de 1803."
       ],
       "actes_lus": [
         "deces-1803-mathieu",
@@ -150,7 +154,8 @@
         },
         {
           "texte": "Chercher le nom sur Geneanet : l'index demande une connexion, il n'a pas pu être consulté le 29 décembre 2026."
-        }
+        },
+        { "texte": "Chercher aussi sous Desenfans, Dezenfans ou Enfant." }
       ]
     },
     {
@@ -190,7 +195,8 @@
         {
           "texte": "La Voulte, 1779-1780 : le bas des pages de droite n'a pas été relu en entier, les marges sont cachées par la reliure.",
           "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/164"
-        }
+        },
+        { "texte": "Si rien ne vient, regarder les paroisses voisines et les registres protestants." }
       ]
     },
     {

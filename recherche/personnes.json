@@ -130,7 +130,7 @@
       "naissance": "2 mars 1812, Livron-sur-Drôme",
       "deces": null,
       "lieux": ["Livron-sur-Drôme"],
-      "variantes": [],
+      "variantes": ["née le 12 mars 1812 (mariage de 1836)"],
       "note": "Elle ne sait pas signer.",
       "actes": ["naissance-1812-jeanne-favet", "mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
     },
@@ -213,7 +213,7 @@
       "deces": "29 décembre 1803 (7 nivôse an XII), Livron-sur-Drôme",
       "lieux": ["Saint-Michel, La Voulte-sur-Rhône (1769-1786)", "Livron-sur-Drôme, Giton (dès 1789)"],
       "variantes": ["Mathieu Augustin (mariage de 1769)"],
-      "note": "Laboureur, puis cultivateur. Marié deux fois. Lieu de naissance inconnu.",
+      "note": "Laboureur, puis cultivateur. Marié deux fois. Lieu de naissance inconnu. Né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.",
       "actes": [
         "mariage-1769-bretouze-usson",
         "sepulture-1778-marguerite-usson",
@@ -301,7 +301,7 @@
       "deces": "28 avril 1787, Les Petits Robins (Livron), paroisse de La Voulte",
       "lieux": ["îles de La Voulte, grange de Gary (1771-1777)", "Les Petits Robins (1787)"],
       "variantes": [],
-      "note": "Il ne sait pas signer.",
+      "note": "Il ne sait pas signer. Dit défunt au mariage de son fils Jean Charles, en 1794. La copie de son acte de décès a été délivrée à La Voulte en 1805.",
       "actes": [
         "bapteme-1768-marie-louise-bastier",
         "bapteme-1771-jean-jacques-bastier",
@@ -328,7 +328,7 @@
         "mezande (1789)",
         "mezene (1790)"
       ],
-      "note": "Veuve en 1787, vivante en février 1805. Sa famille serait d'Allex : deux marraines Mezen en viennent. Lecture la plus sûre : Mezen.",
+      "note": "Veuve en 1787, vivante en février 1805. Sa famille serait d'Allex : deux marraines Mezen en viennent. Lecture la plus sûre : Mezen. Elle consent par écrit au mariage de son fils en 1794.",
       "actes": [
         "bapteme-1768-marie-louise-bastier",
         "bapteme-1771-jean-jacques-bastier",
@@ -834,10 +834,10 @@
       "nom": "Mazard",
       "sexe": "F",
       "naissance": "8 juillet 1893",
-      "deces": "février 1952",
+      "deces": "18 février 1954 (lu aussi 1952), Montoison",
       "lieux": ["Les Picoux, Vaunaveys-la-Rochette", "Montoison"],
       "variantes": [],
-      "note": "Née au hameau des Picous, à Vaunaveys, en 1893, chez un métayer. La marge de son acte de naissance la dit morte à Montoison en février 1952.",
+      "note": "Née au hameau des Picous, à Vaunaveys, en 1893, chez un métayer. L'année du décès, en marge de sa naissance, se lit mal.",
       "actes": ["naissance-1893-maria-mazard", "mariage-1913-arthaud-mazard", "naissance-1916-marie"]
     },
     {

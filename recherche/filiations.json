@@ -545,9 +545,13 @@
       "pour": [
         "Le 8 juin 1779, Mathieu de La Voulte épouse Marianne Desenfants : c'est le nom rare de la femme de Mathieu de Livron, en 1803 et en 1805.",
         "En mars 1789, le couple vit à la grange de Giton, « à la part du Dauphiné ». Mathieu de Livron meurt à Giton en 1803.",
-        "Même prénom, même métier."
+        "Même prénom, même métier.",
+        "Aucun Mathieu Bretouze dans les tables des décès de La Voulte de 1792 à 1812."
       ],
-      "contre": ["Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803."],
+      "contre": [
+        "Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.",
+        "L'acte de 1794 ne nomme pas l'épouse de Mathieu."
+      ],
       "actes": [
         "mariage-1779-bretouze-desenfants",
         "bapteme-1789-marianne-giton",

@@ -12,6 +12,8 @@ On écrit dans les fichiers JSON et dans `introduction.md`. `node outils/carnet.
 | `registres.json` (`registres`) | par identifiant : `depot`, `commune`, `cote` et `lien`, ou `periode_affichee` |
 | `releves.json` | `pages_lues` (`registre`, `images`, `periode`, `note`) et `mentions` (`registre`, `scan`) |
 
+`contradictions.md` s'écrit à la main : les versions qui se contredisent, celle qui est retenue et pourquoi, et les actes encore incomplets. **On n'efface jamais une version, on ajoute une ligne.**
+
 `epoque.md` s'écrit à la main : les sources des dates de `donnees/histoire.json`, les lieux-dits et les curiosités.
 
 Un élément de `scans/` est une image d'archive : la vérifier à l'œil avant de l'envoyer, marges comprises.

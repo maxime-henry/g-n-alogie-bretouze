@@ -1,0 +1,113 @@
+{
+  "titre": "La vie quotidienne",
+  "chapeau": "Ce que vivaient les ancêtres et leurs voisins.",
+  "chapitres": [
+    {
+      "id": "livron",
+      "titre": "À Livron, autour des Bretouze",
+      "court": "Livron",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Ces faits touchent la commune, pas la famille. Les Bretouze y vivent au moins de 1803 à 1912."
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Un tapage pour un ouvrier du pont",
+          "date": "9 décembre 1771, Livron",
+          "texte": "Les habitants font un charivari, un concert de casseroles et de cris, à un journalier du chantier du pont.",
+          "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron »"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "L'arbre de la Liberté",
+          "date": "17 juin 1792, Livron",
+          "texte": "La commune plante un orme. Il tient presque deux siècles : on l'abat en 1988, et un tilleul le remplace l'année suivante.",
+          "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron »"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Le télégraphe sur la colline",
+          "date": "début du XIXe siècle, Livron",
+          "texte": "Un télégraphe Chappe, à bras articulés, relaie les messages entre Paris et Toulon. Un lieu-dit de Livron s'appelle encore le Télégraphe.",
+          "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron » ; IGN, BD Topo"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "La tour du Diable",
+          "date": "1211, Livron",
+          "texte": "Gervais de Tilbury rapporte déjà des récits étranges sur cette tour. En 1623, le roi fait raser les murailles de Livron, mais elle est épargnée.",
+          "source": "Ville de Livron-sur-Drôme, brochure « Haut-Livron »"
+        }
+      ]
+    },
+    {
+      "id": "la-voulte",
+      "titre": "À La Voulte, dans les registres du curé",
+      "court": "La Voulte",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Les registres de 1767 à 1792 ont été parcourus page par page. Voici des voisins des Bretouze, croisés au passage."
+        },
+        {
+          "type": "trouvaille",
+          "titre": "L'inconnu au chapelet",
+          "date": "5 décembre 1769, La Voulte",
+          "texte": "Un voisin inconnu : on trouve un homme noyé dans le Rhône. Il a en poche un chapelet de cinq dizaines. Cela décide le curé à l'enterrer en terre d'Église.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 205"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Noyé en se baignant",
+          "date": "29 juillet 1777, La Voulte",
+          "texte": "Pierre Augustin Teyssonnier, 16 ans, fils d'un avocat de Valence, s'est noyé le 22 juillet « en prenant les bains ». Le Rhône le porte jusqu'à La Voulte. Le juge fait lever le corps avant l'enterrement.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 138"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Écrasé par sa charrette",
+          "date": "18 janvier 1779, La Voulte",
+          "texte": "Un charretier de Nîmes, Simon, passe sous sa propre charrette le 14 janvier. On le porte au bourg, où il meurt trois jours plus tard.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 210"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "L'aveugle et son conducteur",
+          "date": "21 mars 1787, La Voulte",
+          "texte": "Louis Bermond, un pauvre aveugle de 75 ans venu du diocèse de Pignerol, meurt à la grange de Saint-Michel, où vivait Mathieu Bretouze l'année précédente. Son conducteur donne son nom et signe l'acte.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 139"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Un divorce de l'an II",
+          "date": "1794, La Voulte",
+          "texte": "Louise Élisabeth Bertheau Duchesne divorce de Louis François Duparquet, qui ne se présente pas. La loi permet le divorce depuis moins de deux ans.",
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 105"
+        }
+      ]
+    },
+    {
+      "id": "gigors",
+      "titre": "À Gigors, autour des Arthaud",
+      "court": "Gigors",
+      "blocs": [
+        { "type": "texte", "texte": "Le hameau de la Rivière et son voisinage, d'après les actes des Arthaud." },
+        {
+          "type": "trouvaille",
+          "titre": "Qui sait écrire ?",
+          "date": "1831-1880",
+          "texte": "Pierre Arthaud ne sait pas signer en 1831 ni en 1841. Son fils signe à son mariage de 1874 puis aux décès de 1880.",
+          "source": "Actes de Gigors et d'Eygluy"
+        },
+        {
+          "type": "trouvaille",
+          "titre": "Fabricant d'huiles et débitant de tabac",
+          "date": "20 juin 1873, Montoison",
+          "texte": "Les témoins du mariage Mazard et Bret : un garde champêtre, un propriétaire, un fabricant d'huiles et un débitant de tabac.",
+          "source": "Acte de mariage de Montoison"
+        }
+      ]
+    }
+  ]
+}

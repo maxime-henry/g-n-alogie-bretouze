@@ -14,6 +14,8 @@ Ce dépôt porte la généalogie de la famille Bretouze. **Il est public.** La p
 
 - Une parenté **prouvée** par un acte entre dans l'arbre. Une parenté seulement probable ou une suggestion attend la confirmation explicite du responsable (`STAT challenged` si elle entre). Ne jamais présumer un accord.
 - Noter au fil de l'enquête les actes lus, les lieux-dits (même à l'orthographe changée), les événements, anecdotes et curiosités, avec leur source.
+- Transcrire **en entier** tout acte cité, et mettre la transcription et le lien là où le récit le cite. Mot douteux entre crochets, jamais deviné.
+- Deux sources se contredisent : garder les deux dans `recherche/contradictions.md`, dire laquelle est retenue et pourquoi. Ne jamais effacer une information, même remplacée.
 - Le carnet est dans `recherche/` (voir `recherche/LISEZMOI.md`).
 
 ## Règles d'économie

@@ -1,0 +1,53 @@
+{
+  "image": { "fichier": "cartes/rhone/em.webp" },
+  "couches": [
+    {
+      "annee": 1912,
+      "de": 1901,
+      "a": 1950,
+      "titre": "Aux Petits Robins",
+      "texte": "Martial Joseph naît le 20 novembre 1912, à neuf heures du soir, au quartier des Petits Robins, à Livron.",
+      "lieu": "Livron-sur-Drôme, carte de 1950",
+      "lien": "recit-bretouze",
+      "bouton": "Lire les actes",
+      "personne": "martial-joseph-bretouze-1912",
+      "image": { "fichier": "cartes/valence/s50_1_2.webp" }
+    },
+    {
+      "annee": 1902,
+      "de": 1851,
+      "a": 1900,
+      "titre": "L'ouvrière en soie",
+      "texte": "Émile Joseph, cultivateur, épouse Flavie Imbert, ouvrière en soie, née à Chanéac, en Ardèche.",
+      "lieu": "Chanéac, carte d'état-major",
+      "lien": "recit-bretouze",
+      "bouton": "Lire les actes",
+      "personne": "emile-joseph-bretouze-1878",
+      "image": { "fichier": "cartes/rhone/em_0_0.webp" }
+    },
+    {
+      "annee": 1836,
+      "de": 1801,
+      "a": 1850,
+      "titre": "Le domaine de Giton",
+      "texte": "Pierre Bretouze, né en Ardèche, meurt à Livron en avril 1836. Son fils Jean Pierre se marie en décembre.",
+      "lieu": "Livron-sur-Drôme, carte d'état-major",
+      "lien": "recit-bretouze",
+      "bouton": "Lire les actes",
+      "personne": "jean-pierre-bretouze-1808",
+      "image": { "fichier": "cartes/valence/em_1_2.webp" }
+    },
+    {
+      "annee": 1785,
+      "de": 1751,
+      "a": 1800,
+      "titre": "L'homme venu d'Ardèche",
+      "texte": "Pierre, fils de Mathieu Bretouze, naît au domaine de Saint-Michel, à La Voulte, sur l'autre rive du Rhône.",
+      "lieu": "Ardèche, carte de Cassini",
+      "lien": "recit-bretouze",
+      "bouton": "Lire les actes",
+      "personne": "pierre-bretouze-1785",
+      "image": { "fichier": "cartes/rhone/cassini_1_1.webp" }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "livron": {
+    "nom": "Livron-sur-Drôme",
+    "commune": "Livron-sur-Drôme",
+    "genre": "bourg",
+    "lat": 44.7912,
+    "lon": 4.8257,
+    "familles": ["bretouze"]
+  },
+  "montmeyran": {
+    "nom": "Montmeyran",
+    "commune": "Montmeyran",
+    "genre": "bourg",
+    "lat": 44.8362,
+    "lon": 4.9821,
+    "familles": ["bretouze"]
+  },
+  "mirmande": {
+    "nom": "Mirmande",
+    "commune": "Mirmande",
+    "genre": "bourg",
+    "lat": 44.6986,
+    "lon": 4.8349,
+    "familles": ["bretouze"]
+  },
+  "chaneac": {
+    "nom": "Chanéac",
+    "commune": "Chanéac",
+    "genre": "bourg",
+    "lat": 44.9329,
+    "lon": 4.3194,
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
+  },
+  "montoison": {
+    "nom": "Montoison",
+    "commune": "Montoison",
+    "genre": "bourg",
+    "lat": 44.7965,
+    "lon": 4.9419,
+    "familles": ["bretouze"]
+  },
+  "petits-robins": {
+    "nom": "Les Petits Robins",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.8014,
+    "lon": 4.8182,
+    "texte": "[[personne:martial-joseph-bretouze-1912|Martial]] y naît le 20 novembre 1912. « Les Robins » figurent déjà sur la carte de Cassini, au XVIIIe siècle. [[personne:jean-pierre-bastier|Jean Pierre Bastier]] y meurt en 1787 : le hameau dépendait alors de la paroisse de La Voulte, de l'autre côté du Rhône.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "pommier": {
+    "nom": "Pommier",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.779,
+    "lon": 4.7763,
+    "texte": "[[personne:emile-joseph-bretouze-1878|Émile]] y naît le 28 mars 1878. Le quartier est au bord du Rhône, près de l'embouchure de la Drôme. Une maison y porte les marques des crues de 1856 et de 1896.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "fougeres": {
+    "nom": "Les Fougères",
+    "commune": "Mirmande",
+    "genre": "hameau",
+    "lat": 44.6946,
+    "lon": 4.8177,
+    "texte": "Les parents de [[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] y vivent en 1876, au mariage de leur fille.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "la-voulte": {
+    "nom": "La Voulte-sur-Rhône",
+    "commune": "La Voulte-sur-Rhône",
+    "genre": "bourg",
+    "lat": 44.7996,
+    "lon": 4.7829,
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
+  },
+  "saint-michel": {
+    "nom": "Saint-Michel",
+    "commune": "La Voulte-sur-Rhône",
+    "genre": "hameau",
+    "lat": 44.8139,
+    "lon": 4.7976,
+    "texte": "Grange, domaine ou mas, selon les actes. [[personne:mathieu-bretouze|Mathieu Bretouze]] y vit de 1769 à 1786 au moins, et son père [[personne:jean-bretouze-d1779|Jean]] y meurt en 1779. C'est le « St Michel (Ardèche) » de l'acte de 1836.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "gigors": {
+    "nom": "Gigors-et-Lozeron",
+    "commune": "Gigors-et-Lozeron",
+    "genre": "bourg",
+    "lat": 44.7939,
+    "lon": 5.1085,
+    "familles": ["bretouze", "arthaud"]
+  },
+  "riviere": {
+    "nom": "La Rivière",
+    "commune": "Gigors-et-Lozeron",
+    "genre": "hameau",
+    "lat": 44.797853,
+    "lon": 5.09281,
+    "texte": "Les Arthaud y vivent au moins de 1800 à 1917. Au recensement de 1881, ce secteur s'appelle « quartier des Arthauds » ; l'IGN a encore un lieu-dit « les Arthauds » tout à côté.",
+    "maison": ["arthaud"],
+    "familles": ["bretouze", "arthaud"]
+  },
+  "eygluy": {
+    "nom": "Eygluy",
+    "commune": "Eygluy-Escoulin",
+    "genre": "bourg",
+    "lat": 44.7895,
+    "lon": 5.1954,
+    "familles": ["bretouze", "arthaud"]
+  },
+  "upie": {
+    "nom": "Upie",
+    "commune": "Upie",
+    "genre": "bourg",
+    "lat": 44.8042,
+    "lon": 4.9785,
+    "familles": ["bretouze", "arthaud"]
+  },
+  "picous": {
+    "nom": "Les Picous",
+    "commune": "Vaunaveys-la-Rochette",
+    "genre": "hameau",
+    "lat": 44.759587,
+    "lon": 5.003713,
+    "texte": "Joseph Mazard y est métayer en 1893, dans la maison Meurier.",
+    "familles": ["bretouze", "arthaud"]
+  },
+  "plan-de-baix": {
+    "nom": "Plan-de-Baix",
+    "commune": "Plan-de-Baix",
+    "genre": "bourg",
+    "lat": 44.8135,
+    "lon": 5.1651,
+    "familles": ["bretouze", "arthaud"]
+  }
+}

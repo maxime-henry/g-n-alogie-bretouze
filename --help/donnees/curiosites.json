@@ -1,0 +1,255 @@
+{
+  "titre": "Curiosités",
+  "themes": [
+    ["fleuve", "Le fleuve"],
+    ["guerre", "La guerre"],
+    ["prenoms", "Les prénoms"],
+    ["registres", "Les registres"]
+  ],
+  "curiosites": [
+    {
+      "id": "crue-pommier",
+      "annee": 1856,
+      "date": "31 mai 1856, Livron",
+      "titre": "La maison qui se souvient des crues",
+      "theme": "fleuve",
+      "qui": "Le quartier de la famille",
+      "famille": true,
+      "personnes": ["emile-joseph-bretouze-1878"],
+      "note": "Au quartier [[lieu:pommier|Pommier]], une maison garde les marques du Rhône. En 1856, l'eau est montée à 1,70 m au-dessus du sol de référence. Elle est revenue le 1er novembre 1896. Émile est né dans ce quartier en 1878, entre les deux crues. On ne sait pas dans quelle maison. La carte montre le quartier, écrit « Pomier », au bord du fleuve.",
+      "image": { "fichier": "curiosites/pommier-etat-major.webp", "largeur": 720, "hauteur": 540 },
+      "source": {
+        "texte": "Plateforme nationale des repères de crues ; carte d'état-major, IGN, Géoplateforme",
+        "lien": "https://www.reperesdecrues.developpement-durable.gouv.fr/export/554445/repere"
+      }
+    },
+    {
+      "id": "combat-pont-1815",
+      "annee": 1815,
+      "date": "2 avril 1815, Livron",
+      "titre": "Une demi-heure de bataille au pont",
+      "theme": "guerre",
+      "qui": "La commune",
+      "famille": false,
+      "personnes": [],
+      "note": "Royalistes et partisans de Napoléon se battent pour passer la Drôme. Trois cents hommes traversent la rivière à gué, au-dessus du village. Selon les récits, les royalistes font 300 ou 800 prisonniers. Trois semaines plus tard, le 24 avril, Napoléon passe à Livron. Les actes montrent [[personne:pierre-bretouze-1785|Pierre Bretouze]] à Livron en 1808 et en 1836.",
+      "image": { "fichier": "curiosites/livron-cassini.webp", "largeur": 720, "hauteur": 540 },
+      "source": {
+        "texte": "Ville de Livron-sur-Drôme, « Livron Infos » n° 69, 2015 ; carte de Cassini, BnF et IGN, Géoplateforme",
+        "lien": "https://www.livron-sur-drome.fr/upload/elfinder/publication/documents/Livron-infos-2015/livron-info-69.pdf"
+      }
+    },
+    {
+      "id": "prenoms-revolution",
+      "annee": 1794,
+      "date": "1793-1795, Livron",
+      "titre": "Souveraine, Octidie, Marat et Floréal",
+      "theme": "prenoms",
+      "qui": "Des voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "Pendant la Révolution, les registres de Livron accueillent Souveraine Brun (1793), Octidie Boissonnat (née un octidi, huitième jour de la décade, en 1794), Marat Blache (1794) et Marguerite Louise Floréal Boissonnat (1795).",
+      "source": {
+        "texte": "Table décennale de Livron, naissances 1792-an X, Archives de la Drôme",
+        "lien": "https://archives.ladrome.fr/ark:/24626/2gpr0sxqwzk8/4c1f9ea1-d0e3-417f-95e8-7d4eacd7724b"
+      }
+    },
+    {
+      "id": "mariages-1792",
+      "annee": 1792,
+      "date": "Novembre 1792, Livron",
+      "titre": "Vingt mariages en une semaine",
+      "theme": "registres",
+      "qui": "La commune",
+      "famille": false,
+      "personnes": [],
+      "note": "La loi du 20 septembre 1792 crée le mariage civil, appliqué dans la Drôme à partir du 8 octobre. À Livron, une vingtaine de couples se marient du 12 au 18 novembre.",
+      "source": {
+        "texte": "Table décennale de Livron, mariages et divorces 1792-an X",
+        "lien": "https://archives.ladrome.fr/ark:/24626/2gpr0sxqwzk8"
+      }
+    },
+    {
+      "id": "trente-fevrier",
+      "annee": 1821,
+      "date": "30 février 1821, Livron",
+      "titre": "Un mariage le 30 février",
+      "theme": "registres",
+      "qui": "Des voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "La table des mariages inscrit Joseph Vey et Marie Plot au « 30 février 1821 ». Ce jour n'existe pas.",
+      "source": {
+        "texte": "Table décennale de Livron 1813-1822, vue 23",
+        "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p/7deda404-3ef5-4868-adcc-3d2fa80ab5bc"
+      }
+    },
+    {
+      "id": "broussard-23-ans",
+      "annee": 1817,
+      "date": "17 octobre 1817, Livron",
+      "titre": "Enregistré avec vingt-trois ans de retard",
+      "theme": "registres",
+      "qui": "Des voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "Jean Broussard, né le 30 août 1794, n'entre dans les registres que le 17 octobre 1817.",
+      "source": {
+        "texte": "Table décennale de Livron 1813-1822, vue 4",
+        "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p/103c016c-e3dc-43cd-bece-867cc0336063"
+      }
+    },
+    {
+      "id": "garrido",
+      "annee": 1816,
+      "date": "14 mai 1816, Livron",
+      "titre": "Une petite fille de Malaga et de Forlì",
+      "theme": "registres",
+      "qui": "Des voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "Adelle Garrido naît à Livron. Son père, Vincent Garrido, capitaine de voltigeurs de la Légion royale étrangère, est né à Malaga ; sa mère, Louise Prati Golfarelli, à Forlì, en Italie. En 1829, le tribunal d'Uzès complète leurs prénoms. [[document:naissance-1816-garrido|Lire l'acte en entier]].",
+      "source": {
+        "texte": "Livron, 5 Mi 66/R11, vue 240, n° 29",
+        "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/b7308a4e-efc0-42d5-8098-a0f1e062d553"
+      }
+    },
+    {
+      "id": "jumeaux-1816",
+      "annee": 1816,
+      "date": "16 et 17 janvier 1816, Livron, près du hameau des Robins",
+      "titre": "Les jumeaux d’un jour",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-bretouze-1785", "louise-bastier"],
+      "note": "Louise Bastier met au monde Pierre et Jean, à une heure d'intervalle. Jean meurt le lendemain à trois heures du matin, Pierre à huit heures et demie. Un voisin, Étienne Chambon, et un autre, Jean Louis Gratot, déclarent les morts. Les actes en entier : [[document:naissance-1816-jumeaux|naissance]], [[document:deces-1816-jumeaux|décès]].",
+      "source": {
+        "texte": "Livron, 5 Mi 66/R11, vues 234 et 285",
+        "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/c67f59b1-ea13-4845-a930-6abac3f17634"
+      }
+    },
+    {
+      "id": "dix-jours",
+      "annee": 1812,
+      "date": "2 mars 1812, Livron",
+      "titre": "Une naissance qui avance de dix jours",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["jeanne-favet-1812"],
+      "note": "En 1836, au mariage de Jeanne Favet, on lit qu'elle est née le 12 mars 1812. Son acte de naissance et la table décennale disent le 2 mars. L'acte fait foi. Les actes en entier : [[document:naissance-1812-jeanne-favet|naissance]], [[document:mariage-1836-bretouze-favet|mariage]].",
+      "source": {
+        "texte": "Livron, 5 Mi 66/R10, vue 233",
+        "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/5d104152-0ba5-4e65-a737-e40644bc0088"
+      }
+    },
+    {
+      "id": "defaut-de-taille",
+      "annee": 1873,
+      "date": "14 juin 1873, Montoison",
+      "titre": "Trop petit pour être soldat",
+      "theme": "guerre",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["joseph-mazard-1851"],
+      "note": "Pour se marier, [[personne:joseph-mazard-1851|Joseph Mazard]] présente un certificat du préfet : il est exempté du service militaire « pour défaut de taille ». [[document:mariage-1873-mazard-bret|Lire l'acte en entier]].",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Montoison, 2 Mi 919/R1, vue 759, page gauche puis droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0"
+      }
+    },
+    {
+      "id": "bret-braie",
+      "annee": 1913,
+      "date": "25 novembre 1913, Upie",
+      "titre": "« Braie » au lieu de « Bret »",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["maria-rosalie-mazard-1893", "joseph-mazard-1851"],
+      "note": "Le père de la mariée jure devant l'adjoint que « Braie » et les mauvais prénoms sur les actes de naissance et de décès sont des erreurs. Il s'agit bien de Marie Adélaïde Bret. [[document:mariage-1913-arthaud-mazard|Lire l'acte en entier]].",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Upie, 4 E 6081, vue 75, page droite puis page suivante",
+        "lien": "https://archives.ladrome.fr/ark:/24626/nlfq58sp4mcr/26aa6ad4-9c7a-4e2f-88e7-6df8c560f726"
+      }
+    },
+    {
+      "id": "notoriete-1800",
+      "annee": 1825,
+      "date": "14 février 1825, Die",
+      "titre": "Né sans acte le 1er janvier 1800",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-arthaud-1800"],
+      "note": "[[personne:pierre-arthaud-1800|Pierre Arthaud]] fait établir sa naissance par un acte de notoriété, homologué par le tribunal de Die. On ne sait pas pourquoi l'acte de naissance manquait. [[document:mariage-1831-arthaud-liotard|Lire l'acte en entier]].",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 131, page droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec"
+      }
+    },
+    {
+      "id": "huit-jours",
+      "annee": 1880,
+      "date": "février 1880, Gigors",
+      "titre": "Huit jours l'un après l'autre",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-arthaud-1800", "francoise-liotard-1810"],
+      "note": "Pierre meurt le 13 février 1880, Françoise le 21. Leur fils et leur gendre déclarent les deux décès. Les actes en entier : [[document:deces-1880-pierre-arthaud|Pierre]], [[document:deces-1880-francoise-liotard|Françoise]].",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 319, page gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/83dfafbc-1058-461a-a7ed-05d6fe440f92"
+      }
+    },
+    {
+      "id": "deux-arthaud",
+      "annee": 1849,
+      "date": "26 avril 1849, Gigors",
+      "titre": "Deux Arthaud mariés ensemble",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["marguerite-arthaud-1763", "andre-arthaud-1753"],
+      "note": "[[personne:marguerite-arthaud-1763|Marguerite]] et [[personne:andre-arthaud-1753|André]] portent tous deux le nom d'Arthaud. Un lien de parenté entre eux n'est pas établi. [[document:deces-1849-marguerite-arthaud|Lire l'acte en entier]].",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R8, vue 89, page droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/pm7w2r451s6f/e5f48b24-b12f-406f-9a73-39cd4022189d"
+      }
+    },
+    {
+      "id": "mobilise",
+      "annee": 1916,
+      "date": "8 mai 1916, Gigors",
+      "titre": "Cultivateur « mobilisé »",
+      "theme": "guerre",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["joseph-elie-arthaud-1882"],
+      "note": "En pleine guerre, le maire écrit « cultivateur mobilisé » pour le père, qui déclare pourtant lui-même la naissance : il est sans doute en permission, mais rien ne le dit. [[document:naissance-1916-marie|Lire l'acte en entier]].",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 127, page gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40"
+      }
+    },
+    {
+      "id": "signature-pommeau",
+      "annee": 1828,
+      "date": "20 octobre 1828, Livron",
+      "titre": "À Pommeau, un Bretouze signe son nom",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-bretouze-1785"],
+      "note": "Au bas de l'acte de naissance de Lucie, le père écrit « Bretouze » de sa main. Pierre, témoin, venu du domaine de Giton, ne sait pas signer.",
+      "texte": "L'an mil huit cent vingt huit et le vingt du mois d'octobre à neuf heures du matin pardevant nous Jean Antoine Agrel aîné maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme est comparu le Sieur Jean Bretouze âgé de trente un ans cultivateur demeurant domaine de Pommeau commune de Livron lequel nous a présenté un enfant du sexe féminin né samedi dix huit du présent mois à sept heures du soir, en son dit domicile de lui déclarant et de Rosalie Brunet mariés, et auquel il a déclaré vouloir donner le prénom de Lucie, les dites présentation et déclaration faites en présence des Sieurs Pierre Bretouze âgé de quarante huit ans cultivateur demeurant domaine de Giton commune du dit Livron, et Pierre Lubac âgé de vingt huit ans préposé de l'octroi municipal demeurant à Livron, témoins choisis par le déclarant, de quoi avons dressé le présent acte de naissance que le père de l'enfant et le dit Lubac ont signé après qu'il en a été donné lecture, non le dit Bretouze qui s'est déclaré illitéré, approuvant la surcharge du mot Bretouze à la cinquième et du mot Pommeau à la septième ligne. Bretouze, Lubac, Agrel aîné maire.",
+      "aujourdhui": "Lucie naît au domaine de Pommeau, fille de Jean Bretouze, 31 ans, et de Rosalie Brunet. L'un des témoins est Pierre Bretouze, 48 ans, cultivateur au domaine de Giton. Le père signe, Pierre ne sait pas.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 289, page de gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8a6d67dc-cd7c-406b-bf75-4f45033d737c"
+      }
+    }
+  ]
+}

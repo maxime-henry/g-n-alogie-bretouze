@@ -1,0 +1,24 @@
+# Contradictions et informations remplacées
+
+Quand deux sources se contredisent, on garde les deux ici, avec la version retenue et la raison. On n'efface pas une version : on ajoute une ligne. La page le raconte dans le chapitre « Quand les actes se contredisent » du récit des Bretouze.
+
+| Sujet | Versions, avec leur source | Retenu, et pourquoi |
+|---|---|---|
+| Mariage de Martial et Marie | Montmeyran, 19 mai 1936 (famille). Montoison, 20 mai 1936 (marge de `naissance-1912-martial`) | Montoison, 20 mai : état civil, choix du responsable le 29 décembre 2026. Acte de mariage pas encore lu |
+| Naissance de Jeanne Favet | 12 mars 1812 (`mariage-1836-bretouze-favet`). 2 mars 1812 (`naissance-1812-jeanne-favet` et table décennale) | 2 mars : acte dressé le jour même |
+| Décès de Pierre (1836) | 21 avril (`deces-1836-bretouze`). 20 avril (`mariage-1836-bretouze-favet`) | 21 avril : acte dressé le jour même |
+| Naissance de Pierre | Vers 1785 (décès, 1836), 1782 (1808), 1784 (1811), 1783 (1813), 1784 (1816), 1780 (1828) | Ouvert. Baptême du 12 février 1783 probable, pas confirmé par le responsable |
+| « St Michel (Ardèche) » | Saint-Michel-de-Chabrillanoux (première idée). Domaine de Saint-Michel, à La Voulte (actes de 1769 à 1786) | La Voulte : ses parents y vivent |
+| Naissance de Mathieu | Vers 1732 (`mariage-1794-bastier-bretouse`). Vers 1727 (`deces-1803-mathieu`) | Ouvert : baptême à trouver |
+| Nom de Marianne | desenfans (1803), des enfants (1805), desenfants, desanfans, desanfants (La Voulte) | Desenfants : choix du responsable |
+| Nom de Constance | [Mezent] (1805), mesen (1794), mezens (1771), mezen (1777), mezande (1789), mezene (1790) | Mezen : lecture la plus sûre |
+| Père d'Émile | Joseph (1878, 1902). Louis Joseph (1876) | Même homme : confirmé par le responsable |
+| Marie Magdeleine Bretouze, transcription du jugement | « quatorze [Avril] » 1820 (lecture). 14 octobre 1820 (déduction) | Octobre : le jugement est du 18 septembre, l'acte suivant du 18 octobre |
+| Décès de Maria Mazard | Février 1952 (première lecture). 18 février [1954] (agrandissement) | Ouvert : acte de Montoison à lire |
+| Décès de Catherine Eynard | [Beaune] (première lecture). [Roynac] (agrandissement de `deces-1880-francoise-liotard`) | Roynac, de lecture incertaine |
+
+## Actes encore incomplets
+
+- `bapteme-1781-marie-catherine` (La Voulte, BMS 1773-1782, vue 243) : pas de copie gardée, la fin manque.
+- `bapteme-1779-antoine` (même registre, vue 175) : la fin est à la vue 176, pas copiée.
+- `mariages-1769-catherine-pierre` (BMS 1761-1772, vue 181) : le texte est entier, la copie coupe les dernières signatures.
