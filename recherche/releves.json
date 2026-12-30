@@ -866,6 +866,24 @@
       "images": "13",
       "periode": "1823",
       "note": "naissance de Marie Thérèse Mas"
+    },
+    {
+      "registre": "desert-vouland-1744-1754",
+      "images": "5-35",
+      "periode": "1744-1754",
+      "note": "pasteur Vouland, parcouru en entier : pas de mariage de Jean Pierre de Boulliane et d'Anne Reynier repéré"
+    },
+    {
+      "registre": "desert-descours-1749-1784",
+      "images": "5-76",
+      "periode": "1749-mai 1753",
+      "note": "pasteur Descours, parcouru : mariage non repéré. Reste la fin, après la vue 76"
+    },
+    {
+      "registre": "la-baume-cornillane-desert-1760-1764",
+      "images": "1-20, 96-101",
+      "periode": "1760-1764",
+      "note": "pasteur Marcel : actes du Diois et de la Drôme voisine, aucun de La Baume-Cornillane dans les pages lues"
     }
   ],
   "mentions": []

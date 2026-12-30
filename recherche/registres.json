@@ -916,6 +916,26 @@
       "cote": "5 Mi 5/R18",
       "lien": "https://archives.ladrome.fr/ark:/24626/f1pqgn7834j6",
       "periode_affichee": "1823-1827"
+    },
+    "desert-vouland-1744-1754": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "5 Mi 380/R17",
+      "lien": "https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt",
+      "periode_affichee": "1744-1754"
+    },
+    "desert-descours-1749-1784": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "5 Mi 380/R22 (4 E 394)",
+      "lien": "https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx",
+      "periode_affichee": "1749-1753, 1782-1784"
+    },
+    "la-baume-cornillane-desert-1760-1764": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "lien": "https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46",
+      "periode_affichee": "1760-1764"
     }
   }
 }
