@@ -25,7 +25,8 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Naissance de Louise Bastier | 28 novembre 1768 (baptême de Marie Louise, première idée). Vers 1778 (`deces-1853-louise-bastier`, 75 ans) | Vers 1778, d'après son décès. Son baptême reste à trouver |
 | Marie Bretouze, épouse Métifiot | Née à La Voulte, 15 juillet 1786 (`bapteme-1786-marie`, `mariage-1811-metifiot-bretouze`). Née à Livron, 76 ans en 1859 (`deces-1859-marie-metifiot`) | La Voulte, 1786 : ses fils disent ignorer jusqu'au nom de ses parents |
 | Premier mari de Jeanne Marie Louise | Jean Antoine Dumont (`mariage-1866-dumont-bretouze`). Jacques Dumond (`mariage-1875-batarre-bretouze`) | Jean Antoine : acte de son propre mariage. Son décès, 15 octobre 1874, reste à lire |
-| Jean Bretouze, mort en 1887 | Mort à un jour, le 17 janvier 1816 (`deces-1816-jumeaux`). Vivant, né vers 1816 (`mariage-1867-parpaillon-bretouze`, `mariage-1870-cliot-bretouze`, `deces-1887-jean`) | Ouvert : sans doute un autre Jean, né un peu après |
+| Jean Bretouze, mort en 1887 | Mort à un jour, le 17 janvier 1816 (`deces-1816-jumeaux`). Vivant, né vers 1816 (`mariage-1867-parpaillon-bretouze`, `mariage-1870-cliot-bretouze`, `deces-1887-jean`) | Ouvert. Première idée : un autre Jean, né un peu après. Depuis, `mariage-1843-bretouze-baux` montre Pierre et Jean, 27 ans tous les deux : voir la ligne suivante |
+| Les jumeaux Pierre et Jean | Morts à un jour, le 17 janvier 1816 (`deces-1816-jumeaux`). Pierre, « né le seize janvier mil huit cent seize », se marie en 1843, avec un frère Jean du même âge (`mariage-1843-bretouze-baux`) | Ouvert : les deux versions sont gardées. L'acte de 1843 prouve que Pierre est fils de Pierre et de Louise, pas qu'il est le jumeau |
 | Nom du fils aîné de Jean Pierre | Jean Pierre Auguste (`mariage-1869-bretouze-metifiot`). Augustin (`deces-1879-jean-pierre`) | Jean Pierre Auguste : même âge, 37 ans |
 | Domaine habité en 1869-1870 | [Thiolier] (1869). [Theolier] (1870) | Ouvert : pas trouvé sur la carte de l'IGN |
 | Naissance de Joseph Courbier | 31 juillet 1814 (`mariage-1834-courbier-moulin`). 30 juillet 1814 (`naissance-1814-joseph-courbier`) | 30 juillet : acte dressé le lendemain. Le 31 est la date de la déclaration |
@@ -34,12 +35,20 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Nom de Marie Vallet | vallet (1783). valet (1806) | Vallet : acte le plus ancien |
 | Naissance d'Albert Joseph Bretouze | 1905 (arbre en ligne pascaline4). 28 décembre 1904 (table décennale). 27 décembre 1904 (`naissance-1904-albert-joseph`) | 27 décembre : l'acte. Le 28 est le jour de la déclaration |
 | Prénom de la sœur d'Émile | Lina (table des naissances, 1880). Léna (`mariage-1907-dufour-bretouze`). Helena (sa signature, même acte) | Léna : acte de son mariage. Son acte de naissance reste à lire |
-| Décès de Louis Joseph | 1913 (arbre en ligne pascaline4). Rien à Livron de 1903 à 1922 (tables des décès) | Ouvert : il vit encore le 8 novembre 1907 (`mariage-1907-dufour-bretouze`) |
+| Décès de Louis Joseph | 1913 (arbre en ligne pascaline4). Rien à Livron de 1903 à 1922 (tables des décès) | 7 décembre 1913, à Allex (`deces-1913-louis-joseph`). L'arbre avait raison ; il n'habitait plus Livron |
 | Décès d'Eugénie Bertrand | 28 octobre 1899 (`mariage-1902-bretouze-imbert`). 28 octobre 1889 (`deces-1889-eugenie-bertrand`) | 28 octobre 1889 : c'est l'acte de décès. Rien en 1899 |
 | Prénom de l'épouse de Louis Imbert | Rose Virginie (`mariage-1873-imbert-bertrand`). Eugénie (1875, 1889, 1902) | Eugénie, le plus fréquent. Même femme : confirmé par le responsable le 30 décembre 2026 |
 | Âge d'Eugénie Bertrand | Née le 31 mai 1842 (acte de naissance, 1873). 26 ans en 1875, donc vers 1849. 45 ans en 1889, donc vers 1844 | 31 mai 1842 : acte de naissance |
 | Naissance de Louis Imbert | 4 décembre 1843 à Chanéac (1873). 34 ans en 1875, donc vers 1841. 50 ans en 1899, donc vers 1849, si c'est lui | Ouvert : aucun acte à Chanéac de 1833 à 1852 |
 | Mère d'Eugénie Bertrand | planiat (`naissance-1842-rose-virginie-bertrand`, 1873). Plagnas (1889) | Plagnas, pour l'instant : acte où elle est nommée mère d'Eugénie |
+| Décès de Pierre Bretouze, à Étoile | 19 août 1860 (`deces-1860-pierre-bretouze`). 9 août 1860 (`mariage-1866-bretouze-rambaud`) | 19 août : acte dressé le lendemain |
+| Naissance de Louis Isidore | 15 juillet 1844 (première lecture de la table décennale). 25 juillet 1844 (`naissance-1844-louis-isidore`) | 25 juillet : l'acte |
+| Naissance et prénoms de Zélie | Avril 1890, Zélie Ida Albertine (table décennale). 11 août 1890, Zélie Ida Alberta (`naissance-1890-zelie`) | 11 août, Alberta : l'acte |
+| Nom de Marie Baux | Baux (1843). Beaux (1844, 1866). Beau (1860) | Baux : acte de son mariage, dans sa commune |
+| Âge de Marie Baux | Née le 22 septembre 18[17], mais 27 ans (`mariage-1843-bretouze-baux`). 28 ans en 1844, 50 ans en 1866, donc vers 1816 | Ouvert : naissance à lire à Ambonil |
+| Marie Émilie Courbier sait-elle signer ? | Non (`mariage-1907-dufour-bretouze`). Elle signe « Emilie Courbier » (`mariage-1910-blache-bretouze`) | Les deux actes sont gardés tels quels |
+| Décès de Flavie Imbert | 8 décembre 1958 (marge de sa naissance). 2 décembre 1958 (arbres pascaline4 et bridget2607) | 8 décembre : état civil |
+| Naissance de Mathieu, arbres en ligne | 21 mai 1732, La Voulte, « Mathieu Augustin » (arbres saintland et ollioules1871) | Ouvert : va avec l'âge de 1794, pas avec celui de 1803. Baptême à lire |
 
 ## Actes encore incomplets
 

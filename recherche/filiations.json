@@ -38,8 +38,8 @@
       "pere": "bretouze-jean-pierre-1808",
       "mere": "favet-jeanne-1812",
       "niveau": "prouvé",
-      "actes": ["mariage-1876-bretouze-courbier"],
-      "documents_de_la_page": [],
+      "actes": ["mariage-1876-bretouze-courbier", "deces-1913-louis-joseph"],
+      "documents_de_la_page": ["deces-1913-louis-joseph"],
       "confirme": false
     },
     {
@@ -48,8 +48,12 @@
       "pere": "courbier-joseph",
       "mere": "moulin-marie",
       "niveau": "prouvé",
-      "actes": ["mariage-1876-bretouze-courbier", "naissance-1850-marie-emilie-courbier"],
-      "documents_de_la_page": [],
+      "actes": [
+        "mariage-1876-bretouze-courbier",
+        "naissance-1850-marie-emilie-courbier",
+        "deces-1919-marie-emilie-courbier"
+      ],
+      "documents_de_la_page": ["deces-1919-marie-emilie-courbier"],
       "confirme": false
     },
     {
@@ -518,8 +522,8 @@
       "pere": "bretouze-pierre-d1836",
       "mere": "bastier-louise",
       "niveau": "prouvé",
-      "actes": ["deces-1853-louise-bastier"],
-      "documents_de_la_page": ["deces-1853-louise-bastier"],
+      "actes": ["deces-1853-louise-bastier", "deces-1860-pierre-bretouze"],
+      "documents_de_la_page": ["deces-1853-louise-bastier", "deces-1860-pierre-bretouze"],
       "confirme": false
     },
     {
@@ -528,8 +532,8 @@
       "pere": "bretouze-pierre-d1836",
       "mere": "bastier-louise",
       "niveau": "prouvé",
-      "actes": ["deces-1887-jean"],
-      "documents_de_la_page": ["deces-1887-jean"],
+      "actes": ["deces-1887-jean", "mariage-1843-bretouze-baux"],
+      "documents_de_la_page": ["deces-1887-jean", "mariage-1843-bretouze-baux"],
       "confirme": false
     },
     {
@@ -681,6 +685,36 @@
       "actes": ["mariage-1873-imbert-bertrand"],
       "documents_de_la_page": ["mariage-1873-imbert-bertrand"],
       "confirme": true
+    },
+    {
+      "id": "bretouze-pierre-d1860",
+      "enfant": "bretouze-pierre-d1860",
+      "pere": "bretouze-pierre-d1836",
+      "mere": "bastier-louise",
+      "niveau": "prouvé",
+      "actes": ["mariage-1843-bretouze-baux"],
+      "documents_de_la_page": ["mariage-1843-bretouze-baux"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-louis-isidore-1844",
+      "enfant": "bretouze-louis-isidore-1844",
+      "pere": "bretouze-pierre-d1860",
+      "mere": "baux-marie",
+      "niveau": "prouvé",
+      "actes": ["naissance-1844-louis-isidore", "mariage-1866-bretouze-rambaud"],
+      "documents_de_la_page": ["naissance-1844-louis-isidore", "mariage-1866-bretouze-rambaud"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-zelie-1890",
+      "enfant": "bretouze-zelie-1890",
+      "pere": "bretouze-louis-joseph-1846",
+      "mere": "courbier-emilie-1850",
+      "niveau": "prouvé",
+      "actes": ["naissance-1890-zelie", "mariage-1910-blache-bretouze"],
+      "documents_de_la_page": ["naissance-1890-zelie", "mariage-1910-blache-bretouze"],
+      "confirme": false
     }
   ],
   "rapprochements": [

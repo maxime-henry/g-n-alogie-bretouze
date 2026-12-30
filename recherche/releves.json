@@ -465,6 +465,54 @@
       "images": "1, 4",
       "periode": "1873-1882",
       "note": "Aucun Bertrand de 1873 à 1879 (la fin de la lettre B n'est pas lue). Imbert : Marguerite (4 mars 1873), Magdeleine (8 juillet 1874), Félix Eugène Julien (14 mai 1875), Marie Victoire (30 novembre 1876), Régis (8 janvier 1882). Parentés inconnues."
+    },
+    {
+      "registre": "allex-tables-1913-1922",
+      "images": "1-11",
+      "periode": "1913-1922",
+      "note": "Décès : Louis Joseph Bretouze (7 décembre 1913). Marie Émilie Courbier manque dans la table, lettre C, page lue ; son acte existe bien."
+    },
+    {
+      "registre": "allex-1908-1915",
+      "images": "54-78 (une sur deux), 105-159 (une sur six), 69, 155-158",
+      "periode": "1910 et 1912-1913",
+      "note": "mariage de Zélie, décès de Louis Joseph"
+    },
+    {
+      "registre": "allex-1916-1923",
+      "images": "74-104 (une sur trois), 105, 106",
+      "periode": "1919",
+      "note": "décès de Marie Émilie Courbier"
+    },
+    {
+      "registre": "livron-1889-1900",
+      "images": "60-104 (une sur quatre), 70, 71, 76-78",
+      "periode": "1890",
+      "note": "naissance de Zélie, et ses mentions en fin de table (vue 78)"
+    },
+    {
+      "registre": "livron-1843-1852",
+      "images": "50-116 (une sur six), 82-84",
+      "periode": "1843-1845",
+      "note": "naissance de Louis Isidore"
+    },
+    {
+      "registre": "etoile-1861-1874",
+      "images": "270-336 (une sur six)",
+      "periode": "1866",
+      "note": "mariage de Louis Isidore"
+    },
+    {
+      "registre": "etoile-1849-1860",
+      "images": "706-734 (une sur quatre), 728, 729",
+      "periode": "1860",
+      "note": "décès de Pierre"
+    },
+    {
+      "registre": "ambonil-1836-1896",
+      "images": "45-111 (une sur six), 55, 56",
+      "periode": "1841-1851",
+      "note": "mariage de Pierre ; en 1843, la table ne donne que deux mariages"
     }
   ],
   "mentions": []
