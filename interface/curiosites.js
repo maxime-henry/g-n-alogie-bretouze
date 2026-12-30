@@ -10,7 +10,7 @@ let choix = 'tout', derniere = null;
 export const autour = a => `<aside class="autour"><small>${ecrit(majuscule(a.date))}</small><h4>${ecrit(a.titre)}</h4><p>${enrichi(a.texte)}</p>${a.image ? `<img loading="lazy" decoding="async" src="${image(a.image.fichier)}" width="${a.image.largeur}" height="${a.image.hauteur}" alt="${ecrit(a.titre)}">` : ''}
   <p class="source">${ecrit(a.source)}.${a.lien ? ` <a href="${ecrit(a.lien)}" target="_blank" rel="noopener">Ouvrir la source</a>` : ''}</p></aside>`;
 
-const archive = s => s.lien ? `<a href="${ecrit(s.lien)}" target="_blank" rel="noopener">${/\/\/archives\./.test(s.lien) ? 'Voir le registre aux archives' : 'Voir la source'}</a>` : '';
+export const archive = s => s.lien ? `<a href="${ecrit(s.lien)}" target="_blank" rel="noopener">${/\/\/archives\./.test(s.lien) ? 'Voir le registre aux archives' : 'Voir la source'}</a>` : '';
 
 /** Les transcriptions d'un texte : la sienne, ou celles des actes que sa note cite par [[document:…]]. */
 export function transcriptions({ texte, note, source }) {

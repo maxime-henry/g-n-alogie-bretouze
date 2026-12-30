@@ -261,6 +261,9 @@ export function verifie() {
     if (b.type === 'trouvaille') {
       if (!b.titre || !b.date || !b.texte || !b.source) erreur(ou, 'une trouvaille a un titre, une date, un texte et une source.');
       if (!/^https?:/.test(b.lien ?? 'https:')) erreur(ou, `le lien de « ${b.titre} » doit commencer par http.`);
+      const cite = /\[\[document:/.test(b.texte);
+      if (!b.lien && !cite) erreur(ou, `« ${b.titre} » n'a pas de lien vers sa source.`);
+      if (/\/\/archives\./.test(b.lien) && !b.transcription && !cite) erreur(ou, `« ${b.titre} » n'a pas de transcription.`);
       if (b.image && fs.existsSync(chemin('images', b.image.fichier)) && String(taille(chemin('images', b.image.fichier))) !== String([b.image.largeur, b.image.hauteur])) erreur(ou, `« ${b.image.fichier} » n'a pas la taille annoncée.`);
     }
     for (const p of b.points ?? []) for (const m of p.comparaison ?? []) if (m.document) extrait(ou, m);
