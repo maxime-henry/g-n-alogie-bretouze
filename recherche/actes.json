@@ -375,6 +375,67 @@
       "filiations": ["bretouse-anne-marie-1771"]
     },
     {
+      "id": "bapteme-1772-jean-marie-bretouze",
+      "type": "baptême",
+      "date": "1772-11-17",
+      "date_affichee": "17 novembre 1772",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Baptême de Jean Marie Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-jean-marie-1772" },
+        { "role": "père", "personne": "bretouze-jean-annet-d1772" },
+        { "role": "mère", "personne": "chabert-jeanne" }
+      ],
+      "transcription": "Le dixseptieme novembre mil Sept Cent Soixante & [douze] a Eté baptizé dans L'Eglise paroissialle de Lavoulte jean marie bretouze né Le meme jour fils Legitime de jean annet bretouze & de jeanne Chabert de Cette ville de Lavo[ulte]. Son parrain [a Eté] jean bretouze Son grand pere & Sa marraine demlle marie Catherine dachard Epouse de [Sr.] duserre. ont Eté présents Sr. jean baptiste duserre & Sr. [mot dans la reliure] [perrin] tous dud. Lavoulte Signés avec moi, Le parrain illiteré de Ce Enquis. dachard duserre. Duserre. [perrin]. Levêque Curé",
+      "francais": "Jean Marie, fils de Jean Annet Bretouze et de Jeanne Chabert, est baptisé le jour de sa naissance. Son parrain est Jean Bretouze, son grand-père.",
+      "interet": "Il nomme un grand-père Jean Bretouze, vivant à La Voulte en 1772 : très probablement celui de Saint-Michel, mort en 1779.",
+      "doutes": [
+        "Encre qui traverse et reliure serrée : quelques mots en fin de ligne sont à relire.",
+        "L'acte ne dit pas où vit le grand-père ni le nom de sa femme."
+      ],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "la-voulte-bms-1761-1772",
+          "image": 285,
+          "page": "seule",
+          "rang": 2,
+          "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/285"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "sepulture-1772-jean-annet-bretouze",
+      "type": "sépulture",
+      "date": "1772-12-05",
+      "date_affichee": "5 décembre 1772",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Sépulture de Jean Annet Bretouze",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-jean-annet-d1772" }
+      ],
+      "transcription": "Lan mil sept cens soixante Douze Et Le cinquieme Jour Du mois de decembre a Eté Enterré au cimetiere de L'Eglise parroissialle de lavoulte jean annet Bretouze decedé Le Jour precedent Dans cette ville agé D'Environ vingt sept ans muni des sacrements de penitence Et de L'extremonction ont assisté au convoy andré Vigier Et jean [Bernard] illiterés de ce Enquis. Levêque Curé",
+      "francais": "Jean Annet Bretouze meurt le 4 décembre 1772 à La Voulte, à environ 27 ans.",
+      "interet": "Son fils Jean Marie a dix-sept jours. Né vers 1745, il a l'âge d'être un fils de Jean Bretouze et de Marianne Malaval, mariés en 1728.",
+      "doutes": ["L'acte ne nomme pas ses parents."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-bms-1761-1772",
+          "image": 294,
+          "page": "seule",
+          "rang": 3,
+          "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/294"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
       "id": "bapteme-1777-jean-antoine-bastier",
       "type": "baptême",
       "date": "1777-04-01",
@@ -861,6 +922,54 @@
       "filiations": ["bastier-jean-charles-1767", "bretouse-anne-marie-1771"]
     },
     {
+      "id": "mariage-1800-bretouze-boissier",
+      "type": "mariage",
+      "date": "1800-03-01",
+      "date_affichee": "10 ventôse an VIII (1er mars 1800)",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Mariage de Jean Marie Bretouze et de Marguerite Boissier",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-jean-marie-1772" },
+        { "role": "épouse", "personne": "boissier-marguerite-1779" },
+        { "role": "père de l'époux", "personne": "bretouze-jean-annet-d1772" },
+        { "role": "mère de l'époux", "personne": "chabert-jeanne" }
+      ],
+      "transcription": "L'an huit de La Répque. française une et indivisible et le dixieme jour du mois de Ventose à Dix heures du matin par devant nous Gilbert Moliere St. Alban agent Municipal par interim de La Commune de La Voulte, En L'absence du président de L'admon. Municipale du Canton dudit La Voulte département de L'ardèche, fesant Les fonctions d'officier civil quant à La célébration des mariages conformément à La loy du Treize fructidor an six. Sont Comparûs dans Le local destiné aux Réunions Décadaires pour contracter mariage Le citoyen jean Marie Bretouze Tailleur d'habits Domicilié audit La Voulte agé de Vingt sept ans Trois mois onze jours Ainsy qu'il conste de son Extrait de Naissance par luy Remis sur Le Bureau, fils légitime de deffunt jean annet Bretouze et de La Cne. jeanne Chabert dudit La Voulte d'une part. Et La Cne. Marguerite Boissier demeurant aud. La Voulte agée de Vingt un an un mois Treize jours Ainsy qu'il conste de son Extrait de Naissance Egalement Remis sur Le Bureau, fille Légitime du Cen. jean Baptiste Boissier Agriculteur et de La Cne. françoise [Greignac] domiciliés aud. La Voulte d'autre part. Les quelles parties sont accompagnées du Cen. Gilbert Moliere [d'Evienne] Receveur de L'Enregistrement au Bureau dud. La Voulte Agé de soixante quatre ans, du Cen. françois Bretouze Tailleur d'habits agé de quarante huit ans, du Cen. jean Soubeyrand Agriculteur agé de cinquante six ans, domiciliés aud. La Voulte, et du Cen. jerome Antoine [Duflossai] agriculteur agé de quarante cinq ans, domicilié à [flaviac], tous amis Et de la Connaissance des parties. Nous agent Municipal fesant Les fonctions de président, après avoir fait Lecture en presence des parties et des Temoins de Tous Les actes que La loy Exige et notamment de L'acte de publication de promesse de mariage entre Les futurs conjoints dressé par nous Le sept du mois et affiché Le même jour à La porte de La maison Commune dud. La Voulte, domicile des parties. Après aussy que Led. Cen. jean Marie Bretouze et La Cne. Marguerite Boissier ont été déclarés à haute voix se prendre Mutuellement pour Epoux, j'ay prononcé Au nom de La loy que Led. Cen. Bretouze et Lade. Cne. Boissier, sont unis En mariage et j'ay Rédigé Le present acte que j'ay signé avec Le secretaire provisoire de L'admon. du Canton Les Cens. Moliere [d'Evienne], Soubeyrand, et [Duflossai] Temoins, non Led. Cen. Bretouze autre temoin Ainsy que Les futurs conjoints qui ont déclarés ne savoir signer de ce Enquis. fait à La Voulte Chef lieu de Canton Les jour, mois et an susdit. [flossai]. soubeyrant. [signature]. Moliere St alban agt. mpal. par interim pr. Le pt. fraisse sre. pre.",
+      "francais": "Jean Marie Bretouze, tailleur d'habits, 27 ans, épouse Marguerite Boissier, 21 ans. Son père Jean Annet est mort. François Bretouze, tailleur lui aussi, 48 ans, est témoin.",
+      "interet": "Le « Jean » de la table est Jean Marie, né en 1772. L'acte révèle un métier dans la famille, tailleur d'habits, et un François Bretouze né vers 1752.",
+      "doutes": [
+        "Le nom de la mère de la mariée et ceux de deux témoins sont à relire.",
+        "Le lien de François avec le marié n'est pas dit."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-ec-1793-1802",
+          "image": 990,
+          "page": "seule",
+          "rang": 2,
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/990"
+        },
+        {
+          "registre": "la-voulte-ec-1793-1802",
+          "image": 991,
+          "page": "seule",
+          "rang": 1,
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/991"
+        },
+        {
+          "registre": "la-voulte-ec-1793-1802",
+          "image": 992,
+          "page": "seule",
+          "rang": 1,
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/992"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
       "id": "deces-1803-mathieu",
       "type": "décès",
       "date": "1803-12-29",
@@ -936,6 +1045,36 @@
       "scans": [],
       "document_de_la_page": null,
       "filiations": ["bretouze-pierre-d1836", "bastier-louise"]
+    },
+    {
+      "id": "naissance-1805-jean-baptiste-bretouze",
+      "type": "naissance",
+      "date": "1805-10-12",
+      "date_affichee": "20 vendémiaire an XIV (12 octobre 1805)",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Naissance de Jean Baptiste Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-jean-baptiste-1805" },
+        { "role": "père", "personne": "bretouze-jean-marie-1772" },
+        { "role": "mère", "personne": "boissier-marguerite-1779" }
+      ],
+      "transcription": "L'an quatorze de la République, Et le Vingt du mois de Vendemiaire à neuf heures du matin par-devant nous Antoine Grégoire Maire officier de l'état civil de la commune de Lavoulte canton de Lavoulte département de l'Ardèche, Est comparu Jean Bretouze âgé de trente Deux ans, profession de tailleur d'habits demeurant à Lavoulte lequel nous a présenté un enfant du sexe masculin né le Dix-Sept dudit mois de lui, déclarant, et de Marguerite Boissier, son épouse, à neuf heures du Soir, et auquel il a déclaré vouloir donner les prénoms de Jean Baptiste Bretouze. Lesdites déclaration et présentation faites en présence de Citoyen Jean Baptiste Boissier âgé de Soixante Six ans profession de propriétaire demeurant à Lavoulte et de Cen. Jacques Boissier âgé de Vingt-quatre ans, profession de propriétaire demeurant à Lavoulte. Et ont Signés, non Bretouze pere de l'enfant qui a dit être illiteré. le présent acte de naissance, après qu'il leur en a été fait lecture. Boissier. Boissier. Grégoire Maire",
+      "francais": "Jean Baptiste naît le 9 octobre 1805. Son père Jean est tailleur d'habits ; son grand-père Boissier est témoin.",
+      "interet": "Premier enfant connu du couple marié en 1800.",
+      "doutes": [],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-naissances-1803-1807",
+          "image": 97,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtacd9f3b603c11b8ff/daogrp/0/97"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
     },
     {
       "id": "naissance-1805-jean-pierre",
@@ -1069,6 +1208,36 @@
       "scans": [],
       "document_de_la_page": null,
       "filiations": ["bretouze-jean-pierre-1808"]
+    },
+    {
+      "id": "naissance-1808-basile-cesar-bretouze",
+      "type": "naissance",
+      "date": "1808-07-08",
+      "date_affichee": "8 juillet 1808",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Naissance de Basile César Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-basile-cesar-1808" },
+        { "role": "père", "personne": "bretouze-jean-marie-1772" },
+        { "role": "mère", "personne": "boissier-marguerite-1779" }
+      ],
+      "transcription": "L'an Mil huit Cent huit le huitieme Jour du mois de Juillet, à dix heures du matin par-devant nous Antoine Grégoire Maire officier de l'état civil de la commune de La Voulte, canton dudit La Voulte, département de l'Ardèche ; Est comparu Jean Bretouze, âgé de trente Six ans, profession de tailleur d'habits demeurant à La Voulte, lequel nous a présenté un enfant du sexe Masculin né le Jour précédent, de lui, déclarant, et de Marguerite Boissier, son épouse à quatre heures du Soir, et auquel il a déclaré vouloir donner les prénoms de Baselle Cesar. Lesdites déclaration et présentation faites en présence de Pierre Bleymet âgé de quarante ans, profession de Cordonnier demeurant à La Voulte et de François Cariar fils âgé de vingt quatre ans, profession de Cultivateur demeurant à La Voulte, Et ont signé non ledit Jean Bretouze pour être illiteré de ce Enquis et requis. le présent acte de naissance, après qu'il leur en a été fait lecture, Cariar. Bleymet. Grégoire maire",
+      "francais": "Basile César naît le 7 juillet 1808, fils de Jean Bretouze, tailleur, et de Marguerite Boissier.",
+      "interet": "Deuxième enfant connu du couple.",
+      "doutes": ["Le prénom est écrit « Baselle » dans l'acte."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-naissances-1808-1812",
+          "image": 17,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/17"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
     },
     {
       "id": "naissance-1811-louise",
