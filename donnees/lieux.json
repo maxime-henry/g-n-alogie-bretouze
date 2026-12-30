@@ -268,5 +268,14 @@
     "texte": "Le « faugeres » des vieux actes, sur le plateau, près du Chambon-sur-Lignon. Des Bertouze protestants y vivent dès 1667. C'est sans doute de là que viennent [[personne:jean-berthouze|Jean Berthouze]] et [[personne:jeanne-faure|Jeanne Faure]].",
     "familles": ["bretouze"],
     "precision": "Ardèche"
+  },
+  "grane": {
+    "nom": "Grane",
+    "commune": "Grane",
+    "genre": "bourg",
+    "lat": 44.7313,
+    "lon": 4.9229,
+    "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] et [[personne:jeanne-favet-1812|Jeanne Favet]] y vivent vers 1850. Leurs deux derniers enfants, [[personne:nesida-bretouze-1850|Nésida]] et [[personne:casimir-bretouze-1852|Casimir]], y naissent en 1850 et 1852.",
+    "familles": ["bretouze"]
   }
 }

@@ -118,6 +118,14 @@ export class Presence {
     return this.points.get(ici);
   }
 
+  /** Le lieu de lieux.json où quelqu'un est né, ou rien. « Les Picoux » et « Les Picous », au même endroit de la même commune, sont un seul lieu. */
+  berceau({ naissance }) {
+    if (!naissance?.lieu) return undefined;
+    const { lieux } = this.donnees, ou = this.point(naissance);
+    if (ou.lieu) return lieux[ou.lieu];
+    return ou.lat === undefined ? undefined : Object.values(lieux).find(l => l.lat !== undefined && nu(l.commune) === nu(ou.commune) && distance(l, ou) < 0.3);
+  }
+
   /**
    * Les lieux connus d'une personne, dans l'ordre du temps.
    * `fortes` : elle habite là. `faibles` : elle y est passée, pour un mariage par exemple.
