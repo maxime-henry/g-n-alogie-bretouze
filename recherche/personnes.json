@@ -2499,10 +2499,10 @@
       "nom": "Bertrand",
       "sexe": "F",
       "naissance": "1er octobre 1917, Beaumont-lès-Valence",
-      "deces": null,
+      "deces": "19 janvier 1990, La Baume-Cornillane (fichier des décès de l'Insee, acte n° 1)",
       "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
       "variantes": [],
-      "note": "Décédée, d'après le responsable (30 décembre 2026). Date à trouver.",
+      "note": "Aînée de deux jumeaux. Dite « Thérèse Louise » au fichier de l'Insee : mêmes nom, date et commune de naissance.",
       "actes": ["naissance-1914-rene-charras", "naissance-1917-therese-bertrand"]
     },
     {
@@ -2555,7 +2555,8 @@
         "naissance-1887-marie-denise-perrier",
         "naissance-1888-louis-aime-bertrand",
         "mariage-1916-bertrand-perrier",
-        "naissance-1917-therese-bertrand"
+        "naissance-1917-therese-bertrand",
+        "naissance-1917-fernand-bertrand"
       ]
     },
     {
@@ -2572,7 +2573,8 @@
         "naissance-1887-marie-denise-perrier",
         "naissance-1888-louis-aime-bertrand",
         "mariage-1916-bertrand-perrier",
-        "naissance-1917-therese-bertrand"
+        "naissance-1917-therese-bertrand",
+        "naissance-1917-fernand-bertrand"
       ]
     },
     {
@@ -3352,6 +3354,18 @@
       "variantes": [],
       "note": null,
       "actes": ["mariage-1824-perrier-peyrol"]
+    },
+    {
+      "id": "bertrand-fernand-1917",
+      "prenom": "Fernand Amédée",
+      "nom": "Bertrand",
+      "sexe": "M",
+      "naissance": "1er octobre 1917, Beaumont-lès-Valence",
+      "deces": "15 octobre 2000, Valence (fichier des décès de l'Insee, acte n° 815)",
+      "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
+      "variantes": [],
+      "note": "Jumeau de Thérèse. Marié à Beaumont le 20 mars 1943 : le décès de son épouse n'est pas établi, son nom n'est pas noté ici.",
+      "actes": ["naissance-1917-fernand-bertrand"]
     }
   ]
 }

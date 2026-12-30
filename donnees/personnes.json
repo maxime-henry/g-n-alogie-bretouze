@@ -461,8 +461,7 @@
   "therese-louise-lydie-bertrand-1917": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-therese-bertrand|1er octobre 1917]], à sept heures et demie du soir : l'aînée de deux jumeaux. Elle épouse [[personne:rene-andre-gabriel-charras-1914|René Charras]] dans la même commune le 9 novembre 1940.",
-    "aChercher": "La date et le lieu de son décès."
+    "texte": "Elle naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-therese-bertrand|1er octobre 1917]], à sept heures et demie du soir. Son jumeau [[personne:fernand-amedee-bertrand-1917|Fernand]] la suit trois quarts d'heure plus tard. Elle épouse [[personne:rene-andre-gabriel-charras-1914|René Charras]] dans la même commune le 9 novembre 1940. Elle meurt à La Baume-Cornillane le 19 janvier 1990, à 72 ans, d'après le fichier des décès de l'Insee."
   },
   "elie-auguste-charras-1872": {
     "preuve": "acte",
@@ -774,5 +773,10 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "De Cobonne. Elle met au monde à Crest, en 1802, une fille dont l'acte de [[document:mariage-1824-perrier-peyrol|mariage]] ne nomme pas le père. Elle a épousé depuis Jean Joseph Bellon, de Cobonne."
+  },
+  "fernand-amedee-bertrand-1917": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Second jumeau, il naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-fernand-bertrand|1er octobre 1917]], à huit heures et quart du soir, trois quarts d'heure après sa sœur [[personne:therese-louise-lydie-bertrand-1917|Thérèse]]. Il porte les prénoms de ses deux grands-pères, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:amedee-perrier-1849|Amédée Perrier]]. Il se marie à Beaumont le 20 mars 1943. Il meurt à Valence le 15 octobre 2000, à 83 ans, d'après le fichier des décès de l'Insee."
   }
 }

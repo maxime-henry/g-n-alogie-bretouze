@@ -3364,7 +3364,32 @@
     "lieu": "beaumont-les-valence",
     "texte": "Le premier octobre mil neuf cent dix-sept sept heures et demie du soir, est né au quartier de la Plaine, Thérèse Louise Lydie Bertrand, du sexe féminin, premier jumeau, de Louis Aimé Bertrand, vingt-neuf ans, cultivateur, et de Marie Denise Perrier, trente ans, ménagère, son épouse, domiciliés audit quartier, commune de Beaumont. Dressé par nous le trois octobre mil neuf cent dix-sept, neuf heures du matin, sur présentation de l'enfant et déclaration faite par le père susdit, en présence d'Eugène Lacroix, cinquante-un ans, bourrelier et d'Eugène [Sivas], soixante ans, retraité, domiciliés en cette commune qui, après lecture faite, ont signé avec le déclarant et nous Alcide Chanas, Maire de Beaumont-lès-Valence\nSigné : [Sivas], E. Lacroix, L. Bertrand, Alcide Chanas\nEn marge : N° 11. Thérèse Louise Lydie Bertrand née le 1er octobre 1917. Mariée à Beaumont les Valence le 9 novembre 1940 avec Charras René André Gabriel. Valence, le 28 nov 1940. Le Greffier",
     "aujourdhui": "Thérèse naît au quartier de la Plaine, à Beaumont-lès-Valence. Elle est la première de deux jumeaux. Son père, Louis Aimé, a 29 ans et cultive la terre. Sa mère, Marie Denise Perrier, a 30 ans. En 1940, elle épouse René Charras dans la même commune.",
-    "note": "L'acte prouve les parents de Thérèse, et sa marge le mariage avec René Charras. L'autre jumeau a son propre acte, juste après.",
+    "note": "L'acte prouve les parents de Thérèse, et sa marge le mariage avec René Charras. Fernand, l'autre jumeau, a son propre acte, juste après.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Beaumont-lès-Valence, 1915-1920, vue 41, page droite",
+      "depot": "Archives départementales de la Drôme",
+      "vue": 41,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/9c45a123-5d26-4950-8dcc-aba0e1be52d0"
+    }
+  },
+  {
+    "id": "naissance-1917-fernand-bertrand",
+    "genre": "acte",
+    "annee": 1917,
+    "date": "1er octobre 1917",
+    "titre": "Naissance de Fernand Amédée Bertrand",
+    "personnes": [
+      "fernand-amedee-bertrand-1917",
+      "louis-aime-bertrand-1888",
+      "marie-denise-perrier-1887",
+      "therese-louise-lydie-bertrand-1917"
+    ],
+    "lieu": "beaumont-les-valence",
+    "texte": "Le premier octobre mil neuf cent dix-sept, huit heures et un quart du soir, est né au quartier de la Plaine, Fernand Amédée Bertrand, du sexe masculin, second jumeau, de Louis Aimé Bertrand, vingt-neuf ans, cultivateur, et de Marie Denise Perrier, trente ans, ménagère, son épouse, domiciliés audit quartier, commune de Beaumont. Dressé par nous le trois octobre mil neuf cent dix-sept, neuf heures du matin, sur présentation de l'enfant et déclaration faite par le père en présence d'Eugène Lacroix, cinquante-un ans, bourrelier, et d'Eugène [Sivas], soixante ans, retraité, domiciliés en cette commune qui, après lecture faite ont signé avec le déclarant et nous Alcide Chanas, Maire de Beaumont-lès-Valence. L'officier de l'état civil,\nSigné : [Sivas], E. Lacroix, Alcide Chanas, L. Bertrand\nEn marge : N° 12. Fernand Amédée Bertrand né le 1er octobre 1917. Marié Beaumont les Valence le 20 Mars 1943 avec [nom de l'épouse non reproduit ici : son décès n'est pas établi]. Valence 2[3]/9/43. Le Greffier",
+    "aujourdhui": "Fernand Amédée naît à huit heures et quart du soir, trois quarts d'heure après sa sœur Thérèse. L'acte le dit « second jumeau ». Leur père déclare les deux enfants le surlendemain, à neuf heures du matin, devant les mêmes témoins.",
+    "note": "L'acte prouve ses parents et le lien avec Thérèse. L'enfant reçoit les prénoms de ses deux grands-pères : Fernand Bertrand et Amédée Perrier.",
     "lecture": "bonne",
     "source": {
       "texte": "Archives départementales de la Drôme, Beaumont-lès-Valence, 1915-1920, vue 41, page droite",
