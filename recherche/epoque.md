@@ -108,3 +108,20 @@ Lus dans le registre BMS 1688-1710. Points d'après la Géoplateforme et l'API G
 Sources : Albin Mazon, [Voyage au pays des Boutières, chapitre IX](https://docteur-francus.eu.org/boutieres/09.html), d'après la lettre d'un témoin publiée en 1882 ; base HiSCoD, [Saint-Fortunat](https://www.unicaen.fr/hiscod/fr/france/conflits_sociaux65.xml/ead/HISCOD_02247fr.pdf) et [Gluiras](https://www.unicaen.fr/hiscod/fr/france/conflits_sociaux65.xml/ead/HISCOD_02244fr.pdf) ; [medarus.org](https://www.medarus.org/Ardeche/07genera/07genTex/huguenots.html). Rien ne dit ce que faisaient les Bretouze pendant ces journées.
 
 **Mourir sans curé.** Le même curé note, en 1702 et 1705, des morts enterrés sans cérémonie, « suivant les declarations du Roy », parce qu'ils n'ont pas demandé de prêtre (vues 265, 266 et 289).
+
+## Beaumont-lès-Valence, Ourches et Étoile (ajout du 30 décembre 2026)
+
+Lieux-dits des actes, retrouvés dans la base de l'IGN (Géoplateforme) :
+
+| Dans l'acte | Aujourd'hui | Commune |
+|---|---|---|
+| Pouyets (1849, 1913, 1915) | les Pouyets | Ourches |
+| plaine de Clairac (1859, 1871, 1888) | Clairac et sa zone d'activités de la Plaine | Beaumont |
+| quartier de la Plaine (1917) | sans doute le même ; l'acte ne dit pas « Clairac » | Beaumont |
+| les Granges (1860, 1871) | les Granges | Beaumont |
+| domaine du Colombier (1835, 1839) | le Colombier | Beaumont |
+| Basseaux, Blache-Ronde (1855) | les Basseaux, Blacheronde | Étoile |
+| domaine de Mially (1823) | pas retrouvé, placé au bourg | Étoile |
+
+- L'église de Beaumont est partagée depuis 1806 : le chœur aux catholiques, la nef aux protestants ([Musée protestant](https://museeprotestant.org/en/notice/beaumont-les-valence-drome/)).
+- Ourches, réponse du curé Montagnat au préfet en 1860 : l'église serait, « par tradition », la chapelle d'une maison de Templiers ; dix-huit squelettes trouvés côte à côte en 1844 ([Geneawiki](https://fr.geneawiki.com/wiki/26224_-_Ourches)). L'original n'a pas été lu.

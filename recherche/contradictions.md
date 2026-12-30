@@ -68,6 +68,13 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Naissance de Jean Lombard | 29 novembre 1810 (`naissance-1810-jean-lombard`). 30 novembre (`mariage-1838-lombard-giraud`) | 29 novembre : le 30 est le jour de la déclaration |
 | Prénom et âge de Jean Drogue | Jean David (`mariage-1803-chazalet-drogue`). Jean dans les autres actes. 58 ans en février 1794 (`deces-1794-lucrece-serpeille`), 60 ans en décembre 1804 (`deces-1804-jean-drogue`) | Jean David pour la fiche ; âge non retenu, né vers 1736 ou vers 1744 |
 | Pierre Chazalet sait-il signer ? | Non (`mariage-1803-chazalet-drogue`, `naissance-1812-justine-chazalet`). Oui : il signe en 1804 et en 1843 (`deces-1804-jean-drogue`, `deces-1843-madeleine-drogue`) | Il savait au moins signer |
+| Nom de la femme de Louis Bonnet | Mas (`naissance-1823-marie-therese-mas`, `mariage-1855-bonnet-mas`, où elle signe). Mat (`naissance-1859-louise-bonnet`). Marc (`deces-1871-therese-marc`) | Mas : c'est sa signature |
+| Décès de Jean Louis Perrier père | 19 nivôse an XI (`deces-1803-jean-louis-perrier`). 4 thermidor an XI (`mariage-1824-perrier-peyrol`) | 19 nivôse, soit le 9 janvier 1803 : acte dressé le lendemain |
+| Naissance de Jean Louis Perrier fils | 23 thermidor an IV (`naissance-1796-jean-louis-perrier` : « hier »). 24 thermidor (`mariage-1824-perrier-peyrol`). 3 thermidor, 21 juillet 1796 (papillon collé plus tard dans la marge) | 23 thermidor, soit le 10 août 1796 : le texte de l'acte. La date de 1824 est celle de la déclaration |
+| Prénom de l'épouse d'Amédée Perrier | Lydie (`naissance-1887-marie-denise-perrier`, `mariage-1916-bertrand-perrier`). Victoire Adye (`deces-1913-adye-reynaud`, `deces-1915-amedee-perrier`) | Victoire Adye, dite Lydie : mêmes mari, hameau et âge |
+| Âge de Jean Pierre Bonnet | 51 ans en mars 1835 (`deces-1835-therese-jourdan`). 57 ans en août 1839 (`deces-1839-jean-pierre-bonnet`) | Ouvert : né entre 1782 et 1784 |
+| Mort de Thérèse Mas | 19 avril 1871 (marge de l'acte, `mariage-1883-bertrand-bonnet`). « Ce jourd'hui », 20 avril (texte de `deces-1871-therese-marc`) | 19 avril : l'acte est dressé à huit heures du matin et la mort est à cinq heures du soir, donc la veille |
+| Métier de Louis Bonnet | Cultivateur (1855, 1859, 1871). Charron (`mariage-1883-bertrand-bonnet`) | Les deux, à des dates différentes |
 
 ## Actes encore incomplets
 

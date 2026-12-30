@@ -478,13 +478,13 @@
   "louis-aime-bertrand-1888": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur au quartier de la Plaine, à Beaumont-lès-Valence, il a 29 ans à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], en 1917.",
-    "aChercher": "Son mariage avec Marie Denise Perrier : l'acte nommera les parents des deux époux."
+    "texte": "Il naît à la Plaine de Clairac, à Beaumont-lès-Valence, le [[document:naissance-1888-louis-aime-bertrand|30 juin 1888]], à une heure du matin. Ses parents, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:louise-bonnet-1859|Louise Bonnet]], sont cousins germains. Il épouse [[personne:marie-denise-perrier-1887|Marie Denise Perrier]] à Ourches le [[document:mariage-1916-bertrand-perrier|15 avril 1916]], en pleine guerre. Il cultive la terre au quartier de la Plaine à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], en 1917.",
+    "aChercher": "Son registre matricule (classe 1908) : l'acte de mariage de 1916 ne dit rien de la guerre."
   },
   "marie-denise-perrier-1887": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle a 30 ans quand naissent ses jumeaux, le [[document:naissance-1917-therese-bertrand|1er octobre 1917]]."
+    "texte": "Fille d'[[personne:amedee-perrier-1849|Amédée Perrier]] et de [[personne:victoire-adye-reynaud-1844|Lydie Reynaud]], elle naît à Ourches le [[document:naissance-1887-marie-denise-perrier|10 septembre 1887]]. Couturière, elle perd son père moins de sept mois avant son [[document:mariage-1916-bertrand-perrier|mariage]], en 1916. Elle signe « Denise Perrier ». Elle a 30 ans à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], le 1er octobre 1917."
   },
   "elie-charras-1839": {
     "preuve": "acte",
@@ -612,5 +612,167 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Elle vit à La Baume-Cornillane en [[document:naissance-1811-henriette-giraud|1811]], puis aux [[lieu:mourayes|Mourayes]], à Montmeyran. Elle assiste au [[document:mariage-1838-lombard-giraud|mariage d'Henriette]] en 1838."
+  },
+  "fernand-bertrand-1860": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Dernier-né connu d'un épicier, il naît au quartier des Granges le [[document:naissance-1860-fernand-bertrand|18 novembre 1860]], à onze heures du soir. Il a dix ans à la mort de son père. Le [[document:mariage-1883-bertrand-bonnet|20 septembre 1883]], trois mois après avoir perdu sa mère, il épouse [[personne:louise-bonnet-1859|Louise Bonnet]], sa cousine germaine. Ils vivent à la Plaine de Clairac. Il est mort quand [[personne:louis-aime-bertrand-1888|Louis Aimé]] se marie, en 1916.",
+    "aChercher": "Son décès, entre 1888 et 1916."
+  },
+  "louise-bonnet-1859": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle naît à la Plaine de Clairac le [[document:naissance-1859-louise-bonnet|16 janvier 1859]], à trois heures du matin, et perd sa mère à douze ans. Elle épouse en [[document:mariage-1883-bertrand-bonnet|1883]] [[personne:fernand-bertrand-1860|Fernand Bertrand]], le fils de sa tante [[personne:victoire-bonnet-1823|Victoire]]. Veuve, elle signe « Veuve Bertrand » au [[document:mariage-1916-bertrand-perrier|mariage de son fils]], en 1916.",
+    "aChercher": "Son décès, après 1916."
+  },
+  "joseph-bertrand-1815": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né le [[document:naissance-1815-joseph-bertrand|10 août 1815]], cinq mois après le mariage de ses parents. Cultivateur à son [[document:mariage-1843-bertrand-bonnet|mariage]], en 1843, il est le premier de sa lignée à signer. Il devient marchand épicier au quartier des Granges, où il meurt le [[document:deces-1871-joseph-bertrand|25 avril 1871]], à 55 ans."
+  },
+  "victoire-bonnet-1823": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Toulaud, en Ardèche, elle perd sa mère à onze ans et son père à seize. Couturière à Beaumont, elle a 19 ans à son [[document:mariage-1843-bertrand-bonnet|mariage]] : le conseil de famille a chargé son frère Pierre de consentir pour elle. Elle meurt à Beaumont le 26 juin 1883, d'après le [[document:mariage-1883-bertrand-bonnet|mariage de son fils]].",
+    "aChercher": "Son acte de naissance, à Toulaud, et son acte de décès."
+  },
+  "joseph-bertrand-1795": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fils d'un cardeur de laine, il naît le [[document:naissance-1795-joseph-bertrand|29 ventôse an III]]. Orphelin de père, il se marie à [[document:mariage-1815-bertrand-jullien|20 ans]], le 8 mars 1815, avec [[personne:marie-jullien-1790|Marie Jullien]], enceinte de quatre mois. Il est cultivateur et ne sait pas signer. L'acte de [[document:deces-1871-joseph-bertrand|décès de son fils]], en 1871, ne le dit pas mort.",
+    "aChercher": "Son décès, entre 1871 et 1883 : le mariage de Fernand dit qu'il n'a plus d'aïeul."
+  },
+  "marie-jullien-1790": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Romans, elle vit à Beaumont « depuis plusieurs années » quand elle épouse [[personne:joseph-bertrand-1795|Joseph Bertrand]], en [[document:mariage-1815-bertrand-jullien|1815]]. Elle est encore là au [[document:mariage-1843-bertrand-bonnet|mariage de son fils]], en 1843.",
+    "aChercher": "Son baptême à Romans, le 6 novembre 1790, et son décès, entre 1843 et 1871."
+  },
+  "francois-bertrand": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cardeur de laine à Beaumont en [[document:naissance-1795-joseph-bertrand|1795]], il ne sait pas signer. Il est mort avant le [[document:mariage-1815-bertrand-jullien|mariage de son fils]], en 1815.",
+    "aChercher": "Son mariage avec Catherine Delaye, avant 1795. Il n'est pas dans la table des mariages de Beaumont de 1792 à 1802."
+  },
+  "catherine-delaye": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle met au monde [[personne:joseph-bertrand-1795|Joseph]] en [[document:naissance-1795-joseph-bertrand|1795]]. Veuve et ménagère, elle autorise son [[document:mariage-1815-bertrand-jullien|mariage]] en 1815. Elle ne sait pas signer."
+  },
+  "etienne-jullien": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur, mort avant le [[document:mariage-1815-bertrand-jullien|mariage de sa fille]], en 1815.",
+    "aChercher": "Son mariage, sans doute à Romans avant 1790."
+  },
+  "magdelaine-dusel": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Présente au [[document:mariage-1815-bertrand-jullien|mariage de sa fille]] en 1815, elle ne sait pas signer. Son nom, lu « Dusel », reste à vérifier dans un autre acte."
+  },
+  "jean-pierre-bonnet-1784": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à Saint-Didier, en Ardèche, il vit à Toulaud entre 1823 et 1829, puis passe le Rhône. Il est cultivateur au domaine du Colombier, à Beaumont, où meurent sa femme, en [[document:deces-1835-therese-jourdan|1835]], et lui-même, le [[document:deces-1839-jean-pierre-bonnet|30 août 1839]]. Son frère Jacques vient de Charmes, en Ardèche, déclarer les deux décès. [[personne:victoire-bonnet-1823|Victoire]] et [[personne:louis-bonnet-1829|Louis]] sont ses enfants : par eux, il est deux fois l'ancêtre de [[personne:louis-aime-bertrand-1888|Louis Aimé Bertrand]].",
+    "aChercher": "Son mariage avec Thérèse Jourdan, avant 1812, en Ardèche. Quel Saint-Didier ? Peut-être Saint-Didier-de-Crussol, voisin d'Alboussière."
+  },
+  "therese-jourdan-1790": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Saint-Péray, elle meurt au domaine du Colombier, à Beaumont, le [[document:deces-1835-therese-jourdan|7 mars 1835]], à 45 ans. [[personne:louis-bonnet-1829|Louis]] a six ans."
+  },
+  "jean-francois-jourdan": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Saint-Péray, il est sans doute encore en vie à la [[document:deces-1835-therese-jourdan|mort de sa fille]], en 1835 : l'acte ne dit défunte que sa femme."
+  },
+  "marianne-maisonneuve": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Connue par l'acte de [[document:deces-1835-therese-jourdan|décès de sa fille Thérèse]], en 1835. Elle est déjà morte."
+  },
+  "louis-bonnet-1829": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à Toulaud, orphelin à dix ans, il est domestique aux Basseaux, à Étoile, quand il épouse [[personne:marie-therese-mas-1823|Thérèse Mas]] en [[document:mariage-1855-bonnet-mas|1855]]. Il s'installe à la Plaine de Clairac. Il est dit cultivateur, puis charron en [[document:mariage-1883-bertrand-bonnet|1883]]. Il ne sait pas signer.",
+    "aChercher": "Son décès, après 1883."
+  },
+  "marie-therese-mas-1823": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle naît au domaine de Mially, à Étoile, le [[document:naissance-1823-marie-therese-mas|26 mai 1823]], et vit à Blache-Ronde à son [[document:mariage-1855-bonnet-mas|mariage]]. Elle signe, son mari non. Elle meurt à la Plaine de Clairac le [[document:deces-1871-therese-marc|19 avril 1871]], six jours avant son beau-frère [[personne:joseph-bertrand-1815|Joseph Bertrand]]. Beaumont écrit son nom « Mat » puis « Marc » ; elle signait « Mas »."
+  },
+  "pierre-mas-1781": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur au domaine de Mially, à Étoile, il a 42 ans à la [[document:naissance-1823-marie-therese-mas|naissance de Thérèse]] et signe. Il meurt à Étoile le 18 juin 1849, d'après le [[document:mariage-1855-bonnet-mas|mariage de sa fille]].",
+    "aChercher": "Son mariage avec Catherine Vallat, avant 1821."
+  },
+  "catherine-vallat": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Femme de [[personne:pierre-mas-1781|Pierre Mas]], elle meurt à Livron le 8 août 1854, d'après le [[document:mariage-1855-bonnet-mas|mariage de sa fille]].",
+    "aChercher": "Son décès à Livron, qui peut nommer ses parents."
+  },
+  "amedee-perrier-1849": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il naît aux Pouyets, à Ourches, le [[document:naissance-1849-amedee-perrier|23 janvier 1849]], à deux heures du matin, et y meurt le [[document:deces-1915-amedee-perrier|26 septembre 1915]], à la même heure, 66 ans plus tard. Cultivateur, puis garde champêtre de la commune.",
+    "aChercher": "Son mariage avec Lydie Reynaud, avant 1876. Il n'est pas à Ourches."
+  },
+  "victoire-adye-reynaud-1844": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Alboussière, en Ardèche. On l'appelle Lydie à la [[document:naissance-1887-marie-denise-perrier|naissance de sa fille]], en 1887 : elle a 43 ans. Elle meurt aux Pouyets le [[document:deces-1913-adye-reynaud|21 juillet 1913]]. Son fils Adrien, qui tient un bureau de tabac à Cairanne, dans le Vaucluse, vient déclarer le décès.",
+    "aChercher": "Son acte de naissance, à Alboussière."
+  },
+  "jean-louis-perrier-1796": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il naît à Ourches le [[document:naissance-1796-jean-louis-perrier|23 thermidor an IV]]. Son père, qui porte le même prénom, meurt quand il a six ans. Propriétaire, il épouse [[personne:louise-peyrol-1802|Louise Peyrol]] en [[document:mariage-1824-perrier-peyrol|1824]] et sait signer. En [[document:naissance-1849-amedee-perrier|1849]], il vit au quartier des Pouyets.",
+    "aChercher": "Son décès, entre 1849 et 1915."
+  },
+  "louise-peyrol-1802": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Crest le 18 thermidor an X, elle est la « fille naturelle » de [[personne:louise-peyrol-mere|Louise Peyrol]], qui lui donne ses deux noms. À son [[document:mariage-1824-perrier-peyrol|mariage]], en 1824, c'est le mari de sa mère, Jean Joseph Bellon, qui vient consentir. Elle a 46 ans à la [[document:naissance-1849-amedee-perrier|naissance d’Amédée]].",
+    "aChercher": "Son acte de naissance à Crest, 18 thermidor an X."
+  },
+  "jean-louis-perrier-d1803": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Ourches, il ne sait pas signer à la [[document:naissance-1796-jean-louis-perrier|naissance de son fils]]. Il meurt le [[document:deces-1803-jean-louis-perrier|19 nivôse an XI]], à quatre heures du matin. Il a 38 ans."
+  },
+  "lucrece-vincent": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Veuve à la mort de [[personne:jean-louis-perrier-d1803|Jean Louis Perrier]], en 1803, elle consent au [[document:mariage-1824-perrier-peyrol|mariage de son fils]] en 1824. Elle ne sait pas signer.",
+    "aChercher": "Son mariage, avant 1796, et son décès, après 1824."
+  },
+  "thomas-perrier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Connu par l'acte de [[document:deces-1803-jean-louis-perrier|décès de son fils]], en 1803. Il est le plus ancien Perrier trouvé.",
+    "aChercher": "Le baptême de son fils à Ourches, vers 1764."
+  },
+  "marie-brenat": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Connue par l'acte de [[document:deces-1803-jean-louis-perrier|décès de son fils]], en 1803."
+  },
+  "jean-reynaud": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Père de [[personne:victoire-adye-reynaud-1844|Victoire Adye]], née à Alboussière en 1844. Connu par l'acte de [[document:deces-1913-adye-reynaud|décès de sa fille]]."
+  },
+  "marguerite-mazeirac": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mère de [[personne:victoire-adye-reynaud-1844|Victoire Adye]]. Connue par l'acte de [[document:deces-1913-adye-reynaud|décès de sa fille]]."
+  },
+  "louise-peyrol-mere": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "De Cobonne. Elle met au monde à Crest, en 1802, une fille dont l'acte de [[document:mariage-1824-perrier-peyrol|mariage]] ne nomme pas le père. Elle a épousé depuis Jean Joseph Bellon, de Cobonne."
   }
 }

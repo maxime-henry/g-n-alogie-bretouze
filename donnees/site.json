@@ -6,7 +6,12 @@
   "familleDepart": "bretouze",
   "focus": "bretouze",
   "recits": [
-    { "id": "arthaud", "titre": "Les Arthaud", "recit": "recits/arthaud.json" }
+    { "id": "arthaud", "titre": "Les Arthaud", "recit": "recits/arthaud.json" },
+    {
+      "id": "bertrand-perrier",
+      "titre": "Les Bertrand et les Perrier",
+      "recit": "recits/bertrand-perrier.json"
+    }
   ],
   "motifs": { "Drôme": "lavande", "Ardèche": "chataigne" }
 }

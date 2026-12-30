@@ -43,3 +43,14 @@ La meilleure piste noble à ce jour, **non prouvée**. Marie Bouillanne (vers 17
 - « Sieur » ou « Sr. » devant un nom : c'est une politesse, pas un titre.
 - Le nom « Molière de Vienne » n'a donné aucun résultat utile en ligne. Le fief, lu « filles », n'est pas identifié.
 - Les hypothèses à vérifier : Jean Jacques Malaval parent de Marianne Malaval ; le Monsieur Dupin de 1820 parent du notaire de 1769. Rien n'entre dans l'arbre.
+
+## Les Bertrand et les Perrier (ajout du 30 décembre 2026)
+
+Vingt-deux actes lus à Beaumont-lès-Valence, Ourches et Étoile, de 1795 à 1916. **Aucun ancêtre noble** : cultivateurs, un cardeur de laine, un épicier, un garde champêtre. Les seuls noms à particule sont ceux des maires.
+
+| Personne | Ce que dit l'acte | Acte |
+|---|---|---|
+| Alexandre Paulin Garnier de La Bareyre | Maire d'Étoile, reçoit la déclaration de Pierre Mas en 1823 | `naissance-1823-marie-therese-mas` |
+| [de Lambert] | Signe l'acte d'Ourches en 1849. François Elizabeth Benoit Emond de Lambert est maire de 1848 à 1863 ([Geneawiki](https://fr.geneawiki.com/wiki/26224_-_Ourches)) | `naissance-1849-amedee-perrier` |
+
+Deux Perrier ont été maires d'Ourches : Joseph (1840-1847) et Jean (1864-1870), d'après la même liste. Un Perrier signe déjà comme maire en 1824. Leur parenté avec Amédée n'est pas établie.

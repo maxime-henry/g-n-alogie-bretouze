@@ -803,7 +803,70 @@
       "periode": "1816",
       "note": "décès de 1816"
     },
-    { "registre": "plan-de-baix-1833-1842", "images": "24-40", "periode": "1834", "note": "décès de 1834" }
+    { "registre": "plan-de-baix-1833-1842", "images": "24-40", "periode": "1834", "note": "décès de 1834" },
+    {
+      "registre": "beaumont-les-valence-1863-1889",
+      "images": "255, 591-592, 703",
+      "periode": "1871, 1883, 1888",
+      "note": "actes Bertrand et Bonnet"
+    },
+    {
+      "registre": "beaumont-les-valence-1845-1862",
+      "images": "428, 472",
+      "periode": "1859, 1860",
+      "note": "naissances de Louise Bonnet et de Fernand Bertrand"
+    },
+    {
+      "registre": "beaumont-les-valence-1843-1852",
+      "images": "18",
+      "periode": "1843",
+      "note": "mariage Bertrand × Bonnet"
+    },
+    {
+      "registre": "beaumont-les-valence-1833-1842",
+      "images": "88, 215",
+      "periode": "1835, 1839",
+      "note": "décès de Thérèse Jourdan et de Jean Pierre Bonnet"
+    },
+    {
+      "registre": "beaumont-les-valence-1813-1822",
+      "images": "80, 95",
+      "periode": "1815",
+      "note": "mariage Bertrand × Jullien, naissance de Joseph"
+    },
+    {
+      "registre": "beaumont-les-valence-1792-1802",
+      "images": "76-78",
+      "periode": "an III",
+      "note": "naissance de Joseph Bertrand"
+    },
+    {
+      "registre": "ourches-1906-1918",
+      "images": "70, 83, 88",
+      "periode": "1913-1916",
+      "note": "décès de Lydie et d’Amédée, mariage de 1916"
+    },
+    {
+      "registre": "ourches-1839-1894",
+      "images": "111-112, 489",
+      "periode": "1849, 1887",
+      "note": "naissances d’Amédée et de Marie Denise"
+    },
+    { "registre": "ourches-1823-1832", "images": "19-20", "periode": "1824", "note": "mariage Perrier × Peyrol" },
+    { "registre": "ourches-1802-1812", "images": "9", "periode": "an XI", "note": "décès de Jean Louis Perrier" },
+    {
+      "registre": "ourches-1793-1802",
+      "images": "25",
+      "periode": "an IV",
+      "note": "naissance de Jean Louis Perrier"
+    },
+    { "registre": "etoile-1849-1860", "images": "430", "periode": "1855", "note": "mariage Bonnet × Mas" },
+    {
+      "registre": "etoile-1823-1827",
+      "images": "13",
+      "periode": "1823",
+      "note": "naissance de Marie Thérèse Mas"
+    }
   ],
   "mentions": []
 }

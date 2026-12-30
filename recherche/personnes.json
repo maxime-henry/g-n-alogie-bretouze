@@ -2546,24 +2546,34 @@
       "prenom": "Louis Aimé",
       "nom": "Bertrand",
       "sexe": "M",
-      "naissance": "vers 1888",
+      "naissance": "30 juin 1888, Plaine de Clairac, Beaumont-lès-Valence",
       "deces": null,
       "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
       "variantes": [],
       "note": null,
-      "actes": ["naissance-1917-therese-bertrand"]
+      "actes": [
+        "naissance-1887-marie-denise-perrier",
+        "naissance-1888-louis-aime-bertrand",
+        "mariage-1916-bertrand-perrier",
+        "naissance-1917-therese-bertrand"
+      ]
     },
     {
       "id": "perrier-marie-denise-1887",
       "prenom": "Marie Denise",
       "nom": "Perrier",
       "sexe": "F",
-      "naissance": "vers 1887",
+      "naissance": "10 septembre 1887, Ourches",
       "deces": null,
       "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
       "variantes": [],
       "note": null,
-      "actes": ["naissance-1917-therese-bertrand"]
+      "actes": [
+        "naissance-1887-marie-denise-perrier",
+        "naissance-1888-louis-aime-bertrand",
+        "mariage-1916-bertrand-perrier",
+        "naissance-1917-therese-bertrand"
+      ]
     },
     {
       "id": "charras-elie-1839",
@@ -2925,6 +2935,423 @@
       "variantes": ["Escofier"],
       "note": null,
       "actes": ["naissance-1811-henriette-giraud", "mariage-1838-lombard-giraud"]
+    },
+    {
+      "id": "bertrand-fernand-1860",
+      "prenom": "Fernand",
+      "nom": "Bertrand",
+      "sexe": "M",
+      "naissance": "18 novembre 1860, Les Granges, Beaumont-lès-Valence",
+      "deces": "avant le 15 avril 1916",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "naissance-1860-fernand-bertrand",
+        "mariage-1883-bertrand-bonnet",
+        "naissance-1888-louis-aime-bertrand",
+        "mariage-1916-bertrand-perrier"
+      ]
+    },
+    {
+      "id": "bonnet-louise-1859",
+      "prenom": "Louise",
+      "nom": "Bonnet",
+      "sexe": "F",
+      "naissance": "16 janvier 1859, Plaine de Clairac, Beaumont-lès-Valence",
+      "deces": "après le 15 avril 1916",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "naissance-1859-louise-bonnet",
+        "mariage-1883-bertrand-bonnet",
+        "naissance-1888-louis-aime-bertrand",
+        "mariage-1916-bertrand-perrier"
+      ]
+    },
+    {
+      "id": "bertrand-joseph-1815",
+      "prenom": "Joseph",
+      "nom": "Bertrand",
+      "sexe": "M",
+      "naissance": "10 août 1815, Beaumont-lès-Valence",
+      "deces": "25 avril 1871, Les Granges, Beaumont-lès-Valence",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "naissance-1815-joseph-bertrand",
+        "mariage-1843-bertrand-bonnet",
+        "naissance-1860-fernand-bertrand",
+        "deces-1871-joseph-bertrand",
+        "mariage-1883-bertrand-bonnet"
+      ]
+    },
+    {
+      "id": "bonnet-victoire-1823",
+      "prenom": "Victoire",
+      "nom": "Bonnet",
+      "sexe": "F",
+      "naissance": "13 juin 1823, Toulaud",
+      "deces": "26 juin 1883, Beaumont-lès-Valence",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "mariage-1843-bertrand-bonnet",
+        "naissance-1860-fernand-bertrand",
+        "deces-1871-joseph-bertrand",
+        "mariage-1883-bertrand-bonnet"
+      ]
+    },
+    {
+      "id": "bertrand-joseph-1795",
+      "prenom": "Joseph",
+      "nom": "Bertrand",
+      "sexe": "M",
+      "naissance": "19 mars 1795, Beaumont-lès-Valence",
+      "deces": "après le 25 avril 1871",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "naissance-1795-joseph-bertrand",
+        "mariage-1815-bertrand-jullien",
+        "naissance-1815-joseph-bertrand",
+        "mariage-1843-bertrand-bonnet",
+        "deces-1871-joseph-bertrand"
+      ]
+    },
+    {
+      "id": "jullien-marie-1790",
+      "prenom": "Marie",
+      "nom": "Jullien",
+      "sexe": "F",
+      "naissance": "6 novembre 1790, Romans-sur-Isère",
+      "deces": "avant le 26 avril 1871",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "mariage-1815-bertrand-jullien",
+        "naissance-1815-joseph-bertrand",
+        "mariage-1843-bertrand-bonnet",
+        "deces-1871-joseph-bertrand"
+      ]
+    },
+    {
+      "id": "bertrand-francois",
+      "prenom": "François",
+      "nom": "Bertrand",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant le 8 mars 1815",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1795-joseph-bertrand", "mariage-1815-bertrand-jullien"]
+    },
+    {
+      "id": "delaye-catherine",
+      "prenom": "Catherine",
+      "nom": "Delaye",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "après le 8 mars 1815",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1795-joseph-bertrand", "mariage-1815-bertrand-jullien"]
+    },
+    {
+      "id": "jullien-etienne",
+      "prenom": "Étienne",
+      "nom": "Jullien",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant le 8 mars 1815",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1815-bertrand-jullien"]
+    },
+    {
+      "id": "dusel-magdelaine",
+      "prenom": "Magdelaine",
+      "nom": "Dusel",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "après le 8 mars 1815",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1815-bertrand-jullien"]
+    },
+    {
+      "id": "bonnet-jean-pierre-1784",
+      "prenom": "Jean Pierre",
+      "nom": "Bonnet",
+      "sexe": "M",
+      "naissance": "entre 1782 et 1784",
+      "deces": "30 août 1839, Le Colombier, Beaumont-lès-Valence",
+      "lieux": [],
+      "variantes": ["Pierre Bonnet"],
+      "note": null,
+      "actes": [
+        "deces-1835-therese-jourdan",
+        "deces-1839-jean-pierre-bonnet",
+        "mariage-1843-bertrand-bonnet",
+        "mariage-1855-bonnet-mas"
+      ]
+    },
+    {
+      "id": "jourdan-therese-1790",
+      "prenom": "Thérèse",
+      "nom": "Jourdan",
+      "sexe": "F",
+      "naissance": "vers 1790, Saint-Péray",
+      "deces": "7 mars 1835, Le Colombier, Beaumont-lès-Valence",
+      "lieux": [],
+      "variantes": ["Jourdant", "Jourdans"],
+      "note": null,
+      "actes": [
+        "deces-1835-therese-jourdan",
+        "deces-1839-jean-pierre-bonnet",
+        "mariage-1843-bertrand-bonnet",
+        "mariage-1855-bonnet-mas"
+      ]
+    },
+    {
+      "id": "jourdan-jean-francois",
+      "prenom": "Jean François",
+      "nom": "Jourdan",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "après le 7 mars 1835",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["deces-1835-therese-jourdan"]
+    },
+    {
+      "id": "maisonneuve-marianne",
+      "prenom": "Marianne",
+      "nom": "Maisonneuve",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant le 7 mars 1835",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["deces-1835-therese-jourdan"]
+    },
+    {
+      "id": "bonnet-louis-1829",
+      "prenom": "Louis",
+      "nom": "Bonnet",
+      "sexe": "M",
+      "naissance": "15 février 1829, Toulaud",
+      "deces": "après le 20 septembre 1883",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "mariage-1855-bonnet-mas",
+        "naissance-1859-louise-bonnet",
+        "deces-1871-therese-marc",
+        "mariage-1883-bertrand-bonnet"
+      ]
+    },
+    {
+      "id": "mas-marie-therese-1823",
+      "prenom": "Marie Thérèse",
+      "nom": "Mas",
+      "sexe": "F",
+      "naissance": "26 mai 1823, Mially, Étoile-sur-Rhône",
+      "deces": "19 avril 1871, Plaine de Clairac, Beaumont-lès-Valence",
+      "lieux": [],
+      "variantes": ["Mat", "Marc"],
+      "note": null,
+      "actes": [
+        "naissance-1823-marie-therese-mas",
+        "mariage-1855-bonnet-mas",
+        "naissance-1859-louise-bonnet",
+        "deces-1871-therese-marc",
+        "mariage-1883-bertrand-bonnet"
+      ]
+    },
+    {
+      "id": "mas-pierre-1781",
+      "prenom": "Pierre",
+      "nom": "Mas",
+      "sexe": "M",
+      "naissance": "vers 1781",
+      "deces": "18 juin 1849, Étoile-sur-Rhône",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1823-marie-therese-mas", "mariage-1855-bonnet-mas", "deces-1871-therese-marc"]
+    },
+    {
+      "id": "vallat-catherine",
+      "prenom": "Catherine",
+      "nom": "Vallat",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "8 août 1854, Livron-sur-Drôme",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1823-marie-therese-mas", "mariage-1855-bonnet-mas", "deces-1871-therese-marc"]
+    },
+    {
+      "id": "perrier-amedee-1849",
+      "prenom": "Amédée",
+      "nom": "Perrier",
+      "sexe": "M",
+      "naissance": "23 janvier 1849, Les Pouyets, Ourches",
+      "deces": "26 septembre 1915, Les Pouyets, Ourches",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "naissance-1849-amedee-perrier",
+        "naissance-1887-marie-denise-perrier",
+        "deces-1913-adye-reynaud",
+        "deces-1915-amedee-perrier",
+        "mariage-1916-bertrand-perrier"
+      ]
+    },
+    {
+      "id": "reynaud-adye-1844",
+      "prenom": "Victoire Adye",
+      "nom": "Reynaud",
+      "sexe": "F",
+      "naissance": "21 août 1844, Alboussière",
+      "deces": "21 juillet 1913, Les Pouyets, Ourches",
+      "lieux": [],
+      "variantes": ["Lydie Reynaud"],
+      "note": null,
+      "actes": [
+        "naissance-1887-marie-denise-perrier",
+        "deces-1913-adye-reynaud",
+        "deces-1915-amedee-perrier",
+        "mariage-1916-bertrand-perrier"
+      ]
+    },
+    {
+      "id": "perrier-jean-louis-1796",
+      "prenom": "Jean Louis",
+      "nom": "Perrier",
+      "sexe": "M",
+      "naissance": "10 août 1796, Ourches",
+      "deces": "après le 24 janvier 1849",
+      "lieux": [],
+      "variantes": ["Perier"],
+      "note": null,
+      "actes": [
+        "naissance-1796-jean-louis-perrier",
+        "mariage-1824-perrier-peyrol",
+        "naissance-1849-amedee-perrier",
+        "deces-1915-amedee-perrier"
+      ]
+    },
+    {
+      "id": "peyrol-louise-1802",
+      "prenom": "Louise",
+      "nom": "Peyrol",
+      "sexe": "F",
+      "naissance": "6 août 1802, Crest",
+      "deces": "avant le 26 septembre 1915",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1824-perrier-peyrol", "naissance-1849-amedee-perrier", "deces-1915-amedee-perrier"]
+    },
+    {
+      "id": "perrier-jean-louis-d1803",
+      "prenom": "Jean Louis",
+      "nom": "Perrier",
+      "sexe": "M",
+      "naissance": "vers 1764, Ourches",
+      "deces": "9 janvier 1803, Ourches",
+      "lieux": [],
+      "variantes": ["Perier"],
+      "note": null,
+      "actes": ["naissance-1796-jean-louis-perrier", "deces-1803-jean-louis-perrier", "mariage-1824-perrier-peyrol"]
+    },
+    {
+      "id": "vincent-lucrece",
+      "prenom": "Lucrèce",
+      "nom": "Vincent",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "après le 30 août 1824",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1796-jean-louis-perrier", "mariage-1824-perrier-peyrol"]
+    },
+    {
+      "id": "perrier-thomas",
+      "prenom": "Thomas",
+      "nom": "Perrier",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["deces-1803-jean-louis-perrier"]
+    },
+    {
+      "id": "brenat-marie",
+      "prenom": "Marie",
+      "nom": "Brenat",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["deces-1803-jean-louis-perrier"]
+    },
+    {
+      "id": "reynaud-jean",
+      "prenom": "Jean",
+      "nom": "Reynaud",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant le 21 juillet 1913",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["deces-1913-adye-reynaud"]
+    },
+    {
+      "id": "mazeirac-marguerite",
+      "prenom": "Marguerite",
+      "nom": "Mazeirac",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant le 21 juillet 1913",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["deces-1913-adye-reynaud"]
+    },
+    {
+      "id": "peyrol-louise-mere",
+      "prenom": "Louise",
+      "nom": "Peyrol",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "après le 30 août 1824",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1824-perrier-peyrol"]
     }
   ]
 }
