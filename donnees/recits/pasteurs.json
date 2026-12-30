@@ -36,6 +36,11 @@
           "texte": "À La Baume-Cornillane, [[personne:jean-pierre-de-boulliane|Jean Pierre]] et [[personne:anne-reynier|Anne Reynier]] font baptiser leur fille [[personne:therese-de-bouillanne-1757|Thérèse]] par un pasteur, le jour de sa naissance. C'est la sœur de [[personne:marie-bouillanne-1760|Marie]], une ancêtre de la famille. Le baptême de Marie, lui, n'a pas encore été trouvé."
         },
         {
+          "type": "image",
+          "document": "bapteme-1757-therese-de-bouillanne",
+          "legende": "Le baptême de Thérèse, n° 448 du registre du pasteur Ranc. Archives départementales de la Drôme, 5 Mi 380/R1."
+        },
+        {
           "type": "piece",
           "titre": "Baptême de Thérèse de Bouillanne",
           "date": "14 novembre 1757",
@@ -135,7 +140,30 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "Vingt-sept ans plus tard, le pasteur Marcel est à La Baume-Cornillane. En juin 1779, il marie [[document:mariage-1779-boulliane-berard|Pierre de Boulliane]], le frère de Marie. Un mois après, il baptise [[personne:marie-madeleine-drogue-1779|Madeleine Drogue]], une autre ancêtre de la famille."
+          "texte": "Vingt-sept ans plus tard, le pasteur Marcel est à La Baume-Cornillane. Le 27 juin 1779, il [[document:bapteme-1779-guion|baptise un enfant de Combovin]], puis marie [[document:mariage-1779-boulliane-berard|Pierre de Boulliane]], le frère de Marie. Un mois après, il baptise [[personne:marie-madeleine-drogue-1779|Madeleine Drogue]], une autre ancêtre de la famille."
+        },
+        {
+          "type": "image",
+          "document": "mariage-1779-boulliane-berard",
+          "legende": "La double page du pasteur Marcel : en haut à gauche, le baptême Guion ; dessous, le mariage de Pierre de Boulliane, qui finit en haut à droite. Archives départementales de la Drôme, 5 Mi 25/R8."
+        },
+        {
+          "type": "image",
+          "document": "bapteme-1779-guion",
+          "legende": "Le baptême du petit Guion, le même jour et avec les mêmes témoins que le mariage. Aucun lien de parenté avec la famille n'est établi."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême du petit Guion, de Combovin",
+          "date": "27 juin 1779",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil sept Cent soixante dizeneuf & le vingte sept juin jai Baptisé selon la forme de nos eglises [pierre] gion né le vingte septieme avril dernier fils legitime de domenique [mot rayé, « guion » écrit au-dessus] & de françoise jmbert du mandement de Combovin son parrain a eté jacques Berard & sa maraine susanne Barnier sa femme de Combovin en presence des sr. pierre Berangier du mandement de la Beaume Cornillanne & de françois Simond Berard de chateaudouble temoins Requis & signés.",
+            "Signé : f Berard, Berengier, Marcel ministre du saint evangile.",
+            "En marge : « expédié »."
+          ],
+          "source": "Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R8, 1778-1783, vue 35, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/ca1ed2ea-ccd1-421a-b59e-b090b4fc3488"
         },
         {
           "type": "piece",

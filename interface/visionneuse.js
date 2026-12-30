@@ -137,8 +137,8 @@ zone.addEventListener('click', e => {
   if (mot) vaAuMot(+mot);
   if (version) {
     const p = $('.lecture .segments + p', zone);
-    p.className = version === 'texte' ? 'transcription' : '';
-    p.innerHTML = enrichi(ouvert.d[version]);
+    p.className = version === 'texte' ? 'transcription' : 'version-actuelle';
+    p.innerHTML = `${version === 'aujourdhui' && ouvert.d.resume ? `<span class="en-bref"><b>En bref.</b> ${enrichi(ouvert.d.resume)}</span>` : ''}${enrichi(ouvert.d[version])}`;
     $$('[data-version]', zone).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.version === version)));
   }
   if (action === 'fermer') zone.dispatchEvent(new Event('fermer'));

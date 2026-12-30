@@ -14,12 +14,12 @@ const CHAMPS = {
   site: 'titre description arbre familleDepart sousTitre focus branches prenoms recits motifs',
   familles: 'id titre nom designation teinte racine reunit lignees recit carte regions frise etapes chemin presences',
   personnes: 'preuve nomAffiche court datesAffichees ecriture texte enfantsConnus fratrie aChercher alias vivant anonyme',
-  documents: 'id genre annee date titre lieu personnes familles image images page fond vignette texte aujourdhui note mots motDepart comparaison epoques legende lien lecture source',
+  documents: 'id genre annee date titre lieu personnes familles image images page fond vignette texte aujourdhui resume note mots motDepart comparaison epoques legende lien lecture source',
   lieux: 'nom commune genre precision lat lon texte maison familles',
   evenements: 'annee date titre texte personnes familles lieu demeure document extrait preuve',
   histoire: 'annee date region titre texte familles',
   accueil: 'annee de a titre texte lieu image ciel cielDepart lien bouton personne',
-  curiosites: 'id annee date titre theme qui famille personnes lieu note image page texte aujourdhui autour source',
+  curiosites: 'id annee date titre theme qui famille personnes lieu note image page texte aujourdhui resume autour source',
   cartes: 'id nom ouest est nord sud largeur hauteur tuiles fondDepart fonds',
 };
 const PREUVES = ['acte', 'lien-a-prouver', 'arbre-en-ligne'];
