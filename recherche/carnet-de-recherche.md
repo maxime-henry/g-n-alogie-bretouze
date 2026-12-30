@@ -331,7 +331,7 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Aucun acte ne dit le mari de Gabrielle veuf de Marie Chareyre : le mariage de 1703 ne le précise pas.
 - Contre : Le mariage de 1703 ne nomme pas les parents des époux.
 - Contre : Faure peut être un nom courant dans le pays : à vérifier.
-- Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable.
+- Le responsable a choisi le 30 décembre 2026 de faire entrer Jean Berthouze et Jeanne Faure dans l'arbre comme parents probables (`STAT challenged`). Le lien reste à prouver : contrat de mariage de 1703. Marie Chareyre et Mariane restent dans le carnet.
 
 **Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?** (piste)
 
@@ -475,7 +475,7 @@ Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très
 
 Ouverte. Priorité haute.
 
-Peut-être Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. Le mariage de Jean et de Gabrielle est trouvé, à Royas, le 9 octobre 1703, mais il ne nomme pas leurs parents.
+Probablement Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. Le mariage de Jean et de Gabrielle est trouvé, à Royas, le 9 octobre 1703, mais il ne nomme pas leurs parents. Ils sont dans l'arbre comme probables, sur décision du responsable (30 décembre 2026).
 
 - Pour : Un Jean Berthouze, brassier au bourg du Bousquet, est veuf de Marie Chareyre en septembre 1702.
 - Pour : La marraine de 1706 vient de Royas. Le mariage de 1703 s'y est fait, et Gabrielle est du lieu de Priouron.

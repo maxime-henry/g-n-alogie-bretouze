@@ -974,9 +974,9 @@
         "bapteme-1706-jean-bretouze",
         "mariage-1703-bretouze-crespin"
       ],
-      "documents_de_la_page": [],
+      "documents_de_la_page": ["mariage-1701-berthouze-chareyre"],
       "confirme": false,
-      "consequence": "Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable."
+      "consequence": "Le responsable a choisi le 30 décembre 2026 de faire entrer Jean Berthouze et Jeanne Faure dans l'arbre comme parents probables (`STAT challenged`). Le lien reste à prouver : contrat de mariage de 1703. Marie Chareyre et Mariane restent dans le carnet."
     },
     {
       "id": "eugenie-rose-virginie-bertrand",

@@ -2435,6 +2435,29 @@
     "lieu": "la-voulte"
   },
   {
+    "id": "mariage-1701-berthouze-chareyre",
+    "genre": "acte",
+    "annee": 1701,
+    "date": "7 février 1701",
+    "titre": "Mariage de Jean Berthouze et de Marie Chareyre",
+    "personnes": ["jean-bretouze", "jean-berthouze", "jeanne-faure"],
+    "lien": "a-prouver",
+    "texte": "Ce septie. Jor. de feber. 1701. dans Nre. Egl. parlle. St Laurens A été Celebré mariage, L'acte Receu Sr. Brun Nore. de LaVoulte Le 21e Januier susd. Année Entre Jean Berthouze travaille. de terre d'enuir. 2[7] ans hant. depuis plus de 10 ans en La pnte. parsse. fils Legit. a feus au[tr]e Jean et Jeañe faure mariez, Viuants hants. [au] Lieu Dit [Augieres], parse. St André : d'une part, et Marie Chareyre d'enuir. 22 A. fille Legit. a feus Jacqs. et Louise tafanel du lieu de beaumaze pnte parousse D'aue. apres Les 3 bans deuemt. publiez Le 23e et Le 30e Jor de Janer et Le 2e de feber [susd. controollez] a La Voulte Le 6e de febr. susd. an 1701 Sr. brun Comis ont été pnts. Louis Meynar beaufrere de Lad. Epouse, travaill. hant. dud. beaumaze, Jacqs. Colombet hôte et Jean Anthe. Cheuallier march. tous deux hants. au bourg du bousquet soussnez. Non Led. Meynar, Epoux et Epouse qui ont dit ne scau. signer Interpellez.\nSigné : Cheuallier, Collombet, Bones Curé",
+    "aujourdhui": "Jean Berthouze, travailleur de terre, environ 27 ans, vit à Saint-Laurent depuis plus de dix ans. Il est le fils de feu Jean Berthouze et de feue Jeanne Faure, qui vivaient à [Augières], paroisse Saint-André. Il épouse Marie Chareyre, 22 ans, de Beaumaze.",
+    "note": "Ce Jean Berthouze est probablement le futur mari de Gabrielle Crespin : même nom, même métier, même paroisse, et veuf en septembre 1702. Aucun acte ne le dit.",
+    "lecture": "difficile",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 244",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "BMS 1688-1710",
+      "vue": 244,
+      "page": "seule",
+      "rang": 2,
+      "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/244"
+    },
+    "lieu": "saint-laurent-du-pape"
+  },
+  {
     "id": "bapteme-1745-jean-annet-bretouze",
     "genre": "acte",
     "annee": 1745,

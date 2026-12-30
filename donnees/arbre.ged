@@ -703,6 +703,8 @@
 3 MAP
 4 LATI N44.8224
 4 LONG E4.7633
+1 FAMC @F33@
+2 STAT challenged
 1 FAMS @F27@
 0 @I54@ INDI
 1 NAME Gabrielle /Crespin/
@@ -974,6 +976,24 @@
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 FAMC @F32@
 0 @I80@ INDI
+1 NAME Jean /Berthouze/
+2 GIVN Jean
+2 SURN Berthouze
+1 SEX M
+1 REFN jean-berthouze
+1 DEAT
+2 DATE BEF 7 FEB 1701
+1 FAMS @F33@
+0 @I81@ INDI
+1 NAME Jeanne /Faure/
+2 GIVN Jeanne
+2 SURN Faure
+1 SEX F
+1 REFN jeanne-faure
+1 DEAT
+2 DATE BEF 7 FEB 1701
+1 FAMS @F33@
+0 @I82@ INDI
 1 NAME Jean Annet /Bretouze/
 2 GIVN Jean Annet
 2 SURN Bretouze
@@ -989,15 +1009,15 @@
 2 DATE 4 DEC 1772
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
 1 FAMC @F11@
-1 FAMS @F33@
-0 @I81@ INDI
+1 FAMS @F34@
+0 @I83@ INDI
 1 NAME Jeanne /Chabert/
 2 GIVN Jeanne
 2 SURN Chabert
 1 SEX F
 1 REFN jeanne-chabert
-1 FAMS @F33@
-0 @I82@ INDI
+1 FAMS @F34@
+0 @I84@ INDI
 1 NAME Jean Marie /Bretouze/
 2 GIVN Jean Marie
 2 SURN Bretouze
@@ -1012,9 +1032,9 @@
 1 OCCU Tailleur d'habits
 2 DATE 1 MAR 1800
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
-1 FAMC @F33@
-1 FAMS @F34@
-0 @I83@ INDI
+1 FAMC @F34@
+1 FAMS @F35@
+0 @I85@ INDI
 1 NAME Marguerite /Boissier/
 2 GIVN Marguerite
 2 SURN Boissier
@@ -1022,8 +1042,8 @@
 1 REFN marguerite-boissier
 1 BIRT
 2 DATE ABT 1779
-1 FAMS @F34@
-0 @I84@ INDI
+1 FAMS @F35@
+0 @I86@ INDI
 1 NAME Jean Baptiste /Bretouze/
 2 GIVN Jean Baptiste
 2 SURN Bretouze
@@ -1032,8 +1052,8 @@
 1 BIRT
 2 DATE 9 OCT 1805
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
-1 FAMC @F34@
-0 @I85@ INDI
+1 FAMC @F35@
+0 @I87@ INDI
 1 NAME Basile César /Bretouze/
 2 GIVN Basile César
 2 SURN Bretouze
@@ -1042,7 +1062,7 @@
 1 BIRT
 2 DATE 7 JUL 1808
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
-1 FAMC @F34@
+1 FAMC @F35@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -1136,7 +1156,7 @@
 1 HUSB @I21@
 1 WIFE @I22@
 1 CHIL @I17@
-1 CHIL @I80@
+1 CHIL @I82@
 1 MARR
 2 DATE 13 JAN 1728
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
@@ -1266,12 +1286,16 @@
 0 @F33@ FAM
 1 HUSB @I80@
 1 WIFE @I81@
-1 CHIL @I82@
+1 CHIL @I53@
 0 @F34@ FAM
 1 HUSB @I82@
 1 WIFE @I83@
 1 CHIL @I84@
-1 CHIL @I85@
+0 @F35@ FAM
+1 HUSB @I84@
+1 WIFE @I85@
+1 CHIL @I86@
+1 CHIL @I87@
 1 MARR
 2 DATE 1 MAR 1800
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France

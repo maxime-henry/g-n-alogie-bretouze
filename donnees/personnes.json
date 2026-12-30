@@ -247,8 +247,8 @@
   "jean-bretouze": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il épouse Gabrielle Crespin à [[lieu:royas|Royas]], le 9 octobre 1703. Travailleur de terre à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], il ne sait pas signer. Le curé écrit son nom « bertouse ». Il est mort avant le mariage de son fils, en janvier 1728.",
-    "aChercher": "Ses parents : son mariage ne les nomme pas."
+    "texte": "Il épouse Gabrielle Crespin à [[lieu:royas|Royas]], le 9 octobre 1703. Travailleur de terre à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], il ne sait pas signer. Le curé écrit son nom « bertouse ». Il est mort avant le mariage de son fils, en janvier 1728. Il est probablement le Jean Berthouze du [[document:mariage-1701-berthouze-chareyre|mariage de 1701]], veuf l'année suivante. Ses parents seraient alors [[personne:jean-berthouze|Jean Berthouze]] et [[personne:jeanne-faure|Jeanne Faure]].",
+    "aChercher": "Son contrat de mariage de 1703 : il prouverait qui sont ses parents."
   },
   "gabrielle-crespin": {
     "preuve": "acte",
@@ -395,6 +395,18 @@
     },
     "texte": "Elle naît au domaine de Pommeau, à Livron, le samedi 18 octobre 1828 à sept heures du soir. Son père la déclare deux jours plus tard et [[document:naissance-1828-lucie|signe l'acte]]. On ne sait pas encore ce qu'elle est devenue.",
     "fratrie": "Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]]."
+  },
+  "jean-berthouze": {
+    "preuve": "lien-a-prouver",
+    "vivant": false,
+    "texte": "Père probable de [[personne:jean-bretouze|Jean Bretouze]]. Le [[document:mariage-1701-berthouze-chareyre|mariage de 1701]] dit qu'il vivait à [Augières], paroisse Saint-André, et qu'il est déjà mort.",
+    "aChercher": "Le lieu [Augières], et un acte qui prouve le lien avec Jean."
+  },
+  "jeanne-faure": {
+    "preuve": "lien-a-prouver",
+    "vivant": false,
+    "texte": "Mère probable de [[personne:jean-bretouze|Jean Bretouze]]. Elle est morte avant le [[document:mariage-1701-berthouze-chareyre|mariage de 1701]]. Un Jean Pierre Faure est témoin au mariage de Jean, en 1703.",
+    "aChercher": "Son lien avec Jean Pierre Faure, du lieu du Pape."
   },
   "jean-annet-bretouze-1745": {
     "preuve": "acte",
