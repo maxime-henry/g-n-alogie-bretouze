@@ -377,6 +377,39 @@
       "filiations": ["bretouze-mathieu"]
     },
     {
+      "id": "bapteme-1745-jean-annet-bretouze",
+      "type": "baptême",
+      "date": "1745-02-24",
+      "date_affichee": "24 février 1745",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Baptême de Jean Annet Bretouze",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-jean-annet-d1772" },
+        { "role": "père", "personne": "bretouze-jean-d1779" },
+        { "role": "mère", "personne": "malaval-marianne" }
+      ],
+      "transcription": "L'an mil Sept Cent quarante Cinq & Le vingt quatre fevrier a Eté Baptisé jean anné né Le jour precedent fils Legitime de jean Bretouse & de marianne malaval. Le parrain a Eté jean vernet & La marainne [mondaine] Coutier. presens jean Carias & francois Boix illes. de Ce Enquis & Requis. Bouvier vic. En marge : B. De jean-annet Bretouse",
+      "francais": "Jean Annet naît le 23 février 1745, fils de Jean Bretouze et de Marianne Malaval. Il est baptisé le lendemain.",
+      "interet": "Il nomme les deux parents : Jean Annet est donc un frère de Mathieu. Ses 27 ans de décembre 1772 tombent juste.",
+      "doutes": [
+        "Le prénom de la marraine, [mondaine], est à relire.",
+        "Le nom est « jean anné » dans l'acte et « jean-annet » en marge."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-bms-1735-1748",
+          "image": 268,
+          "page": "seule",
+          "rang": 3,
+          "lien": "https://archives.ardeche.fr/ark:/39673/1d1f77b24d7d80e24f91e14964aea2c1/daogrp/0/268"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
       "id": "bapteme-1768-marie-louise-bastier",
       "type": "baptême",
       "date": "1768-11-29",

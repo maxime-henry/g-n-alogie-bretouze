@@ -617,6 +617,13 @@
       "cote": "4 E 349 6",
       "lien": "https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/1",
       "periode_affichee": "1808-1812 (naissances)"
+    },
+    "la-voulte-bms-1735-1748": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "BMS 1735-1748",
+      "lien": "https://archives.ardeche.fr/ark:/39673/1d1f77b24d7d80e24f91e14964aea2c1/daogrp/0/1",
+      "periode_affichee": "1735-1748 (paroisse catholique)"
     }
   }
 }

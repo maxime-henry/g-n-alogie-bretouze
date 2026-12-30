@@ -76,7 +76,8 @@
         "sepulture-1772-jean-annet-bretouze",
         "mariage-1800-bretouze-boissier",
         "naissance-1805-jean-baptiste-bretouze",
-        "naissance-1808-basile-cesar-bretouze"
+        "naissance-1808-basile-cesar-bretouze",
+        "bapteme-1745-jean-annet-bretouze"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
@@ -86,7 +87,8 @@
         },
         { "texte": "Chercher les Malaval : un « Sr. Jean Jacques Malaval » de La Voulte est parrain en 1789." },
         {
-          "texte": "La Voulte, 1735-1748 : baptême de Jean Annet, vers 1745, qui nommerait ses parents. François Bretouze, tailleur, né vers 1752, peut-être de la même maison."
+          "texte": "La Voulte, 1735-1743 et 1745-1760 : baptêmes de Pierre, de Catherine et de François, tailleur, né vers 1752. Celui de Jean Annet est trouvé (24 février 1745, vue 268).",
+          "lien": "https://archives.ardeche.fr/ark:/39673/1d1f77b24d7d80e24f91e14964aea2c1/daogrp/0/1"
         }
       ]
     },

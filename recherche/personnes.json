@@ -516,6 +516,7 @@
         "mariage-1728-bretouze-malaval",
         "sepulture-1731-francois-bretouze",
         "bapteme-1732-mathieu",
+        "bapteme-1745-jean-annet-bretouze",
         "mariage-1769-bretouze-usson",
         "mariages-1769-catherine-pierre",
         "bapteme-1771-anne-marie-bretouze",
@@ -536,6 +537,7 @@
       "actes": [
         "mariage-1728-bretouze-malaval",
         "bapteme-1732-mathieu",
+        "bapteme-1745-jean-annet-bretouze",
         "mariage-1769-bretouze-usson",
         "mariages-1769-catherine-pierre",
         "mariage-1779-bretouze-desenfants"
@@ -1901,12 +1903,13 @@
       "prenom": "Jean Annet",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "vers 1745",
+      "naissance": "23 février 1745, La Voulte-sur-Rhône",
       "deces": "4 décembre 1772, La Voulte-sur-Rhône",
       "lieux": ["La Voulte-sur-Rhône"],
       "variantes": [],
-      "note": "Fils d'un Jean Bretouze, vivant en 1772 : probablement celui de Saint-Michel. À confirmer.",
+      "note": "Fils de Jean Bretouze et de Marianne Malaval d'après son baptême, trouvé le 30 décembre 2026. Première note : « Fils d'un Jean Bretouze, vivant en 1772 ». Hors de l'arbre jusqu'à la confirmation du responsable.",
       "actes": [
+        "bapteme-1745-jean-annet-bretouze",
         "bapteme-1772-jean-marie-bretouze",
         "sepulture-1772-jean-annet-bretouze",
         "mariage-1800-bretouze-boissier"
