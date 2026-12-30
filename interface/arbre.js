@@ -1,5 +1,5 @@
 /* L'arbre en rosace. Le couple est au centre ; chaque cercle remonte d'une génération.
-   Un arbre commun partage le cercle en huit branches égales. La lignée principale monte tout droit. La couleur dit la commune, l'époque, la lignée ou la preuve. */
+   Un arbre commun partage le cercle en huit branches égales. Partout, le père est à gauche et la mère à droite. La couleur dit la commune, l'époque, la lignée ou la preuve. */
 import { $, $$, etat, grand, icone, largeur, oublieLargeurs, placeLibre } from './outils.js';
 import { ecrit, protege } from './texte.js';
 import { generation } from './famille.js';
@@ -67,7 +67,7 @@ const cleDe = n => MODES[mode].couleur(famille.cases.get(n), n);
 /* Sur ces couleurs-là, un nom s'écrit en noir. */
 const CLAIRES = new Set(['zone-2', 'zone-3', 'zone-autre', 'ere-1', 'ere-2', 'ere-3']), GRISES = new Set(['zone-inconnue', 'reste', 'en-ligne']);
 
-let famille, angles, boite, main, noms, axes, dernierS, enAvant = null;
+let famille, angles, boite, main, noms, dernierS, enAvant = null;
 
 /* ------------------------------------------------------------------ géométrie */
 
@@ -81,26 +81,22 @@ function partage() {
   const place = (n, a0, a1) => {
     angles.set(n, [a0, a1]);
     if (!parents(n)) return;
-    /* Les épouses de la lignée passent à gauche, puis à droite : la lignée reste au milieu. */
-    const mereDAbord = lignee(n) && generation(n) % 2 === 0;
+    /* Le père toujours à gauche, la mère à droite. L'angle tourne vers la droite en haut du cercle, vers la gauche en bas. */
+    const mereDAbord = n >> generation(n) === 3;
     const [a, b] = mereDAbord ? [2 * n + 1, 2 * n] : [2 * n, 2 * n + 1];
     const milieu = a0 + (a1 - a0) * poids(a) / (poids(a) + poids(b));
     place(a, a0, milieu);
     place(b, milieu, a1);
   };
 
-  /* Un seul côté connu prend tout le cercle. Deux côtés se le partagent, le premier en haut. La racine carrée laisse au plus petit de quoi respirer. */
-  const cotes = [2, 3].filter(parents), [pere, mere] = [2, 3].map(n => parents(n) ? Math.sqrt(poids(n)) : 0);
-  const demi = cotes.length ? Math.PI * pere / (pere + mere) : Math.PI;
+  /* Un seul côté connu prend tout le cercle. Deux côtés en prennent chacun la moitié, dans le prolongement exact du couple du milieu :
+     les parents de l'un en haut, ceux de l'autre en bas, jamais à cheval. */
+  const cotes = [2, 3].filter(parents), [pere, mere] = [2, 3].map(parents);
+  const demi = pere && mere ? Math.PI / 2 : mere ? 0 : Math.PI;
   angles.set(2, [-demi, demi]).set(3, [demi, 2 * Math.PI - demi]);
   if (pere) place(2, -demi, demi);
   if (mere) place(3, demi, 2 * Math.PI - demi);
 
-  /* La première lignée monte tout droit. */
-  let sommet = pere ? 2 : 3;
-  while (connu(2 * sommet)) sommet *= 2;
-  const [s0, s1] = angles.get(sommet), decalage = (s0 + s1) / 2;
-  if (cotes.length) for (const [n, [a0, a1]] of angles) angles.set(n, [a0 - decalage, a1 - decalage]);
   boite = mesure();
 }
 
@@ -137,7 +133,7 @@ function centreDe(n) {
   const g = generation(n);
   if (g < 1) return couple().length > 1 ? [0, n === 2 ? -36 : 36] : [0, 0];
   const [a0, a1] = angles.get(n);
-  return polaire((rayon(g) + rayon(g + 1)) / 2, axes.get(n) ?? (a0 + a1) / 2);
+  return polaire((rayon(g) + rayon(g + 1)) / 2, (a0 + a1) / 2);
 }
 
 /* ------------------------------------------------------------------ dessin */
@@ -237,7 +233,6 @@ function ecritNoms() {
   const surArc = (mots, r, a, demi, bas, attributs) => `<text ${attributs}><textPath href="#${courbe(r, a, demi, bas)}" startOffset="50%">${protege(mots)}</textPath></text>`;
 
   noms = [];
-  axes = new Map();
   if (famille.parties.length) {
     texte += '<g data-n="1" class="anonyme" style="--g:0"><text y="-5" font-size="29">Notre</text><text y="25" font-size="29">famille</text></g>';
     noms.push([1, 29]);
@@ -251,18 +246,7 @@ function ecritNoms() {
       continue;
     }
     const [a0, a1] = angles.get(n), r = (rayon(g) + rayon(g + 1)) / 2;
-    const essaie = a => {
-      const demi = Math.min(a - a0, a1 - a, 1.25), bas = enBas(a);
-      return { a, demi, bas, ...meilleurNom(p, r, demi, bas) };
-    };
-    /* Les noms de la lignée s'alignent sur l'axe du haut, tant que la case leur laisse assez de place. */
-    let pose = essaie((a0 + a1) / 2);
-    if (lignee(n) && a0 < 0 && a1 > 0) {
-      const surLAxe = essaie(0);
-      if (surLAxe.f >= pose.f * 0.9) pose = surLAxe;
-    }
-    const { a, bas, demi, f, lignes, avecDate } = pose;
-    axes.set(n, a);
+    const a = (a0 + a1) / 2, demi = Math.min((a1 - a0) / 2, 1.25), bas = enBas(a), { f, lignes, avecDate } = meilleurNom(p, r, demi, bas);
     texte += `<g data-n="${n}" class="${encre(n)}" style="--g:${g}">${lignes.map((l, i) => {
       const y = ((lignes.length - 1) / 2 - i) * f * 1.08, date = avecDate && i === lignes.length - 1;
       return surArc(l, r + (bas ? -y : y) + f * (bas ? 0.33 : -0.33), a, demi, bas, `font-size="${fixe(date ? f * 0.86 : f)}"${date ? ' class="date"' : ''}`);
@@ -311,7 +295,7 @@ function entreReglages() {
   return { ...place, haut: Math.max(place.haut, haut.offsetTop + haut.offsetHeight), bas: Math.min(place.bas, bas || place.bas) };
 }
 
-/** La vue d'ouverture : toute la rosace. Sur un téléphone, une seule famille s'ouvre de plus près, sur la lignée qui monte. */
+/** La vue d'ouverture : toute la rosace. Sur un téléphone, une seule famille s'ouvre de plus près, le couple au milieu, entouré de ses parents. */
 function depart(doux = false) {
   const place = placeLibre(scene());
   if (grand.matches || famille.parties.length) return main.cadre(boite, place, grand.matches ? 22 : 12, doux, 1.1);
