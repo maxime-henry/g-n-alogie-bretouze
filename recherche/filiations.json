@@ -715,6 +715,96 @@
       "actes": ["naissance-1890-zelie", "mariage-1910-blache-bretouze"],
       "documents_de_la_page": ["naissance-1890-zelie", "mariage-1910-blache-bretouze"],
       "confirme": false
+    },
+    {
+      "id": "bertouze-jean-1735",
+      "enfant": "bertouze-jean-1735",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1735-jean-faugeres"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-jean-1736",
+      "enfant": "bertouze-jean-1736",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1736-jean-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-louis-1738",
+      "enfant": "bertouze-louis-1738",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1738-louis-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-jacques-1740",
+      "enfant": "bertouze-jacques-1740",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1740-jacques-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-jacques-1741",
+      "enfant": "bertouze-jacques-1741",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1741-jacques-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-jeanne-marie-1743",
+      "enfant": "bertouze-jeanne-marie-1743",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1743-jeanne-marie-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-marguerite-1744",
+      "enfant": "bertouze-marguerite-1744",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1744-marguerite-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-isabeau-1745",
+      "enfant": "bertouze-isabeau-1745",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1745-isabeau-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-francois-tailleur",
+      "enfant": "bretouze-francois-tailleur",
+      "pere": "bertouze-jean-faugeres",
+      "mere": "vallas-isabeau",
+      "niveau": "prouvé",
+      "actes": ["deces-1826-francois-bretouze"],
+      "documents_de_la_page": [],
+      "confirme": false
     }
   ],
   "rapprochements": [
