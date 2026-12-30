@@ -779,6 +779,20 @@ Aucun ancêtre noble trouvé : dans les actes lus, les Bretouze sont laboureurs,
 - Notaires de La Voulte, dont Fabrice Dupin, notaire royal en 1769 : contrats de mariage de janvier 1769 et baux de la grange de Saint-Michel, qui nommeraient le propriétaire.
 - Cadastre ancien de Livron et état des sections : propriétaires de Giton et de Pommeau.
 
+### Qui est François Bretouze, tailleur à La Voulte, 48 ans en mars 1800 ?
+
+Ouverte. Priorité basse.
+
+Inconnu. Il est témoin au mariage de Jean Marie, tailleur comme lui, sans lien de parenté dit. Son baptême n'est pas à La Voulte de 1748 à juillet 1753, d'après les marges. Aucun Bretouze ne meurt à La Voulte de 1802 à 1822, d'après les tables : il est mort avant l'automne 1802, ou ailleurs.
+
+- Pour : Une autre maison de Bretouze vit à La Voulte en 1748 : Pierre Brestouse et Françon [Cremiere]. François pourrait en venir, mais rien ne le dit.
+- Contre : Marianne Malaval, mariée en 1728, aurait eu plus de 40 ans en 1752 : il est peu probable que François soit son fils.
+
+À faire :
+
+- Son décès à La Voulte entre mars 1800 et septembre 1802 (table 1800-1802 des actes omis comprise), puis après 1822. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta2390d90e62daae72/daogrp/0/1)
+- Royas et Saint-Laurent-du-Pape vers 1752, d'où viennent d'autres Bretouze.
+
 ## Les actes
 
 Les mots entre crochets sont incertains, […] marque un mot illisible.
@@ -984,6 +998,22 @@ Pourquoi il compte : Il nomme les deux parents : Jean Annet est donc un frère d
 Doutes : Le prénom de la marraine, [mondaine], est à relire. Le nom est « jean anné » dans l'acte et « jean-annet » en marge.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1735-1748, vue 268, page de seule, 3e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/1d1f77b24d7d80e24f91e14964aea2c1/daogrp/0/268) et avancer jusqu'à la vue 268.
+
+### 8 juin 1748 : Sépulture d'Antoine Brestouse
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> L'an mil sept cens quarante huit et le huitieme juin a été enterré antoine fils legitime de pierre Brestouse et de françon [cremiere], decedé le jour precedent, agé denuiron seize ans, muni des sacremens, pns antoine [Beré] et claude mezen illes. enquis et requis. [Delicheres] vic. Boissin curé. En marge : mort d'antoine Brestouse
+
+Antoine, fils de Pierre Brestouse et de Françon [Cremiere], meurt le 7 juin 1748, à environ 16 ans.
+
+Pourquoi il compte : Une autre maison de Bretouze vit à La Voulte en 1748 : Pierre et Françon. Son lien avec Jean, de Saint-Michel, n'est pas connu. Un Claude Mezen est témoin : c'est le nom de Constance, mère de Louise Bastier.
+
+Doutes : Le nom de la mère, [cremiere], et celui du premier témoin sont à relire.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1747-1760, vue 29, page de seule, 9e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/29) et avancer jusqu'à la vue 29.
+
+Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1747-1760, vue 30, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/30) et avancer jusqu'à la vue 30.
 
 ### 29 novembre 1768 : Baptême de Marie Louise Bastier
 
@@ -2664,3 +2694,6 @@ Source : Archives départementales de la Drôme, Allex, 4 E 4806, vue 105, page 
 | La Voulte-sur-Rhône, 4 E 349 5 | 85, 92, 94, 97, 98 | 1805 (la table annuelle de l'an XIV est à la vue 94) |
 | La Voulte-sur-Rhône, 4 E 349 6 | 15, 17, 18 | mai à juillet 1808 |
 | La Voulte-sur-Rhône, BMS 1735-1748 | 200, 215, 240-279 | août 1742, janvier 1743, octobre 1743 à août 1745 (marges lues de 240 à 279. Un seul Bretouze : Jean Annet (vue 268). Curiosité : Jean Baptiste Duserre et Catherine Dachard, marraine de Jean Marie en 1772, se marient le 30 mars 1745 (vue 271). Restent 1735-1742 et 1745-1748 : baptêmes de Pierre et de Catherine) |
+| La Voulte-sur-Rhône, BMS 1747-1760 | 17-117, 119-130 | 1748 à juillet 1753 (marges et débuts d'actes lus, pour le baptême de François Bretouze : rien. Seul Bretouze vu : Antoine, enterré le 8 juin 1748 (vues 29 et 30). Beaucoup d'actes de 1751 et de 1753 n'ont pas de nom en marge et l'encre traverse : un acte a pu échapper. La vue 118 n'est pas lue) |
+| La Voulte-sur-Rhône, NC 6 | 1, 2 | 1802-1812 (lettre B relue : aucun Bretouze) |
+| La Voulte-sur-Rhône, NC 2230 | 1, 2 | 1813-1822 (lettre B : aucun Bretouze) |
