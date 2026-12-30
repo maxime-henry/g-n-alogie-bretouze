@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-29",
+  "mis_a_jour": "2026-12-30",
   "mode_d_emploi": "LISEZMOI.md",
   "pistes": [
     {
@@ -399,15 +399,17 @@
       "question": "Qui sont les parents d'André Arthaud et d'Antoine Arthaud, père de Marguerite ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793. Ajout du 30 décembre 2026 : André et Marguerite se marient à l'église de Gigors le 6 février 1787. Les parents d'André sont peut-être Jean Pierre Arthaud et Catherine Gautier : hypothèse à confirmer par le responsable, absente de l'arbre.",
+      "reponse_actuelle": "André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793. Ajout du 30 décembre 2026 : André et Marguerite se marient à l'église de Gigors le 6 février 1787. Les parents d'André sont peut-être Jean Pierre Arthaud et Catherine Gautier : hypothèse à confirmer par le responsable, absente de l'arbre. Décision du responsable, le 30 décembre 2026 : attendre une preuve. Résultat du même jour : le baptême d'André reste introuvable, et le registre catholique n'a rien entre février 1749 et février 1752. L'hypothèse est plus solide, mais toujours pas prouvée.",
       "candidats": [],
       "indices_pour": [
         "Antoine Arthaud, de la Rivière, environ 49 ans en février 1789, est leur fils. Le frère d'André, Antoine, a 75 ans en juillet 1816 : même année de naissance, à un an près, et même hameau.",
-        "En novembre 1787, le fils d'André a pour parrain un Antoine Arthaud et pour marraine Catherine Gautier."
+        "En novembre 1787, le fils d'André a pour parrain un Antoine Arthaud et pour marraine Catherine Gautier.",
+        "Jean Pierre Arthaud et Catherine Gautier font baptiser un Jean Antoine le 21 mai 1740, puis une Jeanne en octobre 1748 : ils ont des enfants aux bonnes dates."
       ],
       "indices_contre": [
         "Aucun acte lu ne nomme les parents d'André. Plusieurs Antoine Arthaud vivent à Gigors à la même époque.",
-        "Catherine Gautier est dite défunte en février 1789, mais enterrée en avril 1790."
+        "Catherine Gautier est dite défunte en février 1789, mais enterrée en avril 1790.",
+        "Aucun baptême d'André à l'église de Gigors de février 1752 à février 1755, alors qu'il serait né vers 1753 d'après son âge au décès (« environ soixante trois ans »)."
       ],
       "actes_lus": [
         "deces-1816-andre-arthaud",
@@ -415,12 +417,22 @@
         "mariage-1787-arthaud-arthaud",
         "bapteme-1787-antoine-arthaud",
         "mariage-1789-antoine-arthaud-teste",
-        "sepulture-1790-catherine-gautier"
+        "sepulture-1790-catherine-gautier",
+        "bapteme-1740-jean-antoine-arthaud",
+        "bapteme-1748-jeanne-arthaud",
+        "bapteme-1754-antoinette-arthaud"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Gigors, registre catholique : baptême d'André vers 1753 et d'Antoine vers 1740, mariage de Jean Pierre Arthaud et de Catherine Gautier avant 1740. Déjà lu en partie sans les trouver : vues 207 à 209 (décembre 1752 à août 1753) et 242 à 246 (juillet 1762 à avril 1764), haut de certaines pages non vu.",
+          "texte": "Trouver un acte qui nomme les parents d'André : contrat de mariage de 1787 chez un notaire de Crest ou de la région (celui d'Antoine, en 1789, est passé chez maître Bouvet, à Crest), ou succession de Jean Pierre Arthaud."
+        },
+        {
+          "texte": "Registre du pasteur Ranc, tables à partir de 1753 : un baptême d'André Arthaud. Le registre du pasteur Descours est lu de mars 1749 à octobre 1753, sans Arthaud.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/zm720tfrcd9w"
+        },
+        {
+          "texte": "Gigors, registre catholique : mariage de Jean Pierre Arthaud et de Catherine Gautier avant 1740. Pour le baptême d'André, ne pas relire février 1752 à février 1755 ; restent 1755 et 1756 (vues 217 à 234).",
           "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t"
         },
         {

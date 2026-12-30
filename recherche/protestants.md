@@ -12,6 +12,7 @@ Recherche du 30 décembre 2026, aux Archives départementales de la Drôme.
 
 - Une parenté entre ces Arthaud protestants et André ou Marguerite : même nom, même hameau pour Pierre, un neveu nommé Antoine pour la veuve de 1784.
 - Un mariage à l'église ne prouve pas à lui seul que la famille était catholique : avant l'édit de novembre 1787, seul le mariage catholique était reconnu.
+- Le baptême d'André n'est pas trouvé, ni à l'église de Gigors (février 1752 à février 1755), ni chez le pasteur Descours (mars 1749 à octobre 1753, vues 4 à 10). Le registre catholique manque de février 1749 à février 1752. Cette absence ne prouve pas un baptême au Désert.
 
 ## Contexte seulement
 
