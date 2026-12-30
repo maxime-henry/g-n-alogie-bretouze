@@ -2078,6 +2078,24 @@ Doutes : La paroisse de Saint-Maurice : plusieurs portent ce nom en Ardèche.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 172, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) et avancer jusqu'à la vue 172.
 
+### 27 juin 1779 : Baptême protestant du petit Guion, de Combovin
+
+La Baume-Cornillane. Lecture bonne.
+
+> L'an mil sept Cent soixante dizeneuf & le vingte sept juin jai Baptisé selon la forme de nos eglises [pierre] gion né le vingte septieme avril dernier fils legitime de domenique [mot rayé, « guion » écrit au-dessus] & de françoise jmbert du mandement de Combovin son parrain a eté jacques Berard & sa maraine susanne Barnier sa femme de Combovin en presence des sr. pierre Berangier du mandement de la Beaume Cornillanne & de françois Simond Berard de chateaudouble temoins Requis & signés.
+> Signé : f Berard, Berengier, Marcel ministre du saint evangile.
+> En marge : « expédié ».
+
+Le 27 juin 1779, j'ai baptisé, selon la forme de nos Églises, [Pierre] Gion, né le 27 avril dernier, fils légitime de Dominique Guion et de Françoise Imbert, du mandement de Combovin. Son parrain est Jacques Berard et sa marraine Suzanne Barnier, la femme de celui-ci, de Combovin. Cela s'est fait en présence des sieurs Pierre Berangier, du mandement de La Baume-Cornillane, et François Simond Berard, de Châteaudouble, témoins demandés, qui ont signé.
+Signé : F. Berard, Berengier, Marcel, ministre du Saint Évangile.
+En marge : « expédié ».
+
+Pourquoi il compte : Le même jour et avec les mêmes témoins que le mariage de Pierre de Boulliane. Aucun lien de parenté avec la famille n'est établi.
+
+Doutes : Le prénom de l'enfant, sous une tache d'encre : [pierre].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R8, vue 35, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/ca1ed2ea-ccd1-421a-b59e-b090b4fc3488) et avancer jusqu'à la vue 35.
+
 ### 27 juin 1779 : Pierre de Boulliane, frère de Marie, épouse Marie Berard
 
 La Baume-Cornillane. Lecture bonne.

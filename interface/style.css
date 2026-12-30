@@ -680,6 +680,8 @@ img { display: block; filter: var(--image); }
 .lecture .segments { display: flex; margin-top: 22px; }
 .lecture .segments button { flex: 1 1 auto; padding: 0 6px; white-space: nowrap; }
 @media (max-width: 380px) { .lecture .segments button { font-size: 14px; padding: 0 3px; } }
+.version-actuelle { white-space: pre-line; }
+.en-bref { display: block; margin-bottom: 14px; padding: 12px 14px; border-radius: 12px; background: var(--creux); }
 .transcription { font: italic 400 20px/1.5 var(--livre); text-wrap: pretty; white-space: pre-line; }
 .lecture .rangs { margin-top: 20px; }
 .lecture .source { margin-top: 20px; }
