@@ -4,7 +4,8 @@
     ["fleuve", "Le fleuve"],
     ["guerre", "La guerre"],
     ["prenoms", "Les prénoms"],
-    ["registres", "Les registres"]
+    ["registres", "Les registres"],
+    ["notables", "Les notables"]
   ],
   "curiosites": [
     {
@@ -486,6 +487,40 @@
       "source": {
         "texte": "Archives départementales de la Drôme, Ourches, 5 Mi 211/R3, 1793-an X, vue 25, page droite",
         "lien": "https://archives.ladrome.fr/ark:/24626/crhmbpqltvkx/1d65b073-19b0-4b26-9c92-99324ccd0157"
+      }
+    },
+    {
+      "id": "noce-montrond-1807",
+      "annee": 1807,
+      "date": "30 avril 1807, Plan-de-Baix",
+      "titre": "Une noce de château, deux cultivateurs pour témoins",
+      "theme": "notables",
+      "qui": "Les voisins",
+      "famille": false,
+      "personnes": [],
+      "note": "Le maire de Plan-de-Baix marie sa propre fille au président du conseil général. Parmi les témoins, un ancien président du parlement de Grenoble, et deux cultivateurs du village qui ne savent pas signer. Trois ans plus tard, le même maire signe la [[document:naissance-1810-francoise-liotard|naissance]] de [[personne:francoise-liotard-1810|Françoise Liotard]]. Un autre témoin est un chevalier de Sinard, sans doute celui qui devient maire de Livron l'année suivante et reçoit les déclarations des Bretouze. Ces nobles ne sont pas des ancêtres.",
+      "texte": "L'an mille huit cents sept & le trente du mois d'avril, pardevant nous, Maire, officier de l'état civil de la commune du Plan de Baix canton de Crest-nord, département de la drome, sont comparus. Mr françois frédéric de Plan des Syeyes de Veynes, agé de quarante deux ans, fils de feu Mr Jean de Plan des Syeyes & de feue Dame Marguerite, Emelie, [Ester] De Veynes, Président actuel du Conseil Général du departement de la drome, domicilié à Valence. & delle Mélanie de Mont-Rond agée de Vingt ans, fille de Mr Paul Daniel alexandre Pierre de Mont-Rond, Propriétaire & Maire actuel de la Commune du Plan de Baix, & de Dame Marie, [Ursule] Victoire d'[Huguen], domiciliés dans ladite Commune, Lesquels nous ont requis de proceder à la célébration du Mariage projeté entre eux dont les publications ont étés faites devant la porte de la Maison Commune dudit Lieu l'une & l'autre à dix heures du matin pendant deux dimanches consecutifs ; aucune oposition ne nous ayant été signifiée, faisant droit à leur requisition, après avoir donné lecture de toutes les pièces cy dessus mentionnées & du chapitre VI du titre du Code civil intitulé Mariage ; avons demandés au futur Epoux & à la future Epouse s'ils veulent se prendre pour mari & pour femme, chacun ayant repondu séparement & affirmativement declarons au nom de la loi que Mr françois frédéric de Plan des Syeyes de Veynes, & Malle Mélanie de Mont-Rond sont unis par le mariage En foy de quoi avons dressé acte En présence des Srs Antoine Savoy & Barthelemy Berenger, cultivateurs habitans ladite Commune de Mrs de Bressac, Président au cydevant Parlement de Grenoble De Sinnard, De Sibeud de St ferriol, de Mont-Rond, tous majeurs après que lecture leur en a été faite, ont signés avec nous, excepté les Srs antoine Savoy & Barthelemy Berenger étant illitérés & Mr [Magnier] Grand Vicaire de l'évêché de Valence\nSigné : frédéric plan de syeyes de veynes, Mélanie De Montrond, [p de chevalier de sinard], Bressac, L. P. A. de Mont-Rond, [Magnier], [jh] de Sibeud St ferriol, Mont-Rond Maire\nEn marge : [renvoi] du mois d'avril. Mont-Rond maire",
+      "aujourdhui": "François Frédéric de Plan de Sieyès de Veynes, 42 ans, président du conseil général de la Drôme, épouse Mélanie de Montrond, 20 ans, fille du maire.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Plan-de-Baix, 5 Mi 212/R11, vue 81, page droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/21gfpwqdxn4t/170b5a08-4129-4498-b9e9-1eb0cac692e5"
+      }
+    },
+    {
+      "id": "noce-veille-naissance-1825",
+      "annee": 1825,
+      "date": "30 septembre 1825, Montoison",
+      "titre": "Mariés la veille de l'accouchement",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["marianne-chastaing-1791", "jean-pierre-mazard-1797", "joseph-mazard-pere"],
+      "note": "[[personne:jean-pierre-mazard-1797|Jean Pierre Mazard]] et [[personne:marianne-chastaing-1791|Marianne Chastaing]] ont déjà deux enfants, qu'ils reconnaissent ce jour-là. Le troisième, [[personne:joseph-mazard-pere|Jean Joseph]], [[document:naissance-1825-jean-joseph-mazard|naît]] quelques heures après, à deux heures du matin. C'est de lui que descend Marie Arthaud.",
+      "texte": "L'an mil huit cent vingt cinq et le trente septembre pardevant nous jacques vel maire et officier de l'état civil de la commune de montoison canton et municipalité de crest (nord) département de la drome sont comparus jean Pierre Mazard cultivateur domicilié à montoison né audit lieu le dixneuf floréal an cinq de la republique française majeur fils d'antoine mazard et de marguerite sanial tous les deux cultivateurs ici présents et consentants domiciliés à montoison et demoiselle mariane [chattain] journalière domiciliée à montoison née audit montoison le treize octobre mil sept cent quatre vingt onze fille majeure à simon chattain cultivateur domicilié à montoison ici présent et consentant et à défunte marguerite Ravel décédée à montoison le cinq du mois d'avril mil huit cent dix sept lesquels nous ont requis de proceder à la célébration du mariage projetté entre eux et dont les publications ont été faites devant la principale porte de notre maison commune savoir les dimanches dix huit et vingt cinq du présent mois de septembre à dix heures du matin aucune oposition audit mariage ne nous ayant été signifiée fesant droit à leur requisition après avoir donné lecture de toutes les pièces cidessus mentionnées et du chapitre six du titre du code civil intitulé du mariage avons demandé au futur époux et à la future épouse s'ils veulent se prendre pour mari et pour femme chacun d'eux ayant repondu séparement et afirmativement déclarons au nom de la loi que jean pierre Mazard et marianne chattain sont unis par le mariage et aussitot lesdits époux ont déclaré qu'il est né d'eux deux enfants le premier enregistré sous le nom de marianne mazard née à montoison le neuf du mois de mai mil huit cent vingt et l'autre enregistré sous le nom de jean pierre mazard né à montoison le vingt six décembre mil huit cent vingt deux lesquels ils reconnaissent pour leur fils et fille de tout ce avons dressé acte en presence de sieur laurent poncet agé de trente cinq ans secretaire de cette commune y domicilié de jean jacques Roux agé de trente un an de françois Reymond fournier agé de vingt six ans tous les deux propriétaires domiciliés à Etoile et jean pierre gratot agé de trente ans cultivateur domicilié à montoison lesquels dits témoins ne sont ni parents ni aliés à aucune des parties contractantes lesquels après qu'il leur en a été aussi donné lecture l'ont signé avec nous le père de l'épouse et non les autres parties contractantes pour ne savoir de ce requis\nSigné : simon Chastain, jean pierre gratard, Fournier, Roux, [poncet], vel maire\nEn marge : N° 9. Mazard jean Pierre et Marianne Chastand",
+      "aujourdhui": "Jean Pierre Mazard, 28 ans, épouse Marianne Chastaing, 33 ans, journalière. Ils reconnaissent deux enfants déjà nés : Marianne, en 1820, et Jean Pierre, en 1822.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Montoison, 5 Mi 209/R5, vue 98, page droite, puis vue 99",
+        "lien": "https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/2a48883c-4b83-4046-a3ae-7434739b482f"
       }
     }
   ]

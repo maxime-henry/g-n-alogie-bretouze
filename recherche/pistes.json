@@ -468,21 +468,52 @@
       "question": "Jusqu'où remontent les Blache, les Mazard, les Bret et les Liotard ?",
       "priorite": "basse",
       "statut": "ouverte",
-      "reponse_actuelle": "Blache et Bonnet à Eygluy, Mazard et Hugon puis Bret et Fumat à Montoison et Upie, Liotard et Eynard venus de Plan-de-Baix.",
+      "reponse_actuelle": "Prouvé le 30 décembre 2026 : Blache et Lombard à Eygluy, Bonnet et Jean à Rochefourchat et Bellegarde, Mazard, Hugon et deux familles Chastaing à Montoison. Jean Liotard est probablement fils de Jacques Liotard et de Françoise Moulin : hypothèse à confirmer par le responsable, hors de l'arbre. Bret et Fumat : mariage introuvable.",
       "candidats": [],
-      "indices_pour": [],
+      "indices_pour": [
+        "Le 26 janvier 1823, Joseph Liotard, 39 ans, « frère », déclare la mort de Jean. En mai 1810, Joseph Liotard, 26 ans, fils de Jacques et de Françoise Moulin, se marie avec Jean Liotard pour témoin : même nom, même commune, même âge.",
+        "Antoine Eynard, beau-frère de Jean en 1823, est aussi témoin en 1810. La mariée, Marianne Eynard, est fille de François et de Jeanne Amiel : peut-être aussi les parents de Catherine Eynard, sans preuve."
+      ],
       "indices_contre": [],
       "actes_lus": [
         "mariage-1873-mazard-bret",
         "mariage-1874-arthaud-blache",
         "deces-1823-jean-liotard",
         "naissance-1851-joseph-mazard",
-        "naissance-1854-marie-adelaide-bret"
+        "naissance-1854-marie-adelaide-bret",
+        "mariage-1848-mazard-hugon",
+        "mariage-1825-mazard-chastaing",
+        "naissance-1825-jean-joseph-mazard",
+        "mariage-1825-hugon-chastaing",
+        "deces-1886-jean-blache",
+        "naissance-1824-jean-blache",
+        "deces-1855-catherine-lombard",
+        "deces-1875-marie-bonnet",
+        "naissance-1822-marie-madeleine-bonnet",
+        "mariage-1818-bonnet-jean",
+        "naissance-1810-francoise-liotard",
+        "mariage-1810-liotard-eynard",
+        "deces-1812-jacques-liotard"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
-        { "texte": "Mariage Blache-Bonnet (vers 1845-1854) à Eygluy ou alentour." },
-        { "texte": "Mariages Mazard-Hugon et Bret-Fumat dans les tables de Montoison et d'Upie (1843-1852)." },
+        {
+          "texte": "Mariage de Jean Frédéric Bret et de Marie Fumat, vers 1850-1854. Pas repéré dans les tables décennales de Montoison, d'Upie, d'Eurre et d'Allex. Essayer Vaunaveys, Étoile, Crest, Ambonil et Montéléger."
+        },
+        {
+          "texte": "Mariage de Jean Blache et de Marie Bonnet, vers 1845-1854. Pas repéré dans les tables d'Eygluy, de Rochefourchat, de Gigors, de Plan-de-Baix, d'Omblèze, de Suze, de Beaufort et de Véronne. Essayer Saillans, Aouste, Crest et La Motte-Chalancon."
+        },
+        {
+          "texte": "Bellegarde-en-Diois : baptême de Joseph Bonnet, après 1793, et mariage d'Hippolyte Bonnet."
+        },
+        {
+          "texte": "Montoison, registre 1745-1793 : mariages Mazard-Sanial, Chastaing-Ravel, Hugon-Gasquet et Chastaing-Mourier, avant 1800.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/prn39q04mg6b"
+        },
+        {
+          "texte": "Plan-de-Baix : mariages de Jean Liotard et de Catherine Eynard (absent de la table an XI-1812, donc peut-être avant 1802), et de Jacques Liotard et Françoise Moulin.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/2kxtb4m7pv38"
+        },
         {
           "texte": "Le domaine « Blache » de Gigors, où meurt Jean Liotard, est peut-être « les Blaches » d'aujourd'hui : à vérifier au cadastre."
         }
@@ -493,7 +524,7 @@
       "question": "Y a-t-il des nobles dans la famille Bretouze ou autour d'elle ?",
       "priorite": "basse",
       "statut": "ouverte",
-      "reponse_actuelle": "Aucun ancêtre noble trouvé : dans les actes lus, les Bretouze sont laboureurs, travailleurs de terre, grangers. Mais ils sont entourés de notables. Un seigneur, un médecin et un notaire royal sont témoins des trois mariages de 1769. Un Jean Jacques Malaval, du nom de la mère de Mathieu, est parrain en 1789 ; un Jean Jacques Maleval est maire de La Voulte en 1799. Détail dans pistes-nobles.md.",
+      "reponse_actuelle": "Aucun ancêtre noble trouvé : dans les actes lus, les Bretouze sont laboureurs, travailleurs de terre, grangers. Mais ils sont entourés de notables. Un seigneur, un médecin et un notaire royal sont témoins des trois mariages de 1769. Un Jean Jacques Malaval, du nom de la mère de Mathieu, est parrain en 1789 ; un Jean Jacques Maleval est maire de La Voulte en 1799. Détail dans pistes-nobles.md. Côté Arthaud, recherche du 30 décembre 2026 : treize actes lus sur les Blache, Bonnet, Mazard, Hugon et Liotard, aucun noble. Le seul mariage noble lu, à Plan-de-Baix en 1807, concerne la famille du maire.",
       "candidats": [],
       "indices_pour": [
         "Un « Sr. Jean Jacques Malaval » de La Voulte signe comme parrain de Marianne Bretouze en 1789.",

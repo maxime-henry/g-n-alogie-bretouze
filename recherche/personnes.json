@@ -1067,12 +1067,13 @@
       "prenom": "Françoise",
       "nom": "Liotard",
       "sexe": "F",
-      "naissance": "vers 1810",
+      "naissance": "29 mai 1810, Plan-de-Baix",
       "deces": "21 février 1880",
       "lieux": ["Plan-de-Baix", "La Rivière, Gigors-et-Lozeron"],
       "variantes": [],
-      "note": "Née à Plan-de-Baix, elle meurt à la Rivière le 21 février 1880, huit jours après son mari.",
+      "note": "Née à Plan-de-Baix le 29 mai 1810, à six heures du matin. Elle meurt à la Rivière le 21 février 1880, huit jours après son mari.",
       "actes": [
+        "naissance-1810-francoise-liotard",
         "mariage-1831-arthaud-liotard",
         "naissance-1841-jean-pierre-arthaud",
         "mariage-1874-arthaud-blache",
@@ -1084,48 +1085,64 @@
       "prenom": "Jean",
       "nom": "Blache",
       "sexe": "M",
-      "naissance": "vers 1826",
-      "deces": null,
+      "naissance": "7 juillet 1824, Eygluy",
+      "deces": "10 septembre 1886, Eygluy",
       "lieux": [],
       "variantes": [],
-      "note": "",
-      "actes": ["naissance-1854-blache", "mariage-1874-arthaud-blache"]
+      "note": "Il naît à Eygluy le 7 juillet 1824, à trois heures du matin. Il y est propriétaire et cultivateur, et vit en 1875 au quartier des Taruelles. Il y meurt le 10 septembre 1886.",
+      "actes": [
+        "naissance-1824-jean-blache",
+        "naissance-1854-blache",
+        "mariage-1874-arthaud-blache",
+        "deces-1875-marie-bonnet",
+        "deces-1886-jean-blache"
+      ]
     },
     {
       "id": "marie-bonnet",
       "prenom": "Marie",
       "nom": "Bonnet",
       "sexe": "F",
-      "naissance": "vers 1822",
-      "deces": null,
+      "naissance": "28 février 1822, Rochefourchat",
+      "deces": "25 novembre 1875, les Taruelles, Eygluy",
       "lieux": [],
       "variantes": [],
-      "note": "",
-      "actes": ["naissance-1854-blache", "mariage-1874-arthaud-blache"]
+      "note": "Née à Rochefourchat le 28 février 1822, sous les prénoms Marie Madeleine. Elle meurt aux Taruelles, à Eygluy, le 25 novembre 1875.",
+      "actes": [
+        "naissance-1822-marie-madeleine-bonnet",
+        "naissance-1854-blache",
+        "mariage-1874-arthaud-blache",
+        "deces-1875-marie-bonnet"
+      ]
     },
     {
       "id": "joseph-mazard-pere",
       "prenom": "Joseph",
       "nom": "Mazard",
       "sexe": "M",
-      "naissance": null,
+      "naissance": "1er octobre 1825, Montoison",
       "deces": null,
       "lieux": [],
       "variantes": [],
-      "note": "",
-      "actes": ["naissance-1851-joseph-mazard", "mariage-1873-mazard-bret"]
+      "note": "Inscrit « Jean Joseph », il naît à Montoison le 1er octobre 1825, à deux heures du matin : ses parents se sont mariés la veille. Il épouse Rosalie Hugon en 1848 et vit aux Monniers, puis à Upie.",
+      "actes": [
+        "naissance-1825-jean-joseph-mazard",
+        "mariage-1848-mazard-hugon",
+        "naissance-1851-joseph-mazard",
+        "mariage-1873-mazard-bret"
+      ]
     },
     {
       "id": "rosalie-hugon",
       "prenom": "Rosalie",
       "nom": "Hugon",
       "sexe": "F",
-      "naissance": null,
+      "naissance": "4 mars 1831, Montoison",
       "deces": null,
       "lieux": [],
       "variantes": [],
-      "note": "",
-      "actes": ["naissance-1851-joseph-mazard", "mariage-1873-mazard-bret"]
+      "note": "Née à Montoison le 4 mars 1831, d'après son acte de mariage. Elle a 17 ans quand elle épouse Jean Joseph Mazard.",
+      "actes": ["mariage-1848-mazard-hugon", "naissance-1851-joseph-mazard", "mariage-1873-mazard-bret"]
     },
     {
       "id": "jean-frederic-bret",
@@ -1195,8 +1212,13 @@
       "deces": "25 janvier 1823",
       "lieux": ["Gigors-et-Lozeron"],
       "variantes": [],
-      "note": "Fermier au domaine appelé Blache, à Gigors, mort en 1823 à 45 ans.",
-      "actes": ["deces-1823-jean-liotard", "mariage-1831-arthaud-liotard"]
+      "note": "Il vit à Plan-de-Baix, où il signe en 1810. Il est ensuite fermier au domaine appelé Blache, à Gigors, où il meurt en 1823 à 45 ans.",
+      "actes": [
+        "mariage-1810-liotard-eynard",
+        "naissance-1810-francoise-liotard",
+        "deces-1823-jean-liotard",
+        "mariage-1831-arthaud-liotard"
+      ]
     },
     {
       "id": "catherine-eynard",
@@ -1208,7 +1230,7 @@
       "lieux": [],
       "variantes": [],
       "note": "",
-      "actes": ["deces-1823-jean-liotard", "mariage-1831-arthaud-liotard"]
+      "actes": ["naissance-1810-francoise-liotard", "deces-1823-jean-liotard", "mariage-1831-arthaud-liotard"]
     },
     {
       "id": "antoine-arthaud",
@@ -3366,6 +3388,294 @@
       "variantes": [],
       "note": "Jumeau de Thérèse. Marié à Beaumont le 20 mars 1943 : le décès de son épouse n'est pas établi, son nom n'est pas noté ici.",
       "actes": ["naissance-1917-fernand-bertrand"]
+    },
+    {
+      "id": "jean-pierre-mazard-1797",
+      "prenom": "Jean Pierre",
+      "nom": "Mazard",
+      "sexe": "M",
+      "naissance": "8 mai 1797, Montoison",
+      "deces": null,
+      "lieux": ["Montoison"],
+      "variantes": [],
+      "note": "Né le 19 floréal an V. Il a deux enfants avec Marianne Chastaing avant de l'épouser, en 1825. En 1848, veuf, il est cultivateur à Upie.",
+      "actes": ["mariage-1825-mazard-chastaing", "naissance-1825-jean-joseph-mazard", "mariage-1848-mazard-hugon"]
+    },
+    {
+      "id": "marianne-chastaing-1791",
+      "prenom": "Marianne",
+      "nom": "Chastaing",
+      "sexe": "F",
+      "naissance": "13 octobre 1791, Montoison",
+      "deces": "14 avril 1839, Upie",
+      "lieux": ["Montoison", "Upie"],
+      "variantes": [],
+      "note": "Journalière à Montoison. Elle a 33 ans et attend son troisième enfant quand elle se marie, la veille de l'accouchement. Elle meurt à Upie le 14 avril 1839, d'après le mariage de son fils.",
+      "actes": ["mariage-1825-mazard-chastaing", "naissance-1825-jean-joseph-mazard", "mariage-1848-mazard-hugon"]
+    },
+    {
+      "id": "antoine-mazard",
+      "prenom": "Antoine",
+      "nom": "Mazard",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Cultivateur à Montoison, présent au mariage de son fils en 1825.",
+      "actes": ["mariage-1825-mazard-chastaing"]
+    },
+    {
+      "id": "marguerite-sanial",
+      "prenom": "Marguerite",
+      "nom": "Sanial",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Cultivatrice à Montoison, présente au mariage de son fils en 1825.",
+      "actes": ["mariage-1825-mazard-chastaing"]
+    },
+    {
+      "id": "simon-chastaing",
+      "prenom": "Simon",
+      "nom": "Chastaing",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Cultivateur à Montoison. Au mariage de sa fille, il est le seul des deux familles à savoir signer : « simon Chastain ».",
+      "actes": ["mariage-1825-mazard-chastaing"]
+    },
+    {
+      "id": "marguerite-ravel",
+      "prenom": "Marguerite",
+      "nom": "Ravel",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "5 avril 1817, Montoison",
+      "lieux": ["Montoison"],
+      "variantes": [],
+      "note": "Morte à Montoison le 5 avril 1817, d'après le mariage de sa fille.",
+      "actes": ["mariage-1825-mazard-chastaing"]
+    },
+    {
+      "id": "jean-hugon-1797",
+      "prenom": "Jean",
+      "nom": "Hugon",
+      "sexe": "M",
+      "naissance": "20 mars 1797, Montoison",
+      "deces": null,
+      "lieux": ["Montoison"],
+      "variantes": [],
+      "note": "Né le 30 ventôse an V. Il signe à son mariage, en 1825, et à celui de sa fille, en 1848.",
+      "actes": ["mariage-1825-hugon-chastaing", "mariage-1848-mazard-hugon"]
+    },
+    {
+      "id": "marie-chastaing",
+      "prenom": "Marie",
+      "nom": "Chastaing",
+      "sexe": "F",
+      "naissance": "vers 1800, Montoison",
+      "deces": null,
+      "lieux": ["Montoison"],
+      "variantes": [],
+      "note": "Journalière à Montoison, 25 ans à son mariage. Une autre Chastaing, Marianne, se marie onze jours plus tard : leurs enfants s'épouseront. Aucun acte ne dit si elles sont parentes.",
+      "actes": ["mariage-1825-hugon-chastaing", "mariage-1848-mazard-hugon"]
+    },
+    {
+      "id": "jean-hugon-pere",
+      "prenom": "Jean",
+      "nom": "Hugon",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Cultivateur à Montoison, présent au mariage de son fils en 1825.",
+      "actes": ["mariage-1825-hugon-chastaing"]
+    },
+    {
+      "id": "marie-gasquet",
+      "prenom": "Marie",
+      "nom": "Gasquet",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "13 septembre 1818, Montoison",
+      "lieux": ["Montoison"],
+      "variantes": [],
+      "note": "Morte à Montoison le 13 septembre 1818, d'après le mariage de son fils.",
+      "actes": ["mariage-1825-hugon-chastaing"]
+    },
+    {
+      "id": "etienne-chastaing",
+      "prenom": "Étienne",
+      "nom": "Chastaing",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Cultivateur à Montoison, présent au mariage de sa fille en 1825.",
+      "actes": ["mariage-1825-hugon-chastaing"]
+    },
+    {
+      "id": "marie-mourier",
+      "prenom": "Marie",
+      "nom": "Mourier",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Cultivatrice à Montoison, présente au mariage de sa fille en 1825.",
+      "actes": ["mariage-1825-hugon-chastaing"]
+    },
+    {
+      "id": "jean-mathieu-blache",
+      "prenom": "Jean Mathieu",
+      "nom": "Blache",
+      "sexe": "M",
+      "naissance": "vers 1786",
+      "deces": "avant le 5 avril 1855, Eygluy-Escoulin",
+      "lieux": ["Eygluy-Escoulin"],
+      "variantes": [],
+      "note": "Propriétaire et cultivateur à Eygluy, 38 ans à la naissance de Jean. Il ne sait pas écrire. Il est mort avant sa femme, en 1855.",
+      "actes": ["naissance-1824-jean-blache", "deces-1855-catherine-lombard", "deces-1886-jean-blache"]
+    },
+    {
+      "id": "catherine-lombard",
+      "prenom": "Catherine",
+      "nom": "Lombard",
+      "sexe": "F",
+      "naissance": "vers 1791",
+      "deces": "4 avril 1855, Eygluy-Escoulin",
+      "lieux": ["Eygluy-Escoulin"],
+      "variantes": [],
+      "note": "Elle meurt à 64 ans chez son fils Jean Mathieu, à Eygluy, le 4 avril 1855.",
+      "actes": ["naissance-1824-jean-blache", "deces-1855-catherine-lombard", "deces-1886-jean-blache"]
+    },
+    {
+      "id": "louis-lombard",
+      "prenom": "Louis",
+      "nom": "Lombard",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant le 5 avril 1855, Eygluy-Escoulin",
+      "lieux": ["Eygluy-Escoulin"],
+      "variantes": [],
+      "note": "Cultivateur à Eygluy, mort avant sa fille.",
+      "actes": ["deces-1855-catherine-lombard"]
+    },
+    {
+      "id": "catherine-granjon",
+      "prenom": "Catherine",
+      "nom": "Granjon",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant le 5 avril 1855, Eygluy-Escoulin",
+      "lieux": ["Eygluy-Escoulin"],
+      "variantes": [],
+      "note": "Cultivatrice à Eygluy, morte avant sa fille. L'acte écrit « grangon ».",
+      "actes": ["deces-1855-catherine-lombard"]
+    },
+    {
+      "id": "joseph-bonnet",
+      "prenom": "Joseph",
+      "nom": "Bonnet",
+      "sexe": "M",
+      "naissance": "Bellegarde-en-Diois",
+      "deces": "avant le 25 novembre 1875, Rochefourchat",
+      "lieux": ["Bellegarde-en-Diois", "Rochefourchat"],
+      "variantes": [],
+      "note": "Né à Bellegarde-en-Diois, il arrive à Rochefourchat vers 1815. Il s'y marie en 1818, encore mineur, et y devient propriétaire.",
+      "actes": ["mariage-1818-bonnet-jean", "naissance-1822-marie-madeleine-bonnet", "deces-1875-marie-bonnet"]
+    },
+    {
+      "id": "marie-anne-jean",
+      "prenom": "Marie Anne",
+      "nom": "Jean",
+      "sexe": "F",
+      "naissance": "Rochefourchat",
+      "deces": "avant le 25 novembre 1875, Rochefourchat",
+      "lieux": ["Rochefourchat"],
+      "variantes": [],
+      "note": "Née à Rochefourchat, elle perd son père vers 1803 et se marie mineure. Les actes l'appellent aussi Marie Madeleine et Marianne.",
+      "actes": ["mariage-1818-bonnet-jean", "naissance-1822-marie-madeleine-bonnet", "deces-1875-marie-bonnet"]
+    },
+    {
+      "id": "hippolyte-bonnet",
+      "prenom": "Hippolyte",
+      "nom": "Bonnet",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Il vit à Bellegarde et vient consentir au mariage de son fils en 1818.",
+      "actes": ["mariage-1818-bonnet-jean"]
+    },
+    {
+      "id": "madeleine-parrat",
+      "prenom": "Madeleine",
+      "nom": "Parrat",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Connue par le mariage de son fils. Son nom se lit Parrat ou Passat.",
+      "actes": ["mariage-1818-bonnet-jean"]
+    },
+    {
+      "id": "antoine-jean",
+      "prenom": "Antoine",
+      "nom": "Jean",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "vers 1803, Rochefourchat",
+      "lieux": ["Rochefourchat"],
+      "variantes": [],
+      "note": "Mort à Rochefourchat une quinzaine d'années avant le mariage de sa fille, en 1818. Son fils Antoine signe.",
+      "actes": ["mariage-1818-bonnet-jean"]
+    },
+    {
+      "id": "jeanne-barnier",
+      "prenom": "Jeanne",
+      "nom": "Barnier",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "Veuve, elle consent au mariage de sa fille en 1818.",
+      "actes": ["mariage-1818-bonnet-jean"]
+    },
+    {
+      "id": "joseph-liotard-1784",
+      "prenom": "Joseph",
+      "nom": "Liotard",
+      "sexe": "M",
+      "naissance": "vers 1784",
+      "deces": null,
+      "lieux": ["Plan-de-Baix"],
+      "variantes": [],
+      "note": "Hors de l'arbre : lien probable avec Jean Liotard.",
+      "actes": ["mariage-1810-liotard-eynard"]
+    },
+    {
+      "id": "jacques-liotard-d1812",
+      "prenom": "Jacques",
+      "nom": "Liotard",
+      "sexe": "M",
+      "naissance": "vers 1734",
+      "deces": "1er avril 1812, Plan-de-Baix",
+      "lieux": ["Plan-de-Baix"],
+      "variantes": [],
+      "note": "Hors de l'arbre : lien probable avec Jean Liotard.",
+      "actes": ["deces-1812-jacques-liotard"]
     }
   ]
 }

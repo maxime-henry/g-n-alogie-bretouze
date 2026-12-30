@@ -176,7 +176,7 @@
   "francoise-liotard-1810": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Plan-de-Baix, elle meurt à la Rivière le 21 février 1880, huit jours après son mari."
+    "texte": "Née à Plan-de-Baix le [[document:naissance-1810-francoise-liotard|29 mai 1810]], à six heures du matin. Elle meurt à la Rivière le 21 février 1880, huit jours après son mari."
   },
   "andre-arthaud-1753": {
     "preuve": "acte",
@@ -192,12 +192,33 @@
   "jean-liotard-1778": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fermier au domaine appelé Blache, à Gigors, mort en 1823 à 45 ans."
+    "texte": "Il vit à Plan-de-Baix, où il [[document:naissance-1810-francoise-liotard|signe]] en 1810. Il est ensuite fermier au domaine appelé Blache, à Gigors, où il meurt en 1823 à 45 ans.",
+    "aChercher": "Ses parents, probablement Jacques Liotard et Françoise Moulin : son frère Joseph se marie en [[document:mariage-1810-liotard-eynard|1810]]."
   },
-  "jean-blache": { "preuve": "acte", "vivant": false },
-  "marie-bonnet": { "preuve": "acte", "vivant": false, "aChercher": "Son nom est à relire : « Bonnet » ou « Bouvet »." },
-  "joseph-mazard-pere": { "preuve": "acte", "vivant": false },
-  "rosalie-hugon": { "preuve": "acte", "vivant": false },
+  "jean-blache": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il naît à Eygluy le [[document:naissance-1824-jean-blache|7 juillet 1824]], à trois heures du matin. Il y est propriétaire et cultivateur, et vit en 1875 au quartier des [[lieu:taruelles|Taruelles]]. Il y meurt le [[document:deces-1886-jean-blache|10 septembre 1886]].",
+    "aChercher": "Son mariage avec Marie Bonnet, vers 1846-1854 : absent des tables d'Eygluy."
+  },
+  "marie-bonnet": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "Son mariage avec Jean Blache.",
+    "texte": "Née à [[lieu:rochefourchat|Rochefourchat]] le [[document:naissance-1822-marie-madeleine-bonnet|28 février 1822]], sous les prénoms Marie Madeleine. Elle meurt aux [[lieu:taruelles|Taruelles]], à Eygluy, le [[document:deces-1875-marie-bonnet|25 novembre 1875]]."
+  },
+  "joseph-mazard-pere": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Inscrit « Jean Joseph », il naît à Montoison le [[document:naissance-1825-jean-joseph-mazard|1er octobre 1825]], à deux heures du matin : ses parents se sont mariés [[document:mariage-1825-mazard-chastaing|la veille]]. Il épouse [[personne:rosalie-hugon|Rosalie Hugon]] en [[document:mariage-1848-mazard-hugon|1848]] et vit aux [[lieu:monniers|Monniers]], puis à Upie.",
+    "aChercher": "Son décès, après 1873, sans doute à Upie."
+  },
+  "rosalie-hugon": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Montoison le 4 mars 1831, d'après son [[document:mariage-1848-mazard-hugon|acte de mariage]]. Elle a 17 ans quand elle épouse [[personne:joseph-mazard-pere|Jean Joseph Mazard]].",
+    "aChercher": "Son acte de naissance et son décès."
+  },
   "jean-frederic-bret": { "preuve": "acte", "vivant": false, "aChercher": "En 1897, le décès de sa fille le prénomme « Victor »." },
   "marie-fumat": { "preuve": "acte", "vivant": false },
   "catherine-eynard": {
@@ -778,5 +799,123 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Second jumeau, il naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-fernand-bertrand|1er octobre 1917]], à huit heures et quart du soir, trois quarts d'heure après sa sœur [[personne:therese-louise-lydie-bertrand-1917|Thérèse]]. Il porte les prénoms de ses deux grands-pères, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:amedee-perrier-1849|Amédée Perrier]]. Il se marie à Beaumont le 20 mars 1943. Il meurt à Valence le 15 octobre 2000, à 83 ans, d'après le fichier des décès de l'Insee."
+  },
+  "jean-pierre-mazard-1797": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né le 19 floréal an V. Il a deux enfants avec [[personne:marianne-chastaing-1791|Marianne Chastaing]] avant de l'épouser, en [[document:mariage-1825-mazard-chastaing|1825]]. En 1848, veuf, il est cultivateur à Upie.",
+    "aChercher": "Son décès, après 1848."
+  },
+  "marianne-chastaing-1791": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Journalière à Montoison. Elle a 33 ans et attend son troisième enfant quand elle [[document:mariage-1825-mazard-chastaing|se marie]], la veille de l'accouchement. Elle meurt à Upie le 14 avril 1839, d'après le [[document:mariage-1848-mazard-hugon|mariage de son fils]].",
+    "aChercher": "Son acte de décès, à Upie."
+  },
+  "antoine-mazard": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Montoison, présent au [[document:mariage-1825-mazard-chastaing|mariage de son fils]] en 1825.",
+    "aChercher": "Son mariage avec Marguerite Sanial, avant 1797."
+  },
+  "marguerite-sanial": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivatrice à Montoison, présente au [[document:mariage-1825-mazard-chastaing|mariage de son fils]] en 1825."
+  },
+  "simon-chastaing": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Montoison. Au [[document:mariage-1825-mazard-chastaing|mariage de sa fille]], il est le seul des deux familles à savoir signer : « simon Chastain »."
+  },
+  "marguerite-ravel": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Morte à Montoison le 5 avril 1817, d'après le [[document:mariage-1825-mazard-chastaing|mariage de sa fille]]."
+  },
+  "jean-hugon-1797": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né le 30 ventôse an V. Il signe à son [[document:mariage-1825-hugon-chastaing|mariage]], en 1825, et à celui de [[document:mariage-1848-mazard-hugon|sa fille]], en 1848.",
+    "aChercher": "Son décès, après 1848."
+  },
+  "marie-chastaing": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Journalière à Montoison, 25 ans à son [[document:mariage-1825-hugon-chastaing|mariage]]. Une autre Chastaing, [[personne:marianne-chastaing-1791|Marianne]], se marie onze jours plus tard : leurs enfants s'épouseront. Aucun acte ne dit si elles sont parentes.",
+    "aChercher": "Son lien avec Marianne Chastaing."
+  },
+  "jean-hugon-pere": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Montoison, présent au [[document:mariage-1825-hugon-chastaing|mariage de son fils]] en 1825."
+  },
+  "marie-gasquet": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Morte à Montoison le 13 septembre 1818, d'après le [[document:mariage-1825-hugon-chastaing|mariage de son fils]]."
+  },
+  "etienne-chastaing": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Montoison, présent au [[document:mariage-1825-hugon-chastaing|mariage de sa fille]] en 1825."
+  },
+  "marie-mourier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivatrice à Montoison, présente au [[document:mariage-1825-hugon-chastaing|mariage de sa fille]] en 1825."
+  },
+  "jean-mathieu-blache": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Propriétaire et cultivateur à Eygluy, 38 ans à la [[document:naissance-1824-jean-blache|naissance de Jean]]. Il ne sait pas écrire. Il est mort avant sa femme, en [[document:deces-1855-catherine-lombard|1855]].",
+    "aChercher": "Son acte de décès et ses parents."
+  },
+  "catherine-lombard": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle meurt à 64 ans chez son fils Jean Mathieu, à Eygluy, le [[document:deces-1855-catherine-lombard|4 avril 1855]].",
+    "aChercher": "Son mariage, et un lien possible avec les Lombard de Plan-de-Baix de la branche Charras : même nom, communes voisines, rien de prouvé."
+  },
+  "louis-lombard": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Eygluy, mort avant [[document:deces-1855-catherine-lombard|sa fille]]."
+  },
+  "catherine-granjon": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivatrice à Eygluy, morte avant [[document:deces-1855-catherine-lombard|sa fille]]. L'acte écrit « grangon »."
+  },
+  "joseph-bonnet": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à [[lieu:bellegarde|Bellegarde-en-Diois]], il arrive à [[lieu:rochefourchat|Rochefourchat]] vers 1815. Il s'y [[document:mariage-1818-bonnet-jean|marie]] en 1818, encore mineur, et y devient propriétaire.",
+    "aChercher": "Son décès, et son baptême à Bellegarde, après 1793."
+  },
+  "marie-anne-jean": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Rochefourchat, elle perd son père vers 1803 et se [[document:mariage-1818-bonnet-jean|marie]] mineure. Les actes l'appellent aussi Marie Madeleine et Marianne."
+  },
+  "hippolyte-bonnet": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il vit à [[lieu:bellegarde|Bellegarde]] et vient consentir au [[document:mariage-1818-bonnet-jean|mariage de son fils]] en 1818."
+  },
+  "madeleine-parrat": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Connue par le [[document:mariage-1818-bonnet-jean|mariage de son fils]]. Son nom se lit Parrat ou Passat."
+  },
+  "antoine-jean": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mort à Rochefourchat une quinzaine d'années avant le [[document:mariage-1818-bonnet-jean|mariage de sa fille]], en 1818. Son fils Antoine signe."
+  },
+  "jeanne-barnier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Veuve, elle consent au [[document:mariage-1818-bonnet-jean|mariage de sa fille]] en 1818."
   }
 }

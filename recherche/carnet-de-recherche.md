@@ -194,6 +194,18 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Thérèse Jourdan | vers 1790, Saint-Péray | 7 mars 1835, Le Colombier, Beaumont-lès-Valence | prouvé | [1835](https://archives.ladrome.fr/ark:/24626/3hkvr0xzdwc4/b05c1033-5bef-455a-bf3b-de164624058a) |
 
+### Simon Chastaing et Marguerite Ravel
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marianne Chastaing | 13 octobre 1791, Montoison | 14 avril 1839, Upie | prouvé | [1825](https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/2a48883c-4b83-4046-a3ae-7434739b482f) |
+
+### Louis Lombard et Catherine Granjon
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Catherine Lombard | vers 1791 | 4 avril 1855, Eygluy-Escoulin | prouvé | [1855](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/fad9adb8-ce70-40f2-bb65-5d3c55a00ea9) |
+
 ### François Bertrand et Catherine Delaye
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -213,6 +225,18 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Jean Louis Perrier | 10 août 1796, Ourches | après le 24 janvier 1849 | prouvé | [1796](https://archives.ladrome.fr/ark:/24626/crhmbpqltvkx/1d65b073-19b0-4b26-9c92-99324ccd0157), [1824](https://archives.ladrome.fr/ark:/24626/m72xz6lbh94g/63b02fe9-b200-4863-a057-5d2c64031787) |
 
+### Antoine Mazard et Marguerite Sanial
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Pierre Mazard | 8 mai 1797, Montoison |  | prouvé | [1825](https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/2a48883c-4b83-4046-a3ae-7434739b482f) |
+
+### Jean Hugon et Marie Gasquet
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Hugon | 20 mars 1797, Montoison |  | prouvé | [1825](https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/57e3239c-7e52-4255-9f88-480dd40694d5) |
+
 ### Joseph Valentin et Marie Bouillanne
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -224,6 +248,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Pierre Arthaud | 1 janvier 1800 | 13 février 1880 | prouvé | [1831](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec), [1816](https://archives.ladrome.fr/ark:/24626/9rgf6js2bqt1/f4cde833-8b54-4b5c-81ff-10d494214d0c) |
+
+### Étienne Chastaing et Marie Mourier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Chastaing | vers 1800, Montoison |  | prouvé | [1825](https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/57e3239c-7e52-4255-9f88-480dd40694d5) |
 
 ### Louise Peyrol, autre parent non nommé
 
@@ -249,7 +279,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Françoise Liotard | vers 1810 | 21 février 1880 | prouvé | [1831](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec) |
+| Françoise Liotard | 29 mai 1810, Plan-de-Baix | 21 février 1880 | prouvé | [1831](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec) |
 
 ### Joseph Lombard et Jeanne Marie Martin
 
@@ -293,6 +323,24 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Joseph Bertrand | 10 août 1815, Beaumont-lès-Valence | 25 avril 1871, Les Granges, Beaumont-lès-Valence | prouvé | [1815](https://archives.ladrome.fr/ark:/24626/16w0rv5jtcf9/dba60c81-a686-4ca4-b014-10ee0ffea2eb), [1843](https://archives.ladrome.fr/ark:/24626/jgchf2t169bv/28dc6c0e-58f0-4821-84ff-73bd82f020e5), [1871](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/bf3e2003-6c22-4be3-a1b0-4d6b0213c4d0) |
 
+### Hippolyte Bonnet et Madeleine Parrat
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Joseph Bonnet | Bellegarde-en-Diois | avant le 25 novembre 1875, Rochefourchat | prouvé | [1818](https://archives.ladrome.fr/ark:/24626/g54wmchvkjn8/b208f1a9-fe5e-4680-9bb5-9436761b0186) |
+
+### Antoine Jean et Jeanne Barnier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Anne Jean | Rochefourchat | avant le 25 novembre 1875, Rochefourchat | prouvé | [1818](https://archives.ladrome.fr/ark:/24626/g54wmchvkjn8/b208f1a9-fe5e-4680-9bb5-9436761b0186) |
+
+### Joseph Bonnet et Marie Anne Jean
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Bonnet | 28 février 1822, Rochefourchat | 25 novembre 1875, les Taruelles, Eygluy | prouvé | [1875](https://archives.ladrome.fr/ark:/24626/1zpk34wj25gx/2a40ad7b-28f4-4749-9c0a-f516d20871c5), [1822](https://archives.ladrome.fr/ark:/24626/g54wmchvkjn8/c483f421-89b4-4a39-89cf-5b96543488f5) |
+
 ### Jean Pierre Bonnet et Thérèse Jourdan
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -306,6 +354,18 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Marie Thérèse Mas | 26 mai 1823, Mially, Étoile-sur-Rhône | 19 avril 1871, Plaine de Clairac, Beaumont-lès-Valence | prouvé | [1823](https://archives.ladrome.fr/ark:/24626/f1pqgn7834j6/6ad2f8e3-0af4-4bc1-9d61-cf91f0538f05), [1855](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/616b0c6a-ed5f-44c9-89dd-13e31d174c96), [1871](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/bf3e2003-6c22-4be3-a1b0-4d6b0213c4d0) |
 
+### Jean Mathieu Blache et Catherine Lombard
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Blache | 7 juillet 1824, Eygluy | 10 septembre 1886, Eygluy | prouvé | [1886](https://archives.ladrome.fr/ark:/24626/1zpk34wj25gx/d37abcd0-ad01-4415-8426-a3333df430dd), [1824](https://archives.ladrome.fr/ark:/24626/g7b2px5czvq1/2911ecf2-0176-48a0-b370-1f751d74adc6) |
+
+### Jean Pierre Mazard et Marianne Chastaing
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Joseph Mazard | 1er octobre 1825, Montoison |  | prouvé | [1848](https://archives.ladrome.fr/ark:/24626/fmlzb18gcr96/e6fa74e5-9deb-43c5-be79-592a0246fe8d), [1825](https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/4bb5a189-e3f9-47e1-8c6d-b8db37981d54) |
+
 ### Jean Bretouze et Rosalie Brunet
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -313,6 +373,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Lucie Bretouze | 18 octobre 1828, Livron-sur-Drôme, domaine de Pommeau |  | prouvé | [1828](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8a6d67dc-cd7c-406b-bf75-4f45033d737c) |
 | Rosalie Bretouze | 7 mars 1830, Livron-sur-Drôme, domaine de Pommeau | 4 novembre 1832, Livron-sur-Drôme, domaine de Pommeau | prouvé | [1830](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/b083000e-17be-424f-af80-62829cfe6345) |
 | Jean François Bretouze | 15 février 1836, Livron-sur-Drôme, domaine de Pommeau |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/c7d3aaaf-27dc-427b-8f09-dca1a2832c9c) |
+
+### Jean Hugon et Marie Chastaing
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Rosalie Hugon | 4 mars 1831, Montoison |  | prouvé | [1848](https://archives.ladrome.fr/ark:/24626/fmlzb18gcr96/e6fa74e5-9deb-43c5-be79-592a0246fe8d) |
 
 ### Jean Pierre Bretouze et Jeanne Favet
 
@@ -1104,19 +1170,25 @@ Les tables de Gigors donnent Léon Jean Pierre (1876), Henri Gustave (1877), Lou
 
 Ouverte. Priorité basse.
 
-Blache et Bonnet à Eygluy, Mazard et Hugon puis Bret et Fumat à Montoison et Upie, Liotard et Eynard venus de Plan-de-Baix.
+Prouvé le 30 décembre 2026 : Blache et Lombard à Eygluy, Bonnet et Jean à Rochefourchat et Bellegarde, Mazard, Hugon et deux familles Chastaing à Montoison. Jean Liotard est probablement fils de Jacques Liotard et de Françoise Moulin : hypothèse à confirmer par le responsable, hors de l'arbre. Bret et Fumat : mariage introuvable.
+
+- Pour : Le 26 janvier 1823, Joseph Liotard, 39 ans, « frère », déclare la mort de Jean. En mai 1810, Joseph Liotard, 26 ans, fils de Jacques et de Françoise Moulin, se marie avec Jean Liotard pour témoin : même nom, même commune, même âge.
+- Pour : Antoine Eynard, beau-frère de Jean en 1823, est aussi témoin en 1810. La mariée, Marianne Eynard, est fille de François et de Jeanne Amiel : peut-être aussi les parents de Catherine Eynard, sans preuve.
 
 À faire :
 
-- Mariage Blache-Bonnet (vers 1845-1854) à Eygluy ou alentour.
-- Mariages Mazard-Hugon et Bret-Fumat dans les tables de Montoison et d'Upie (1843-1852).
+- Mariage de Jean Frédéric Bret et de Marie Fumat, vers 1850-1854. Pas repéré dans les tables décennales de Montoison, d'Upie, d'Eurre et d'Allex. Essayer Vaunaveys, Étoile, Crest, Ambonil et Montéléger.
+- Mariage de Jean Blache et de Marie Bonnet, vers 1845-1854. Pas repéré dans les tables d'Eygluy, de Rochefourchat, de Gigors, de Plan-de-Baix, d'Omblèze, de Suze, de Beaufort et de Véronne. Essayer Saillans, Aouste, Crest et La Motte-Chalancon.
+- Bellegarde-en-Diois : baptême de Joseph Bonnet, après 1793, et mariage d'Hippolyte Bonnet.
+- Montoison, registre 1745-1793 : mariages Mazard-Sanial, Chastaing-Ravel, Hugon-Gasquet et Chastaing-Mourier, avant 1800. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/prn39q04mg6b)
+- Plan-de-Baix : mariages de Jean Liotard et de Catherine Eynard (absent de la table an XI-1812, donc peut-être avant 1802), et de Jacques Liotard et Françoise Moulin. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2kxtb4m7pv38)
 - Le domaine « Blache » de Gigors, où meurt Jean Liotard, est peut-être « les Blaches » d'aujourd'hui : à vérifier au cadastre.
 
 ### Y a-t-il des nobles dans la famille Bretouze ou autour d'elle ?
 
 Ouverte. Priorité basse.
 
-Aucun ancêtre noble trouvé : dans les actes lus, les Bretouze sont laboureurs, travailleurs de terre, grangers. Mais ils sont entourés de notables. Un seigneur, un médecin et un notaire royal sont témoins des trois mariages de 1769. Un Jean Jacques Malaval, du nom de la mère de Mathieu, est parrain en 1789 ; un Jean Jacques Maleval est maire de La Voulte en 1799. Détail dans pistes-nobles.md.
+Aucun ancêtre noble trouvé : dans les actes lus, les Bretouze sont laboureurs, travailleurs de terre, grangers. Mais ils sont entourés de notables. Un seigneur, un médecin et un notaire royal sont témoins des trois mariages de 1769. Un Jean Jacques Malaval, du nom de la mère de Mathieu, est parrain en 1789 ; un Jean Jacques Maleval est maire de La Voulte en 1799. Détail dans pistes-nobles.md. Côté Arthaud, recherche du 30 décembre 2026 : treize actes lus sur les Blache, Bonnet, Mazard, Hugon et Liotard, aucun noble. Le seul mariage noble lu, à Plan-de-Baix en 1807, concerne la famille du maire.
 
 - Pour : Un « Sr. Jean Jacques Malaval » de La Voulte signe comme parrain de Marianne Bretouze en 1789.
 - Pour : Marie Molière Giraudel est dite « sa cousine » au baptême de Marie Bretouze en 1786. Le même nom, Molière, est celui du seigneur témoin en 1769 : aucun lien établi.
@@ -2504,6 +2576,36 @@ Doutes : Le prénom est écrit « Baselle » dans l'acte.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, 4 E 349 6, vue 17, page de droite, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/17) et avancer jusqu'à la vue 17.
 
+### 16 mai 1810 : Mariage de Joseph Liotard et Marianne Eynard
+
+Plan-de-Baix. Lecture sûre.
+
+> L'an mil huit cent dix & le seize du mois de may, pardevant nous Maire faisant les fonctions d'officier de l'état civil de la commune du plandebaix canton de Crest nord departement de la drome. Sont comparus Joseph Liotard âgé de vingt six ans fils legitime de jacques et de françoise Moulin habitans au plandebaix ; et Marianne Eynard âgée de vingt trois ans fille legitime de françois et de jeanne amiel tous habitans audit Lieu ; Lesquels de gré & du consentement de leurs père & mère ici présents ; nous ont requis de procéder à la célébration du mariage projetté entreux, et dont les publications ont été faites devant la porte de notre Maison Commune pendant deux dimanches consécutifs, savoir la premiere le six du present mois de may et la seconde le treize dudit à dix heures du matin ; aucune opposition ne nous ayant été signifiée, faisant droit à leurs requisitions après avoir donné lecture de toutes les pieces cidessus mentionnées & du chapitre VI. du Code Napoléon titre du mariage, avons demandé au futur époux et à la future épouze, sils veulent se prendre pour Mary et pour femme, chacun d'eux ayant repondu séparément & affirmativement, déclarons au nom de la Loy que Jacques Liotard & marianne Eynard sont unis par le mariage ; en foy de quoy nous avons dressé le présent acte en présence de Nicolas frezet majeur instituteur habitant au plandebaix de pierre Vieux, de antoine Eynard & de jean Liotard, tous majeurs habitans au plandebaix, qui ont signés avec nous après que lecture leur a été faite du present, non les futurs epoux qui ont declaré ne le savoir de ce enquis & requis.
+> Signé : N. Frézet, pierre vieux, Jean Liotard, antoine Eymard, Mont-Rond maire
+> En marge : Joseph Liotard & Marianne Eynard
+
+Joseph Liotard, 26 ans, fils de Jacques et de Françoise Moulin, épouse Marianne Eynard, 23 ans, fille de François et de Jeanne Amiel. Jean Liotard et Antoine Eynard sont témoins et signent.
+
+Pourquoi il compte : Joseph est très probablement le frère de Jean : en 1823, un Joseph Liotard de 39 ans, « frère », déclare la mort de Jean. L'âge est exact. Les parents de Jean seraient donc Jacques Liotard et Françoise Moulin.
+
+Doutes : Vers la fin, l'acte appelle le marié « Jacques », par erreur. Antoine signe « Eymard ».
+
+Source : Archives départementales de la Drôme, Plan-de-Baix, 5 Mi 212/R11, vue 135, page de droite, puis vue 136, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/21gfpwqdxn4t/fbbd5a3d-0db1-4c41-934a-4c3b315bc0ad) et avancer jusqu'à la vue 135.
+
+### 30 mai 1810 : Naissance de Françoise Liotard
+
+Plan-de-Baix. Lecture sûre.
+
+> L'an mil huit cent dix & le treinte may pardevant nous maire officier de l'état civil de la commune du plandebaix canton de Crest nord departement de la drome est comparu Jean Liotard majeur cultivateur habitant au Plandebaix lequel nous a presenté un enfant du sexe feminin né le vingt neuf du present à six heures du matin de lui declarant et de Catherine Eynard son épouze auquel il a declaré vouloir donner le prenom de françoise. Lesdittes declarations & presentations faites en presence de Nicolas frezet & jean pierre Raillon majeurs habitans audit Lieu qui ont signé avec nous après lecture faite du present.
+> Signé : Jean Liotard, JP Raillon, N. Frézet, Mont-Rond maire
+> En marge : françoise Liotard
+
+Françoise Liotard est née la veille, 29 mai, à six heures du matin. Son père signe, avec l'instituteur Nicolas Frézet. Le maire est Monsieur de Montrond.
+
+Pourquoi il compte : Le maire signe « Mont-Rond » : c'est Paul Daniel Alexandre de Montrond, maire de 1803 à 1816.
+
+Source : Archives départementales de la Drôme, Plan-de-Baix, 5 Mi 212/R11, vue 128, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/21gfpwqdxn4t/cade3062-b7d9-420a-b99e-5a3aaadfd2c2) et avancer jusqu'à la vue 128.
+
 ### 29 novembre 1810 : Naissance de Jean Lombard
 
 Plan-de-Baix. Lecture sûre.
@@ -2589,6 +2691,22 @@ Justine naît à cinq heures du matin. Son père, Pierre Chazalet, la présente 
 Pourquoi il compte : L'acte prouve les parents de Justine. Il dit que le père ne sait pas signer, mais « Chazalet » figure au bas de la page.
 
 Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R12, vue 152, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/beafbbc6-aa7f-4b55-ac58-7a071d9dfb66) et avancer jusqu'à la vue 152.
+
+### 2 avril 1812 : Décès de Jacques Liotard
+
+Plan-de-Baix. Lecture bonne.
+
+> L'an mil huit cent douze & le deux avril, pardevant nous adjoint officier de l'état civil de la commune de plandebaix canton de crest, (Nord) département de la drôme. autorisé par Monsieur le Maire en son absence : est comparu françois Miel acompagné de Marc Raillon & pierre lombard tous majeurs habitans au plandebaix. lesquels nous ont déclaré que Jacques Liotard Beaupère dudit Miel est décédé au plandebaix le premier dudit à cinq heures après midy agé de soixante & dix huit ans. Les declarants ont signé avec nous le present acte après lecture faite.
+> Signé : f. miard, P. Lombard, Marc Raillon, Mathieu adjt
+> En marge : Jacques Liotard
+
+Jacques Liotard est mort la veille, à cinq heures du soir, à 78 ans. Son gendre François Miel le déclare.
+
+Pourquoi il compte : Sans doute le père de Joseph, et probablement celui de Jean. L'acte ne nomme pas sa femme.
+
+Doutes : Le gendre est écrit « Miel », mais signe « miard ».
+
+Source : Archives départementales de la Drôme, Plan-de-Baix, 5 Mi 212/R11, vue 180, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/21gfpwqdxn4t/936b39b8-be86-4bc3-839b-04e7bf14322f) et avancer jusqu'à la vue 180.
 
 ### 2 décembre 1813 : Naissance de Marie Bretouze
 
@@ -2712,6 +2830,22 @@ Pourquoi il compte : Il donne un frère, Antoine, né vers 1741.
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R5, vue 80, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/9rgf6js2bqt1/f4cde833-8b54-4b5c-81ff-10d494214d0c) et avancer jusqu'à la vue 80.
 
+### 10 novembre 1818 : Mariage de Joseph Bonnet et Marie Anne Jean
+
+Rochefourchat. Lecture bonne.
+
+> Ce jourdhuy dixieme Novembre mil huit cents dix huit, Pardevant nous Jean pierre Planel maire officier de l'état civil de la commune de Rochefourcha, canton de la Motte arrondissement de Dye, departement de la Drome, Sont comparus Joseph Bonnet natif de Bellegarde domicilié [icy] depuis trois ans cultivateur fils mineur et legitime à hipolite Bonnet habitant a Bellegarde icy present Et consentant Et à Madelaine [Parrat] d'une part ; Et Marie anne Jean fille mineure et legitime à deffunt Antoine Jean decedé dans cette commune depuis environ quinze ans et à vivante Jeanne Barnier icy presente et consentante, native et domiciliée ladite Marie anne Jean de cette commune d'autre part. lesquelles autorisées comme dessus nous ont requis de proceder au mariage projeté entreux dont les publication ont eu lieu dans cette commune la premiere le vingt cinq octobre dernier et la seconde le premier du courant les jours du dimanche à l'heure de midy pareilles publications ont eu lieu dans la commune de Belle garde les meme jour que dessus, ainsy qu'il conste du certificat delivré le jour d'avanthier par le maire de Bellegarde, Et attendu qu'il ny a aucune opposition au present, faisant droit à leur requisition, après avoir donné lecture de toutes les pieces produites à l'appuit du present et du chapitre six du titre du Code civil des françois intitulé du mariage, avons demandé aux futurs Epoux s'ils veulent se prendre pour mary et pour femme, chacun d'eux ayant repondu separement et affirmativement avons declaré au nom de la loy que Joseph Bonnet et Marie anne Jean, sont unis en mariage de quoy avons dressé acte en presence d'antoine Jean frere à la future, de pierre planel, françois Jean et David Bris tous les quatre majeurs cultivateurs et habitants de cette commune, que j'ay signé avec antoine Jean l'un des temoins après [en] avoir donné lecture non les futurs le pere au futur la mere à la future et les autres temoins pour etre illiterés ainsy qu'ils l'ont declaré.
+> Signé : Bonnet, antoine jean, planel maire
+> En marge : N° 3. Joseph Bonnet et marie anne Jean
+
+Joseph Bonnet, né à Bellegarde, vit à Rochefourchat depuis trois ans. Il épouse Marie Anne Jean, orpheline de père depuis une quinzaine d'années. Tous deux sont mineurs.
+
+Pourquoi il compte : Le registre de l'année tient en trois mariages. On appelle le village « Rochefourcha ».
+
+Doutes : Le nom de la mère du marié se lit « Parrat » ou « Passat ».
+
+Source : Archives départementales de la Drôme, Rochefourchat, 5 Mi 259/R4, vue 79, page de droite, puis vue 80, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/g54wmchvkjn8/b208f1a9-fe5e-4680-9bb5-9436761b0186) et avancer jusqu'à la vue 79.
+
 ### 25 septembre 1820 : Marie Magdeleine Bretouze épouse Jean Louis Évêque
 
 Livron-sur-Drôme. Lecture bonne.
@@ -2787,6 +2921,22 @@ Doutes : Le lien de parenté avec Mathieu n’est pas confirmé.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R12, vue 311, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/2e3f587f-fe9d-4611-9f33-1bbaf0141114) et avancer jusqu'à la vue 311.
 
+### 1er mars 1822 : Naissance de Marie Madeleine Bonnet
+
+Rochefourchat. Lecture bonne.
+
+> Ce jourdhuy premier mars mil huit cents vingt deux, [aux dix heures] du matin Pardevant nous Jean antoine gresse maire officier de l'état civil de la commune de Rochefourcha, canton de la motte arrondissement de Dye, departement de la Drome Est comparu Joseph Bonnet proprietaire habitant la commune de Rochefourcha, lequel nous à presenté un Enfant du sexe femenin né le jourdhier, de luy declarant Et de marie Madelaine Jean son Epouse auquel Il à declaré vouloir donner les prenoms de Marie Madelaine lesdittes declaration Et presentation faites En presence de François Jean oncle à l'Enfant Et de David Bris tous les deux proprietaires de cette commune Et ay dressé le present que j'ay signé non le declarant ny les temoins Illeterés ainsy qu'ils l'ont dit.
+> Signé : gresse Maire
+> En marge : Marie Madelaine Bonnet. N° 2
+
+Marie Madeleine Bonnet est née la veille, le 28 février. Son oncle François Jean est témoin. Seul le maire sait signer.
+
+Pourquoi il compte : Elle sera appelée Marie toute sa vie. Sa mère est dite « Marie Madelaine Jean » ici, « Marie Anne » à son mariage et « Marianne » en 1875.
+
+Doutes : L'heure est surchargée et se lit mal.
+
+Source : Archives départementales de la Drôme, Rochefourchat, 5 Mi 259/R4, vue 118, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/g54wmchvkjn8/c483f421-89b4-4a39-89cf-5b96543488f5) et avancer jusqu'à la vue 118.
+
 ### 25 janvier 1823 : Décès de Jean Liotard
 
 Gigors-et-Lozeron. Lecture sûre.
@@ -2831,6 +2981,21 @@ Doutes : 47 ans en 1823 le fait naître vers 1776, comme Jean Pierre né à La V
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 43, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc) et avancer jusqu'à la vue 43.
 
+### 7 juillet 1824 : Naissance de Jean Blache
+
+Eygluy-Escoulin. Lecture bonne.
+
+> L'an mil huit cent vingt quatre et le sept du moi de juillet a onze heure du matin par devant nous joseph pinat maire faisant les fonctions d'officier public de l'état civil de la commune d'Eygluy canton de saillans arrondissement de die département de la drôme est comparu sieur jean Mathieu Blache agé de trante huit ans cultivateur propriétaire demeurant dans la susditte commune d'Eygluy lequel nous a présenté un enfans du sexe masculin né le susdit jour a trois heure du matin de lui déclarant et de Catherine lombard son Epouse et auquel il a déclaré vouloir lui donner les prénoms de jean, les ditte déclarations et présentations faite en présence de sieur joseph duget agé de vingt six ans cultivateur demeurant dans la susditte commune d'Eygluy, et de sieur jean Louis Bouvat agé de trante un ans cultivateur demeurant a ensage commune d'ombleze et ont les temoins signé avec nous le présent acte de naissance après qu'il leur en a été fait lecture non le dit mathieu Blache père de l'enfans qui nous a déclaré ne savoir Ecrire de ce enquis et requis.
+> Signé : j l Bouvat, J Dujet, J. Pinat maire
+
+Jean Blache naît à trois heures du matin. Son père, 38 ans, est cultivateur et propriétaire à Eygluy. Il ne sait pas écrire.
+
+Pourquoi il compte : En 1854, à la naissance de sa fille, on lui donne 28 ans : il en a 30.
+
+Doutes : « Ensage », où vit un témoin, est un hameau d'Omblèze.
+
+Source : Archives départementales de la Drôme, Eygluy-Escoulin, 5 Mi 271/R7, vue 15, page de droite, puis vue 16, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/g7b2px5czvq1/2911ecf2-0176-48a0-b370-1f751d74adc6) et avancer jusqu'à la vue 15.
+
 ### 30 août 1824 : Jean Louis Perrier épouse Louise Peyrol
 
 Ourches. Lecture bonne.
@@ -2858,6 +3023,52 @@ Joseph meurt à 80 ans, à sept heures du matin, dans la maison n° 111, section
 Pourquoi il compte : L'acte prouve les parents de Joseph. « Mirabel » est peut-être Mirabel-et-Blacons, dans la Drôme : l'acte ne précise pas.
 
 Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R14, vue 43, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/l4zs291qdjgk/265249ab-85fd-4250-9f3b-5e3f652e33b7) et avancer jusqu'à la vue 43.
+
+### 19 septembre 1825 : Mariage de Jean Hugon et Marie Chastaing
+
+Montoison. Lecture bonne.
+
+> L'an mil huit cent vingt cinq et le dix neuf du mois de septembre pardevant nous Jacques vel Maire et officier de l'état civil de la commune de Montoison canton et municipalité de crest nord département de la drôme sont comparus Jean hugon né a Montoison le trente ventose an cinq de la République française cultivateur domicillié a Montoison, Majeur fils de jean hugon cultivateur domicillié a Montoison ici présent et consentant, et a defunte Marie gasquet decedée a Montoison le treize septembre mil huit cent dix huit et Demoiselle Marie chastand agée de vingt cinq ans journallière née et domicilliée a Montoison fille Majeure d'étienne chastand et de Marie Mourier tous cultivateurs domicilliés a Montoison ici présens et consentens, lesquels nous ont requis de procéder à la celebration du Mariage projeté entre eux et dont les publications ont été faites devant la principale porte de notre Maison commune savoir les dimanches vingt-un et vingt huit du Mois d'aout à dix heures du Matin, aucune opposition au dit Mariage ne nous ayant été signifié, faisant droit a leur requisition après avoir donné lecture de toutes les pièces ci dessus Mentionnées et du chapitre six du titre du code civil intitulé du Mariage avons demandé au futur époux et a la future épouse s'ils veulent se prendre pour Mari et pour femme, chacun d'eux ayant repondu séparement et affirmativement, declarons au nom de la loi que Jean hugon et Marie chastand sont unis par le Mariage, de tout quoi avons dressé acte en présence de laurent [poncet] agé de trente cinq ans secretaire de cette commune y domicillié, Jean pierre grattat agé de trente ans, Jean pierre charriere agé de trente cinq ans, et Jacques grattat agé de cinquante cinq ans ces trois derniers sont cultivateurs et domicilliés a Montoison lesquels dits temoins ne sont ni parens ni alliés a aucune des parties contractantes, lesquels après qu'il leur en a été aussi donné lecture, l'ont signé avec nous l'epoux et non les autres parties contractantes pour ne savoir de ce requis
+> Signé : J. Hugon, J. P. Charière, jean pierre gratard, gratot, [poncet], vel maire
+> En marge : N° 7. hugon jean et Marie chastand
+
+Jean Hugon, 28 ans, épouse Marie Chastaing, 25 ans, journalière. La mère du marié est morte en 1818. Le marié signe.
+
+Pourquoi il compte : Onze jours avant, dans le même registre, que le mariage de Marianne Chastaing. Aucun lien de parenté entre les deux mariées n'est dit.
+
+Doutes : Le nom de la mariée s'écrit « chastand » ; Chattaing en 1848.
+
+Source : Archives départementales de la Drôme, Montoison, 5 Mi 209/R5, vue 96, page de droite, puis vue 97. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/57e3239c-7e52-4255-9f88-480dd40694d5) et avancer jusqu'à la vue 96.
+
+### 30 septembre 1825 : Mariage de Jean Pierre Mazard et Marianne Chastaing
+
+Montoison. Lecture bonne.
+
+> L'an mil huit cent vingt cinq et le trente septembre pardevant nous jacques vel maire et officier de l'état civil de la commune de montoison canton et municipalité de crest (nord) département de la drome sont comparus jean Pierre Mazard cultivateur domicilié à montoison né audit lieu le dixneuf floréal an cinq de la republique française majeur fils d'antoine mazard et de marguerite sanial tous les deux cultivateurs ici présents et consentants domiciliés à montoison et demoiselle mariane [chattain] journalière domiciliée à montoison née audit montoison le treize octobre mil sept cent quatre vingt onze fille majeure à simon chattain cultivateur domicilié à montoison ici présent et consentant et à défunte marguerite Ravel décédée à montoison le cinq du mois d'avril mil huit cent dix sept lesquels nous ont requis de proceder à la célébration du mariage projetté entre eux et dont les publications ont été faites devant la principale porte de notre maison commune savoir les dimanches dix huit et vingt cinq du présent mois de septembre à dix heures du matin aucune oposition audit mariage ne nous ayant été signifiée fesant droit à leur requisition après avoir donné lecture de toutes les pièces cidessus mentionnées et du chapitre six du titre du code civil intitulé du mariage avons demandé au futur époux et à la future épouse s'ils veulent se prendre pour mari et pour femme chacun d'eux ayant repondu séparement et afirmativement déclarons au nom de la loi que jean pierre Mazard et marianne chattain sont unis par le mariage et aussitot lesdits époux ont déclaré qu'il est né d'eux deux enfants le premier enregistré sous le nom de marianne mazard née à montoison le neuf du mois de mai mil huit cent vingt et l'autre enregistré sous le nom de jean pierre mazard né à montoison le vingt six décembre mil huit cent vingt deux lesquels ils reconnaissent pour leur fils et fille de tout ce avons dressé acte en presence de sieur laurent poncet agé de trente cinq ans secretaire de cette commune y domicilié de jean jacques Roux agé de trente un an de françois Reymond fournier agé de vingt six ans tous les deux propriétaires domiciliés à Etoile et jean pierre gratot agé de trente ans cultivateur domicilié à montoison lesquels dits témoins ne sont ni parents ni aliés à aucune des parties contractantes lesquels après qu'il leur en a été aussi donné lecture l'ont signé avec nous le père de l'épouse et non les autres parties contractantes pour ne savoir de ce requis
+> Signé : simon Chastain, jean pierre gratard, Fournier, Roux, [poncet], vel maire
+> En marge : N° 9. Mazard jean Pierre et Marianne Chastand
+
+Jean Pierre Mazard, 28 ans, épouse Marianne Chastaing, 33 ans, journalière. Ils reconnaissent deux enfants déjà nés : Marianne, en 1820, et Jean Pierre, en 1822.
+
+Pourquoi il compte : Leur troisième enfant, Jean Joseph, naît le lendemain à deux heures du matin.
+
+Doutes : Le nom de la mariée s'écrit Chattain dans l'acte, Chastand en marge ; son père signe « simon Chastain ».
+
+Source : Archives départementales de la Drôme, Montoison, 5 Mi 209/R5, vue 98, page de droite, puis vue 99. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/2a48883c-4b83-4046-a3ae-7434739b482f) et avancer jusqu'à la vue 98.
+
+### 1er octobre 1825 : Naissance de Jean Joseph Mazard
+
+Montoison. Lecture bonne.
+
+> L'an mil huit cent vingt-cinq et le premier du mois d'octobre à huit heures du matin pardevant nous Jacques vel Maire et officier de l'état civil de la commune de Montoison canton de crest nord departement de la drôme est comparu jean pierre Mazard agé de trente ans cultivateur domicillié à Montoison lequel nous a présenté un enfant du sexe Masculin né le même jour à deux heures du Matin de lui declarant et de Marianne chastand son epouse et auquel il a declaré vouloir donner les prenoms de Jean Joseph les dites declaration et présentation faites en présence de laurent poncet agé de trente six ans secretaire de cette commune y domicillié antoine Michel agé de quarante six ans cultivateur domicillié à Montoison et ont les temoins signé avec nous le présent acte de naissance après qu'il leur en a été fait lecture et non le dit Mazard père pour ne savoir de ce requis
+> Signé : antoine michel, [poncet], vel maire
+> En marge : N° 18. Mazard Jean Joseph
+
+Jean Joseph Mazard naît à deux heures du matin. Son père le déclare à huit heures. Il ne sait pas signer.
+
+Pourquoi il compte : Ses parents se sont mariés la veille. L'acte donne 30 ans au père ; il en a 28, d'après sa date de naissance.
+
+Source : Archives départementales de la Drôme, Montoison, 5 Mi 209/R5, vue 80, page de droite, puis vue 81, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/t2zrjh639scn/4bb5a189-e3f9-47e1-8c6d-b8db37981d54) et avancer jusqu'à la vue 80.
 
 ### 17 février 1826 : Mort de François Bretouze, tailleur
 
@@ -3290,6 +3501,20 @@ Doutes : Le nom du propriétaire, [Dupin]. Les âges des parents sont trop bas.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R15, vue 227, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/c518b11b-ef9a-43a0-afb3-76711c7ca19f) et avancer jusqu'à la vue 227.
 
+### 17 août 1848 : Mariage de Jean Joseph Mazard et Rosalie Hugon
+
+Montoison. Lecture sûre.
+
+> L'an mil huit cent quarante-huit et le dix-sept du mois d'août à sept heures du soir, pardevant nous Joseph Morin, maire et officier de l'état civil de la commune de Montoison, canton de Crest-nord, département de la Drôme, sont comparus en la maison commune le citoyen Jean-Joseph Mazard, cultivateur, âgé de vingt-deux ans révolus, domicilié et né le premier octobre mil huit cent vingt-cinq à Montoison, fils majeur de Jean-pierre Mazard, cultivateur, domicilié à Upie et de Marianne Chattaing, décédée le quatorze avril mil huit cent trente-neuf à Upie, et la delle Rosalie Hugon, sans profession, âgée de dix-sept ans révolus, domiciliée et née le quatre mars mil huit cent trente-un à Montoison, fille mineure de Jean Hugon et de Marie Chattaing, cultivateurs, domiciliés dans cette commune, lesquels, assistés, le futur de son père, et la future de ses père et mère, à ce consentants et justifiant de leurs qualités, de leur position civile, et de l'accomplissement des formalités voulues par la loi, par la production des actes de naissance des futurs, de l'acte de décès de la mère du futur, du certificat constatant que les promesses de ce mariage ont été publiées dans la commune d'Upie, nous ont requis de procéder à la célébration du mariage projeté entr'eux, et dont les publications ont été faites devant la principale porte de notre maison commune les dimanches six et treize du courant à l'heure de midi, les mêmes publications ayant eu lieu suivant le certificat mentionné ci-dessus dans la commune d'Upie. Aucune opposition à ce mariage ne nous ayant signifiée, faisant droit à la réquisition des futurs époux, après avoir donné lecture des actes de naissance des futurs, de toutes les autres pièces ci-dessus relatées, lesquelles demeureront annexées au registre à déposer au greffe du tribunal et du chapitre VI du code civil intitulé des droits et des devoirs respectifs des époux, avons demandé à l'un et à l'autre s'ils veulent se prendre pour mari et pour femme, chacun d'eux ayant répondu séparément et affirmativement, déclarons, au nom de la loi, que Jean-Joseph Mazard et Rosalie Hugon sont unis en mariage. De tout quoi nous avons dressé acte sur le champ en présence des citoyens François Evêque, âgé de quarante-cinq ans, Etienne Darnier, âgé de quarante-quatre ans, tous les deux propriétaires, Alexandre Berard, âgé de soixante-huit ans marchand, François Bénistant, âgé de trente-sept ans, maréchal, tous les quatre domiciliés en cette commune, lesquels ont signé avec nous, le père de la future épouse, non les autres parties, qui ont déclaré ne le savoir, le présent acte après que lecture en a été faite.
+> Signé : J. Hugon, Darnier, Evêque, Benistant, Berard, Morin mre
+> En marge : N° 10. Mazard Jean Joseph et Rosalie Hugon
+
+Jean Joseph Mazard, 22 ans, épouse Rosalie Hugon, 17 ans, à sept heures du soir. La mère du marié est morte à Upie en 1839. Seul le père de la mariée sait signer.
+
+Pourquoi il compte : La République a cinq mois : l'acte dit « le citoyen » et « les citoyens ». Il donne les dates de naissance des deux époux et les noms de leurs quatre parents.
+
+Source : Archives départementales de la Drôme, Montoison, 5 Mi 209/R7, vue 145, page de droite, puis vue 146, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fmlzb18gcr96/e6fa74e5-9deb-43c5-be79-592a0246fe8d) et avancer jusqu'à la vue 145.
+
 ### 23 janvier 1849 : Naissance d'Amédée Perrier
 
 Ourches. Lecture bonne.
@@ -3453,6 +3678,22 @@ Louis, 25 ans, est domestique aux Basseaux. Marie Thérèse, 31 ans, vit à Blac
 Pourquoi il compte : L'acte prouve les parents des deux époux. Ceux de Louis sont aussi ceux de Victoire Bonnet : mêmes noms, mêmes dates de décès qu'à son mariage de 1843.
 
 Source : Archives départementales de la Drôme, Étoile-sur-Rhône, 2 Mi 852/R1, vue 430, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/616b0c6a-ed5f-44c9-89dd-13e31d174c96) et avancer jusqu'à la vue 430.
+
+### 5 avril 1855 : Décès de Catherine Lombard
+
+Eygluy-Escoulin. Lecture bonne.
+
+> L'an mil huit cent cinquante cinq et le cinq du mois d'avril a neuf heures du matin pardevant nous joseph pinat Maire officier de l'état civil de la commune d'Eygluy canton de saillans arrondissem[ent] de die département de la drôme ; sont comparus a la Mairie le sieu[r] jean Mathieu Blache agé de quarante deux ans fils de la décédé ; joseph andré pinat agé de quarante un ans, voisin de la décédé, tous [les] deux propriétaire cultivateur domicilié en cette commune ; lesquels nou[s ont] déclaré que catherine Lombard agée de soixante quatre ans cultivatri[ce] domicilière en cette commune veuve de defunt jean Mathieu Blache pro[priétaire] cultivateur domicilié en cette commune avant sont décès ; fille de defu[nt] Louis Lombard, et de defunte catherine grangon, tout les deux cultiva[teurs] domicilié en cette commune avant leur décès ; et décédé hier a quatr[e] heures du soir, dans la Maison du dit jean Mathieu Blache sont [fils] en cette commune ; et après nous être assuré du décès, nous avons dre[ssé] le présent acte que les déclarans ont signé avec nous après que lectur[e] en a été faite ;
+> Signé : pinat maire, blache, Pinat
+> En marge : N° 5. Lombard Catherine
+
+Catherine Lombard, 64 ans, veuve de Jean Mathieu Blache, est morte la veille à quatre heures du soir, chez son fils Jean Mathieu.
+
+Pourquoi il compte : Il remonte d'une génération chez les Lombard d'Eygluy.
+
+Doutes : Le bord de la page est coupé : la fin de chaque ligne est restituée entre crochets. La mère est écrite « grangon », sans doute Granjon, nom courant à Eygluy.
+
+Source : Archives départementales de la Drôme, Eygluy-Escoulin, 2 Mi 889/R1, vue 251, page de droite, puis vue 252, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/fad9adb8-ce70-40f2-bb65-5d3c55a00ea9) et avancer jusqu'à la vue 251.
 
 ### 16 janvier 1859 : Naissance de Louise Bonnet
 
@@ -3726,6 +3967,22 @@ Doutes : Louis aurait 34 ans, donc né vers 1841 : son mariage le dit né en 184
 
 Source : Archives départementales de l'Ardèche, Chanéac, NC 17099, vue 15, page de droite, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtaf86623b2f1559eb0/daogrp/0/15) et avancer jusqu'à la vue 15.
 
+### 25 novembre 1875 : Décès de Marie Bonnet, aux Taruelles
+
+Eygluy-Escoulin. Lecture bonne.
+
+> L'an mil huit cent soixante quinze et le vingt cinq du mois de Novembre à onze heures du matin pardevant nous Bouvat Jean Pierre fils maire officier de l'état-civil de la commune d'Eygluy, canton de Saillans, arrondissement de Die, département de la Drôme, sont comparus à la Mairie le sieur Blache Jean agé de cinquante un ans époux de la décédé et sieur Beiller Antoine agé de cinquante ans fermier de M. Roul instituteur, voisin de la décédé tous les deux propriétaires cultivateurs domicilié au quartier des [T]arruelles en cette commune d'Eygluy, lesquels ont déclaré que Marie Bonnet, agée de cinquante trois ans cultivatrice domiciliére au quartier des [T]arruelles à Eygluy époux de Blache Jean, fille legitime de Bonnet Joseph et de Marianne Jean tous les deux décédé à Rocheffourchat (Drôme) est décédé aujourd'hui a quatre heures du matin dans sa maison d'habitation au quartier sus énoncée et après nous être assuré du décès nous avons dressé le présent acte après qu'il a été fait lecture aux déclarant a été signé par nous maire, non les dits Blache Jean et Beiller Antoine qui ont tous déclaré ne savoir
+> Signé : Bouvat fils maire
+> En marge : N° 5. Bonnet Marie
+
+Marie Bonnet, 53 ans, est morte à quatre heures du matin, chez elle, au quartier des Taruelles. Ses parents sont morts à Rochefourchat.
+
+Pourquoi il compte : C'est cet acte qui mène à Rochefourchat, à vingt kilomètres au sud.
+
+Doutes : L'initiale du quartier se lit T ou C. Le cadastre d'Eygluy connaît « Taruelles », et rien qui ressemble à « Carruelles ».
+
+Source : Archives départementales de la Drôme, Eygluy-Escoulin, 4 E 5189, vue 6, page de droite, puis vue 7, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/1zpk34wj25gx/2a40ad7b-28f4-4749-9c0a-f516d20871c5) et avancer jusqu'à la vue 6.
+
 ### 4 décembre 1875 : Marie Bretouze, veuve, épouse Antoine Batarre
 
 Livron-sur-Drôme. Lecture bonne.
@@ -3909,6 +4166,22 @@ Pourquoi il compte : L'acte prouve les parents des deux époux. Ils sont cousins
 Doutes : Le nom de la mère de la mariée : Mar[c]. Elle signait Mas.
 
 Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 2 Mi 708/R2, vue 591, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/e2bde126-4587-434e-9b1b-2b6d54cebffd) et avancer jusqu'à la vue 591.
+
+### 11 septembre 1886 : Décès de Jean Blache
+
+Eygluy-Escoulin. Lecture bonne.
+
+> L'an mil huit cent quatre vingt six, et le onze du mois de septembre à neuf heures du matin, pardevant nous Joubert antoine, maire officier de l'état civil de la Commune d'Eygluy, canton de Saillans arrondissement de Dée, Département de la Drôme, sont comparus à la Mairie le sieur Blache Jean, [Narcisse], âgé de vingt huit ans, cultivateur, fils du décédé, et sieur Morin Mathieu, âgé de soixante un ans, cultivateur, tous les deux domiciliés à Eygluy, lesquels nous ont déclaré que Blache Jean, âgé de soixante deux ans, cultivateur né à Eygluy, fils de feu Blache Mathieu, et de défunte Catherine Lombard, tous les deux décédés dans la Commune d'Eygluy, veuf de Marie Bonnet, décédée également à Eygluy, est décédé hier dans sa maison d'habitation à Eygluy, à onze heures du soir. et après qu'il a été fait lecture aux déclarants nous avons dresser le présent acte qu'ils ont signer avec nous
+> Signé : Joubert, Morin, Blache
+> En marge : N° 4. Blache Jean
+
+Jean Blache, 62 ans, veuf de Marie Bonnet, est mort la veille chez lui, à onze heures du soir. Son fils Jean Narcisse le déclare et signe.
+
+Pourquoi il compte : L'acte écrit « Dée » pour Die.
+
+Doutes : Le second prénom du fils se lit « Narcisse », mal.
+
+Source : Archives départementales de la Drôme, Eygluy-Escoulin, 4 E 5189, vue 93, page de gauche puis droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/1zpk34wj25gx/d37abcd0-ad01-4415-8426-a3333df430dd) et avancer jusqu'à la vue 93.
 
 ### 10 septembre 1887 : Naissance de Marie Denise Perrier
 
@@ -4541,3 +4814,5 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | La Baume-Cornillane, 5 Mi 380/R17 | 5-35 | 1744-1754 (pasteur Vouland, parcouru en entier : pas de mariage de Jean Pierre de Boulliane et d'Anne Reynier repéré) |
 | La Baume-Cornillane, 5 Mi 380/R22 (4 E 394) | 5-76 | 1749-mai 1753 (pasteur Descours, parcouru : mariage non repéré. Reste la fin, après la vue 76) |
 | La Baume-Cornillane, undefined | 1-20, 96-101 | 1760-1764 (pasteur Marcel : actes du Diois et de la Drôme voisine, aucun de La Baume-Cornillane dans les pages lues) |
+| Rochefourchat, 5 Mi 259/R4 | 1-128 | 1813-1822 (parcouru en image réduite ; deux actes lus en entier) |
+| Plan-de-Baix, 5 Mi 212/R11 | 76-93, 113-136, 172-183 | 1807-1812 (années 1807, 1810 et décès de 1812, en image réduite ; quatre actes lus en entier) |

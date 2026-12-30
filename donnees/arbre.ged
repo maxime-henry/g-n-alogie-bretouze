@@ -811,15 +811,15 @@
 2 SURN Liotard
 1 SEX F
 1 REFN francoise-liotard-1810
-1 OCCU Ménagère
-2 DATE 1874
-2 SOUR mariage-1874-arthaud-blache
 1 BIRT
-2 DATE ABT 1810
+2 DATE 29 MAY 1810
 2 PLAC Plan-de-Baix, Drôme, Auvergne-Rhône-Alpes, France
 3 MAP
 4 LATI N44.8135
 4 LONG E5.1651
+1 OCCU Ménagère
+2 DATE 1874
+2 SOUR mariage-1874-arthaud-blache
 1 DEAT
 2 DATE 21 FEB 1880
 2 PLAC La Rivière, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
@@ -835,13 +835,30 @@
 1 SEX M
 1 REFN jean-blache
 1 BIRT
-2 DATE ABT 1826
+2 DATE 7 JUL 1824
+2 PLAC Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7895
+4 LONG E5.1954
+1 DEAT
+2 DATE 10 SEP 1886
+2 PLAC Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7895
+4 LONG E5.1954
 1 OCCU Cultivateur
 2 DATE 1854
 2 SOUR naissance-1854-blache
 1 OCCU Propriétaire
 2 DATE 1854
 2 SOUR naissance-1854-blache
+1 RESI
+2 DATE 25 NOV 1875
+2 PLAC Les Taruelles, Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8041
+4 LONG E5.2113
+1 FAMC @F406@
 1 FAMS @F17@
 0 @I34@ INDI
 1 NAME Marie /Bonnet/
@@ -849,14 +866,31 @@
 2 SURN Bonnet
 1 SEX F
 1 REFN marie-bonnet
+1 BIRT
+2 DATE 28 FEB 1822
+2 PLAC Rochefourchat, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.5979
+4 LONG E5.2472
+1 DEAT
+2 DATE 25 NOV 1875
+2 PLAC Les Taruelles, Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8041
+4 LONG E5.2113
 1 OCCU Cultivatrice
 2 DATE 1854
 2 SOUR naissance-1854-blache
 1 OCCU Ménagère
 2 DATE 1874
 2 SOUR mariage-1874-arthaud-blache
-1 BIRT
-2 DATE ABT 1822
+1 RESI
+2 DATE 25 NOV 1875
+2 PLAC Les Taruelles, Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8041
+4 LONG E5.2113
+1 FAMC @F408@
 1 FAMS @F17@
 0 @I35@ INDI
 1 NAME Joseph /Mazard/
@@ -864,9 +898,15 @@
 2 SURN Mazard
 1 SEX M
 1 REFN joseph-mazard-pere
+1 BIRT
+2 DATE 1 OCT 1825
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
 1 OCCU Cultivateur
-2 DATE 1851
-2 SOUR naissance-1851-joseph-mazard
+2 DATE 1848
+2 SOUR mariage-1848-mazard-hugon
 1 OCCU Propriétaire
 2 DATE 1873
 2 SOUR mariage-1873-mazard-bret
@@ -876,6 +916,7 @@
 3 MAP
 4 LATI N44.779
 4 LONG E4.9353
+1 FAMC @F400@
 1 FAMS @F18@
 0 @I36@ INDI
 1 NAME Rosalie /Hugon/
@@ -883,6 +924,12 @@
 2 SURN Hugon
 1 SEX F
 1 REFN rosalie-hugon
+1 BIRT
+2 DATE 4 MAR 1831
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
 1 OCCU Ménagère
 2 DATE 1851
 2 SOUR naissance-1851-joseph-mazard
@@ -898,6 +945,7 @@
 3 MAP
 4 LATI N44.779
 4 LONG E4.9353
+1 FAMC @F403@
 1 FAMS @F18@
 0 @I37@ INDI
 1 NAME Jean Frédéric /Bret/
@@ -993,8 +1041,8 @@
 2 DATE 25 JAN 1823
 2 PLAC Domaine Blache, Gigors-et-Lozeron, Drôme, Auvergne-Rhône-Alpes, France
 1 OCCU Cultivateur
-2 DATE 1823
-2 SOUR deces-1823-jean-liotard
+2 DATE 1810
+2 SOUR naissance-1810-francoise-liotard
 1 OCCU Fermier
 2 DATE 1823
 2 SOUR deces-1823-jean-liotard
@@ -2633,6 +2681,328 @@
 4 LATI N44.9303
 4 LONG E4.9231
 1 FAMC @F39@
+0 @I400@ INDI
+1 NAME Jean Pierre /Mazard/
+2 GIVN Jean Pierre
+2 SURN Mazard
+1 SEX M
+1 REFN jean-pierre-mazard-1797
+1 BIRT
+2 DATE 8 MAY 1797
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 OCCU Cultivateur
+2 DATE 1825
+2 SOUR mariage-1825-mazard-chastaing
+1 RESI
+2 DATE 17 AUG 1848
+2 PLAC Upie, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8042
+4 LONG E4.9785
+1 FAMC @F401@
+1 FAMS @F400@
+0 @I401@ INDI
+1 NAME Marianne /Chastaing/
+2 GIVN Marianne
+2 SURN Chastaing
+1 SEX F
+1 REFN marianne-chastaing-1791
+1 BIRT
+2 DATE 13 OCT 1791
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 DEAT
+2 DATE 14 APR 1839
+2 PLAC Upie, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8042
+4 LONG E4.9785
+1 OCCU Journalière
+2 DATE 1825
+2 SOUR mariage-1825-mazard-chastaing
+1 FAMC @F402@
+1 FAMS @F400@
+0 @I402@ INDI
+1 NAME Antoine /Mazard/
+2 GIVN Antoine
+2 SURN Mazard
+1 SEX M
+1 REFN antoine-mazard
+1 OCCU Cultivateur
+2 DATE 1825
+2 SOUR mariage-1825-mazard-chastaing
+1 FAMS @F401@
+0 @I403@ INDI
+1 NAME Marguerite /Sanial/
+2 GIVN Marguerite
+2 SURN Sanial
+1 SEX F
+1 REFN marguerite-sanial
+1 OCCU Cultivatrice
+2 DATE 1825
+2 SOUR mariage-1825-mazard-chastaing
+1 FAMS @F401@
+0 @I404@ INDI
+1 NAME Simon /Chastaing/
+2 GIVN Simon
+2 SURN Chastaing
+1 SEX M
+1 REFN simon-chastaing
+1 OCCU Cultivateur
+2 DATE 1825
+2 SOUR mariage-1825-mazard-chastaing
+1 FAMS @F402@
+0 @I405@ INDI
+1 NAME Marguerite /Ravel/
+2 GIVN Marguerite
+2 SURN Ravel
+1 SEX F
+1 REFN marguerite-ravel
+1 DEAT
+2 DATE 5 APR 1817
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 FAMS @F402@
+0 @I406@ INDI
+1 NAME Jean /Hugon/
+2 GIVN Jean
+2 SURN Hugon
+1 SEX M
+1 REFN jean-hugon-1797
+1 BIRT
+2 DATE 20 MAR 1797
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 OCCU Cultivateur
+2 DATE 1825
+2 SOUR mariage-1825-hugon-chastaing
+1 FAMC @F404@
+1 FAMS @F403@
+0 @I407@ INDI
+1 NAME Marie /Chastaing/
+2 GIVN Marie
+2 SURN Chastaing
+1 SEX F
+1 REFN marie-chastaing
+1 BIRT
+2 DATE ABT 1800
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 OCCU Journalière
+2 DATE 1825
+2 SOUR mariage-1825-hugon-chastaing
+1 OCCU Cultivatrice
+2 DATE 1848
+2 SOUR mariage-1848-mazard-hugon
+1 FAMC @F405@
+1 FAMS @F403@
+0 @I408@ INDI
+1 NAME Jean /Hugon/
+2 GIVN Jean
+2 SURN Hugon
+1 SEX M
+1 REFN jean-hugon-pere
+1 OCCU Cultivateur
+2 DATE 1825
+2 SOUR mariage-1825-hugon-chastaing
+1 FAMS @F404@
+0 @I409@ INDI
+1 NAME Marie /Gasquet/
+2 GIVN Marie
+2 SURN Gasquet
+1 SEX F
+1 REFN marie-gasquet
+1 DEAT
+2 DATE 13 SEP 1818
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+1 FAMS @F404@
+0 @I410@ INDI
+1 NAME Étienne /Chastaing/
+2 GIVN Étienne
+2 SURN Chastaing
+1 SEX M
+1 REFN etienne-chastaing
+1 OCCU Cultivateur
+2 DATE 1825
+2 SOUR mariage-1825-hugon-chastaing
+1 FAMS @F405@
+0 @I411@ INDI
+1 NAME Marie /Mourier/
+2 GIVN Marie
+2 SURN Mourier
+1 SEX F
+1 REFN marie-mourier
+1 OCCU Cultivatrice
+2 DATE 1825
+2 SOUR mariage-1825-hugon-chastaing
+1 FAMS @F405@
+0 @I412@ INDI
+1 NAME Jean Mathieu /Blache/
+2 GIVN Jean Mathieu
+2 SURN Blache
+1 SEX M
+1 REFN jean-mathieu-blache
+1 BIRT
+2 DATE ABT 1786
+1 DEAT
+2 DATE BEF 5 APR 1855
+2 PLAC Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7895
+4 LONG E5.1954
+1 OCCU Cultivateur
+2 DATE 1824
+2 SOUR naissance-1824-jean-blache
+1 OCCU Propriétaire
+2 DATE 1824
+2 SOUR naissance-1824-jean-blache
+1 FAMS @F406@
+0 @I413@ INDI
+1 NAME Catherine /Lombard/
+2 GIVN Catherine
+2 SURN Lombard
+1 SEX F
+1 REFN catherine-lombard
+1 BIRT
+2 DATE ABT 1791
+1 DEAT
+2 DATE 4 APR 1855
+2 PLAC Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7895
+4 LONG E5.1954
+1 OCCU Cultivatrice
+2 SOUR deces-1855-catherine-lombard
+1 FAMC @F407@
+1 FAMS @F406@
+0 @I414@ INDI
+1 NAME Louis /Lombard/
+2 GIVN Louis
+2 SURN Lombard
+1 SEX M
+1 REFN louis-lombard
+1 DEAT
+2 DATE BEF 5 APR 1855
+2 PLAC Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7895
+4 LONG E5.1954
+1 OCCU Cultivateur
+2 SOUR deces-1855-catherine-lombard
+1 FAMS @F407@
+0 @I415@ INDI
+1 NAME Catherine /Granjon/
+2 GIVN Catherine
+2 SURN Granjon
+1 SEX F
+1 REFN catherine-granjon
+1 DEAT
+2 DATE BEF 5 APR 1855
+2 PLAC Eygluy-Escoulin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7895
+4 LONG E5.1954
+1 OCCU Cultivatrice
+2 SOUR deces-1855-catherine-lombard
+1 FAMS @F407@
+0 @I416@ INDI
+1 NAME Joseph /Bonnet/
+2 GIVN Joseph
+2 SURN Bonnet
+1 SEX M
+1 REFN joseph-bonnet
+1 BIRT
+2 PLAC Bellegarde-en-Diois, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.538
+4 LONG E5.4274
+1 DEAT
+2 DATE BEF 25 NOV 1875
+2 PLAC Rochefourchat, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.5979
+4 LONG E5.2472
+1 OCCU Cultivateur
+2 DATE 1818
+2 SOUR mariage-1818-bonnet-jean
+1 OCCU Propriétaire
+2 DATE 1822
+2 SOUR naissance-1822-marie-madeleine-bonnet
+1 FAMC @F409@
+1 FAMS @F408@
+0 @I417@ INDI
+1 NAME Marie Anne /Jean/
+2 GIVN Marie Anne
+2 SURN Jean
+1 SEX F
+1 REFN marie-anne-jean
+1 BIRT
+2 PLAC Rochefourchat, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.5979
+4 LONG E5.2472
+1 DEAT
+2 DATE BEF 25 NOV 1875
+2 PLAC Rochefourchat, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.5979
+4 LONG E5.2472
+1 FAMC @F410@
+1 FAMS @F408@
+0 @I418@ INDI
+1 NAME Hippolyte /Bonnet/
+2 GIVN Hippolyte
+2 SURN Bonnet
+1 SEX M
+1 REFN hippolyte-bonnet
+1 RESI
+2 DATE 10 NOV 1818
+2 PLAC Bellegarde-en-Diois, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.538
+4 LONG E5.4274
+1 FAMS @F409@
+0 @I419@ INDI
+1 NAME Madeleine /Parrat/
+2 GIVN Madeleine
+2 SURN Parrat
+1 SEX F
+1 REFN madeleine-parrat
+1 FAMS @F409@
+0 @I420@ INDI
+1 NAME Antoine /Jean/
+2 GIVN Antoine
+2 SURN Jean
+1 SEX M
+1 REFN antoine-jean
+1 DEAT
+2 DATE ABT 1803
+2 PLAC Rochefourchat, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.5979
+4 LONG E5.2472
+1 FAMS @F410@
+0 @I421@ INDI
+1 NAME Jeanne /Barnier/
+2 GIVN Jeanne
+2 SURN Barnier
+1 SEX F
+1 REFN jeanne-barnier
+1 FAMS @F410@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -2783,6 +3153,12 @@
 1 HUSB @I35@
 1 WIFE @I36@
 1 CHIL @I29@
+1 MARR
+2 DATE 17 AUG 1848
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
 0 @F19@ FAM
 1 HUSB @I37@
 1 WIFE @I38@
@@ -3078,4 +3454,66 @@
 1 HUSB @I224@
 1 WIFE @I225@
 1 CHIL @I222@
+0 @F400@ FAM
+1 HUSB @I400@
+1 WIFE @I401@
+1 CHIL @I35@
+1 MARR
+2 DATE 30 SEP 1825
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+0 @F401@ FAM
+1 HUSB @I402@
+1 WIFE @I403@
+1 CHIL @I400@
+0 @F402@ FAM
+1 HUSB @I404@
+1 WIFE @I405@
+1 CHIL @I401@
+0 @F403@ FAM
+1 HUSB @I406@
+1 WIFE @I407@
+1 CHIL @I36@
+1 MARR
+2 DATE 19 SEP 1825
+2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7965
+4 LONG E4.9419
+0 @F404@ FAM
+1 HUSB @I408@
+1 WIFE @I409@
+1 CHIL @I406@
+0 @F405@ FAM
+1 HUSB @I410@
+1 WIFE @I411@
+1 CHIL @I407@
+0 @F406@ FAM
+1 HUSB @I412@
+1 WIFE @I413@
+1 CHIL @I33@
+0 @F407@ FAM
+1 HUSB @I414@
+1 WIFE @I415@
+1 CHIL @I413@
+0 @F408@ FAM
+1 HUSB @I416@
+1 WIFE @I417@
+1 CHIL @I34@
+1 MARR
+2 DATE 10 NOV 1818
+2 PLAC Rochefourchat, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.5979
+4 LONG E5.2472
+0 @F409@ FAM
+1 HUSB @I418@
+1 WIFE @I419@
+1 CHIL @I416@
+0 @F410@ FAM
+1 HUSB @I420@
+1 WIFE @I421@
+1 CHIL @I417@
 0 TRLR

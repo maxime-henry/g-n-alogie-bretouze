@@ -88,6 +88,24 @@
         "texte": "[[personne:pierre-arthaud-1800|Pierre Arthaud]] y naît le 1er janvier 1800, d'après un acte de notoriété. Son père André y est cultivateur."
       },
       {
+        "lieu": "plan-de-baix",
+        "annee": 1810,
+        "texte": "[[personne:francoise-liotard-1810|Françoise Liotard]] y naît. Elle épousera Pierre Arthaud, de la Rivière.",
+        "document": "naissance-1810-francoise-liotard"
+      },
+      {
+        "lieu": "rochefourchat",
+        "annee": 1822,
+        "texte": "[[personne:marie-bonnet|Marie Bonnet]] y naît. Mariée à Jean Blache, elle vivra à Eygluy.",
+        "document": "naissance-1822-marie-madeleine-bonnet"
+      },
+      {
+        "lieu": "montoison",
+        "annee": 1825,
+        "texte": "[[personne:joseph-mazard-pere|Jean Joseph Mazard]] y naît, le lendemain du mariage de ses parents.",
+        "document": "naissance-1825-jean-joseph-mazard"
+      },
+      {
         "lieu": "eygluy",
         "annee": 1874,
         "texte": "[[personne:jean-pierre-arthaud-1841|Jean Pierre]] y épouse Marie Émilie Blache en 1874. Le couple vit ensuite à la Rivière.",

@@ -1255,6 +1255,116 @@
       "actes": ["naissance-1917-fernand-bertrand"],
       "documents_de_la_page": ["naissance-1917-fernand-bertrand"],
       "confirme": false
+    },
+    {
+      "id": "joseph-mazard-pere",
+      "enfant": "joseph-mazard-pere",
+      "pere": "jean-pierre-mazard-1797",
+      "mere": "marianne-chastaing-1791",
+      "niveau": "prouvé",
+      "actes": ["mariage-1848-mazard-hugon", "naissance-1825-jean-joseph-mazard"],
+      "documents_de_la_page": ["mariage-1848-mazard-hugon", "naissance-1825-jean-joseph-mazard"],
+      "confirme": false
+    },
+    {
+      "id": "jean-pierre-mazard-1797",
+      "enfant": "jean-pierre-mazard-1797",
+      "pere": "antoine-mazard",
+      "mere": "marguerite-sanial",
+      "niveau": "prouvé",
+      "actes": ["mariage-1825-mazard-chastaing"],
+      "documents_de_la_page": ["mariage-1825-mazard-chastaing"],
+      "confirme": false
+    },
+    {
+      "id": "marianne-chastaing-1791",
+      "enfant": "marianne-chastaing-1791",
+      "pere": "simon-chastaing",
+      "mere": "marguerite-ravel",
+      "niveau": "prouvé",
+      "actes": ["mariage-1825-mazard-chastaing"],
+      "documents_de_la_page": ["mariage-1825-mazard-chastaing"],
+      "confirme": false
+    },
+    {
+      "id": "rosalie-hugon",
+      "enfant": "rosalie-hugon",
+      "pere": "jean-hugon-1797",
+      "mere": "marie-chastaing",
+      "niveau": "prouvé",
+      "actes": ["mariage-1848-mazard-hugon"],
+      "documents_de_la_page": ["mariage-1848-mazard-hugon"],
+      "confirme": false
+    },
+    {
+      "id": "jean-hugon-1797",
+      "enfant": "jean-hugon-1797",
+      "pere": "jean-hugon-pere",
+      "mere": "marie-gasquet",
+      "niveau": "prouvé",
+      "actes": ["mariage-1825-hugon-chastaing"],
+      "documents_de_la_page": ["mariage-1825-hugon-chastaing"],
+      "confirme": false
+    },
+    {
+      "id": "marie-chastaing",
+      "enfant": "marie-chastaing",
+      "pere": "etienne-chastaing",
+      "mere": "marie-mourier",
+      "niveau": "prouvé",
+      "actes": ["mariage-1825-hugon-chastaing"],
+      "documents_de_la_page": ["mariage-1825-hugon-chastaing"],
+      "confirme": false
+    },
+    {
+      "id": "jean-blache",
+      "enfant": "jean-blache",
+      "pere": "jean-mathieu-blache",
+      "mere": "catherine-lombard",
+      "niveau": "prouvé",
+      "actes": ["deces-1886-jean-blache", "naissance-1824-jean-blache"],
+      "documents_de_la_page": ["deces-1886-jean-blache", "naissance-1824-jean-blache"],
+      "confirme": false
+    },
+    {
+      "id": "catherine-lombard",
+      "enfant": "catherine-lombard",
+      "pere": "louis-lombard",
+      "mere": "catherine-granjon",
+      "niveau": "prouvé",
+      "actes": ["deces-1855-catherine-lombard"],
+      "documents_de_la_page": ["deces-1855-catherine-lombard"],
+      "confirme": false
+    },
+    {
+      "id": "marie-bonnet",
+      "enfant": "marie-bonnet",
+      "pere": "joseph-bonnet",
+      "mere": "marie-anne-jean",
+      "niveau": "prouvé",
+      "actes": ["deces-1875-marie-bonnet", "naissance-1822-marie-madeleine-bonnet"],
+      "documents_de_la_page": ["deces-1875-marie-bonnet", "naissance-1822-marie-madeleine-bonnet"],
+      "confirme": false
+    },
+    {
+      "id": "joseph-bonnet",
+      "enfant": "joseph-bonnet",
+      "pere": "hippolyte-bonnet",
+      "mere": "madeleine-parrat",
+      "niveau": "prouvé",
+      "actes": ["mariage-1818-bonnet-jean"],
+      "documents_de_la_page": ["mariage-1818-bonnet-jean"],
+      "confirme": false
+    },
+    {
+      "id": "marie-anne-jean",
+      "enfant": "marie-anne-jean",
+      "pere": "antoine-jean",
+      "mere": "jeanne-barnier",
+      "niveau": "prouvé",
+      "actes": ["mariage-1818-bonnet-jean"],
+      "documents_de_la_page": ["mariage-1818-bonnet-jean"],
+      "confirme": false
     }
   ],
   "rapprochements": [

@@ -6,7 +6,7 @@ import io, json, math, os, subprocess, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 
-ZOOM, LARGE, TUILES = 14, 1640, (6, 5)
+ZOOM, LARGE, TUILES = 14, 1640, (8, 6)
 FONDS = [  # id, nom, détail, montrée avant, couche, crédit, année, titre
     ('cassini', 'Cassini', 'XVIIIe', 1800, 'BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI', 'Carte : BnF, IGN', 1760, 'La carte de Cassini', 'XVIIIe siècle'),
     ('em', 'État-major', '1820-1866', 1900, 'GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40', 'Carte : IGN', 1850, 'La carte d’état-major', '1820-1866'),

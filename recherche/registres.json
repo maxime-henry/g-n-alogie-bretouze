@@ -936,6 +936,41 @@
       "commune": "La Baume-Cornillane",
       "lien": "https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46",
       "periode_affichee": "1760-1764"
+    },
+    "montoison-1823-1832": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Montoison",
+      "cote": "5 Mi 209/R5",
+      "lien": "https://archives.ladrome.fr/ark:/24626/t2zrjh639scn",
+      "periode_affichee": "1823-1832"
+    },
+    "montoison-1843-1852": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Montoison",
+      "cote": "5 Mi 209/R7",
+      "lien": "https://archives.ladrome.fr/ark:/24626/fmlzb18gcr96",
+      "periode_affichee": "1843-1852"
+    },
+    "eygluy-1823-1832": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Eygluy-Escoulin",
+      "cote": "5 Mi 271/R7",
+      "lien": "https://archives.ladrome.fr/ark:/24626/g7b2px5czvq1",
+      "periode_affichee": "1823-1832"
+    },
+    "eygluy-1875-1925": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Eygluy-Escoulin",
+      "cote": "4 E 5189",
+      "lien": "https://archives.ladrome.fr/ark:/24626/1zpk34wj25gx",
+      "periode_affichee": "1875-1925"
+    },
+    "rochefourchat-1813-1822": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Rochefourchat",
+      "cote": "5 Mi 259/R4",
+      "lien": "https://archives.ladrome.fr/ark:/24626/g54wmchvkjn8",
+      "periode_affichee": "1813-1822"
     }
   }
 }
