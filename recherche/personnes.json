@@ -1983,6 +1983,42 @@
       "variantes": ["Baselle Cesar (1808)"],
       "note": "Fils de Jean Marie et de Marguerite Boissier.",
       "actes": ["naissance-1808-basile-cesar-bretouze"]
+    },
+    {
+      "id": "brestouse-antoine-d1748",
+      "prenom": "Antoine",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1732",
+      "deces": "7 juin 1748, La Voulte-sur-Rhône",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": ["Brestouse (1748)"],
+      "note": "Fils de Pierre et de Françon [Cremiere].",
+      "actes": ["sepulture-1748-antoine-brestouse"]
+    },
+    {
+      "id": "brestouse-pierre",
+      "prenom": "Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "inconnue",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": ["Brestouse (1748)"],
+      "note": "Père d'Antoine. Lien avec Jean Bretouze, de Saint-Michel, inconnu.",
+      "actes": ["sepulture-1748-antoine-brestouse"]
+    },
+    {
+      "id": "cremiere-francon",
+      "prenom": "Françon",
+      "nom": "[Cremiere]",
+      "sexe": "F",
+      "naissance": "inconnue",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "Mère d'Antoine Brestouse.",
+      "actes": ["sepulture-1748-antoine-brestouse"]
     }
   ]
 }

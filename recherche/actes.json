@@ -410,6 +410,43 @@
       "filiations": []
     },
     {
+      "id": "sepulture-1748-antoine-brestouse",
+      "type": "sépulture",
+      "date": "1748-06-08",
+      "date_affichee": "8 juin 1748",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Sépulture d'Antoine Brestouse",
+      "personnes": [
+        { "role": "défunt", "personne": "brestouse-antoine-d1748" },
+        { "role": "père", "personne": "brestouse-pierre" },
+        { "role": "mère", "personne": "cremiere-francon" }
+      ],
+      "transcription": "L'an mil sept cens quarante huit et le huitieme juin a été enterré antoine fils legitime de pierre Brestouse et de françon [cremiere], decedé le jour precedent, agé denuiron seize ans, muni des sacremens, pns antoine [Beré] et claude mezen illes. enquis et requis. [Delicheres] vic. Boissin curé. En marge : mort d'antoine Brestouse",
+      "francais": "Antoine, fils de Pierre Brestouse et de Françon [Cremiere], meurt le 7 juin 1748, à environ 16 ans.",
+      "interet": "Une autre maison de Bretouze vit à La Voulte en 1748 : Pierre et Françon. Son lien avec Jean, de Saint-Michel, n'est pas connu. Un Claude Mezen est témoin : c'est le nom de Constance, mère de Louise Bastier.",
+      "doutes": ["Le nom de la mère, [cremiere], et celui du premier témoin sont à relire."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-bms-1747-1760",
+          "image": 29,
+          "page": "seule",
+          "rang": 9,
+          "lien": "https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/29"
+        },
+        {
+          "registre": "la-voulte-bms-1747-1760",
+          "image": 30,
+          "page": "seule",
+          "rang": 1,
+          "lien": "https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/30"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
       "id": "bapteme-1768-marie-louise-bastier",
       "type": "baptême",
       "date": "1768-11-29",
