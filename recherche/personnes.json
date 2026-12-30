@@ -2525,7 +2525,12 @@
       "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
       "variantes": [],
       "note": "Aînée de deux jumeaux. Dite « Thérèse Louise » au fichier de l'Insee : mêmes nom, date et commune de naissance.",
-      "actes": ["naissance-1914-rene-charras", "naissance-1917-therese-bertrand"]
+      "actes": [
+        "naissance-1914-rene-charras",
+        "naissance-1917-therese-bertrand",
+        "recensement-1931-clairac",
+        "recensement-1936-clairac"
+      ]
     },
     {
       "id": "charras-elie-auguste-1872",
@@ -2569,16 +2574,18 @@
       "nom": "Bertrand",
       "sexe": "M",
       "naissance": "30 juin 1888, Plaine de Clairac, Beaumont-lès-Valence",
-      "deces": null,
+      "deces": "13 mars 1919, quartier de la Plaine, Beaumont-lès-Valence",
       "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
       "variantes": [],
       "note": null,
       "actes": [
         "naissance-1887-marie-denise-perrier",
         "naissance-1888-louis-aime-bertrand",
+        "deces-1916-louis-bonnet",
         "mariage-1916-bertrand-perrier",
         "naissance-1917-therese-bertrand",
-        "naissance-1917-fernand-bertrand"
+        "naissance-1917-fernand-bertrand",
+        "deces-1919-louis-aime-bertrand"
       ]
     },
     {
@@ -2596,7 +2603,10 @@
         "naissance-1888-louis-aime-bertrand",
         "mariage-1916-bertrand-perrier",
         "naissance-1917-therese-bertrand",
-        "naissance-1917-fernand-bertrand"
+        "naissance-1917-fernand-bertrand",
+        "deces-1919-louis-aime-bertrand",
+        "recensement-1931-clairac",
+        "recensement-1936-clairac"
       ]
     },
     {
@@ -2974,7 +2984,9 @@
         "naissance-1860-fernand-bertrand",
         "mariage-1883-bertrand-bonnet",
         "naissance-1888-louis-aime-bertrand",
-        "mariage-1916-bertrand-perrier"
+        "mariage-1916-bertrand-perrier",
+        "deces-1919-louis-aime-bertrand",
+        "deces-1923-louise-bonnet"
       ]
     },
     {
@@ -2983,7 +2995,7 @@
       "nom": "Bonnet",
       "sexe": "F",
       "naissance": "16 janvier 1859, Plaine de Clairac, Beaumont-lès-Valence",
-      "deces": "après le 15 avril 1916",
+      "deces": "12 juin 1923, Clairac, Beaumont-lès-Valence",
       "lieux": [],
       "variantes": [],
       "note": null,
@@ -2991,7 +3003,9 @@
         "naissance-1859-louise-bonnet",
         "mariage-1883-bertrand-bonnet",
         "naissance-1888-louis-aime-bertrand",
-        "mariage-1916-bertrand-perrier"
+        "mariage-1916-bertrand-perrier",
+        "deces-1919-louis-aime-bertrand",
+        "deces-1923-louise-bonnet"
       ]
     },
     {
@@ -3126,7 +3140,8 @@
         "deces-1835-therese-jourdan",
         "deces-1839-jean-pierre-bonnet",
         "mariage-1843-bertrand-bonnet",
-        "mariage-1855-bonnet-mas"
+        "mariage-1855-bonnet-mas",
+        "deces-1916-louis-bonnet"
       ]
     },
     {
@@ -3143,7 +3158,8 @@
         "deces-1835-therese-jourdan",
         "deces-1839-jean-pierre-bonnet",
         "mariage-1843-bertrand-bonnet",
-        "mariage-1855-bonnet-mas"
+        "mariage-1855-bonnet-mas",
+        "deces-1916-louis-bonnet"
       ]
     },
     {
@@ -3176,7 +3192,7 @@
       "nom": "Bonnet",
       "sexe": "M",
       "naissance": "15 février 1829, Toulaud",
-      "deces": "après le 20 septembre 1883",
+      "deces": "2 avril 1916, Clairac, Beaumont-lès-Valence",
       "lieux": [],
       "variantes": [],
       "note": null,
@@ -3184,7 +3200,9 @@
         "mariage-1855-bonnet-mas",
         "naissance-1859-louise-bonnet",
         "deces-1871-therese-marc",
-        "mariage-1883-bertrand-bonnet"
+        "mariage-1883-bertrand-bonnet",
+        "deces-1916-louis-bonnet",
+        "deces-1923-louise-bonnet"
       ]
     },
     {
@@ -3202,7 +3220,9 @@
         "mariage-1855-bonnet-mas",
         "naissance-1859-louise-bonnet",
         "deces-1871-therese-marc",
-        "mariage-1883-bertrand-bonnet"
+        "mariage-1883-bertrand-bonnet",
+        "deces-1916-louis-bonnet",
+        "deces-1923-louise-bonnet"
       ]
     },
     {
@@ -3385,9 +3405,14 @@
       "naissance": "1er octobre 1917, Beaumont-lès-Valence",
       "deces": "15 octobre 2000, Valence (fichier des décès de l'Insee, acte n° 815)",
       "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
-      "variantes": [],
-      "note": "Jumeau de Thérèse. Marié à Beaumont le 20 mars 1943 : le décès de son épouse n'est pas établi, son nom n'est pas noté ici.",
-      "actes": ["naissance-1917-fernand-bertrand"]
+      "variantes": ["François (recensement de 1936)"],
+      "note": "Jumeau de Thérèse. Marié à Beaumont le 20 mars 1943 à Marguerite Madeleine Fraisse. Aucun métier trouvé.",
+      "actes": [
+        "naissance-1917-fernand-bertrand",
+        "naissance-1919-marguerite-fraisse",
+        "recensement-1931-clairac",
+        "recensement-1936-clairac"
+      ]
     },
     {
       "id": "jean-pierre-mazard-1797",
@@ -3676,6 +3701,18 @@
       "variantes": [],
       "note": "Hors de l'arbre : lien probable avec Jean Liotard.",
       "actes": ["deces-1812-jacques-liotard"]
+    },
+    {
+      "id": "fraisse-marguerite-1919",
+      "prenom": "Marguerite Madeleine",
+      "nom": "Fraisse",
+      "sexe": "F",
+      "naissance": "23 août 1919, les Granges, Beaumont-lès-Valence",
+      "deces": "5 janvier 2014, Bourg-lès-Valence (fichier des décès de l'Insee, acte n° 1)",
+      "lieux": [],
+      "variantes": [],
+      "note": "Fille d'Élie Fernand Fraisse et de Julie Pouyet. Épouse de Fernand Amédée Bertrand.",
+      "actes": ["naissance-1919-marguerite-fraisse"]
     }
   ]
 }

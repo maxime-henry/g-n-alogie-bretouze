@@ -971,6 +971,27 @@
       "cote": "5 Mi 259/R4",
       "lien": "https://archives.ladrome.fr/ark:/24626/g54wmchvkjn8",
       "periode_affichee": "1813-1822"
+    },
+    "beaumont-les-valence-1921-1926": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "4 E 4868",
+      "lien": "https://archives.ladrome.fr/ark:/24626/d9lpn1bt26z3",
+      "periode_affichee": "1921-1926"
+    },
+    "beaumont-les-valence-recensement-1931": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "6 M 190",
+      "lien": "https://archives.ladrome.fr/ark:/24626/x2k7dl5j0v4w",
+      "periode_affichee": "recensement de 1931"
+    },
+    "beaumont-les-valence-recensement-1936": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "6 M 190",
+      "lien": "https://archives.ladrome.fr/ark:/24626/dsh08kf6ljrw",
+      "periode_affichee": "recensement de 1936"
     }
   }
 }
