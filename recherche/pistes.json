@@ -399,20 +399,34 @@
       "question": "Qui sont les parents d'André Arthaud et d'Antoine Arthaud, père de Marguerite ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793.",
+      "reponse_actuelle": "André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793. Ajout du 30 décembre 2026 : André et Marguerite se marient à l'église de Gigors le 6 février 1787. Les parents d'André sont peut-être Jean Pierre Arthaud et Catherine Gautier : hypothèse à confirmer par le responsable, absente de l'arbre.",
       "candidats": [],
-      "indices_pour": [],
-      "indices_contre": [],
-      "actes_lus": ["deces-1816-andre-arthaud", "deces-1849-marguerite-arthaud"],
+      "indices_pour": [
+        "Antoine Arthaud, de la Rivière, environ 49 ans en février 1789, est leur fils. Le frère d'André, Antoine, a 75 ans en juillet 1816 : même année de naissance, à un an près, et même hameau.",
+        "En novembre 1787, le fils d'André a pour parrain un Antoine Arthaud et pour marraine Catherine Gautier."
+      ],
+      "indices_contre": [
+        "Aucun acte lu ne nomme les parents d'André. Plusieurs Antoine Arthaud vivent à Gigors à la même époque.",
+        "Catherine Gautier est dite défunte en février 1789, mais enterrée en avril 1790."
+      ],
+      "actes_lus": [
+        "deces-1816-andre-arthaud",
+        "deces-1849-marguerite-arthaud",
+        "mariage-1787-arthaud-arthaud",
+        "bapteme-1787-antoine-arthaud",
+        "mariage-1789-antoine-arthaud-teste",
+        "sepulture-1790-catherine-gautier"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Tables décennales de Gigors 1792-an X (Archives de la Drôme) pour le mariage d'André et Marguerite."
+          "texte": "Gigors, registre catholique : baptême d'André vers 1753 et d'Antoine vers 1740, mariage de Jean Pierre Arthaud et de Catherine Gautier avant 1740. Déjà lu en partie sans les trouver : vues 207 à 209 (décembre 1752 à août 1753) et 242 à 246 (juillet 1762 à avril 1764), haut de certaines pages non vu.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t"
         },
         {
-          "texte": "Registres paroissiaux de Gigors 1693-1792 (5 Mi 206/R1) : baptêmes vers 1753 et 1763, mariage vers 1790."
-        },
-        { "texte": "Déclarations protestantes de Gigors 1788-1789 (6 E 18)." }
+          "texte": "Gigors, 9 ventôse an 2 : décès d'une Marguerite Gautier (table décennale), peut-être la mère de Marguerite.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/v3nzlhtpmf09"
+        }
       ]
     },
     {
@@ -769,6 +783,46 @@
           "lien": "https://archives.ardeche.fr/ark:/39673/vta2390d90e62daae72/daogrp/0/1"
         },
         { "texte": "Royas et Saint-Laurent-du-Pape vers 1752, d'où viennent d'autres Bretouze." }
+      ]
+    },
+    {
+      "id": "cote-protestant",
+      "question": "La famille a-t-elle des ancêtres protestants ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "Pas prouvé pour un ancêtre direct. Des Arthaud de Gigors l'étaient : une veuve enterrée aux champs en 1784, un couple qui déclare son mariage en 1788. Leur lien avec André n'est pas établi. Détail : protestants.md.",
+      "candidats": [],
+      "indices_pour": [
+        "Même nom, même hameau de la Rivière.",
+        "La veuve protestante de 1784 a un neveu Antoine Arthaud : le frère d'André et le père de Marguerite s'appellent Antoine."
+      ],
+      "indices_contre": [
+        "André et Marguerite se marient à l'église en 1787, avant l'édit de tolérance, et y font baptiser leur fils.",
+        "Les actes Bretouze lus à La Voulte et à Saint-Laurent-du-Pape sont catholiques."
+      ],
+      "actes_lus": [
+        "sepulture-1784-marguerite-arthaud",
+        "declaration-1788-arthaud-chaix",
+        "mariage-1787-arthaud-arthaud",
+        "bapteme-1787-antoine-arthaud"
+      ],
+      "documents_de_la_page": ["sepulture-1784-marguerite-arthaud", "declaration-1788-arthaud-chaix"],
+      "prochaines_etapes": [
+        {
+          "texte": "Plan-de-Baix, registre du pasteur Reboul, 1766-1776, puis Armand, 1770-1778 : baptême de Jean Liotard vers 1778, mariage de ses parents, famille Eynard.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/xjg06mlwrv4p"
+        },
+        {
+          "texte": "Eygluy, registre du pasteur Reboul, 1767-1790 : familles Blache et Bonnet.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/2p351mnh6q0l"
+        },
+        {
+          "texte": "Mirmande, registre protestant de 1614 à 1684 : chercher des Courbier.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/j714txv25snm"
+        },
+        {
+          "texte": "Ardèche : Saint-Julien-Boutières, familles Bertrand et Plagnas, registres protestants à repérer."
+        }
       ]
     }
   ]

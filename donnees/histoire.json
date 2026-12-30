@@ -15,6 +15,14 @@
     "texte": "Il franchit la Drôme, sur la grande route de la vallée du Rhône."
   },
   {
+    "annee": 1787,
+    "date": "novembre 1787",
+    "region": "France",
+    "titre": "L'édit de tolérance",
+    "texte": "Louis XVI rend un état civil aux protestants. Ils peuvent déclarer naissances, mariages et décès sans passer par l'Église catholique.",
+    "familles": { "arthaud": "André et Marguerite viennent de se marier à l'église de Gigors." }
+  },
+  {
     "annee": 1789,
     "date": "14 juillet 1789",
     "region": "France",

@@ -2582,5 +2582,89 @@
       "lien": "https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/17"
     },
     "lieu": "la-voulte"
+  },
+  {
+    "id": "mariage-1787-arthaud-arthaud",
+    "genre": "acte",
+    "annee": 1787,
+    "date": "6 février 1787",
+    "titre": "Mariage d'André et de Marguerite Arthaud",
+    "personnes": ["andre-arthaud-1753", "marguerite-arthaud-1763"],
+    "texte": "Le sixieme fevrier mille sept cen quatrevingt sept la publication de[s] bancs faite par trois dimanches consecutifs sans empechement je soussigné [jean] gabriel [richaud] procuré de la parroisse de gigors ai begni conformement aux intentions de notre mere la sainte eglise le mariage d'andré arthaud de la riviere de gigors et d'honnete marguerite arthaud aussi de la riviere de gigors et ce du consentement de leurs plus proches parrent ici presents et en presence de jaque arthaud claude [blayn] tous deux de gigors et de francois vieux de la parroisse de [suse] temoins requis et signes les susdits epoux illiteres de ce enquis et requis\nSigné : jaque arthau[d], vieux, Blain, [richaud] procuré\nEn marge : mariage d'andré arthaud",
+    "aujourdhui": "Le vicaire de Gigors bénit le mariage d'André et de Marguerite, tous deux de la Rivière. Ils ne savent pas signer.",
+    "note": "Un mariage catholique, à l'église, neuf mois avant l'édit de tolérance. L'acte ne nomme pas les parents.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 322, page droite, puis vue 323, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 206/R1",
+      "vue": 322,
+      "page": "droite, puis vue 323, page gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/7c9a6b7d-617f-403c-9d76-8a1a511ec777"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "bapteme-1787-antoine-arthaud",
+    "genre": "acte",
+    "annee": 1787,
+    "date": "20 novembre 1787",
+    "titre": "Baptême d'Antoine Arthaud",
+    "personnes": ["andre-arthaud-1753", "marguerite-arthaud-1763"],
+    "texte": "ce vintieme novembre mille sept cent [quatre] vingt sept a etté baptisé dans l'eglise de gigor [antoine arth]... fils naturel et legitime d'andré artheau, et de margue[rite] artheau mariés du lieu de gigor, né le jour [precedent] ses parrains sont antoine artheau et cathe[rine] gautier, en presence d'antoine [chastel], et de [louis] [...] temoins illiteré de cet enquis et requis [champalbert] curé comis\nEn marge : B. d'antoine artheau",
+    "aujourdhui": "André et Marguerite font baptiser leur fils Antoine à l'église de Gigors. Parrain : Antoine Arthaud. Marraine : Catherine Gautier.",
+    "note": "Un enfant d'André et de Marguerite, inconnu jusqu'ici. La marraine Catherine Gautier est peut-être la mère d'André.",
+    "lecture": "difficile",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 326, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 206/R1",
+      "vue": 326,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/9ac862b9-36a2-4fe5-89bd-d783869b9035"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "sepulture-1784-marguerite-arthaud",
+    "genre": "acte",
+    "annee": 1784,
+    "date": "5 décembre 1784",
+    "titre": "Marguerite Arthaud, protestante, enterrée aux champs",
+    "personnes": [],
+    "texte": "le cinq xbre année mille sept cent quatre vingt quatre a ete enterrée aux champs, marguerite arthaud agée d'environs soixante dis ans veuve de jean claude arthaud residante au domaine de [trois pres] protestante : antoine arthaud son neveu de gigors m'a annoncé sa mort il est illiteré de ce enquis. Rouchon curé\nEn marge : Ent. de marguerite arthaud",
+    "aujourdhui": "Une veuve Arthaud d'environ 70 ans, protestante, est enterrée dans les champs et non au cimetière. Son neveu Antoine prévient le curé.",
+    "note": "La preuve que des Arthaud de Gigors étaient protestants. Le neveu Antoine peut être le frère d'André ou le père de Marguerite, mais rien ne le prouve.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 313, page droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 206/R1",
+      "vue": 313,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/40063b1e-53a6-4c69-a53b-d9ea640fab76"
+    },
+    "lieu": "riviere"
+  },
+  {
+    "id": "declaration-1788-arthaud-chaix",
+    "genre": "acte",
+    "annee": 1788,
+    "date": "29 novembre 1788",
+    "titre": "Pierre Arthaud et Catherine Chaix déclarent leur mariage",
+    "personnes": [],
+    "texte": "L'en mil sept cent quatre vingt huit et 29e 9bre par devant nous curé de gigors commissaire a cet effet, et en presence des temoins bas només se sont presentés pierre arthau[d] travailleur fils a feu jean, et de marie vincent, catherine chaix fille de jean chaix et de françoise [got], lesquels ont declaré que sans observer les formalités prescrittes par les loix de l'eglize, ils s'etoient unis conjugalem[en]t depuis l'année 1773 ainssi qu'ils conste par le contrat civil passé devant mt bouvet no[tai]re a crest que desirant acquerir pour eux touts les droits et privileges resultants des mariages legitimes ils nous ont fait lesdittes declarations conformement aux dispositions de l'edit du mois de 9bre 1787 de tout quoy ils nous ont requis acte que nous leurs avonts ottroyé pour leur servir et valoir a la forme du susdt edit, fait a gigors dans notre maison d'ab[itati]on en presence de sr pierre long mtre en chyrurgie de pierre alemant, sr michel gresse et de jean pierre deffaisse, temoins requis et signés et non les parties pour ne sçavoir de ce enquis et requis\nSigné : long, michel gresse, p allemand, j p deffaisses, [champalbert] curé\nEn marge : mariage de pierre arthaud et catherine chaix de riviere",
+    "aujourdhui": "Pierre et Catherine vivent mariés depuis 1773, sans l'Église. Grâce à l'édit de novembre 1787, ils font reconnaître leur union.",
+    "note": "Un couple Arthaud de la Rivière, le hameau de la famille, marié hors de l'Église. Aucun lien prouvé avec André.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Gigors-et-Lozeron, 6 E 18, vue 11, page gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "6 E 18",
+      "vue": 11,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3f4knr9mxgtv/67810887-a8ad-4046-8875-8d19eacbc5f1"
+    },
+    "lieu": "riviere"
   }
 ]

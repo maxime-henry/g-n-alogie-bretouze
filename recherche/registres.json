@@ -638,6 +638,20 @@
       "cote": "NC 2230",
       "lien": "https://archives.ardeche.fr/ark:/39673/vtaaf67121457ed1f59/daogrp/0/1",
       "periode_affichee": "1813-1822 (table des décès)"
+    },
+    "gigors-bms-1693-1792": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Gigors-et-Lozeron",
+      "cote": "5 Mi 206/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t",
+      "periode_affichee": "1693-1792 (paroisse catholique)"
+    },
+    "gigors-protestants-1788-1789": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Gigors-et-Lozeron",
+      "cote": "6 E 18",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3f4knr9mxgtv",
+      "periode_affichee": "1788-1789 (déclarations protestantes)"
     }
   }
 }
