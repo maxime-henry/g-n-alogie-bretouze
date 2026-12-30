@@ -151,12 +151,13 @@ Une photo sous licence Creative Commons a aussi `source.licence` (`nom`, `lien`)
 
 **`curiosites.json`**, la page « Curiosités » : ce que les registres ont de drôle ou d'étrange. Elle ne reprend pas les trouvailles de `vie.json`. Des `themes` (`[identifiant, nom]`) et des `curiosites` : `id`, `annee`, `date` (avec la paroisse), `titre`, `theme`, `qui` (« Voisins », « La famille »… : toujours le dire), `famille` (`true` pour le filtre), `personnes`, `note`, `image`, `page` (avec son `cadre`), `texte`, `aujourdhui` et `source`, comme pour un document. **Chaque curiosité a son `source.lien`, et une transcription** : `texte`, ou bien un lien `[[document:…]]` dans la note, dont le texte s'affiche alors sur la carte. `autour` ajoute un document d'archives ou un livre qui l'éclaire : `titre`, `date`, `texte`, `source`, et si possible `lien` et `image`.
 
-**La frise** a deux vues. « Vies » trace une ligne par ancêtre, de sa naissance à sa mort. Rien n'est à écrire : tout vient de l'arbre et de ce que `presence.js` en déduit.
+**La frise** a trois vues. « Communes » et « Dates » tracent une ligne par ancêtre, de sa naissance à sa mort. Rien n'est à écrire : tout vient de l'arbre et de ce que `presence.js` en déduit.
 
 - Les bandes sont les communes. Leur ordre et leurs écarts suivent au mieux les distances de la carte, mais une seule dimension ne peut pas toutes les respecter.
 - Toucher une ligne la détache. Seules restent les communes où cette personne a vécu, de la première à la dernière, serrées pour tenir toutes à l'écran, même au téléphone. Chacune dit à quelle distance elle est de celle où la personne a passé le plus d'années. Ses parents, conjoints et enfants gardent leur trait et leur nom là où ils ont partagé sa commune. Les autres habitants ne sont plus que des ombres, qu'on peut encore toucher.
 - Une ligne change de bande quand la personne change de commune. Au mariage, mari et femme se mettent côte à côte. Un trait fin relie un enfant à ses parents, en pointillé si le lien reste à prouver.
 - Trait plein : commune connue. Trait pâle : commune supposée. Pointillé : dates supposées. Le point de naissance et le rond de mort ne se dessinent que si l'année est exacte.
+- « Dates » donne un rang à chacun, de la naissance la plus ancienne à la plus récente, par siècle, avec son nom à côté.
 - Un ancêtre sans aucune date, ni par lui ni par ses proches, n'y est pas.
 
 « Faits » montre toutes les branches dans une seule colonne. Un filtre garde la lignée `focus`. Elle ajoute d'elle-même les naissances, mariages et décès des ancêtres, sauf ceux qu'`evenements.json` raconte déjà la même année.

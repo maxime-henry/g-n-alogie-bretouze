@@ -1,6 +1,7 @@
 /* La frise des vies : chaque ancêtre est une ligne, de sa naissance à sa mort. Les bandes sont les communes, rangées selon
    leurs distances : deux lignes proches sont deux vies proches. Toucher une ligne la détache : ses communes se resserrent pour
    tenir à l'écran, ses proches restent, les autres s'effacent derrière.
+   Rangées par date, les vies se suivent de la plus ancienne à la plus récente, une par rang, avec leur nom à côté.
    lignes.js donne les places, ce fichier dessine. */
 import { $, calme, etat, grand, largeur, placeLibre } from './outils.js';
 import { de, ecrit } from './texte.js';
@@ -13,6 +14,7 @@ const AXE = 44;           /* hauteur des années et de l'histoire, au-dessus des
 const MARGE = 178;        /* place des noms de communes, sur un grand écran */
 const LISIBLE = 13;       /* écart entre deux lignes, en pixels, à partir duquel chacune porte son nom */
 const SERRE = 1.7;        /* le plus petit écart entre deux lignes */
+const RANG_DATE = 19;     /* l'écart entre deux lignes, quand chacune a son rang et son nom */
 const AMPLE = 44;         /* le plus grand écart entre deux lignes, autour d'une personne */
 const OMBRE = 0.13;       /* ce qui reste de ceux qui ne sont pas de sa famille */
 const PRES = 14;          /* on touche une ligne à tant de pixels près */
@@ -21,7 +23,7 @@ const DUREE = 900;
 const LIVRE = '"Garamond du livre", Garamond, Georgia, serif', OUTIL = '-apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, "Segoe UI", Roboto, sans-serif';
 
 let section, scene, toile, ctx, main, lignes, plan, avant = null, depuis = 0, trame = 0, naissance = 0;
-let choisi = null, annee = null, survol = null, lignee = null, couleurs = {}, teintes, points = [];
+let parDate = false, choisi = null, annee = null, survol = null, lignee = null, couleurs = {}, teintes, points = [];
 
 const vie = id => etat.donnees.presence.vie(id);
 const personne = id => etat.donnees.personnes.get(id);
@@ -39,8 +41,8 @@ function cadre() {
 function mesure(range) {
   const c = cadre(), large = c.droite - c.gauche, haut = Math.max(120, c.bas - c.haut), v = range.centre && vie(range.centre);
   const etendue = v ? Math.max(24, v.a - v.de) + 10 : range.a - range.de + 6;
-  const an = v ? large / etendue : Math.max(large / etendue, grand.matches ? 0 : 3);
-  const rang = v ? Math.min(AMPLE, haut / (range.hauteur + 1)) : Math.max(haut / (range.hauteur + 1), SERRE);
+  const an = v || range.dates ? large / etendue : Math.max(large / etendue, grand.matches ? 0 : 3);
+  const rang = range.dates ? Math.max(haut / (range.hauteur + 1), RANG_DATE) : v ? Math.min(AMPLE, haut / (range.hauteur + 1)) : Math.max(haut / (range.hauteur + 1), SERRE);
   return { ...range, c, an, rang, x0: v ? v.de - 5 : range.de - 3 };
 }
 
@@ -53,7 +55,16 @@ const versY = (r, p = plan, v = main.vue) => v.y + (r + 0.5) * p.rang * v.s;
 function recadre(doux) {
   const c = cadre();
   avant = doux && !calme.matches && plan ? { plan, vue: { ...main.vue }, part: 1 } : null;
-  plan = mesure(lignes.range(choisi, grand.matches ? 0 : 1));
+  const y = parDate && plan?.dates ? (c.haut - main.vue.y) / main.vue.s : 0, tete = grand.matches ? 0 : 1;
+  plan = mesure(parDate ? lignes.parDate(tete) : lignes.range(choisi, tete));
+  if (parDate) {
+    /* Tout le temps tient en largeur ; on descend les années. La vie choisie vient au milieu. */
+    Object.assign(main.vue, { s: 1, x: c.gauche, y: c.haut });
+    if (choisi) main.va(0, (plan.rangs.get(lignes.troncons.get(choisi)[0]) + 0.5) * plan.rang, 1, c.gauche, (c.haut + c.bas) / 2, false);
+    else main.va(0, y, 1, c.gauche, c.haut, false);
+    depuis = performance.now();
+    return peint();
+  }
   /* Sur un téléphone, on voit d'abord l'époque la mieux connue. */
   const debut = !choisi && c0(plan.a + 3) > c.droite - c.gauche + 1 ? c0(1700) : 0;
   Object.assign(main.vue, { s: 1, x: c.gauche - debut, y: c.haut });
@@ -155,7 +166,7 @@ function dessine(maintenant) {
   };
   for (const id of ordre) dessineLien(id, X, Y, force(id), pas, W);
   for (const id of ordre) {
-    if (id === choisi) voile();
+    if (id === choisi && !plan.dates) voile();
     const ts = lignes.troncons.get(id).map(t => ({ t, ...Y(t) })).filter(x => x.y !== undefined);
     if (!ts.length || X(ts.at(-1).t.a) < c.gauche || X(ts[0].t.de) > W) continue;
     const f = force(id), w = rang(id) === 4 ? mix(epais, FORT) : rang(id) === 3 ? Math.max(4, epais) : eux ? (rang(id) ? 2 : 1.2) : rang(id) ? Math.max(2, epais) : epais;
@@ -164,7 +175,7 @@ function dessine(maintenant) {
     dessineVie(id, ts, X, f, w, rang(id) > 0);
     if (eux ? rang(id) : f > 0.3 || vif?.has(id)) noms.push({ id, ts, f, rang: rang(id) });
   }
-  if (!avant && ouverture >= 1) dessineNoms(noms, X, pas, c, W, H);
+  if (!avant && ouverture >= 1) (plan.dates ? dessineNomsACote : dessineNoms)(noms, X, pas, c, W, H);
   ctx.restore();
 
   dessineAxe(c, X, W, H);
@@ -296,6 +307,36 @@ function dessineNoms(liste, X, pas, c, W, H) {
   ctx.globalAlpha = 1;
 }
 
+/** Par date, chacun a son rang : le nom s'écrit après la ligne, ou avant elle s'il n'y a plus la place. */
+function dessineNomsACote(liste, X, pas, c, W, H) {
+  const droite = Math.min(W, c.droite) - 8, police = Math.min(17, Math.max(14, pas * 0.8));
+  ctx.textBaseline = 'middle';
+  ctx.lineJoin = 'round';
+  for (const { id, ts, rang, f } of liste) {
+    const { y } = ts[0], p = personne(id), v = vie(id), t = rang === 4 ? police + 2 : police;
+    if (y < c.haut - 4 || y > H) continue;
+    const l = largeur(p.nomComplet, `500 100px ${LIVRE}`) * t, annees = grand.matches ? p.dates : '';
+    const la = annees ? largeur(annees, `400 100px ${LIVRE}`) * (t - 1) + 8 : 0;
+    const apres = X(v.a) + 9, avantElle = X(v.de) - 9 - l - la;
+    const x = apres + l + la <= droite ? apres : avantElle >= c.gauche + 4 ? avantElle : Math.max(c.gauche + 6, Math.min(X(v.de) + 9, droite - l - la));
+    const mot = (texte, px, couleur, force) => {
+      ctx.globalAlpha = 1;
+      ctx.strokeStyle = couleurs['fond-2'];
+      ctx.lineWidth = 4;
+      ctx.strokeText(texte, px, y);
+      ctx.globalAlpha = force;
+      ctx.fillStyle = couleur;
+      ctx.fillText(texte, px, y);
+    };
+    ctx.font = `500 ${t}px ${LIVRE}`;
+    mot(p.nomComplet, x, couleurs.encre, Math.max(0.7, f));
+    if (!annees) continue;
+    ctx.font = `400 ${t - 1}px ${LIVRE}`;
+    mot(annees, x + l + 8, couleurs['encre-2'], Math.max(0.7, f));
+  }
+  ctx.globalAlpha = 1;
+}
+
 function dessineAxe(c, X, W, H) {
   ctx.fillStyle = couleurs.fond;
   ctx.fillRect(0, 0, W, c.haut - 4);
@@ -359,7 +400,7 @@ function dessineCommunes(c, e, H) {
   for (const b of [...plan.bandes].sort((x, y) => y.n - x.n)) {
     const haut = Math.max(versY(b.y0 - 0.5), c.haut), bas = Math.min(versY(b.y1 - 0.5), H - 10);
     if (bas < haut + 1) continue;
-    const y = large && choisi ? haut + (b.km >= 0.5 && bas - haut > 34 ? 18 : Math.min(12, (bas - haut) / 2)) : large ? Math.min((haut + bas) / 2, Math.max(haut + 10, H / 2 + c.haut / 2)) : haut + 9;
+    const y = large && choisi && !plan.dates ? haut + (b.km >= 0.5 && bas - haut > 34 ? 18 : Math.min(12, (bas - haut) / 2)) : large ? Math.min((haut + bas) / 2, Math.max(haut + 10, H / 2 + c.haut / 2)) : haut + 9;
     const nom = b.cle || 'Commune inconnue', km = b.km >= 0.5 ? longueur(b.km) : '';
     ctx.font = `500 ${corps}px ${OUTIL}`;
     const l = ctx.measureText(nom).width, tient = km && large && bas - haut > 34;
@@ -436,13 +477,15 @@ function bulle(p) {
 
 const CLES = [['nait', 'Naissance'], ['meurt', 'Mort'], ['suppose', 'Commune supposée'], ['pointille', 'Dates supposées']];
 
+const titreScene = () => `Une ligne par ancêtre, de sa naissance à sa mort, rangées par ${parDate ? 'date de naissance' : 'commune'}. Flèches pour se déplacer, plus et moins pour zoomer. « Faits » donne la même histoire en liste.`;
+
 export const vies = {
   prepare(el) {
     section = el;
     lignes = new Lignes([...etat.famille.sosas.keys()], etat.donnees);
     const grandes = teinteVies();
     [plan, avant, choisi, annee, survol, lignee] = [null, null, null, null, null, null];
-    el.innerHTML = `<div class="scene" tabindex="0" role="application" aria-label="Une ligne par ancêtre, de sa naissance à sa mort, rangées par commune. Flèches pour se déplacer, plus et moins pour zoomer. « Faits » donne la même histoire en liste."><canvas></canvas></div>
+    el.innerHTML = `<div class="scene" tabindex="0" role="application" aria-label="${titreScene()}"><canvas></canvas></div>
       <div class="cles-arbre cles-vies"><p>Né à</p>${grandes.map((nom, i) => `<p><i style="--c:var(--zone-${i + 1})"></i>${ecrit(nom)}</p>`).join('')}<p><i style="--c:var(--zone-autre)"></i>ailleurs</p>${CLES.map(([c, nom]) => `<p><i class="${c}"></i>${nom}</p>`).join('')}</div>
       <div class="bulle" hidden></div>`;
     scene = $('.scene', el);
@@ -452,7 +495,7 @@ export const vies = {
     main = geste(scene, {
       monde: () => plan ? monde() : [0, 0, 1, 1], min: () => 1, max: 14, couvre: true,
       haut: () => cadre().haut, bas: () => scene.clientHeight - cadre().bas, droite: () => scene.clientWidth - cadre().droite,
-      peint,
+      peint, defile: () => parDate,
       touche(cible, p) {
         const id = trouve(p), c = cadre();
         if (id) location.hash = `p-${id}`;
@@ -471,6 +514,15 @@ export const vies = {
     document.fonts?.load(`500 16px ${LIVRE}`).then(peint);
   },
   montre() { lisCouleurs(); recadre(false); },
+  /** Par commune, ou par date de naissance. Chaque ligne glisse à sa nouvelle place. */
+  trie(date) {
+    if (date === parDate) return;
+    parDate = date;
+    if (!scene) return;
+    scene.setAttribute('aria-label', titreScene());
+    lisCouleurs();
+    recadre(true);
+  },
   /** La lignée principale ressort, ou plus rien. */
   lignee(gens) { lignee = gens; peint(); },
   /** Une fiche s'ouvre ou se ferme. Celle d'une personne range tout le monde autour d'elle. */

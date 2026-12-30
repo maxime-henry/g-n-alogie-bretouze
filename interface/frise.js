@@ -1,4 +1,4 @@
-/* La frise, de deux façons. « Vies » : une ligne par ancêtre, dans vies.js. « Faits » : ce qui leur arrive et l'histoire autour d'eux, année par année, en une seule colonne. */
+/* La frise, de trois façons. « Communes » et « Dates » : une ligne par ancêtre, rangée par lieu ou par naissance, dans vies.js. « Faits » : ce qui leur arrive et l'histoire autour d'eux, année par année, en une seule colonne. */
 import { $, $$, etat, icone } from './outils.js';
 import { ecrit, enrichi } from './texte.js';
 import { litLieu } from './presence.js';
@@ -6,7 +6,7 @@ import { vies } from './vies.js';
 import { medaillon, nombre, ouvreExtrait } from './morceaux.js';
 
 const PAS = 5;   /* le pouls se compte de cinq en cinq ans */
-let vue = 'vies', faitsPrets = false, filtre = 'tout', lignes = [], enReglage = 0, derniere = null;
+let vue = 'communes', faitsPrets = false, filtre = 'tout', lignes = [], enReglage = 0, derniere = null;
 
 /** La lignée principale, celle dont la page porte le nom. */
 const focus = () => etat.famille.simples.find(f => f.id === etat.donnees.site.focus);
@@ -154,15 +154,15 @@ function prepareFaits(section) {
   };
 }
 
-/** Passe des vies aux faits, et retour. */
+/** Passe d'une façon à l'autre. */
 function passe(vers) {
-  const section = $('#v-frise');
+  const section = $('#v-frise'), avant = vue;
   vue = vers;
   $$('[data-vue]', section).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.vue === vue)));
-  $('.vies', section).hidden = vue !== 'vies';
+  $('.vies', section).hidden = vue === 'faits';
   $('.les-faits', section).hidden = vue !== 'faits';
-  $('[data-lignee]', section)?.toggleAttribute('hidden', vue !== 'vies');
-  if (vue === 'vies') vies.montre();
+  $('[data-lignee]', section)?.toggleAttribute('hidden', vue === 'faits');
+  if (vue !== 'faits') { if (avant === 'faits') vies.montre(); vies.trie(vue === 'dates'); }
   else if (!faitsPrets) { faitsPrets = true; prepareFaits($('.les-faits', section)); }
 }
 
@@ -171,7 +171,7 @@ export const frise = {
     faitsPrets = false;
     const f = focus();
     section.innerHTML = `<div class="vies"></div><div class="les-faits" hidden></div>
-      <div class="haut-de-vue"><div class="segments verre modes" role="group" aria-label="Façon de montrer la frise">${[['vies', 'Vies'], ['faits', 'Faits']].map(([cle, nom]) => `<button data-vue="${cle}" aria-pressed="${cle === 'vies'}">${nom}</button>`).join('')}</div>${f ? `<button class="bouton" data-lignee aria-pressed="false">${ecrit(f.nom)}</button>` : ''}</div>`;
+      <div class="haut-de-vue"><div class="segments verre modes" role="group" aria-label="Façon de montrer la frise">${[['communes', 'Communes'], ['dates', 'Dates'], ['faits', 'Faits']].map(([cle, nom]) => `<button data-vue="${cle}" aria-pressed="${cle === vue}">${nom}</button>`).join('')}</div>${f ? `<button class="bouton" data-lignee aria-pressed="false">${ecrit(f.nom)}</button>` : ''}</div>`;
     vies.prepare($('.vies', section));
     if (vue === 'faits') passe('faits');
     $('.haut-de-vue', section).onclick = e => {
@@ -184,8 +184,8 @@ export const frise = {
     };
   },
   /** Vrai quand la fiche doit laisser voir les lignes derrière elle. */
-  get enVies() { return vue === 'vies'; },
-  montre() { if (vue === 'vies') vies.montre(); },
-  fiche(genre, objet) { if (vue === 'vies' || !genre) vies.fiche(genre, objet); },
-  redimensionne() { if (vue === 'vies') vies.redimensionne(); },
+  get enVies() { return vue !== 'faits'; },
+  montre() { if (vue !== 'faits') vies.montre(); },
+  fiche(genre, objet) { if (vue !== 'faits' || !genre) vies.fiche(genre, objet); },
+  redimensionne() { if (vue !== 'faits') vies.redimensionne(); },
 };

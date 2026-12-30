@@ -10,6 +10,7 @@ const BREF = 2;       /* un passage plus court ne fait pas changer de bande */
 const COUPLE = 0.2;   /* mari et femme se rapprochent d'autant, en rangs */
 const ALENTOUR = 8;   /* années montrées avant et après la vie choisie */
 const AIR = 0.5;      /* entre deux communes d'une même vie, en rangs */
+const ROMAINS = { 15: 'XV', 16: 'XVI', 17: 'XVII', 18: 'XVIII', 19: 'XIX', 20: 'XX', 21: 'XXI' };
 const ETAGE = 1.6;    /* la bande la plus mince autour d'une personne */
 
 /** Une vie : ses tronçons { cle, de, a, morceaux: [{ de, a, sur }] }. `cle` est la commune, vide quand on ne la connaît pas. */
@@ -116,6 +117,25 @@ export class Lignes {
   range(centre = null, tete = 0) {
     if (!centre) return this.tout ??= this.#range(null, 0);
     return this.#range(centre, tete);
+  }
+
+  /** Une ligne pour chacun, du plus ancien au plus récent. Les bandes sont les siècles de naissance. `tete` : comme pour `range`. */
+  parDate(tete = 0) {
+    const rangs = new Map(), bandes = [], fins = this.ids.map(id => this.presence.vie(id).a);
+    let y = 0;
+    for (const id of this.ids) {
+      const v = this.presence.vie(id), siecle = Math.floor((v.de - 1) / 100) + 1;
+      if (bandes.at(-1)?.siecle !== siecle) {
+        if (bandes.length) y += AIR;
+        bandes.push({ siecle, cle: `Nés au ${ROMAINS[siecle] ?? siecle}e siècle`, y0: y, de: v.de, a: v.a, n: 0 });
+        y += tete;
+      }
+      const b = bandes.at(-1);
+      for (const t of this.troncons.get(id)) rangs.set(t, y + 0.5);
+      y += 1;
+      Object.assign(b, { y1: y, a: Math.max(b.a, v.a), n: b.n + 1 });
+    }
+    return { centre: null, dates: true, rangs, bandes, hauteur: y, de: this.presence.vie(this.ids[0]).de, a: Math.max(...fins) };
   }
 
   #range(centre, tete) {
