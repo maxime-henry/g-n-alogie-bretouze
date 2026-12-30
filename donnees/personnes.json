@@ -380,7 +380,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Dite Marie, née [[document:naissance-1838-jeanne-marie-louise|dans la maison]] de [[lieu:giton|Giton]]. Elle épouse [[document:mariage-1866-dumont-bretouze|Jean Antoine Dumont]] en 1866 puis [[document:mariage-1875-batarre-bretouze|Antoine Batarre]] en 1875. Elle meurt le [[document:deces-1879-marie|23 décembre 1879]], dix mois après son père.",
-    "autour": "Une veuve ne reste pas longtemps seule : il faut des bras et un revenu. Elle se remarie quatorze mois après la mort de son premier mari. Pour le Code civil, une veuve doit attendre dix mois."
+    "autour": "Elle se remarie quatorze mois après la mort de son premier mari. Pour le Code civil, une veuve doit attendre dix mois."
   },
   "jean-pierre-auguste-bretouze-1841": {
     "preuve": "acte",
@@ -392,7 +392,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Née au domaine de [[lieu:giton|Giton]], sous le prénom de [[document:naissance-1843-jeanne-victorine|Victorine]]. Elle épouse [[document:mariage-1867-parpaillon-bretouze|Louis Parpaillon]] en 1867. Les deux mariés ont 24 ans et sont voisins, à [[lieu:pommier|Pommier]]. Ni eux ni leurs quatre parents ne savent écrire.",
-    "autour": "Son mari échappe à l'armée grâce au tirage au sort : un numéro élevé, et l'on reste chez soi. Le système dure presque tout le siècle."
+    "autour": "Son mari échappe à l'armée grâce au tirage au sort : selon le numéro, on part ou l'on reste. Le système, né en 1818, dure jusqu'en 1905."
   },
   "nesida-bretouze-1850": {
     "preuve": "acte",
@@ -590,7 +590,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Fils de [[personne:martial-joseph-bretouze-1912|Martial]] et de [[personne:marie-arthaud|Marie Arthaud]], il naît à Montmeyran le 28 avril 1938. Il se marie à La Baume-Cornillane le [[document:mariage-1962-gilbert|10 mars 1962]], à seize heures, sans contrat. Il meurt à Valence le 11 décembre 2024, à 86 ans, d'après le fichier des décès de l'Insee (acte n° 1440) et un avis de décès paru à Crest.",
-    "autour": "Il a deux ans à l'armistice de juin 1940, six ans quand la Résistance fait sauter le pont de Livron, en août 1944. Il se marie huit jours avant les accords d'Évian, qui mettent fin à la guerre d'Algérie."
+    "autour": "Il a deux ans à l'armistice de juin 1940, six ans quand la Résistance fait sauter le pont de Livron, en août 1944. Il se marie huit jours avant les accords d'Évian, qui fixent le cessez-le-feu en Algérie."
   },
   "epouse-de-gilbert": {
     "datesAffichees": "dates non montrées",
@@ -668,13 +668,13 @@
     "vivant": false,
     "texte": "Il naît à [[lieu:plan-de-baix|Plan-de-Baix]] le [[document:naissance-1810-jean-lombard|29 novembre 1810]]. Il perd son père à cinq ans. Tisseur de toile à Upie, il épouse [[personne:henriette-giraud|Henriette Giraud]] à Montmeyran en [[document:mariage-1838-lombard-giraud|1838]]. Ils vivent au quartier des [[lieu:mourayes|Mourayes]], où il devient cultivateur. Présent au [[document:mariage-1862-lombard-valentin|mariage de son fils]] en 1862, il ne sait pas signer. Au mariage, son frère Joseph vient de Beaufort. Il meurt à Montmeyran avant 1898.",
     "aChercher": "Son décès à Montmeyran, entre 1862 et 1898.",
-    "autour": "Il tisse la toile à la main, chez lui ou chez un maître. Le métier recule au XIXe siècle devant les fabriques, et lui aussi revient à la terre."
+    "autour": "Il tisse la toile à la main, chez lui ou chez un maître. Lui aussi revient à la terre."
   },
   "henriette-giraud": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Née à La Baume-Cornillane le [[document:naissance-1811-henriette-giraud|22 mars 1811]], elle vit avec ses parents aux [[lieu:mourayes|Mourayes]], à Montmeyran, quand elle épouse [[personne:jean-lombard|Jean Lombard]] en [[document:mariage-1838-lombard-giraud|1838]]. Elle ne sait pas signer. Elle meurt à Montmeyran avant 1898.",
-    "autour": "Elle naît l'année de la grande comète de 1811, sous Napoléon. À son mariage, les jeunes époux s'installent dans le quartier de ses parents, où naît leur fils."
+    "autour": "Elle naît sous Napoléon, trois jours avant la découverte de la grande comète de 1811. Un astronome la repère le 25 mars depuis Viviers, en Ardèche. À son mariage, les jeunes époux s'installent dans le quartier de ses parents, où naît leur fils."
   },
   "louis-valentin": {
     "preuve": "acte",
@@ -794,7 +794,7 @@
     "vivant": false,
     "texte": "Dernier-né connu d'un épicier, il naît au quartier des Granges le [[document:naissance-1860-fernand-bertrand|18 novembre 1860]], à onze heures du soir. Il a dix ans à la mort de son père. Le [[document:mariage-1883-bertrand-bonnet|20 septembre 1883]], trois mois après avoir perdu sa mère, il épouse [[personne:louise-bonnet-1859|Louise Bonnet]], sa cousine germaine. La noce a lieu à huit heures du soir. Deux de ses frères sont témoins : Adrien, négociant, et Isaac, menuisier. Ils vivent à la Plaine de Clairac. Il est mort quand [[personne:louis-aime-bertrand-1888|Louis Aimé]] se marie, en 1916.",
     "aChercher": "Son décès, entre 1888 et 1916.",
-    "autour": "Son père meurt en avril 1871, l'année de la défaite et de la Commune. Le mariage entre cousins germains est légal et assez courant dans les campagnes. L'acte, lui, n'en dit rien."
+    "autour": "Son père meurt en avril 1871, l'année de la défaite et de la Commune. Le mariage entre cousins germains est permis par la loi. L'acte, lui, n'en dit rien."
   },
   "louise-bonnet-1859": {
     "preuve": "acte",
@@ -834,7 +834,7 @@
     "vivant": false,
     "texte": "Père de [[personne:joseph-bertrand-1795|Joseph]]. Cardeur de laine à Beaumont en [[document:naissance-1795-joseph-bertrand|1795]], il ne sait pas signer. Il est mort avant le [[document:mariage-1815-bertrand-jullien|mariage de son fils]], en 1815.",
     "aChercher": "Son mariage avec Catherine Delaye, avant 1795. Il n'est pas dans la table des mariages de Beaumont de 1792 à 1802.",
-    "autour": "Carder, c'est démêler la laine avant de la filer. Le métier se fait à la main, souvent en plus de la terre. Son fils naît en l'an III, au sortir de la Terreur."
+    "autour": "Carder, c'est démêler la laine avant de la filer. Son fils naît en l'an III, au sortir de la Terreur."
   },
   "catherine-delaye": {
     "preuve": "acte",
@@ -872,7 +872,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Père de [[personne:therese-jourdan-1790|Thérèse]]. Cultivateur à Saint-Péray, il est sans doute encore en vie à la [[document:deces-1835-therese-jourdan|mort de sa fille]], en 1835 : l'acte ne dit défunte que sa femme.",
-    "autour": "Saint-Péray est un pays de vigne, face à Valence. Il vit assez longtemps pour perdre sa fille, partie sur l'autre rive."
+    "autour": "Saint-Péray est un pays de vigne, face à Valence. Au XIXe siècle, son vin est au sommet de sa réputation. Il vit assez longtemps pour perdre sa fille, partie sur l'autre rive."
   },
   "marianne-maisonneuve": {
     "preuve": "acte",
@@ -884,7 +884,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Né à Toulaud, orphelin à dix ans, il est domestique aux Basseaux, à Étoile, quand il épouse [[personne:marie-therese-mas-1823|Thérèse Mas]] en [[document:mariage-1855-bonnet-mas|1855]]. Il s'installe à la Plaine de Clairac. Il est dit cultivateur, puis charron en [[document:mariage-1883-bertrand-bonnet|1883]]. Il ne sait pas signer. Il meurt à Clairac le [[document:deces-1916-louis-bonnet|2 avril 1916]], à 87 ans, treize jours avant le mariage de son petit-fils [[personne:louis-aime-bertrand-1888|Louis Aimé]]. Son petit-fils [[document:deces-1916-louis-bonnet|déclare sa mort]].",
-    "autour": "Il naît sous Charles X et meurt pendant la bataille de Verdun. Domestique, c'est alors un valet de ferme, logé et nourri. Il finit charron : il fabrique et répare les charrettes."
+    "autour": "Il naît sous Charles X et meurt pendant la bataille de Verdun. Domestique, c'est alors un valet de ferme. Il finit charron : il fabrique et répare les charrettes."
   },
   "marie-therese-mas-1823": {
     "preuve": "acte",
@@ -918,7 +918,7 @@
     "vivant": false,
     "texte": "Née à Alboussière, en Ardèche. On l'appelle Lydie à la [[document:naissance-1887-marie-denise-perrier|naissance de sa fille]], en 1887 : elle a 43 ans. Elle meurt aux Pouyets le [[document:deces-1913-adye-reynaud|21 juillet 1913]]. Son fils Adrien, qui tient un bureau de tabac à Cairanne, dans le Vaucluse, vient déclarer le décès.",
     "aChercher": "Son acte de naissance, à Alboussière.",
-    "autour": "Elle vient d'Alboussière, sur le plateau ardéchois : encore une famille qui passe le Rhône. Elle meurt un an avant la guerre. Son fils tient un bureau de tabac : c'est l'État qui accorde ces places."
+    "autour": "Elle vient d'Alboussière, sur le plateau ardéchois : encore une famille qui passe le Rhône. Elle meurt un an avant la guerre. Son fils tient un bureau de tabac."
   },
   "jean-louis-perrier-1796": {
     "preuve": "acte",

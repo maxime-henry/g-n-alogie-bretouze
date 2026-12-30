@@ -141,5 +141,25 @@ Sources du champ `autour` de `donnees/personnes.json`, en plus de celles du haut
 | Grippe espagnole : troisième vague en 1919, jeunes adultes très touchés | [Vie publique](https://www.vie-publique.fr/parole-dexpert/273617-cetait-en-1918-lepidemie-de-grippe-espagnole) |
 | Combovin : 686 habitants en 1872, 527 en 1896, 323 en 1936 | [Geneawiki](https://fr.geneawiki.com/wiki/26100_-_Combovin) |
 | La Baume-Cornillane : quinze morts en 1914-1918 ; un jeune homme abattu le 6 mars 1944, un cultivateur mortellement blessé à l'été 1944 | [Geneawiki](https://fr.geneawiki.com/wiki/26032_-_La_Baume-Cornillane_-_Morts_aux_guerres) |
+| Décadi, jour de repos du calendrier républicain ; calendrier aboli le 1er janvier 1806 | [World History Encyclopedia](https://www.worldhistory.org/trans/fr/1-21125/calendrier-republicain/) |
+| Directoire, 26 octobre 1795 au 9 novembre 1799 | [Larousse](https://www.larousse.fr/encyclopedie/divers/Directoire/116603) |
+| Loi du 18 germinal an X (8 avril 1802), qui organise aussi le culte protestant | [Université de Perpignan](https://mjp.univ-perp.fr/france/1801concordat.htm) |
+| Consulat à vie, 2 août 1802 | [Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/chronologies/du-consulat-a-vie-a-lempire-hereditaire-1802-1804/) |
+| Code civil de 1804 : femme mariée dès 15 ans (art. 144), actes respectueux (151, 152), dix mois d'attente pour une veuve (228) | [Wikisource, titre V](https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Livre_I,_Titre_V) |
+| Code civil de 1804 : « La recherche de la paternité est interdite » (art. 340) | [Wikisource, titre VII](https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Livre_I,_Titre_VII) |
+| Austerlitz, 2 décembre 1805 | [World History Encyclopedia](https://www.worldhistory.org/trans/fr/2-2253/bataille-dausterlitz/) |
+| Grande comète de 1811, découverte le 25 mars par Honoré Flaugergues à Viviers (Ardèche), visible à l'œil nu environ 260 jours | Wikipédia en anglais : [la comète](https://en.wikipedia.org/wiki/Great_Comet_of_1811), [Flaugergues](https://en.wikipedia.org/wiki/Honor%C3%A9_Flaugergues) |
+| Retour de Napoléon : débarquement le 1er mars 1815, Grenoble le 7 au soir | [Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/chronologies/fevrier-juillet-pendant-les-cent-jours/), [Hérodote](https://www.herodote.net/1er_mars_1815-evenement-18150301.php) |
+| Divorce aboli le 8 mai 1816, rétabli le 27 juillet 1884 | [Ministère de la Justice](https://www.justice.gouv.fr/actualites/actualite/quand-divorce-etait-interdit-1816-1884) |
+| Tirage au sort pour l'armée : loi de 1818, supprimé par la loi du 21 mars 1905 | [Académie d'Orléans-Tours](https://pedagogie.ac-orleans-tours.fr/documents/pdf/la_conscription.pdf) |
+| Charles X sacré le 29 mai 1825 | [Fondation Napoléon](https://www.napoleon.org/magazine/livres/le-sacre-de-charles-x-les-derniers-feux-des-bourbons/) |
+| Vin de Saint-Péray au sommet de sa réputation au XIXe siècle | [Wikipédia en anglais](https://en.wikipedia.org/wiki/Saint-P%C3%A9ray_AOC) |
+| Bataille de Verdun, février à décembre 1916 | [Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Verdun/148592) |
+| Traité de Versailles, 28 juin 1919 | [Vie publique](https://www.vie-publique.fr/parole-dexpert/271319-il-y-cent-ans-le-traite-de-versailles-etait-signe) |
+| Zone libre envahie le 11 novembre 1942 | [Wikipédia en anglais](https://en.wikipedia.org/wiki/Zone_libre) |
+| Vote des femmes : ordonnance du 21 avril 1944, premier vote le 29 avril 1945 | [Éduscol](https://eduscol.education.gouv.fr/6594/le-29-avril-1945-les-francaises-votent) |
+| Accords d'Évian signés le 18 mars 1962, cessez-le-feu le 19 | [Vie publique](https://www.vie-publique.fr/parole-dexpert/284385-cetait-le-18-mars-1962-la-signature-des-accords-devian) |
 
-**Pas encore recoupés**, écrits de mémoire comme faits d'histoire générale : grande comète de 1811, Austerlitz, consulat à vie de 1802, loi de 1802 sur les cultes, retour de Napoléon (1er mars 1815, Grenoble le 7), divorce supprimé en 1816 et rétabli en 1884, délai de dix mois pour les veuves, âge de 15 ans et recherche de paternité dans le Code civil, bataille de Verdun, traité de Versailles, vote des femmes (ordonnance d'avril 1944, premier vote en avril 1945), occupation totale en novembre 1942, accords d'Évian.
+**Retiré des fiches, faute de source lue** : l'État accorde les bureaux de tabac ; le tissage à la main recule devant les fabriques ; les mariages entre cousins germains sont courants à la campagne ; le valet de ferme est logé et nourri ; on carde souvent en plus de la terre ; une veuve se remarie vite par besoin de bras et d'un revenu ; un numéro élevé au tirage au sort évite l'armée. Ces phrases ne sont pas démenties : elles peuvent revenir avec une source.
+
+**Corrigé** : les accords d'Évian fixent le cessez-le-feu, la fiche de Gilbert disait qu'ils mettent fin à la guerre d'Algérie.
