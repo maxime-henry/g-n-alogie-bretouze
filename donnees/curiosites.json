@@ -250,6 +250,21 @@
         "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 289, page de gauche",
         "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8a6d67dc-cd7c-406b-bf75-4f45033d737c"
       }
+    },
+    {
+      "id": "temoins-1769",
+      "annee": 1769,
+      "date": "24 janvier 1769, La Voulte",
+      "titre": "Trois mariages, un seigneur pour témoin",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["mathieu-bretouze", "jean-bretouze-d1779"],
+      "note": "[[personne:mathieu-bretouze|Mathieu Bretouze]], son frère Pierre et sa sœur Catherine se marient le même jour. Les mêmes témoins signent les trois actes : Gilbert Molière de Vienne, dit « seigneur », un médecin de la faculté de Montpellier, un notaire royal et un bourgeois. Mathieu est laboureur, Pierre travailleur de terre, et ni l'un ni l'autre ne signe. Rien ne dit que ces notables étaient parents de la famille. Les actes en entier : [[document:mariage-1769-bretouze-usson|Mathieu]], [[document:mariages-1769-catherine-pierre|Catherine et Pierre]].",
+      "source": {
+        "texte": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vues 179 à 181",
+        "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180"
+      }
     }
   ]
 }
