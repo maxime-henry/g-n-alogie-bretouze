@@ -1245,6 +1245,16 @@
       "actes": ["naissance-1887-marie-denise-perrier", "mariage-1916-bertrand-perrier"],
       "documents_de_la_page": ["naissance-1887-marie-denise-perrier", "mariage-1916-bertrand-perrier"],
       "confirme": false
+    },
+    {
+      "id": "bertrand-fernand-1917",
+      "enfant": "bertrand-fernand-1917",
+      "pere": "bertrand-louis-aime-1888",
+      "mere": "perrier-marie-denise-1887",
+      "niveau": "prouvé",
+      "actes": ["naissance-1917-fernand-bertrand"],
+      "documents_de_la_page": ["naissance-1917-fernand-bertrand"],
+      "confirme": false
     }
   ],
   "rapprochements": [
