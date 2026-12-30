@@ -333,17 +333,6 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Faure peut être un nom courant dans le pays : à vérifier.
 - Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable.
 
-**Jean Annet Bretouze, mort en 1772, est-il un fils de Jean Bretouze et de Marianne Malaval ?** (probable)
-
-- Pour : Baptême du 24 février 1745 à La Voulte : Jean Annet, fils de Jean Bretouse et de Marianne Malaval. Mort en décembre 1772 à environ 27 ans : l'âge est exact.
-- Pour : Le parrain de Jean Marie, en 1772, est « jean bretouze Son grand pere » : le père de Jean Annet s'appelle donc Jean et vit encore.
-- Pour : Jean, de Saint-Michel, vit à La Voulte et meurt en 1779. Aucun autre Jean Bretouze de cet âge n'est connu dans la paroisse.
-- Pour : Né vers 1745, Jean Annet a l'âge d'être un des derniers enfants du couple marié en 1728.
-- Pour : Ce grand-père ne sait pas signer.
-- Contre : Aucun acte ne dit que le Jean Annet baptisé en 1745 est celui mort en 1772 ; mais le nom, la paroisse, l'âge et le grand-père Jean concordent.
-- Contre : Son mariage n'est pas trouvé. (Avant le 30 décembre 2026, son baptême ne l'était pas non plus.)
-- Jean Annet est le frère de Mathieu, et Jean Marie, le tailleur, le cousin germain de Pierre. Le responsable a choisi le 30 décembre 2026 d'attendre une preuve ; la preuve est trouvée le même jour. En attente de son accord pour l'arbre.
-
 **Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?** (piste)
 
 - Pour : Mêmes parents.
@@ -411,6 +400,17 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Louis a pu se marier deux fois, avec deux sœurs, dans une commune pas encore cherchée.
 - Contre : Aucun acte ne porte les deux prénoms ensemble. Rose Virginie a pu mourir ailleurs qu'à Chanéac.
 - Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin : lien confirmé par le responsable le 30 décembre 2026.
+
+**Jean Annet Bretouze, mort en 1772, est-il un fils de Jean Bretouze et de Marianne Malaval ?** (prouvé, confirmé le 30 décembre 2026)
+
+- Pour : Baptême du 24 février 1745 à La Voulte : Jean Annet, fils de Jean Bretouse et de Marianne Malaval. Mort en décembre 1772 à environ 27 ans : l'âge est exact.
+- Pour : Le parrain de Jean Marie, en 1772, est « jean bretouze Son grand pere » : le père de Jean Annet s'appelle donc Jean et vit encore.
+- Pour : Jean, de Saint-Michel, vit à La Voulte et meurt en 1779. Aucun autre Jean Bretouze de cet âge n'est connu dans la paroisse.
+- Pour : Né vers 1745, Jean Annet a l'âge d'être un des derniers enfants du couple marié en 1728.
+- Pour : Ce grand-père ne sait pas signer.
+- Contre : Aucun acte ne dit que le Jean Annet baptisé en 1745 est celui mort en 1772 ; mais le nom, la paroisse, l'âge et le grand-père Jean concordent.
+- Contre : Son mariage n'est pas trouvé. (Avant le 30 décembre 2026, son baptême ne l'était pas non plus.)
+- Jean Annet est le frère de Mathieu, et Jean Marie, le tailleur, le cousin germain de Pierre. Ajout à l'arbre accepté par le responsable le 30 décembre 2026, après la lecture du baptême de 1745.
 
 ## Les pistes et la suite
 
@@ -1083,7 +1083,7 @@ La Voulte-sur-Rhône. Lecture bonne.
 
 Jean Annet Bretouze meurt le 4 décembre 1772 à La Voulte, à environ 27 ans.
 
-Pourquoi il compte : Son fils Jean Marie a dix-sept jours. Né vers 1745, il a l'âge d'être un fils de Jean Bretouze et de Marianne Malaval, mariés en 1728.
+Pourquoi il compte : Son fils Jean Marie a dix-sept jours. L'âge correspond au baptême du 24 février 1745.
 
 Doutes : L'acte ne nomme pas ses parents.
 

@@ -86,7 +86,7 @@
     "vivant": false,
     "texte": "Il naît à [[lieu:la-voulte|La Voulte]] le 21 mai 1732, à sept heures du matin. Il devient laboureur au domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Il épouse Marguerite Usson le 24 janvier 1769, le jour où son frère et sa sœur se marient aussi. Veuf en 1778, il épouse Marianne Desenfants en juin 1779. La famille passe le Rhône : elle est à la grange de Giton en mars 1789. Il y meurt fin décembre 1803, à minuit, à 71 ans ; l'acte lui en donne 76. Son fils Pierre et un voisin, Étienne Chambon, déclarent le décès.",
     "enfantsConnus": "Avec Marianne : Antoine (1779), Marie Catherine (1781-1782), Jean Pierre (1783), Marie (1786, mariée à Livron en 1811 à Jean François Metiffiot), Marianne (1789, morte le lendemain) et Jacques (1790).",
-    "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas."
+    "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas. Et Jean Annet, époux de Jeanne Chabert, mort à 27 ans."
   },
   "marianne-desenfants": {
     "preuve": "acte",
@@ -111,7 +111,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Il est baptisé le 11 juillet 1706 à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], où son père travaille la terre. Il descend vivre à La Voulte et y épouse Marianne Malaval le 13 janvier 1728. Il meurt le 23 février 1779 à la grange de [[lieu:saint-michel|Saint-Michel]].",
-    "enfantsConnus": "Mathieu, Pierre, Catherine, et sans doute François, mort à onze mois vers 1731."
+    "enfantsConnus": "Mathieu, Pierre, Catherine, Jean Annet (1745-1772), et sans doute François, mort à onze mois vers 1731."
   },
   "marianne-malaval": {
     "preuve": "acte",
@@ -395,5 +395,39 @@
     },
     "texte": "Elle naît au domaine de Pommeau, à Livron, le samedi 18 octobre 1828 à sept heures du soir. Son père la déclare deux jours plus tard et [[document:naissance-1828-lucie|signe l'acte]]. On ne sait pas encore ce qu'elle est devenue.",
     "fratrie": "Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]]."
+  },
+  "jean-annet-bretouze-1745": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Frère de [[personne:mathieu-bretouze|Mathieu]], il naît à [[lieu:la-voulte|La Voulte]] le 23 février 1745. Il épouse Jeanne Chabert. Il meurt le 4 décembre 1772, à 27 ans, dix-sept jours après la naissance de son fils Jean Marie.",
+    "aChercher": "Son mariage avec Jeanne Chabert, vers 1770."
+  },
+  "jeanne-chabert": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Veuve de Jean Annet Bretouze à la fin de 1772, avec un nouveau-né. Elle se remarie en avril 1780 et vit encore à La Voulte en 1800."
+  },
+  "jean-marie-bretouze-1772": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il naît à [[lieu:la-voulte|La Voulte]] le 17 novembre 1772 et perd son père dix-sept jours plus tard. Il devient tailleur d'habits. Il épouse Marguerite Boissier le 1er mars 1800. Il ne sait pas signer. Il est le cousin germain de [[personne:pierre-bretouze-1785|Pierre]].",
+    "aChercher": "Son décès."
+  },
+  "marguerite-boissier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fille de Jean Baptiste Boissier, agriculteur, et de Françoise [Greignac], de La Voulte. Elle a 21 ans à son mariage, en 1800."
+  },
+  "jean-baptiste-bretouze-1805": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fils de Jean Marie, le tailleur, il naît à La Voulte le 9 octobre 1805. Son grand-père Boissier, dont il porte le prénom, est témoin.",
+    "aChercher": "La suite de sa vie."
+  },
+  "basile-cesar-bretouze-1808": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fils de Jean Marie, le tailleur, il naît à La Voulte le 7 juillet 1808, à quatre heures du soir. L'acte écrit « Baselle Cesar ».",
+    "aChercher": "La suite de sa vie."
   }
 }
