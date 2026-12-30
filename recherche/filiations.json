@@ -1402,8 +1402,8 @@
       "pere": "bouilliane-josue",
       "mere": "allouon-eve",
       "niveau": "prouvé",
-      "actes": ["mariage-1713-bouilliane-marquet"],
-      "documents_de_la_page": ["mariage-1713-bouilliane-marquet"],
+      "actes": ["mariage-1713-bouilliane-marquet", "bapteme-1691-pierre-bouilliane"],
+      "documents_de_la_page": ["mariage-1713-bouilliane-marquet", "bapteme-1691-pierre-bouilliane"],
       "confirme": true
     },
     {
@@ -1414,6 +1414,36 @@
       "niveau": "prouvé",
       "actes": ["mariage-1713-bouilliane-marquet"],
       "documents_de_la_page": ["mariage-1713-bouilliane-marquet"],
+      "confirme": true
+    },
+    {
+      "id": "bouilliane-imbert",
+      "enfant": "bouilliane-imbert",
+      "pere": "bouilliane-josue",
+      "mere": "allouon-eve",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1693-imbert-bouillane"],
+      "documents_de_la_page": ["bapteme-1693-imbert-bouillane"],
+      "confirme": true
+    },
+    {
+      "id": "bouilliane-jean-1695",
+      "enfant": "bouilliane-jean-1695",
+      "pere": "bouilliane-josue",
+      "mere": "allouon-eve",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1695-jean-bouillane"],
+      "documents_de_la_page": ["bapteme-1695-jean-bouillane"],
+      "confirme": true
+    },
+    {
+      "id": "bouilliane-jean-1698",
+      "enfant": "bouilliane-jean-1698",
+      "pere": "bouilliane-josue",
+      "mere": "allouon-eve",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1698-jean-bouillane"],
+      "documents_de_la_page": ["bapteme-1698-jean-bouillane"],
       "confirme": true
     }
   ],
