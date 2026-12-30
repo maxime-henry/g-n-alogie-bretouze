@@ -2,9 +2,9 @@
 import { $, etat, grand, icone } from './outils.js';
 import { ecrit, enrichi, enumere, majuscule, de } from './texte.js';
 import { generation } from './famille.js';
-import { litLieu } from './presence.js';
+import { distance, litLieu, longueur } from './presence.js';
 import { ficheAnnee, toutPres } from './annee.js';
-import { carteDocument, dates, entete, groupe, medaillon, nombre, ouvreExtrait, personnel, precisionLieu, rang, rangLieu, rangPersonne, rangs, section, teinte, vueDuCiel } from './morceaux.js';
+import { carteDocument, dates, entete, groupe, medaillon, nombre, ouvreExtrait, personnel, precisionLieu, rang, rangLieu, rangPersonne, rangs, rangsRecits, section, teinte, vueDuCiel } from './morceaux.js';
 
 const personne = id => etat.donnees.personnes.get(id);
 const ruban = documents => documents.length ? `<div class="ruban">${documents.map(d => carteDocument(d)).join('')}</div>` : '';
@@ -89,6 +89,7 @@ function fichePersonne(p) {
       + (p.enfantsConnus ? `<h4>Ses enfants connus</h4><p>${enrichi(p.enfantsConnus)}</p>` : '')
       + groupe('Ses frères et sœurs', fratrie.map(x => rangPersonne(x)))
       + (p.fratrie ? `<h4>Frères et sœurs</h4><p>${enrichi(p.fratrie)}</p>` : ''))}
+    ${section('Dans les récits', rangsRecits('personne', p.id))}
     ${section('Tout près, à la même époque', toutPres(p))}
     ${p.aChercher ? section('À chercher', `<p>${enrichi(p.aChercher)}</p>`) : ''}
     <div class="preuve">${medaillon(p, { classe: 'muet' })}<span>${ecrit(PREUVES[p.preuve](p.id))}</span></div>
@@ -96,6 +97,13 @@ function fichePersonne(p) {
 }
 
 /* ------------------------------------------------------------------ un lieu */
+
+/** Les lieux de la famille les plus proches, à dix kilomètres au plus. */
+const voisinage = l => etat.famille.lieux.filter(x => x !== l && x.lat !== undefined && l.lat !== undefined).map(x => [distance(l, x), x]).filter(([km]) => km <= 10)
+  .sort(([a], [b]) => a - b).slice(0, 4).map(([km, x]) => rang({ lien: `l-${x.id}`, avant: `<span class="signe">${icone('lieux')}</span>`, titre: majuscule(x.nom), detail: `à ${longueur(km)}, à vol d'oiseau` }));
+
+/** Pour y aller vraiment : la carte d'aujourd'hui et l'itinéraire, sur d'autres sites. */
+const surPlace = ({ lat, lon }) => lat === undefined ? '' : `<a class="bouton" href="https://www.openstreetmap.org/?mlat=${lat}&amp;mlon=${lon}#map=15/${lat}/${lon}" target="_blank" rel="noopener">Carte actuelle</a><a class="bouton" href="https://www.google.com/maps/dir/?api=1&amp;destination=${lat},${lon}" target="_blank" rel="noopener">Y aller</a>`;
 
 function ficheLieu(l) {
   const { documents, evenements } = etat.donnees;
@@ -109,7 +117,9 @@ function ficheLieu(l) {
     ${ruban(vues)}
     ${section('Ce qui s\'y passe', dates(ici, { ici: l.id }))}
     ${section('Qui y passe', rangs(gens.map(id => rangPersonne(personne(id)))))}
-    <div class="actions-fiche">${etat.donnees.recits.get(l.id) ? `<a class="bouton" href="#recit-${l.id}">Lire son histoire</a>` : ''}${etat.onglet !== 'lieux' && etat.famille.surLaCarte(l) ? `<a class="bouton" href="#lieux-${l.id}">Voir sur la carte</a>` : ''}</div>`;
+    ${section('Dans les récits', rangsRecits('lieu', l.id))}
+    ${section('Tout près', rangs(voisinage(l)))}
+    <div class="actions-fiche">${etat.donnees.recits.get(l.id) ? `<a class="bouton" href="#recit-${l.id}">Lire son histoire</a>` : ''}${etat.onglet !== 'lieux' && etat.famille.surLaCarte(l) ? `<a class="bouton" href="#lieux-${l.id}">Voir sur la carte</a>` : ''}${surPlace(l)}</div>`;
 }
 
 /* ------------------------------------------------------------------ une branche */

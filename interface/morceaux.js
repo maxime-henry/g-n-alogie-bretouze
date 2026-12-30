@@ -86,12 +86,36 @@ export function carteDocument(d, titre = GENRES[d.genre] ?? d.annee, detail = d.
   return `<a class="carte-doc" href="#${lienDocument(d)}"><span class="cadre"><img loading="lazy" decoding="async" src="${vignette(d)}" width="560" height="420" alt=""></span><b>${ecrit(titre)}</b><small>${ecrit(detail)}</small></a>`;
 }
 
-/** La même vue du ciel, hier et aujourd'hui, avec une barre à faire glisser. */
-export function vueDuCiel(idLieu) {
+/** Le même endroit hier et aujourd'hui, avec une barre à faire glisser. Si la vue a une carte ancienne (`images.plan`), deux boutons choisissent
+    ce qu'on compare à aujourd'hui : la carte ou la photo. `depart` vaut `plan` pour commencer par la carte. */
+export function vueDuCiel(idLieu, depart = 'hier') {
   const d = etat.donnees.documents.find(x => x.genre === 'vue-du-ciel' && x.lieu === idLieu);
   if (!d) return '';
-  const nom = etat.donnees.lieux[idLieu].nom, [hier, aujourdhui] = d.epoques.map(ecrit);
-  return `<div class="ciel" data-ciel><img loading="lazy" src="${image(d.images.aujourdhui)}" alt="${ecrit(`${nom}, vue aérienne d'aujourd'hui`)}"><div class="hier"><img loading="lazy" src="${image(d.images.hier)}" alt="${ecrit(`${nom}, vue aérienne ancienne, ${d.epoques[0]}`)}"></div><i></i><span>${hier}</span><span>${aujourdhui}</span><input type="range" min="0" max="100" value="50" aria-label="Comparer les deux époques"></div>`;
+  const nom = etat.donnees.lieux[idLieu].nom, aujourdhui = d.epoques.at(-1);
+  const choix = [['plan', 'Vers 1850', 'carte d\'état-major'], ['hier', d.epoques[0], 'vue aérienne ancienne']].filter(([c]) => d.images[c]);
+  const [cle, epoque, sorte] = choix.find(([c]) => c === depart) ?? choix.at(-1);
+  return `<div class="ciel-cadre"><div class="ciel" data-ciel><img loading="lazy" src="${image(d.images.aujourdhui)}" alt="${ecrit(`${nom}, vue aérienne d'aujourd'hui`)}"><div class="hier"><img loading="lazy" src="${image(d.images[cle])}" alt="${ecrit(`${nom}, ${sorte}, ${epoque}`)}"></div><i></i><span>${ecrit(epoque)}</span><span>${ecrit(aujourdhui)}</span><input type="range" min="0" max="100" value="50" aria-label="${ecrit(`${nom} : comparer les deux époques`)}"></div>
+    ${choix.length > 1 ? `<div class="segments" role="group" aria-label="Comparer aujourd’hui avec">${choix.map(([c, e, s]) => `<button data-ciel-avant="${ecrit(image(d.images[c]))}" data-epoque="${ecrit(e)}" data-dit="${ecrit(`${nom}, ${s}, ${e}`)}" aria-pressed="${c === cle}">${ecrit(e)}<small>${c === 'plan' ? 'la carte' : 'vu d’avion'}</small></button>`).join('')}</div>` : ''}</div>`;
+}
+
+document.addEventListener('click', e => {
+  const bouton = e.target.closest('[data-ciel-avant]');
+  if (!bouton) return;
+  const cadre = bouton.closest('.ciel-cadre'), vue = cadre.querySelector('.hier img');
+  vue.src = bouton.dataset.cielAvant;
+  vue.alt = bouton.dataset.dit;
+  cadre.querySelector('.ciel span').textContent = bouton.dataset.epoque;
+  for (const b of cadre.querySelectorAll('[data-ciel-avant]')) b.setAttribute('aria-pressed', String(b === bouton));
+});
+
+/** Les chapitres de récit qui parlent d'une personne ou d'un lieu, d'après les liens de leurs textes. */
+export function rangsRecits(genre, id) {
+  const lien = `[[${genre}:${id}|`, trouves = [];
+  for (const [recit, r] of etat.donnees.recits) (r?.chapitres ?? []).forEach((c, i) => {
+    if (c.blocs.some(b => b.lieu === id || JSON.stringify(b).includes(lien))) trouves.push(rang({ lien: `recit-${recit}/${c.id ?? i + 1}`, avant: `<span class="signe">${icone('recit')}</span>`, titre: c.titre, detail: c.date }));
+  });
+  if (trouves.length < 6) return rangs(trouves);
+  return `${rangs(trouves.slice(0, 4))}<details class="repli"><summary>${ecrit(`Voir les ${trouves.length - 4} autres chapitres`)}</summary>${rangs(trouves.slice(4))}</details>`;
 }
 
 /* La barre suit le doigt dès qu'il part de côté ; vers le haut ou le bas, la page défile. */

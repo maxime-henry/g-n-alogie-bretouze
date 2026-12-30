@@ -18,7 +18,7 @@ const CHAMPS = {
   lieux: 'nom commune genre precision lat lon texte maison familles',
   evenements: 'annee date titre texte personnes familles lieu demeure document extrait preuve',
   histoire: 'annee date region titre texte familles',
-  accueil: 'annee de a titre texte lieu image ciel lien bouton personne',
+  accueil: 'annee de a titre texte lieu image ciel cielDepart lien bouton personne',
   curiosites: 'id annee date titre theme qui famille personnes lieu note image page texte aujourdhui autour source',
   cartes: 'id nom ouest est nord sud largeur hauteur tuiles fondDepart fonds',
 };
@@ -61,6 +61,12 @@ export function verifie() {
     if (inconnus.length) remarque(ou, `champ inconnu, donc ignoré par la page : ${inconnus.join(', ')}.`);
   };
   const doubles = (ou, ids) => ids.filter((id, i) => ids.indexOf(id) !== i).forEach(id => erreur(ou, `« ${id} » y est deux fois.`));
+
+  /** « le-moulin » ou « le-moulin/les-meuniers » : le récit existe, et son chapitre aussi. */
+  const meneAuRecit = lien => {
+    const [id, chapitre] = String(lien).split('/'), annonce = [...d.familles, ...d.site.recits ?? []].find(x => x.id === id && x.recit);
+    return Boolean(annonce) && (!chapitre || recits[annonce.recit].chapitres.some(c => c.id === chapitre));
+  };
 
   /* ---------------------------------------------------------------- arbre.ged */
 
@@ -114,7 +120,7 @@ export function verifie() {
     if (c.image?.document) existe.document(ou, c.image.document);
     const [, genre, id] = c.lien.match(/^(d|recit|vie)-(.+)$/) ?? [];
     if (genre === 'd') existe.document(ou, id);
-    else if (genre === 'recit' ? ![...d.familles, ...d.site.recits ?? []].some(x => x.id === id && x.recit) : !d.vie.chapitres.some(x => x.id === id)) erreur(ou, `le lien « ${c.lien} » ne mène nulle part.`);
+    else if (genre === 'recit' ? !meneAuRecit(id) : !d.vie.chapitres.some(x => x.id === id)) erreur(ou, `le lien « ${c.lien} » ne mène nulle part.`);
   }
 
   for (const [id, p] of Object.entries(d.personnes)) {
@@ -237,12 +243,6 @@ export function verifie() {
     return points.some(p => p.lat !== undefined);
   }).length;
   if (sansCarte.size) remarque(arbre, `ces communes n'ont pas de coordonnées (MAP), donc rien sur la carte : ${[...sansCarte].sort((a, b) => b[1] - a[1]).map(([c, n]) => `${c} (${n})`).join(', ')}.`);
-
-  /** « le-moulin » ou « le-moulin/les-meuniers » : le récit existe, et son chapitre aussi. */
-  const meneAuRecit = lien => {
-    const [id, chapitre] = String(lien).split('/'), annonce = [...d.familles, ...d.site.recits ?? []].find(x => x.id === id && x.recit);
-    return Boolean(annonce) && (!chapitre || recits[annonce.recit].chapitres.some(c => c.id === chapitre));
-  };
 
   for (const [fichier, r] of [...Object.entries(recits), ['vie.json', d.vie]]) for (const c of r.chapitres) for (const b of c.blocs) {
     const ou = `${fichier}, « ${c.titre} »`;

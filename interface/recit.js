@@ -1,5 +1,5 @@
 /* Les récits, écrits par blocs dans donnees/recits/. */
-import { $, etat, image } from './outils.js';
+import { $, $$, etat, icone, image } from './outils.js';
 import { ecrit, enrichi } from './texte.js';
 import { comparaison, ouvreExtrait, vueDuCiel } from './morceaux.js';
 
@@ -45,15 +45,47 @@ const histoires = () => [...etat.famille.simples, ...etat.donnees.site.recits ??
 export const sommaire = actif => `<div class="puces" role="group" aria-label="Choisir un récit">${[...histoires().map(f => [`recit-${f.id}`, etat.donnees.recits.get(f.id).court ?? f.titre]), ['vie', etat.donnees.vie.titre], ['curiosites', etat.donnees.curiosites.titre], ['chiffres', 'En chiffres']]
   .map(([lien, nom]) => `<a class="puce" href="#${lien}" ${lien === actif ? 'aria-current="true"' : ''}>${ecrit(nom)}</a>`).join('')}</div>`;
 
+/** La table des chapitres. Elle reste en haut de l'écran, et dit le chapitre qu'on lit. */
+const table = (id, chapitres) => chapitres.length < 4 ? '' : `<details class="table"><summary><span>${chapitres.length} chapitres</span>${icone('bas')}</summary><ol>${chapitres.map((c, i) => `<li><a href="#recit-${id}/${c.id ?? i + 1}">${ecrit(c.titre)}${c.date ? `<small>${ecrit(c.date)}</small>` : ''}</a></li>`).join('')}</ol></details>`;
+
+/** Suit la lecture : le nom du chapitre en cours s'écrit dans la table. */
+function suisLecture(section) {
+  const boite = $('.table', section), chapitres = $$('.chapitre', section);
+  section.onscroll = null;
+  if (!boite) return;
+  const mot = $('summary span', boite), entrees = $$('a', boite), repos = mot.textContent;
+  let ici = -1, attend = false;
+  const regarde = () => {
+    attend = false;
+    const seuil = innerHeight * 0.35, i = chapitres.findLastIndex(c => c.getBoundingClientRect().top < seuil);
+    if (i === ici) return;
+    ici = i;
+    mot.textContent = i < 0 ? repos : `${i + 1}/${chapitres.length} · ${$('h2', chapitres[i]).textContent}`;
+    entrees.forEach((a, n) => n === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  };
+  section.onscroll = () => { if (!attend) { attend = true; requestAnimationFrame(regarde); } };
+  boite.ontoggle = () => { const a = $('[aria-current]', boite), l = $('ol', boite); if (boite.open && a) l.scrollTop = a.offsetTop - l.clientHeight / 2; };
+}
+
+/** Amène sous les yeux le bouton choisi, quand la rangée dépasse l'écran. */
+export function centrePuce(section) {
+  const rangee = $('.puces', section), choisie = rangee && $('[aria-current]', rangee);
+  if (choisie) rangee.scrollLeft = choisie.offsetLeft - (rangee.clientWidth - choisie.offsetWidth) / 2;
+}
+
 let montre = null;
 
 function dessine(section) {
   const tous = histoires(), f = tous.find(x => x.id === montre) ?? tous[0], r = f && etat.donnees.recits.get(f.id);
   section.innerHTML = r
-    ? `<article class="page recit">${sommaire(`recit-${f.id}`)}<h2 class="enseigne">${ecrit(r.court ?? f.titre)}</h2><p class="chapeau">${ecrit(r.chapeau)}</p>${r.chapitres.map((c, i) => chapitre({ id: i + 1, ...c })).join('')}</article>`
+    ? `<article class="page recit">${sommaire(`recit-${f.id}`)}<h2 class="enseigne">${ecrit(r.court ?? f.titre)}</h2><p class="chapeau">${ecrit(r.chapeau)}</p>${table(f.id, r.chapitres)}${r.chapitres.map((c, i) => chapitre({ id: i + 1, ...c })).join('')}</article>`
     : `<article class="page recit">${sommaire('')}<p class="chapeau">Pas encore de récit pour cette famille.</p></article>`;
+  suisLecture(section);
+  centrePuce(section);
   /* Avant de passer à un autre récit, l'adresse retient le chapitre quitté : le bouton Retour y ramène. */
   section.onclick = e => {
+    const boite = $('.table', section);
+    if (boite?.open && (!e.target.closest('.table') || e.target.closest('.table a'))) boite.open = false;
     const quitte = e.target.closest('a[href^="#recit-"]')?.closest('.chapitre');
     if (f && quitte) history.replaceState(null, '', `#recit-${f.id}/${quitte.id.replace('chapitre-', '')}`);
   };

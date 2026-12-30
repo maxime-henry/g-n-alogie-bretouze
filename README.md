@@ -10,7 +10,7 @@ Une page pour explorer l'arbre, les actes, les lieux et l'histoire de la famille
 | `images/` | Actes, photos et cartes anciennes |
 | `interface/` | Le dessin et le comportement de la page. Rien n'y est propre à une famille |
 | `recherche/` | Le carnet de recherche : actes lus, filiations, pistes |
-| `outils/` | Vérifier, ranger, publier, refaire le carnet, fabriquer une carte |
+| `outils/` | Vérifier, ranger, publier, refaire le carnet, fabriquer une carte ou une vue « avant et après » |
 | `FORMAT.md` | Le mode d'emploi des données |
 | `CLAUDE.md` | Les consignes que Claude lit avant de travailler ici |
 

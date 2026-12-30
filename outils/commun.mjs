@@ -33,7 +33,7 @@ export function* textes(v, ou = '') {
 /** Les images que les données utilisent. Les autres ne sont jamais publiées. */
 export function imagesUtiles({ documents, cartes, vie, accueil, curiosites }, recits = {}) {
   const liste = documents.flatMap(d => [
-    d.image?.fichier, d.page?.fichier, d.vignette, d.images?.hier, d.images?.aujourdhui,
+    d.image?.fichier, d.page?.fichier, d.vignette, d.images?.plan, d.images?.hier, d.images?.aujourdhui,
     ...(d.comparaison?.morceaux ?? []).map(m => m.image),
   ]);
   for (const { tuiles: [nx, ny], fonds } of cartes) for (const f of fonds) {
@@ -41,6 +41,7 @@ export function imagesUtiles({ documents, cartes, vie, accueil, curiosites }, re
     for (let x = 0; x < nx; x++) for (let y = 0; y < ny; y++) liste.push(f.tuile.replace('{x}', x).replace('{y}', y));
   }
   for (const r of [vie, ...Object.values(recits)]) for (const c of r.chapitres) for (const b of c.blocs) liste.push(b.image?.fichier);
+  liste.push(accueil.image?.fichier);
   for (const c of accueil.couches) liste.push(c.image?.fichier);
   for (const c of curiosites.curiosites) liste.push(c.image?.fichier, c.page?.fichier, c.autour?.image?.fichier);
   return new Set(liste.filter(Boolean));
