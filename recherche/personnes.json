@@ -3775,7 +3775,12 @@
       "lieux": ["La Baume-Cornillane"],
       "variantes": ["Bouilliane", "Boulliane"],
       "note": "Dit « Noble » en 1713.",
-      "actes": ["mariage-1713-bouilliane-marquet", "bapteme-1723-jean-pierre-bouilliane", "deces-1752-marie-marquet"]
+      "actes": [
+        "bapteme-1691-pierre-bouilliane",
+        "mariage-1713-bouilliane-marquet",
+        "bapteme-1723-jean-pierre-bouilliane",
+        "deces-1752-marie-marquet"
+      ]
     },
     {
       "id": "marquet-marie",
@@ -3796,7 +3801,14 @@
       "lieux": ["La Baume-Cornillane"],
       "variantes": [],
       "note": "Prénom de lecture incertaine.",
-      "actes": ["mariage-1713-bouilliane-marquet"]
+      "actes": [
+        "bapteme-1691-pierre-bouilliane",
+        "bapteme-1693-imbert-bouillane",
+        "bapteme-1695-jean-bouillane",
+        "deces-1695-jean-bouillane",
+        "bapteme-1698-jean-bouillane",
+        "mariage-1713-bouilliane-marquet"
+      ]
     },
     {
       "id": "allouon-eve",
@@ -3806,7 +3818,14 @@
       "lieux": ["La Baume-Cornillane"],
       "variantes": [],
       "note": "",
-      "actes": ["mariage-1713-bouilliane-marquet"]
+      "actes": [
+        "bapteme-1691-pierre-bouilliane",
+        "bapteme-1693-imbert-bouillane",
+        "bapteme-1695-jean-bouillane",
+        "deces-1695-jean-bouillane",
+        "bapteme-1698-jean-bouillane",
+        "mariage-1713-bouilliane-marquet"
+      ]
     },
     {
       "id": "marquet-pierre",
@@ -3827,6 +3846,36 @@
       "variantes": [],
       "note": "",
       "actes": ["mariage-1713-bouilliane-marquet"]
+    },
+    {
+      "id": "bouilliane-imbert",
+      "prenom": "Imbert",
+      "nom": "de Bouilliane",
+      "sexe": "M",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Bouillane", "Bouillanne"],
+      "note": "Baptisé en 1693. Suite inconnue.",
+      "actes": ["bapteme-1693-imbert-bouillane"]
+    },
+    {
+      "id": "bouilliane-jean-1695",
+      "prenom": "Jean",
+      "nom": "de Bouilliane",
+      "sexe": "M",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Bouillane", "Bouillanne"],
+      "note": "Mort à une semaine, en 1695.",
+      "actes": ["bapteme-1695-jean-bouillane", "deces-1695-jean-bouillane"]
+    },
+    {
+      "id": "bouilliane-jean-1698",
+      "prenom": "Jean",
+      "nom": "de Bouilliane",
+      "sexe": "M",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Bouillane", "Bouillanne"],
+      "note": "Baptisé en 1698. Suite inconnue.",
+      "actes": ["bapteme-1698-jean-bouillane"]
     }
   ]
 }
