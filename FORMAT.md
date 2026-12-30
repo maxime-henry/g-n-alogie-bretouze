@@ -131,7 +131,8 @@ Sans `texte`, la fiche raconte la vie en quelques phrases, d'après les dates de
 | `image` | `fichier` dans `images/`, `largeur`, `hauteur`. Facultative pour un `acte` qui a son `texte` : la page montre alors la transcription et le lien vers les archives |
 | `vignette` | une image de 560 × 420. Facultative : sinon, la page recadre l'image |
 | `page` | la page entière du registre, avec le `cadre` de l'acte |
-| `texte`, `aujourdhui` | le texte d'époque et sa version en français d'aujourd'hui, toujours ensemble |
+| `texte`, `aujourdhui` | le texte d'époque et sa version en français d'aujourd'hui, toujours ensemble, **tous les deux en entier** : la version actuelle reprend tout l'acte, sans le résumer |
+| `resume` | l'acte en deux ou trois phrases, affiché « En bref » au-dessus de la version actuelle. Facultatif |
 | `mots` | les mots à toucher : `cadre`, `mot`, `explication`. `motDepart` choisit celui qu'on voit d'abord |
 | `note` | ce qu'il faut savoir de ce document |
 | `comparaison` | deux écritures côte à côte |

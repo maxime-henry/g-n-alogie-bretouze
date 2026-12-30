@@ -1989,6 +1989,32 @@
       "filiations": ["bretouze-mathieu", "desenfants-marianne"]
     },
     {
+      "id": "bapteme-1779-guion",
+      "type": "baptême",
+      "date": "1779-06-27",
+      "date_affichee": "27 juin 1779",
+      "lieu": "La Baume-Cornillane",
+      "titre": "Baptême protestant du petit Guion, de Combovin",
+      "personnes": [],
+      "transcription": "L'an mil sept Cent soixante dizeneuf & le vingte sept juin jai Baptisé selon la forme de nos eglises [pierre] gion né le vingte septieme avril dernier fils legitime de domenique [mot rayé, « guion » écrit au-dessus] & de françoise jmbert du mandement de Combovin son parrain a eté jacques Berard & sa maraine susanne Barnier sa femme de Combovin en presence des sr. pierre Berangier du mandement de la Beaume Cornillanne & de françois Simond Berard de chateaudouble temoins Requis & signés.\nSigné : f Berard, Berengier, Marcel ministre du saint evangile.\nEn marge : « expédié ».",
+      "francais": "Le 27 juin 1779, j'ai baptisé, selon la forme de nos Églises, [Pierre] Gion, né le 27 avril dernier, fils légitime de Dominique Guion et de Françoise Imbert, du mandement de Combovin. Son parrain est Jacques Berard et sa marraine Suzanne Barnier, la femme de celui-ci, de Combovin. Cela s'est fait en présence des sieurs Pierre Berangier, du mandement de La Baume-Cornillane, et François Simond Berard, de Châteaudouble, témoins demandés, qui ont signé.\nSigné : F. Berard, Berengier, Marcel, ministre du Saint Évangile.\nEn marge : « expédié ».",
+      "interet": "Le même jour et avec les mêmes témoins que le mariage de Pierre de Boulliane. Aucun lien de parenté avec la famille n'est établi.",
+      "doutes": ["Le prénom de l'enfant, sous une tache d'encre : [pierre]."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-baume-cornillane-desert-1778-1783",
+          "image": 35,
+          "page": "gauche",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/ca1ed2ea-ccd1-421a-b59e-b090b4fc3488"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "bapteme-1779-guion",
+      "filiations": []
+    },
+    {
       "id": "mariage-1779-boulliane-berard",
       "type": "mariage",
       "date": "1779-06-27",
