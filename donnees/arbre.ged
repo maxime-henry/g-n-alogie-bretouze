@@ -946,6 +946,33 @@
 2 DATE 11 AUG 1890
 2 PLAC Pommier, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 FAMC @F3@
+0 @I77@ INDI
+1 NAME Jean /Bretouze/
+2 GIVN Jean
+2 SURN Bretouze
+1 SEX M
+1 REFN jean-bretouze-pommeau
+1 BIRT
+2 DATE ABT 1797
+1 OCCU Cultivateur
+1 FAMS @F32@
+0 @I78@ INDI
+1 NAME Rosalie /Brunet/
+2 GIVN Rosalie
+2 SURN Brunet
+1 SEX F
+1 REFN rosalie-brunet
+1 FAMS @F32@
+0 @I79@ INDI
+1 NAME Lucie /Bretouze/
+2 GIVN Lucie
+2 SURN Bretouze
+1 SEX F
+1 REFN lucie-bretouze-1828
+1 BIRT
+2 DATE 18 OCT 1828
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F32@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -1161,4 +1188,8 @@
 3 MAP
 4 LATI N44.7948
 4 LONG E4.9074
+0 @F32@ FAM
+1 HUSB @I77@
+1 WIFE @I78@
+1 CHIL @I79@
 0 TRLR

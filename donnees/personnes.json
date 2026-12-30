@@ -61,8 +61,13 @@
   "pierre-bretouze-1785": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fils de Mathieu Bretouze et de Marianne Desenfants, né à « St Michel (Ardèche) » : le domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Un Jean Pierre, fils du même couple, y naît le 12 février 1783. C'est sans doute lui, mais ce n'est pas encore confirmé. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton le 21 avril 1836, à 51 ans d'après l'acte. Les autres actes le font naître entre 1780 et 1785 environ.",
-    "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés en janvier 1816 et dits morts le lendemain. Pourtant un Pierre, né le même jour d'après son [[document:mariage-1843-bretouze-baux|mariage de 1843]], vit jusqu'en 1860. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808). Deux autres fils apparaissent plus tard : Louis, 36 ans en [[document:deces-1853-louise-bastier|1853]], et Jean, mort en [[document:deces-1887-jean|1887]] à 71 ans. Marie est morte à Giton en [[document:deces-1834-marie|1834]]."
+    "texte": "Fils de Mathieu Bretouze et de Marianne Desenfants, né à « St Michel (Ardèche) » : le domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Un Jean Pierre, fils du même couple, y naît le 12 février 1783. C'est sans doute lui, mais ce n'est pas encore confirmé. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton le 21 avril 1836, à 51 ans d'après l'acte. Les autres actes le font naître entre 1780 et 1785 environ. En octobre 1828, il est témoin à la [[document:naissance-1828-lucie|naissance de Lucie Bretouze]], au domaine de Pommeau. Il se dit illettré : la signature « Bretouze » de l'acte est celle du père, Jean.",
+    "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés en janvier 1816 et dits morts le lendemain. Pourtant un Pierre, né le même jour d'après son [[document:mariage-1843-bretouze-baux|mariage de 1843]], vit jusqu'en 1860. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808). Deux autres fils apparaissent plus tard : Louis, 36 ans en [[document:deces-1853-louise-bastier|1853]], et Jean, mort en [[document:deces-1887-jean|1887]] à 71 ans. Marie est morte à Giton en [[document:deces-1834-marie|1834]].",
+    "ecriture": {
+      "document": "naissance-1828-lucie",
+      "cadre": [845, 510, 310, 85],
+      "legende": "« Pierre Bretouze », écrit par la mairie en 1828 : lui ne sait pas signer"
+    }
   },
   "louise-bastier": {
     "preuve": "acte",
@@ -361,5 +366,34 @@
     "vivant": false,
     "texte": "La petite sœur d'Émile, [[document:naissance-1890-zelie|née à Pommier]]. Ouvrière en soie, elle épouse [[document:mariage-1910-blache-bretouze|Ferdinand Blache]], charron à [[lieu:allex|Allex]]. Les marges disent leur divorce, à Carpentras en 1946, et son remariage à Marseille en 1963, avec Eugène Louis Bougnard.",
     "aChercher": "Son décès, après 1963."
+  },
+  "jean-bretouze-pommeau": {
+    "preuve": "lien-a-prouver",
+    "vivant": false,
+    "court": "Jean",
+    "ecriture": {
+      "document": "naissance-1828-lucie",
+      "cadre": [415, 900, 285, 85],
+      "legende": "Sa signature, au bas de l'acte de naissance de Lucie, en 1828"
+    },
+    "texte": "Cultivateur au domaine de Pommeau, à Livron, il sait signer son nom. En 1823, il déclare la [[document:deces-1823-jean-pommeau|mort de son père]], Jean lui aussi, époux de Marguerite Reboul. Avec Rosalie Brunet, il a [[document:naissance-1828-lucie|Lucie]] en 1828. [[personne:pierre-bretouze-1785|Pierre]], de Giton, est alors son témoin : les deux maisons se connaissent, mais aucun acte lu ne dit leur parenté.",
+    "enfantsConnus": "Outre Lucie : Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]]."
+  },
+  "rosalie-brunet": {
+    "preuve": "lien-a-prouver",
+    "vivant": false,
+    "texte": "Épouse de Jean Bretouze, elle vit au domaine de Pommeau, à Livron. Elle y met au monde [[document:naissance-1828-lucie|Lucie]] en 1828, Rosalie en 1830 et Jean François en 1836.",
+    "enfantsConnus": "Outre Lucie : Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]]."
+  },
+  "lucie-bretouze-1828": {
+    "preuve": "lien-a-prouver",
+    "vivant": false,
+    "ecriture": {
+      "document": "naissance-1828-lucie",
+      "cadre": [40, 85, 350, 165],
+      "legende": "Son nom en marge de l'acte : « Bretouze, Lucie »"
+    },
+    "texte": "Elle naît au domaine de Pommeau, à Livron, le samedi 18 octobre 1828 à sept heures du soir. Son père la déclare deux jours plus tard et [[document:naissance-1828-lucie|signe l'acte]]. On ne sait pas encore ce qu'elle est devenue.",
+    "fratrie": "Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]]."
   }
 }

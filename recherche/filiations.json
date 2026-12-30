@@ -453,7 +453,7 @@
       "mere": "brunet-rosalie",
       "niveau": "prouvé",
       "actes": ["naissance-1828-lucie"],
-      "documents_de_la_page": [],
+      "documents_de_la_page": ["naissance-1828-lucie"],
       "confirme": false
     },
     {

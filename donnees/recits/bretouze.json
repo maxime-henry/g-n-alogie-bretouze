@@ -1293,7 +1293,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "Au domaine de Pommeau vit une autre maison de Bretouze. En 1820, un [[document:jugement-1820-marie-magdeleine|jugement]] établit la naissance de Marie Magdeleine, qui [[document:mariage-1820-eveque-bretouze|se marie]] la même année. [[document:deces-1821-pierre|Pierre, veuf de Magdelaine Nas]], y meurt en 1821. Jean, qui signe son nom, y meurt en 1823. Son fils Jean et Rosalie Brunet y ont deux filles. En 1828, [[personne:pierre-bretouze-1785|Pierre]] vient de Giton comme témoin. Leur parenté exacte reste à prouver."
+          "texte": "Au domaine de Pommeau vit une autre maison de Bretouze. En 1820, un [[document:jugement-1820-marie-magdeleine|jugement]] établit la naissance de Marie Magdeleine, qui [[document:mariage-1820-eveque-bretouze|se marie]] la même année. [[document:deces-1821-pierre|Pierre, veuf de Magdelaine Nas]], y meurt en 1821. Jean, qui signe son nom, y meurt en 1823. Son fils [[personne:jean-bretouze-pommeau|Jean]] et [[personne:rosalie-brunet|Rosalie Brunet]] y ont deux filles, puis un garçon. Leur parenté exacte reste à prouver."
         },
         {
           "type": "piece",
@@ -1307,15 +1307,30 @@
           "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc"
         },
         {
+          "type": "texte",
+          "texte": "Le 18 octobre 1828, un samedi à sept heures du soir, [[personne:lucie-bretouze-1828|Lucie]] naît à Pommeau. Deux jours plus tard, [[personne:jean-bretouze-pommeau|Jean]] va la déclarer au maire. [[personne:pierre-bretouze-1785|Pierre]] est venu de Giton comme témoin. Lui ne sait pas écrire, mais Jean signe « Bretouze » au bas de l'acte."
+        },
+        {
           "type": "piece",
           "titre": "Naissance de Lucie",
           "date": "20 octobre 1828",
           "nature": "epoque",
           "textes": [
-            "L'an mil huit cent vingt huit et le vingt du mois d'octobre à neuf heures du matin pardevant nous Jean Antoine Agrel aîné maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme est comparu le Sieur Jean Bretouze âgé de trente un ans cultivateur demeurant domaine de Pommeau commune de Livron lequel nous a présenté un enfant du sexe féminin né samedi dix huit du présent mois à sept heures du soir, en son dit domicile de lui déclarant et de Rosalie Brunet mariés, et auquel il a déclaré vouloir donner le prénom de Lucie, les dites présentation et déclaration faites en présence des Sieurs Pierre Bretouze âgé de quarante huit ans cultivateur demeurant domaine de Giton commune du dit Livron, et Pierre Lubac âgé de vingt huit ans préposé de l'octroi municipal demeurant à Livron, témoins choisis par le déclarant, de quoi avons dressé le présent acte de naissance que le père de l'enfant et le dit Lubac ont signé après qu'il en a été donné lecture, non le dit Bretouze qui s'est déclaré illitéré, approuvant la surcharge du mot Bretouze à la cinquième et du mot Pommeau à la septième ligne. Bretouze, Lubac, Agrel aîné maire."
+            "L'an mil huit cent vingt huit et le vingt du mois d'octobre à neuf heures du matin pardevant nous Jean Antoine Agrel aîné maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme est comparu le Sieur Jean Bretouze âgé de trente un ans cultivateur demeurant domaine de Pommeau commune de Livron lequel nous a présenté un enfant du sexe féminin né samedi dix huit du présent mois à sept heures du soir, en son dit domicile de lui déclarant et de Rosalie Brunet mariés, et auquel il a déclaré vouloir donner le prénom de Lucie, les dites présentation et déclaration faites en présence des Sieurs Pierre Bretouze âgé de quarante huit ans cultivateur demeurant domaine de Giton commune du dit Livron, et Pierre Lubac âgé de vingt huit ans préposé de l'octroi municipal demeurant à Livron, témoins choisis par le déclarant, de quoi avons dressé le présent acte de naissance que le père de l'enfant et le dit Lubac ont signé après qu'il en a été donné lecture, non le dit Bretouze qui s'est déclaré illitéré, approuvant la surcharge du mot Bretouze à la cinquième et du mot Pomeau à la sixième ligne. Bretouze, Lubac, Agrel aîné maire."
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 289, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8a6d67dc-cd7c-406b-bf75-4f45033d737c"
+        },
+        {
+          "type": "image",
+          "document": "naissance-1828-lucie",
+          "legende": "L'acte de naissance de Lucie, 20 octobre 1828. Ancienne capture reçue par la famille, éclaircie. Dessous, la signature de Jean, le père."
+        },
+        {
+          "type": "extrait",
+          "document": "naissance-1828-lucie",
+          "cadre": [415, 900, 285, 85],
+          "legende": "La signature de Jean Bretouze, le père de Lucie"
         },
         {
           "type": "piece",
