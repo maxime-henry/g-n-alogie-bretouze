@@ -2104,5 +2104,75 @@
       "rang": 1,
       "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/d051be31-7362-4a4d-8dff-42de6fe1c733"
     }
+  },
+  {
+    "id": "mariage-1873-imbert-bertrand",
+    "genre": "acte",
+    "annee": 1873,
+    "date": "4 juin 1873",
+    "titre": "Mariage de Louis Imbert et de Rose Virginie Bertrand",
+    "personnes": [
+      "louis-imbert",
+      "eugenie-bertrand-d1899",
+      "jean-antoine-imbert",
+      "marguerite-dupin",
+      "jacques-bertrand",
+      "victoire-plagnas"
+    ],
+    "lieu": "saint-julien-boutieres",
+    "texte": "L'an mil huit cent soixante-et treize, le quatre du mois de juin à quatre heures du soir par-devant nous soussigné Pierre Eugène Séraphin Marthins Maire Officier de l'état civil de la commune de St Julien Boutières canton de St Martin de Valamas département de l'Ardèche, sont comparus publiquement et dans la maison commune :\n1° Louis Imbert profession de cultivateur né le 4 Décembre 1843 à Chanéac domicilié à Chanéac fils majeur de feu Jean Antoine, profession de cultivateur domicilié à Chanéac et de Dupin Marguerite profession de menagère domiciliée à Chanéac ledit comparant ayant le consentement de sa mère ici présente\n2° Bertrand Rose Virginie profession de menagère née le 31 mai 1842 à St Julien Boutières domiciliée à St Julien Boutières fille majeure de feu Jacques Bertrand profession de cultivateur domicilié à St Julien Boutières et de [planiat] Victoire profession de menagère domiciliée à St Julien Boutières ladite comparante ayant le consentement de sa mère ici présente\nLesquels nous ont requis de procéder à la célébration du mariage projeté entr'eux et dont les publications ont été faites devant la principale porte de notre Maison-commune, savoir : la première, le troisième Dimanche du mois de mai à onze heures du matin et la seconde le quatrième dimanche du mois de mai à onze heures du matin, et pareilles publications faites à Chanéac les vingt cinq mai et premier du mois de juin Aucune opposition audit mariage ne nous ayant été signifiée\ntoutes les formalités prescrites par la loi ayant été remplies et les délais étant expirés, faisant droit à leur réquisition, après avoir donné lecture de toutes les pièces ci-dessus mentionnées et du Titre V, chapitre VI du code civil, intitulé du mariage, nous avons demandé aux futurs époux et aux personnes qui autorisent le mariage, ici présentes, s'il a été fait un contrat de mariage ; ils nous ont répondu négativement [lignes imprimées rayées]. Nous avons aussi demandé aux futurs époux s'ils voulaient se prendre pour mari et pour femme ; chacun d'eux ayant répondu séparément et affirmativement, nous avons déclaré, au nom de la loi, que lesdits Imbert Louis et Bertrand Rose Virginie étaient unis en mariage. Nous avons ensuite coté et paraphé les pièces produites, au nombre de trois pour demeurer annexées au registre qui sera déposé au greffe du Tribunal de première instance de l'arrondissement.\nDe quoi nous avons dressé acte en présence des témoins ci-après : de Marthins Jean Pierre âgé de soixante neuf ans, profession de propriétaire domicilié à St Julien Boutières, non parent des parties, de Chapignac Antoine âgé de trente ans, profession de cultivateur domicilié à St Julien Boutières, non parent des partières, de Gras Jacques âgé de soixante trois ans, profession de meunier domicilié à St Julien Boutières, non parent des parties, et de Champ Jean Pierre âgé de vingt un ans, profession de cultivateur domicilié à St Julien Boutières, non parent des parties.\nAprès lecture du présent acte, les parties et les témoins ont signé avec nous. Les futurs, la mère de la future, la mère du futur et le témoins Chapignac ont déclaré ne savoir signer. approuvant la rature de vingt mots dans led[it] acte [renvoi :] quatre renvoie approuvé\nSigné : Gras, Champ, Marthins, Marthins maire\nEn marge : N° 3. Imbert Louis et Bertrand Rose Virginie",
+    "aujourdhui": "Louis Imbert, cultivateur à Chanéac, épouse Rose Virginie Bertrand, de Saint-Julien-Boutières. Leurs pères sont morts. Leurs mères sont là et donnent leur accord. Ni les mariés ni leurs mères ne savent signer.",
+    "note": "Il nomme les parents de Louis Imbert. L'épouse a les mêmes parents et la même commune qu'Eugénie Bertrand. L'épouse s'appelle ici Rose Virginie. Tous les autres actes disent Eugénie. Probablement la même personne, ou deux sœurs : à confirmer. Nom de la mère de l'épouse : « planiat » ici, « Plagnas » en 1889. La naissance de Louis, le 4 décembre 1843, n'est pas dans les registres de Chanéac de 1833 à 1852.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, Saint-Julien-Boutières, NC 17095, vue 4, page de droite",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "NC 17095",
+      "vue": 4,
+      "page": "droite",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta54f1efdbec5a7bd5/daogrp/0/4"
+    }
+  },
+  {
+    "id": "naissance-1875-flavie-imbert",
+    "genre": "acte",
+    "annee": 1875,
+    "date": "28 septembre 1875",
+    "titre": "Naissance de Marie Victoire Flavie Imbert",
+    "personnes": ["marie-victoire-flavie-imbert-1875", "louis-imbert", "eugenie-bertrand-d1899"],
+    "lieu": "chaneac",
+    "texte": "L'an mil huit cent soixante-quinze, le vingt huit du mois de septembre, à dix heures du matin Par devant nous soussigné Aoustet Jean Antoine adjoint En l'absence du Maire Officier de l'état civil de la commune de Chanéac canton de St Martin de Valamas département de l'Ardèche, est comparu Ymbert Louis âgé de trente-quatre ans, profession d'agriculteur demeurant à Limis Commune de Chanéac le quel nous a présenté un enfant du sexe féminin née le vingt-cinq septembre courant à deux heures du soir à Limis commune de Chanéac enfant légitime de lui déclarant et de Bertrand Eugénie son épouse âgée de vingt six ans profession de Ménagère demeurant avec son époux auquel enfant le dit comparant a déclaré donner les prénoms de Marie-Victoire-Flavie\nLesdites déclaration et présentation faites en présence de Sahuc Henri âgé de trente-sept ans, profession d'agriculteur demeurant à Chanéac Non parent et de Laffont firmin âgé de vingt-cinq ans, profession d'instituteur demeurant à Chanéac Après lecture du présent acte, le Comparant a déclaré ne savoir signer les témoins seuls ont signé avec nous\nSigné : Laffont, Sahuc, Aoustet adjt.\nEn marge : N° 26 Ymbert Marie-Victoire-Flavie\nMention en haut de la page : Décédé à Montmeyran le 8 Décembre 1958",
+    "aujourdhui": "Flavie naît le 25 septembre 1875, à deux heures de l'après-midi, au hameau de Limis. Son père est agriculteur et ne sait pas signer. L'instituteur du village est témoin. Une mention ajoutée plus tard dit que Flavie est morte à Montmeyran le 8 décembre 1958.",
+    "note": "Il confirme les parents de Flavie, donne le hameau de la famille et la date de décès de Flavie. Louis aurait 34 ans, donc né vers 1841 : son mariage le dit né en 1843. Eugénie aurait 26 ans, donc née vers 1849 : 45 ans à son décès, en 1889, donneraient 1844.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, Chanéac, NC 17099, vue 15, page de droite",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "NC 17099",
+      "vue": 15,
+      "page": "droite",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtaf86623b2f1559eb0/daogrp/0/15"
+    }
+  },
+  {
+    "id": "deces-1889-eugenie-bertrand",
+    "genre": "acte",
+    "annee": 1889,
+    "date": "29 octobre 1889",
+    "titre": "Décès d'Eugénie Bertrand",
+    "personnes": ["eugenie-bertrand-d1899", "louis-imbert", "jacques-bertrand", "victoire-plagnas"],
+    "lieu": "chaneac",
+    "texte": "L'an mil huit cent quatre-vingt neuf, le vingt neuf du mois d'octobre, à neuf heures du matin Par-devant nous soussigné [Ranc] Régis Maire Officier de l'état civil de la commune de Chanéac canton de St Martin de Valamas département de l'Ardèche, sont comparus : 1° Chanal Régis âgé de cinquante ans, profession de cultivateur demeurant à Chanéac voisin de la défunte, 2° Dupré Régis âgé de quarante ans, profession de cultivateur demeurant à Chanéac voisin de la défunte, lesquels nous ont déclaré que Bertrand Eugénie âgée de quarante cinq ans, profession de ménagère demeurant à Chanéac née à St Julien-Boutières épouse de Imbert Louis fille de feu Bertrand Jacques profession de cultivateur demeurant à [tache] et de feue Plagnas Victoire profession de ménagère demeurant à [blanc] est décédée le vingt huit du mois d'octobre à cinq heures du soir dans sa maison située à Limis commune de Chanéac duquel décès nous nous sommes assuré.\nAprès lecture du présent acte, les témoins ont déclaré ne savoir signer. La rature de trois mots imprimés approuvée\nSigné : [Ranc]\nEn marge : N° 19 Bertrand Eugénie",
+    "aujourdhui": "Eugénie Bertrand meurt le 28 octobre 1889, à cinq heures du soir, dans sa maison de Limis. Elle a 45 ans. Sa fille Flavie en a 14. Deux voisins déclarent le décès.",
+    "note": "Il nomme les parents d'Eugénie et sa commune de naissance. Il corrige l'année donnée par le mariage de 1902. Le mariage de 1902 dit le 28 octobre 1899. Le registre de 1899 n'a pas cet acte. Nom de la mère : « Plagnas » ici, « planiat » en 1873. Nom du maire : « Ranc », lecture probable.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, Chanéac, NC 17116, vue 11, page de gauche",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "NC 17116",
+      "vue": 11,
+      "page": "gauche",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtac2e86cb85fa963bd/daogrp/0/11"
+    }
   }
 ]

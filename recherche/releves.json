@@ -369,6 +369,90 @@
       "images": "118, 124, 135-137",
       "periode": "1912",
       "note": "décès de Jean Pierre Auguste"
+    },
+    {
+      "registre": "chaneac-naissances-1875",
+      "images": "15",
+      "periode": "1875",
+      "note": "Naissance de Flavie Imbert, n° 26."
+    },
+    {
+      "registre": "chaneac-deces-1899",
+      "images": "15-18",
+      "periode": "1899",
+      "note": "Aucun décès d'Eugénie Bertrand. Rosalie Imbert, femme Chanal (n° 30, vue 16). Élie Jomant, enfant en nourrice à Limis (n° 33, vue 18)."
+    },
+    {
+      "registre": "chaneac-deces-1889",
+      "images": "11-13",
+      "periode": "1889",
+      "note": "Décès d'Eugénie Bertrand, n° 19. En face, Henri Antoine Serre, 5 mois, mort chez ses nourriciers à la Soubeyranne (n° 20)."
+    },
+    {
+      "registre": "chaneac-tables-deces-1883-1892",
+      "images": "1-2",
+      "periode": "1883-1892",
+      "note": "Bertrand Eugénie, 29 octobre 1889."
+    },
+    {
+      "registre": "chaneac-tables-deces-1893-1902",
+      "images": "1-2",
+      "periode": "1893-1902",
+      "note": "Aucun Bertrand."
+    },
+    {
+      "registre": "chaneac-tables-naissances-1833-1842",
+      "images": "lettre I",
+      "periode": "1833-1842",
+      "note": "Imbert : Marie Rosalie (5 août 1833), Marie Victoire (3 décembre 1833), Marie Victoire (30 septembre 1835), Marie Rosalie (11 février 1838), Marie Rose (1er octobre 1840). Aucun Louis."
+    },
+    {
+      "registre": "chaneac-tables-naissances-1843-1852",
+      "images": "1, 4-5",
+      "periode": "1843-1852",
+      "note": "Aucun Imbert."
+    },
+    {
+      "registre": "chaneac-naissances-1843",
+      "images": "14",
+      "periode": "1843",
+      "note": "Table de l'année : aucun Imbert."
+    },
+    {
+      "registre": "chaneac-tables-mariages-1863-1872",
+      "images": "lettre I",
+      "periode": "1863-1872",
+      "note": "Aucun mariage Imbert et Bertrand."
+    },
+    {
+      "registre": "chaneac-tables-mariages-1873-1882",
+      "images": "lettre I",
+      "periode": "1873-1882",
+      "note": "Marie Victoire Imbert et Régis Croze (9 février 1880). Aucun mariage Imbert et Bertrand."
+    },
+    {
+      "registre": "saint-julien-boutieres-tables-mariages-1863-1872",
+      "images": "2-4",
+      "periode": "1863-1872",
+      "note": "Aucun Imbert."
+    },
+    {
+      "registre": "saint-julien-boutieres-tables-mariages-1873-1882",
+      "images": "3-4",
+      "periode": "1873-1882",
+      "note": "Louis Imbert et Rose Virginie Bertrand, 4 juin 1873."
+    },
+    {
+      "registre": "saint-julien-boutieres-tables-naissances-1843-1852",
+      "images": "1-2",
+      "periode": "1843-1852",
+      "note": "Bertrand : Félicité Philomène (1844), Jean François Régis (1847), Victoire Nancy, Marie Philomène et Victoire (1849). Aucune Eugénie."
+    },
+    {
+      "registre": "saint-julien-boutieres-mariages-1873",
+      "images": "4-5",
+      "periode": "1873",
+      "note": "Mariage Imbert et Bertrand, n° 3."
     }
   ],
   "mentions": []

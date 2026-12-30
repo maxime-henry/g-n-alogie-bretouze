@@ -35,6 +35,11 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Naissance d'Albert Joseph Bretouze | 1905 (arbre en ligne pascaline4). 28 décembre 1904 (table décennale). 27 décembre 1904 (`naissance-1904-albert-joseph`) | 27 décembre : l'acte. Le 28 est le jour de la déclaration |
 | Prénom de la sœur d'Émile | Lina (table des naissances, 1880). Léna (`mariage-1907-dufour-bretouze`). Helena (sa signature, même acte) | Léna : acte de son mariage. Son acte de naissance reste à lire |
 | Décès de Louis Joseph | 1913 (arbre en ligne pascaline4). Rien à Livron de 1903 à 1922 (tables des décès) | Ouvert : il vit encore le 8 novembre 1907 (`mariage-1907-dufour-bretouze`) |
+| Décès d'Eugénie Bertrand | 28 octobre 1899 (`mariage-1902-bretouze-imbert`). 28 octobre 1889 (`deces-1889-eugenie-bertrand`) | 28 octobre 1889 : c'est l'acte de décès. Rien en 1899 |
+| Prénom de l'épouse de Louis Imbert | Rose Virginie (`mariage-1873-imbert-bertrand`). Eugénie (1875, 1889, 1902) | Eugénie. Probablement la même femme, pas confirmé par le responsable |
+| Âge d'Eugénie Bertrand | Née le 31 mai 1842 (1873, si c'est elle). 26 ans en 1875, donc vers 1849. 45 ans en 1889, donc vers 1844 | Ouvert : naissance à lire à Saint-Julien-Boutières |
+| Naissance de Louis Imbert | 4 décembre 1843 à Chanéac (1873). 34 ans en 1875, donc vers 1841. 50 ans en 1899, donc vers 1849, si c'est lui | Ouvert : aucun acte à Chanéac de 1833 à 1852 |
+| Mère d'Eugénie Bertrand | [planiat] (1873). Plagnas (1889) | Plagnas, pour l'instant : acte où elle est nommée mère d'Eugénie |
 
 ## Actes encore incomplets
 

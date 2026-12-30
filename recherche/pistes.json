@@ -564,18 +564,49 @@
       "question": "Qui sont les parents de Louis Imbert et d'Eugénie Bertrand, de Chanéac ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Pas encore cherché : les registres de Chanéac sont aux Archives de l'Ardèche, qui se lisent par le navigateur de l'ordinateur du responsable.",
+      "reponse_actuelle": "Eugénie Bertrand est la fille de Jacques Bertrand et de Victoire Plagnas, de Saint-Julien-Boutières (prouvé). Louis Imbert est probablement le fils de Jean Antoine Imbert et de Marguerite Dupin, de Chanéac : cela suppose qu'Eugénie est la Rose Virginie du mariage de 1873.",
       "candidats": [],
       "indices_pour": [
-        "Le mariage de 1902 dit Eugénie Bertrand morte à Chanéac le 28 octobre 1899, et Louis Imbert vivant."
+        "Le mariage de 1873 et le décès de 1889 donnent à l'épouse de Louis Imbert les mêmes parents et la même commune.",
+        "Rosalie Imbert, 60 ans, femme de Pierre Chanal, fille de feu Jean Antoine Imbert et de feue Marguerite Dupin, meurt à Limis le 16 novembre 1899 (Chanéac, décès 1899, n° 30, vue 16) : sans doute une sœur de Louis."
       ],
-      "indices_contre": [],
-      "actes_lus": ["mariage-1902-bretouze-imbert"],
-      "documents_de_la_page": ["mariage-1902-bretouze-imbert"],
+      "indices_contre": [
+        "Prénoms et âges différents entre 1873 et 1889.",
+        "Aucun Imbert dans les naissances de Chanéac de 1843 à 1852, et aucun Louis de 1833 à 1842."
+      ],
+      "actes_lus": [
+        "mariage-1902-bretouze-imbert",
+        "mariage-1873-imbert-bertrand",
+        "naissance-1875-flavie-imbert",
+        "deces-1889-eugenie-bertrand"
+      ],
+      "documents_de_la_page": [
+        "mariage-1902-bretouze-imbert",
+        "mariage-1873-imbert-bertrand",
+        "naissance-1875-flavie-imbert",
+        "deces-1889-eugenie-bertrand"
+      ],
       "prochaines_etapes": [
         {
-          "texte": "Chanéac : naissance de Flavie (25 septembre 1875), puis mariage de Louis Imbert et d'Eugénie Bertrand avant 1875, et décès d'Eugénie en 1899."
-        }
+          "texte": "Saint-Julien-Boutières, naissances 1842 : Rose Virginie Bertrand, 31 mai. Voir si ses parents ont aussi une Eugénie.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/vta2a90582bd5bce387/daogrp/0/1"
+        },
+        {
+          "texte": "Chanéac, décès de 1873 à 1875 : une Rose Virginie Bertrand ? Si elle meurt là, Louis s'est marié deux fois."
+        },
+        {
+          "texte": "Lachapelle-sous-Chanéac, naissances 1843 : Louis Imbert, 4 décembre.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/vta548213b05ddb045a/daogrp/0/1"
+        },
+        {
+          "texte": "Chanéac, table des mariages 1823-1832 : Jean Antoine Imbert et Marguerite Dupin.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtaac87a4d2391c71df/daogrp/0/1"
+        },
+        {
+          "texte": "Saint-Julien-Boutières, table des mariages 1833-1842 : Jacques Bertrand et Victoire Plagnas.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/vta5eb2ac88ae53f427/daogrp/0/1"
+        },
+        { "texte": "Chanéac : décès de Louis Imbert, après mars 1902." }
       ]
     },
     {

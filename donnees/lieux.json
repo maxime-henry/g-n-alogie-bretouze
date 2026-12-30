@@ -31,7 +31,8 @@
     "lat": 44.9329,
     "lon": 4.3194,
     "familles": ["bretouze"],
-    "precision": "Ardèche"
+    "precision": "Ardèche",
+    "texte": "Village de montagne des Boutières. [[personne:louis-imbert|Louis Imbert]] y est cultivateur, au hameau de [[lieu:limis|Limis]]."
   },
   "montoison": {
     "nom": "Montoison",
@@ -178,6 +179,26 @@
     "lat": 44.8224,
     "lon": 4.7633,
     "texte": "Le plus ancien village connu des Bretouze. L'acte de 1728 l'appelle « St laurent dautussac ». [[personne:jean-bretouze-d1779|Jean]] y est baptisé en juillet 1706.",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
+  },
+  "limis": {
+    "nom": "Limis",
+    "commune": "Chanéac",
+    "genre": "hameau",
+    "lat": 44.945,
+    "lon": 4.3539,
+    "texte": "[[personne:marie-victoire-flavie-imbert-1875|Flavie Imbert]] y naît en 1875. Sa mère, [[personne:eugenie-bertrand-d1899|Eugénie]], y meurt en 1889. Le hameau porte le même nom sur les cartes d'aujourd'hui.",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
+  },
+  "saint-julien-boutieres": {
+    "nom": "Saint-Julien-Boutières",
+    "commune": "Saint-Julien-Boutières",
+    "genre": "bourg",
+    "lat": 44.9745,
+    "lon": 4.3527,
+    "texte": "[[personne:eugenie-bertrand-d1899|Eugénie Bertrand]] y est née. Ses parents, [[personne:jacques-bertrand|Jacques]] et [[personne:victoire-plagnas|Victoire]], y vivent. La commune fait aujourd'hui partie de Saint-Julien-d'Intres.",
     "familles": ["bretouze"],
     "precision": "Ardèche"
   }
