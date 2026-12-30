@@ -27,7 +27,7 @@
         {
           "type": "image",
           "document": "carte-montoison-portail",
-          "legende": "Montoison au début du XXe siècle. Martial et Marie Arthaud s'y marient en 1936."
+          "legende": "Montoison vers 1900. Martial et Marie Arthaud s'y marient en 1936."
         },
         {
           "type": "encadre",
@@ -615,6 +615,11 @@
           ],
           "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 185",
           "lien": "https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/185"
+        },
+        {
+          "type": "image",
+          "document": "vue-la-voulte-pont",
+          "legende": "Le Rhône à La Voulte aujourd'hui, avec son pont suspendu. Mathieu et Marianne ont passé le fleuve bien avant lui. Photo : MOSSOT, CC BY-SA 3.0."
         }
       ]
     },

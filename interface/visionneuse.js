@@ -32,7 +32,7 @@ export function ouvreDocument(d) {
       ${d.autour ? autour(d.autour) : ''}
       ${rangs([...d.personnes.map(id => rangPersonne(donnees.personnes.get(id))), ...(d.lieu ? [rangLieu(donnees.lieux[d.lieu])] : [])])}
       ${d.genre === 'acte' && d.lien === 'a-prouver' ? `<p class="source">${ecrit(`Acte lu. Le lien avec ${famille.designationDe(d.personnes[0])} reste à prouver.`)}</p>` : ''}
-      <p class="source">${ecrit(d.source.texte)}.${d.source.lien ? ` <a href="${ecrit(d.source.lien)}" target="_blank" rel="noopener">${d.genre === 'acte' || /\/\/archives\./.test(d.source.lien) ? 'Voir le registre aux archives' : 'Voir l’original'}</a>` : ''}</p>
+      <p class="source">${ecrit(d.source.texte)}.${d.source.lien ? ` <a href="${ecrit(d.source.lien)}" target="_blank" rel="noopener">${d.genre === 'acte' || /\/\/archives\./.test(d.source.lien) ? 'Voir le registre aux archives' : 'Voir l’original'}</a>` : ''}${d.source.licence ? ` <a href="${ecrit(d.source.licence.lien)}" target="_blank" rel="noopener">${ecrit(`Licence ${d.source.licence.nom}`)}</a>` : ''}</p>
       <div class="voisins">${voisin(freres[i - 1], 'avant', 'Précédent')}${voisin(freres[i + 1], 'apres', 'Suivant')}</div>
       <nav class="bande-docs" aria-label="Tous les documents">${freres.map(x => `<a href="#${lienDocument(x)}" ${x === d ? 'aria-current="true"' : ''} aria-label="${ecrit(`${x.annee}, ${x.titre}`)}"><img loading="lazy" src="${vignette(x)}" alt=""><span>${date(x) ? x.annee : ''}</span></a>`).join('')}</nav></div>`;
   zone.hidden = false;
