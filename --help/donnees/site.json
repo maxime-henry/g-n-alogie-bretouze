@@ -1,9 +1,0 @@
-{
-  "titre": "Les Bretouze",
-  "sousTitre": "L'histoire d'une famille, acte après acte",
-  "description": "La généalogie de la famille Bretouze : arbre, frise et actes. Aucune personne vivante n'y figure.",
-  "arbre": "arbre.txt",
-  "familleDepart": "bretouze",
-  "focus": "bretouze",
-  "motifs": { "Drôme": "lavande", "Ardèche": "chataigne" }
-}
