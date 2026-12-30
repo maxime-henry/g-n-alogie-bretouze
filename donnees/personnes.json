@@ -1,62 +1,74 @@
 {
   "martial-joseph-bretouze-1912": {
     "preuve": "acte",
-    "texte": "Fils d'un cultivateur de Livron, Martial naît au quartier des Petits Robins. Il épouse Marie Arthaud à Montoison le 20 mai 1936. Il est maire de Montmeyran de 1977 à 1983, et y meurt en 1989."
+    "texte": "Fils d'un cultivateur de Livron, Martial naît au quartier des Petits Robins. Il est le troisième enfant connu d'Émile et de Flavie : [[personne:albert-joseph-bretouze-1904|Albert]] est mort à deux ans, cinq ans plus tôt, et [[personne:alberta-germaine-bretouze-1906|Alberta]] a six ans. Il épouse Marie Arthaud à Montoison le 20 mai 1936. Il est maire de Montmeyran de 1977 à 1983, et y meurt en 1989.",
+    "autour": "Il n'a pas deux ans quand la Grande Guerre commence. Il se marie dix-sept jours après la victoire du Front populaire, juste avant les premiers congés payés. Il est maire quand François Mitterrand est élu, en 1981.",
+    "aChercher": "Son carnet de captivité. D'après un article du journal Le Crestois de mars 2015, cité dans un arbre en ligne, il l'a tenu après la campagne de 1940 avec le 11e régiment de zouaves. L'article n'a pas encore été lu."
   },
   "emile-joseph-bretouze-1878": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à Livron le 28 mars 1878, à dix heures du soir, et meurt à Montmeyran le 22 juillet 1948. En 1912, il déclare le [[document:deces-1912-jean-pierre-auguste|décès de son oncle]] Jean Pierre Auguste, deux mois avant la naissance de Martial."
+    "texte": "Il naît à Livron le 28 mars 1878, à dix heures du soir, et meurt à Montmeyran le 22 juillet 1948. Il épouse [[personne:marie-victoire-flavie-imbert-1875|Flavie Imbert]] en [[document:mariage-1902-bretouze-imbert|1902]]. En [[document:recensement-1906-emile|1906]], il travaille la terre à la journée, chez plusieurs patrons. La famille change alors souvent de maison : [[lieu:petits-robins|les Petits Robins]], [[lieu:dinetard|Dinetard]], [[lieu:miraillet|Miraillet]]. En 1912, il déclare le [[document:deces-1912-jean-pierre-auguste|décès de son oncle]] Jean Pierre Auguste, deux mois avant la naissance de Martial.",
+    "autour": "Il a quatre ans quand l'école devient obligatoire : il est de la première génération à y aller par la loi. Le Rhône envahit [[lieu:pommier|Pommier]], son quartier natal, quand il a 18 ans. En 1914, il en a 36. Son parcours pendant la guerre reste à chercher."
   },
   "marie-victoire-flavie-imbert-1875": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née au hameau de Limis, à Chanéac. Elle a 14 ans quand sa mère meurt. Elle devient ouvrière en soie à Livron. Une mention sur son acte de naissance dit qu'elle est morte à Montmeyran le 8 décembre 1958, à 83 ans."
+    "texte": "Née au hameau de Limis, à Chanéac. Elle a 14 ans quand sa mère meurt. Elle devient ouvrière en soie à Livron. Elle épouse [[personne:emile-joseph-bretouze-1878|Émile Bretouze]] en [[document:mariage-1902-bretouze-imbert|1902]]. Elle perd son premier enfant, [[personne:albert-joseph-bretouze-1904|Albert]], en 1907. Une mention sur son acte de naissance dit qu'elle est morte à Montmeyran le 8 décembre 1958, à 83 ans.",
+    "autour": "La soie fait alors vivre des milliers de jeunes femmes, dans la Drôme et en Ardèche. À Taulignan, au sud de la Drôme, une grande usine logeait ses ouvrières en dortoir, dès 13 ans, pour des journées de plus de 14 heures. On ne sait pas dans quelle fabrique Flavie travaillait."
   },
   "louis-joseph-bretouze-1846": {
     "preuve": "acte",
     "vivant": false,
     "fratrie": "Il a deux sœurs et un frère aînés, [[document:mariage-1866-dumont-bretouze|Jeanne Marie Louise]], [[document:mariage-1869-bretouze-metifiot|Jean Pierre Auguste]] et [[document:mariage-1867-parpaillon-bretouze|Jeanne Victoire]], puis une sœur et un frère cadets, [[document:mariage-1870-cliot-bretouze|Nésida]] et [[document:mariage-1876-bretouze-durand|Casimir]]. On l'appelle Joseph au [[document:deces-1879-marie|décès de sa sœur]], en 1879.",
-    "texte": "Il naît [[document:naissance-1846-louis-joseph|à dix heures du matin]] au domaine de [[lieu:giton|Giton]], où son père est granger. Cultivateur puis propriétaire à Livron, on l'appelle Joseph. Il assiste au [[document:mariage-1907-dufour-bretouze|mariage de sa fille Léna]] en 1907, puis à celui de [[document:mariage-1910-blache-bretouze|sa fille Zélie]] en 1910. Il vit alors à [[lieu:allex|Allex]]. Il y meurt [[document:deces-1913-louis-joseph|le 7 décembre 1913]], le jour de ses 67 ans."
+    "texte": "Il naît [[document:naissance-1846-louis-joseph|à dix heures du matin]] au domaine de [[lieu:giton|Giton]], où son père est granger. Cultivateur puis propriétaire à Livron, on l'appelle Joseph. Il épouse [[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] à Mirmande en [[document:mariage-1876-bretouze-courbier|1876]], et il signe. Dit propriétaire en 1878, il est pourtant ouvrier agricole chez plusieurs patrons en [[document:recensement-1906-louis-joseph|1906]], à près de 60 ans. Il assiste au [[document:mariage-1907-dufour-bretouze|mariage de sa fille Léna]] en 1907, puis à celui de [[document:mariage-1910-blache-bretouze|sa fille Zélie]] en 1910. Il vit alors à [[lieu:allex|Allex]]. Il y meurt [[document:deces-1913-louis-joseph|le 7 décembre 1913]], le jour de ses 67 ans.",
+    "autour": "Il a cinq ans quand la Drôme se soulève contre le coup d'État, et 23 ans quand la guerre éclate contre la Prusse. La vie du quartier dépend du fleuve : à [[lieu:pommier|Pommier]], une maison garde les marques des crues de 1856 et de 1896."
   },
   "marie-emilie-courbier-1850": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Couturière à son mariage, puis ménagère. Elle suit son mari à [[lieu:allex|Allex]] et y meurt [[document:deces-1919-marie-emilie-courbier|le 3 novembre 1919]], au quartier de Barnaire, à 69 ans."
+    "texte": "Couturière à son mariage, puis ménagère. À son [[document:mariage-1876-bretouze-courbier|mariage]], en 1876, elle signe, mais sa mère ne sait pas. En [[document:mariage-1902-bretouze-imbert|1902]], elle signe « Emilie Bretouze ». Elle suit son mari à [[lieu:allex|Allex]] et y meurt [[document:deces-1919-marie-emilie-courbier|le 3 novembre 1919]], au quartier de Barnaire, à 69 ans.",
+    "autour": "Elle naît à l'âge d'or du ver à soie, qui fait vivre ses parents. Une maladie, la pébrine, ruine ensuite les élevages : la récolte française est divisée par six entre 1853 et 1865. Elle, elle devient couturière."
   },
   "louis-imbert": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Limis, vivant en 1902. Il ne sait pas signer. Il épouse Eugénie en 1873, dans la commune où elle est née.",
-    "aChercher": "Sa naissance : le 4 décembre 1843, d'après ce mariage, mais les registres de Chanéac ne l'ont pas."
+    "texte": "Cultivateur à Limis, vivant en 1902. Il ne sait pas signer. Il épouse Eugénie en 1873, dans la commune où elle est née. En 1902, il donne devant le maire de Chanéac son accord au [[document:mariage-1902-bretouze-imbert|mariage de Flavie]].",
+    "aChercher": "Sa naissance : le 4 décembre 1843, d'après ce mariage, mais les registres de Chanéac ne l'ont pas.",
+    "autour": "Il cultive la montagne des Boutières. Chanéac ne se vide pas encore : 898 habitants en 1876, 931 en 1901. Mais sa fille descend déjà travailler la soie dans la vallée du Rhône."
   },
   "eugenie-bertrand-d1899": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Ménagère, née à Chambonnet haut. Elle s'appelle Rose Virginie à sa naissance et à son mariage, puis Eugénie dans tous les autres actes. Elle meurt à Limis en 1889, à 47 ans ; l'acte dit 45. Le mariage de sa fille donne 1899 par erreur."
+    "texte": "Ménagère, née à Chambonnet haut. Elle s'appelle Rose Virginie à sa naissance et à son mariage, puis Eugénie dans tous les autres actes. Elle meurt à Limis en 1889, à 47 ans ; l'acte dit 45. Le mariage de sa fille donne 1899 par erreur.",
+    "autour": "Son mariage, en 1873, réunit quatre personnes qui ne savent pas signer : les époux et leurs deux mères. L'école ne devient obligatoire qu'en 1882, quand sa fille Flavie a l'âge d'y aller."
   },
   "joseph-courbier": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Né à Mirmande le 30 juillet 1814. À 19 ans, il est moulinier en soie : il prépare le fil. Il devient cultivateur, puis propriétaire. Il signe ses actes.",
-    "aChercher": "Son décès, après mai 1876."
+    "aChercher": "Son décès, après mai 1876.",
+    "autour": "Il a huit mois quand on se bat sur le pont de Livron, pendant les Cent-Jours. Son métier suit la soie, reine du pays jusqu'à la maladie des vers. En 1860, sa commune est coupée en deux : Saulce s'en sépare, et Mirmande perd plus de la moitié de ses habitants."
   },
   "marie-moulin": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Ouvrière en soie, dite Jeanne, née à Saint-Julien-en-Saint-Alban, en Ardèche. Elle arrive à Mirmande vers 1833. Orpheline, elle se marie avec l'accord d'un conseil de famille.",
-    "aChercher": "Son décès, après mai 1876."
+    "texte": "Ouvrière en soie, dite Jeanne, née à Saint-Julien-en-Saint-Alban, en Ardèche. Elle perd sa mère à 12 ans et son père à 17. Elle arrive à Mirmande vers 1833. Orpheline, elle se marie avec l'accord d'un conseil de famille.",
+    "aChercher": "Son décès, après mai 1876.",
+    "autour": "Elle vient d'Ardèche travailler la soie, comme le fera [[personne:marie-victoire-flavie-imbert-1875|Flavie Imbert]] deux générations plus tard. Le Code civil protège les orphelins mineurs : un conseil de famille, présidé par le juge de paix, décide à la place des parents."
   },
   "jean-pierre-bretouze-1808": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Né à Livron, sans doute à Giton, où son père vit en 1805. Cultivateur, il ne sait pas signer. Il épouse Jeanne Favet en 1836. La famille vit à Giton jusqu'en [[document:naissance-1846-louis-joseph|1846]] au moins, puis à [[document:naissance-1850-nesida|Grane]]. En 1866, elle est propriétaire à [[lieu:pommier|Pommier]]. Il meurt le [[document:deces-1879-jean-pierre|15 février 1879]] au quartier des Basses Domazanes, à 70 ans.",
-    "enfantsConnus": "Jeanne Marie Louise, dite Marie (1838-1879) ; Jean Pierre Auguste, né en 1841 ; Jeanne Victoire, née en 1843 ; Louis Joseph, né en 1846 ; Nésida, née en 1850 ; Casimir, né en 1852. Les tables de Livron nomment aussi Louis Isidore (1844) et une Marie (1855), dont les parents restent à vérifier."
+    "enfantsConnus": "Jeanne Marie Louise, dite Marie (1838-1879) ; Jean Pierre Auguste, né en 1841 ; Jeanne Victoire, née en 1843 ; Louis Joseph, né en 1846 ; Nésida, née en 1850 ; Casimir, né en 1852. Les tables de Livron nomment aussi Louis Isidore (1844) et une Marie (1855), dont les parents restent à vérifier.",
+    "autour": "En décembre 1851, la famille vit sans doute à [[lieu:grane|Grane]]. Le 4, une colonne d'habitants de Grane marche sur Crest contre le coup d'État de Louis-Napoléon Bonaparte. Jean Pierre a 43 ans. Aucun acte ne dit s'il en était."
   },
   "jeanne-favet-1812": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Livron le 2 mars 1812, d'après son acte de naissance. Son acte de mariage dit le 12 mars : c'est l'acte de naissance qui est retenu. Son père signe, elle ne sait pas signer."
+    "texte": "Née à Livron le 2 mars 1812, d'après son acte de naissance. Son acte de mariage dit le 12 mars : c'est l'acte de naissance qui est retenu. Son père signe, elle ne sait pas signer. Elle a six enfants connus en quatorze ans, de 1838 à 1852. En [[document:naissance-1846-louis-joseph|1846]], l'acte la dit manouvrière.",
+    "autour": "Deux de ses enfants naissent à [[lieu:grane|Grane]], de part et d'autre du soulèvement de décembre 1851, qui jette des habitants du village sur la route de Crest. À [[lieu:giton|Giton]], l'accouchement est l'affaire de la sage-femme, Julie Carra, qui va elle-même à la mairie."
   },
   "pierre-bretouze-1785": {
     "preuve": "acte",
@@ -67,326 +79,426 @@
       "document": "naissance-1828-lucie",
       "cadre": [845, 510, 310, 85],
       "legende": "« Pierre Bretouze », écrit par la mairie en 1828 : lui ne sait pas signer"
-    }
+    },
+    "autour": "Il naît en Vivarais et meurt dans la Drôme, sans avoir vécu à plus de quelques kilomètres du même fleuve. Entre les deux, en 1790, le Rhône est devenu la limite de deux départements. En avril 1815, royalistes et partisans de Napoléon se battent au pont de Livron, sa commune. Son mariage suit le Code civil, qui a moins d'un an : mineur et sans père, il lui faut l'accord de sa mère."
   },
   "louise-bastier": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Fille de Jean Pierre Bastier et de Constance Mezen, qui vivent aux îles de La Voulte. Majeure à son mariage, en 1805. Veuve en 1836, elle meurt le 24 juin 1853 aux [[lieu:petits-robins|Petits Robins]], chez son gendre Joseph Broutet, à 75 ans d'après [[document:deces-1853-louise-bastier|l'acte]]. Son père était mort dans le même hameau, soixante-six ans plus tôt.",
-    "aChercher": "Son baptême, vers 1778. Une Marie Louise, fille des mêmes parents, naît en 1768 : elle aurait eu 84 ans en 1853, et non 75."
+    "aChercher": "Son baptême, vers 1778. Une Marie Louise, fille des mêmes parents, naît en 1768 : elle aurait eu 84 ans en 1853, et non 75.",
+    "autour": "Elle naît à la frontière de deux provinces : ses parents vivent sur les îles du Rhône, côté Dauphiné, mais leur curé est à La Voulte, en Vivarais. En fin de vie, elle voit la Drôme se soulever, en décembre 1851."
   },
-  "francois-favet": { "preuve": "acte", "vivant": false },
+  "francois-favet": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Père de [[personne:jeanne-favet-1812|Jeanne]], il a 36 ans à [[document:naissance-1812-jeanne-favet|sa naissance]], en 1812. Il sait signer, et signe encore à son [[document:mariage-1836-bretouze-favet|mariage]], en 1836. Il vit alors dans un domaine de Livron. On ne connaît pas encore ses parents.",
+    "autour": "Il a environ 16 ans quand la commune remplace le curé pour inscrire les naissances. Savoir signer n'est pas courant autour de lui : au mariage de sa fille, ni les époux ni la mère du marié ne le peuvent."
+  },
   "marie-liou": {
     "preuve": "acte",
     "vivant": false,
-    "aChercher": "Son nom s'écrit « Lioux » dans l'acte de 1812 et « Liou » dans celui de 1836. Son mariage avec François Favet n'est pas à Livron."
+    "aChercher": "Son nom s'écrit « Lioux » dans l'acte de 1812 et « Liou » dans celui de 1836. Son mariage avec François Favet n'est pas à Livron.",
+    "texte": "Mère de [[personne:jeanne-favet-1812|Jeanne]], qu'elle met au monde à Livron le [[document:naissance-1812-jeanne-favet|2 mars 1812]], à huit heures du matin. On ne connaît pas encore ses parents.",
+    "autour": "Son nom change d'un acte à l'autre parce que l'officier écrit ce qu'il entend : l'orthographe des noms n'est pas encore fixée."
   },
   "mathieu-bretouze": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à [[lieu:la-voulte|La Voulte]] le 21 mai 1732, à sept heures du matin. Il devient laboureur au domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Il épouse Marguerite Usson le 24 janvier 1769, le jour où son frère et sa sœur se marient aussi. Veuf en 1778, il épouse Marianne Desenfants en juin 1779. La famille passe le Rhône : elle est à la grange de Giton en mars 1789. Il y meurt fin décembre 1803, à minuit, à 71 ans ; l'acte lui en donne 76. Son fils Pierre et un voisin, Étienne Chambon, déclarent le décès.",
+    "texte": "Il naît à [[lieu:la-voulte|La Voulte]] le 21 mai 1732, à sept heures du matin. Il devient laboureur au domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Il épouse Marguerite Usson le 24 janvier 1769, le jour où son frère et sa sœur se marient aussi. Veuf en 1778, il épouse Marianne Desenfants en juin 1779. La famille passe le Rhône : elle est à la grange de Giton en mars 1789. Aux trois mariages de 1769, les témoins sont des notables : un seigneur, un médecin, un notaire et un bourgeois. En [[document:mariage-1794-bastier-bretouse|avril 1794]], il est témoin au mariage de sa nièce Anne Marie. Il y meurt fin décembre 1803, à minuit, à 71 ans ; l'acte lui en donne 76. Son fils Pierre et un voisin, Étienne Chambon, déclarent le décès.",
     "enfantsConnus": "Avec Marianne : Antoine (1779), Marie Catherine (1781-1782), Jean Pierre (1783), Marie (1786, mariée à Livron en 1811 à Jean François Metiffiot), Marianne (1789, morte le lendemain) et Jacques (1790).",
-    "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas. Et Jean Annet, époux de Jeanne Chabert, mort à 27 ans."
+    "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas. Et Jean Annet, époux de Jeanne Chabert, mort à 27 ans.",
+    "autour": "Il naît sous Louis XV et meurt sous Bonaparte. Son baptême est écrit par le curé, son décès par la mairie, à la date du 7 nivôse an XII. Il a 57 ans à la prise de la Bastille. L'année de la Grande Peur, il vient de passer le Rhône avec les siens."
   },
   "marianne-desenfants": {
     "preuve": "acte",
     "vivant": false,
     "aChercher": "Quelle paroisse de Saint-Maurice, et son décès.",
-    "texte": "Elle a 27 ans à son mariage, le 8 juin 1779, à La Voulte. Elle est née à Saint-Maurice et vit à La Voulte depuis cinq ans environ. Son nom est écrit « desenfans » en 1803 et « des enfants » en 1805."
+    "texte": "Elle a 27 ans à son mariage, le 8 juin 1779, à La Voulte. Elle est née à Saint-Maurice et vit à La Voulte depuis cinq ans environ. Son nom est écrit « desenfans » en 1803 et « des enfants » en 1805. Elle a au moins six enfants entre 1779 et 1790, dont deux meurent tout petits. Veuve en 1803, elle consent au mariage de Pierre en [[document:mariage-1805-bretouze-bastier|1805]] et à celui de Marie en [[document:mariage-1811-metifiot-bretouze|1811]].",
+    "autour": "Elle est venue vivre à La Voulte à environ 22 ans. À la prise de la Bastille, elle a dix ans de mariage, et la famille est depuis peu sur la rive du Dauphiné, future Drôme."
   },
   "jean-pierre-bastier": {
     "preuve": "acte",
     "vivant": false,
     "aChercher": "Son mariage, avant 1767, peut-être à Allex.",
     "texte": "Il vit sur les îles du Rhône, à la grange de Gary, « à la part du Dauphiné ». Il meurt le 28 avril 1787 aux [[lieu:petits-robins|Petits Robins]], à environ 50 ans. Martial, son lointain descendant, naît dans ce hameau en 1912. Une copie de son acte de décès est délivrée à La Voulte en 1805, pour le mariage de Louise.",
-    "enfantsConnus": "Marie Louise (1768), Jean Jacques (1771), Jean Antoine (1777) et Marguerite, mariée en 1789. Sans doute aussi Jean Charles (1767)."
+    "enfantsConnus": "Marie Louise (1768), Jean Jacques (1771), Jean Antoine (1777) et Marguerite, mariée en 1789. Sans doute aussi Jean Charles (1767).",
+    "autour": "Les îles du Rhône sont un pays à part : la terre est en Dauphiné, la paroisse en Vivarais. Il meurt sept mois avant l'édit de tolérance, deux ans avant la Révolution qui effacera les deux provinces."
   },
   "constance-mezent": {
     "preuve": "acte",
     "vivant": false,
     "aChercher": "Son baptême et son mariage, peut-être à Allex.",
-    "texte": "Son nom est écrit mesen (1794), [Mezent] (1805), mezen, mezens, mezene ou mezande dans les actes de La Voulte : Mezen est la lecture la plus sûre. Deux marraines de ses enfants, Marie et Magdeleine Mezen, viennent d'Allex, en Drôme. Veuve en 1787, elle vit encore au mariage de Louise en 1805."
+    "texte": "Son nom est écrit mesen (1794), [Mezent] (1805), mezen, mezens, mezene ou mezande dans les actes de La Voulte : Mezen est la lecture la plus sûre. En [[document:bapteme-1790-jean-jacques-chauvet|octobre 1790]], elle est la marraine de son petit-fils Jean Jacques Chauvet. Deux marraines de ses enfants, Marie et Magdeleine Mezen, viennent d'Allex, en Drôme. Veuve en 1787, elle vit encore au mariage de Louise en 1805.",
+    "autour": "En avril 1794, en pleine Terreur, son fils se marie devant un officier de la commune, à une date du nouveau calendrier, le 4 floréal an II. Vingt-cinq ans plus tôt, c'était le curé qui baptisait ses enfants."
   },
   "jean-bretouze-d1779": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il est baptisé le 11 juillet 1706 à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], où son père travaille la terre. Il descend vivre à La Voulte et y épouse Marianne Malaval le 13 janvier 1728. Il meurt le 23 février 1779 à la grange de [[lieu:saint-michel|Saint-Michel]].",
-    "enfantsConnus": "Mathieu, Pierre, Catherine, Jean Annet (1745-1772), et sans doute François, mort à onze mois vers 1731."
+    "texte": "Il est baptisé le 11 juillet 1706 à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], où son père travaille la terre. Il descend vivre à La Voulte et y épouse Marianne Malaval le 13 janvier 1728. En janvier 1769, il marie [[document:mariages-1769-catherine-pierre|trois enfants le même jour]]. En 1772, il est le parrain de son petit-fils [[personne:jean-marie-bretouze-1772|Jean Marie]]. Il meurt le 23 février 1779 à la grange de [[lieu:saint-michel|Saint-Michel]].",
+    "enfantsConnus": "Mathieu, Pierre, Catherine, Jean Annet (1745-1772), et sans doute François, mort à onze mois vers 1731.",
+    "autour": "Il a deux ans et demi pendant le Grand Hiver de 1709, l'un des plus durs de l'histoire de France : le froid détruit les blés, et environ 600 000 personnes meurent de froid, de faim et de maladie en deux ans."
   },
   "marianne-malaval": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Ses parents sont de [[lieu:rompon|Rompon]], mais elle vit déjà à La Voulte quand elle épouse Jean Bretouze, le 13 janvier 1728. Elle est morte avant le triple mariage de ses enfants, en janvier 1769.",
-    "aChercher": "Son baptême, à Rompon, et son décès."
+    "texte": "Ses parents sont de [[lieu:rompon|Rompon]], mais elle vit déjà à La Voulte quand elle épouse Jean Bretouze, le 13 janvier 1728. Elle a au moins quatre enfants, de 1732 à 1745. Elle est morte avant le triple mariage de ses enfants, en janvier 1769.",
+    "aChercher": "Son baptême, à Rompon, et son décès.",
+    "autour": "Elle vit sous Louis XV, dans un bourg au bord du Rhône. À son époque, le mariage se fait à l'église, dans la paroisse de la mariée, et le curé tient seul le registre."
   },
   "jacques-desenfants": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il assiste au mariage de sa fille Marianne, à La Voulte, en juin 1779. Il ne sait pas signer.",
-    "aChercher": "Sa paroisse, Saint-Maurice."
+    "texte": "Père de [[personne:marianne-desenfants|Marianne]]. En octobre 1790, un Jacques Desenfants est parrain du [[document:bapteme-1790-jacques|petit Jacques Bretouze]] : c'est peut-être lui. Il assiste au mariage de sa fille Marianne, à La Voulte, en juin 1779. Il ne sait pas signer.",
+    "aChercher": "Sa paroisse, Saint-Maurice.",
+    "autour": "En 1779, on se marie encore sous l'œil du curé et de la famille. La présence du père compte : elle vaut consentement."
   },
   "marianne-payot": {
     "preuve": "acte",
     "vivant": false,
-    "aChercher": "Tout, sauf son nom, donné au mariage de sa fille en 1779."
+    "aChercher": "Tout, sauf son nom, donné au mariage de sa fille en 1779.",
+    "texte": "Mère de [[personne:marianne-desenfants|Marianne Desenfants]], d'après le [[document:mariage-1779-bretouze-desenfants|mariage de 1779]]. On ne connaît pas encore ses parents.",
+    "autour": "Elle vit au temps de Louis XV. Beaucoup de femmes de cette époque n'ont laissé que cela : un nom, donné au mariage d'un enfant."
   },
   "marie-arthaud": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Marie Marcelle naît à la Rivière, hameau de Gigors, le 8 mai 1916, pendant que son père est mobilisé. Elle épouse Martial à Montoison en 1936 et meurt à Marsanne le 4 juin 2019, à 103 ans (fichier des décès de l'Insee)."
+    "texte": "Marie Marcelle naît à la Rivière, hameau de Gigors, le 8 mai 1916, pendant que son père est mobilisé. C'est son père qui [[document:naissance-1916-marie|déclare sa naissance]]. Elle épouse Martial à Montoison en 1936 et meurt à Marsanne le 4 juin 2019, à 103 ans (fichier des décès de l'Insee).",
+    "autour": "Elle naît pendant la bataille de Verdun. Elle aura connu deux guerres mondiales, trois Républiques et l'an 2000. Elle a presque 28 ans quand les Françaises obtiennent le droit de vote, en avril 1944."
   },
   "joseph-elie-arthaud-1882": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à la Rivière en 1882, cultivateur, il épouse Maria Rosalie Mazard à Upie en 1913. En 1916, l'acte de naissance de sa fille le dit mobilisé.",
-    "aChercher": "Sa date de décès."
+    "texte": "Né à la Rivière en 1882, cultivateur, il épouse Maria Rosalie Mazard à Upie en 1913. En 1916, l'acte de naissance de sa fille le dit mobilisé. Il était pourtant à la mairie de Gigors pour [[document:naissance-1916-marie|déclarer Marie]]. En octobre 1917, il y déclare la [[document:deces-1917-jean-pierre-arthaud|mort de son père]].",
+    "aChercher": "Sa date de décès.",
+    "autour": "Il naît l'année où l'école devient obligatoire. Il se marie huit mois avant la Grande Guerre, et il a 33 ans, une femme et un enfant qui naît, quand l'acte de 1916 le dit mobilisé."
   },
   "maria-rosalie-mazard-1893": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née au hameau des Picous, à Vaunaveys, en 1893, chez un métayer. La marge de son acte de naissance la dit morte à Montoison le 18 février, en 1954 ou en 1952 : le dernier chiffre se lit mal."
+    "texte": "Née au hameau des Picous, à Vaunaveys, en 1893, chez un métayer. Elle perd sa mère à quatre ans. À son [[document:mariage-1913-arthaud-mazard|mariage]], en 1913, son père doit jurer que son acte de naissance se trompait sur le nom de sa mère. La marge de son acte de naissance la dit morte à Montoison le 18 février, en 1954 ou en 1952 : le dernier chiffre se lit mal.",
+    "autour": "Son père est métayer : la famille vit sur la terre d'un autre et partage la récolte. Mariée en novembre 1913, elle n'a que huit mois de vie commune avant la guerre."
   },
   "jean-pierre-arthaud-1841": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à la Rivière en 1841, il épouse Marie Émilie Blache à Eygluy en 1874 et meurt à la Rivière en 1917. Il sait signer, ce que son père ne savait pas."
+    "texte": "Né à la Rivière en 1841, il épouse Marie Émilie Blache à Eygluy en 1874 et meurt à la Rivière en 1917. Il sait signer, ce que son père ne savait pas. En février 1880, il perd son père et sa mère à huit jours d'écart.",
+    "autour": "Il a dix ans quand la Drôme se soulève, 29 ans à la guerre contre la Prusse, et il meurt pendant la Grande Guerre. Il sait signer quarante ans avant l'école obligatoire."
   },
   "marie-emilie-blache-1854": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Eygluy le 28 décembre 1854, inscrite « Marie Mélie ».",
-    "aChercher": "Son décès."
+    "texte": "Née à Eygluy le 28 décembre 1854, inscrite « Marie Mélie ». Elle épouse [[personne:jean-pierre-arthaud-1841|Jean Pierre Arthaud]] à 19 ans, en [[document:mariage-1874-arthaud-blache|1874]], et part vivre à Gigors. Elle ne sait pas signer. Un an plus tard, elle perd sa mère.",
+    "aChercher": "Son décès.",
+    "autour": "Eygluy est un pays de montagne, où l'on se marie d'un village à l'autre. Jeune, elle n'a pas profité de l'école obligatoire, qui ne vient qu'en 1882."
   },
   "joseph-mazard-1851": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né au quartier des [[lieu:monniers|Monniers]], [[document:naissance-1851-joseph-mazard|à Montoison]]. Cultivateur, puis métayer à Vaunaveys. En 1873, un certificat du préfet le dit exempté du service militaire « pour défaut de taille ».",
-    "aChercher": "Sa date de décès."
+    "texte": "Né au quartier des [[lieu:monniers|Monniers]], [[document:naissance-1851-joseph-mazard|à Montoison]]. Cultivateur, puis métayer à Vaunaveys. En 1873, un certificat du préfet le dit exempté du service militaire « pour défaut de taille ». Il épouse [[personne:marie-adelaide-bret-1854|Marie Adélaïde Bret]] en [[document:mariage-1873-mazard-bret|1873]], et il signe. Il est veuf en 1897.",
+    "aChercher": "Sa date de décès.",
+    "autour": "Il naît cinq mois avant le soulèvement de la Drôme. Il a 19 ans à la guerre de 1870, et sa petite taille lui évite l'armée peu après la défaite."
   },
   "marie-adelaide-bret-1854": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Montoison en 1854, [[document:naissance-1854-marie-adelaide-bret|au quartier de]] [[lieu:rousset|Rousset]], mariée à 18 ans. Elle meurt à 43 ans au quartier des Picous."
+    "texte": "Née à Montoison en 1854, [[document:naissance-1854-marie-adelaide-bret|au quartier de]] [[lieu:rousset|Rousset]], mariée à 18 ans. Elle signe à son [[document:mariage-1873-mazard-bret|mariage]]. Quand elle [[document:deces-1897-marie-bret|meurt]], en 1897, sa fille Maria Rosalie a quatre ans. Elle meurt à 43 ans au quartier des Picous.",
+    "autour": "Elle naît l'année où le train arrive à Livron, à moins de dix kilomètres de là. Au même moment, la maladie des vers à soie commence à ruiner les élevages."
   },
   "pierre-arthaud-1800": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à la Rivière le 1er janvier 1800, d'après un acte de notoriété de 1825. Veuf de Marie Ducros, morte à Montmeyran, il épouse Françoise Liotard en 1831. Il meurt huit jours avant elle, en février 1880. Des actes l'appellent aussi Jean Pierre."
+    "texte": "Né à la Rivière le 1er janvier 1800, d'après un acte de notoriété de 1825. À seize ans, il [[document:deces-1816-andre-arthaud|déclare la mort de son père]]. Il ne sait pas signer. Veuf de Marie Ducros, morte à Montmeyran, il épouse Françoise Liotard en 1831. Il meurt huit jours avant elle, en février 1880. Des actes l'appellent aussi Jean Pierre.",
+    "autour": "Aucun registre ne porte sa naissance : l'état civil des communes n'a que sept ans en 1800, et il est parfois mal tenu. Il faut des témoins et un acte de notoriété pour qu'il puisse prouver son âge."
   },
   "francoise-liotard-1810": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Plan-de-Baix le [[document:naissance-1810-francoise-liotard|29 mai 1810]], à six heures du matin. Elle meurt à la Rivière le 21 février 1880, huit jours après son mari."
+    "texte": "Née à Plan-de-Baix le [[document:naissance-1810-francoise-liotard|29 mai 1810]], à six heures du matin. Elle perd son père à 12 ans, et épouse à vingt ans [[document:mariage-1831-arthaud-liotard|un veuf de dix ans son aîné]]. Elle meurt à la Rivière le 21 février 1880, huit jours après son mari.",
+    "autour": "Elle naît sous Napoléon, dans un village dont le maire est aussi l'homme du château, monsieur de Montrond. Elle traverse deux empires, deux royautés et deux républiques."
   },
   "andre-arthaud-1753": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à la Rivière, mort en 1816 à environ 63 ans. Son frère Antoine, 75 ans, déclare le décès.",
-    "aChercher": "Ses parents, avant 1793."
+    "texte": "Il épouse [[personne:marguerite-arthaud-1763|Marguerite Arthaud]] à l'église de Gigors le 6 février 1787. En novembre, ils y font baptiser leur fils Antoine. Cultivateur à la Rivière, mort en 1816 à environ 63 ans. Son frère Antoine, 75 ans, déclare le décès.",
+    "aChercher": "Ses parents, avant 1793.",
+    "autour": "[[recit:arthaud/protestants|À Gigors, catholiques et protestants vivent côte à côte]]. André se marie à l'église en février 1787. Neuf mois plus tard, un édit permet enfin aux protestants de faire reconnaître leurs mariages."
   },
   "marguerite-arthaud-1763": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Gigors, fille d'Antoine Arthaud et de Marguerite Gautier. Veuve d'André, elle meurt à 86 ans chez son gendre, à la Rivière."
+    "texte": "Née à Gigors, fille d'Antoine Arthaud et de Marguerite Gautier. Elle a gardé son nom en se mariant : son [[personne:andre-arthaud-1753|mari]] s'appelle Arthaud lui aussi. Veuve d'André, elle meurt à 86 ans chez son gendre, à la Rivière.",
+    "autour": "Née sous Louis XV, morte sous la deuxième République, elle a vu passer la Révolution, l'Empire et le retour des rois. Elle a environ 26 ans à la prise de la Bastille."
   },
   "jean-liotard-1778": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il vit à Plan-de-Baix, où il [[document:naissance-1810-francoise-liotard|signe]] en 1810. Il est ensuite fermier au domaine appelé Blache, à Gigors, où il meurt en 1823 à 45 ans.",
-    "aChercher": "Ses parents, probablement Jacques Liotard et Françoise Moulin : son frère Joseph se marie en [[document:mariage-1810-liotard-eynard|1810]]."
+    "texte": "Il vit à Plan-de-Baix, où il [[document:naissance-1810-francoise-liotard|signe]] en 1810. Il est ensuite fermier au domaine appelé Blache, à Gigors, où il meurt en 1823 à 45 ans. Son frère Joseph [[document:deces-1823-jean-liotard|déclare sa mort]]. Sa fille [[personne:francoise-liotard-1810|Françoise]] a 12 ans.",
+    "aChercher": "Ses parents, probablement Jacques Liotard et Françoise Moulin : son frère Joseph se marie en [[document:mariage-1810-liotard-eynard|1810]].",
+    "autour": "Fermier, il ne possède pas la terre qu'il cultive. Il a une dizaine d'années à la Révolution. Savoir signer le distingue dans un pays où beaucoup ne le peuvent pas."
   },
   "jean-blache": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à Eygluy le [[document:naissance-1824-jean-blache|7 juillet 1824]], à trois heures du matin. Il y est propriétaire et cultivateur, et vit en 1875 au quartier des [[lieu:taruelles|Taruelles]]. Il y meurt le [[document:deces-1886-jean-blache|10 septembre 1886]].",
-    "aChercher": "Son mariage avec Marie Bonnet, vers 1846-1854 : absent des tables d'Eygluy."
+    "texte": "Il naît à Eygluy le [[document:naissance-1824-jean-blache|7 juillet 1824]], à trois heures du matin. Il y est propriétaire et cultivateur, et vit en 1875 au quartier des [[lieu:taruelles|Taruelles]]. Il y meurt le [[document:deces-1886-jean-blache|10 septembre 1886]]. C'est son fils Jean Narcisse qui déclare sa mort et signe. Il est veuf depuis près de onze ans.",
+    "aChercher": "Son mariage avec Marie Bonnet, vers 1846-1854 : absent des tables d'Eygluy.",
+    "autour": "Il est propriétaire à Eygluy, en montagne. Son père ne savait pas écrire, son fils signe : en deux générations, l'école est passée."
   },
   "marie-bonnet": {
     "preuve": "acte",
     "vivant": false,
     "aChercher": "Son mariage avec Jean Blache.",
-    "texte": "Née à [[lieu:rochefourchat|Rochefourchat]] le [[document:naissance-1822-marie-madeleine-bonnet|28 février 1822]], sous les prénoms Marie Madeleine. Elle meurt aux [[lieu:taruelles|Taruelles]], à Eygluy, le [[document:deces-1875-marie-bonnet|25 novembre 1875]]."
+    "texte": "Née à [[lieu:rochefourchat|Rochefourchat]] le [[document:naissance-1822-marie-madeleine-bonnet|28 février 1822]], sous les prénoms Marie Madeleine. Elle a au moins deux enfants, [[personne:marie-emilie-blache-1854|Marie Émilie]] et Jean Narcisse. Elle meurt aux [[lieu:taruelles|Taruelles]], à Eygluy, le [[document:deces-1875-marie-bonnet|25 novembre 1875]].",
+    "autour": "Elle naît dans un village minuscule du Diois, où seul le maire sait signer. Rochefourchat est aujourd'hui l'une des plus petites communes de France. Eygluy est à vingt kilomètres au nord."
   },
   "joseph-mazard-pere": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Inscrit « Jean Joseph », il naît à Montoison le [[document:naissance-1825-jean-joseph-mazard|1er octobre 1825]], à deux heures du matin : ses parents se sont mariés [[document:mariage-1825-mazard-chastaing|la veille]]. Il épouse [[personne:rosalie-hugon|Rosalie Hugon]] en [[document:mariage-1848-mazard-hugon|1848]] et vit aux [[lieu:monniers|Monniers]], puis à Upie.",
-    "aChercher": "Son décès, après 1873, sans doute à Upie."
+    "texte": "Inscrit « Jean Joseph », il naît à Montoison le [[document:naissance-1825-jean-joseph-mazard|1er octobre 1825]], à deux heures du matin : ses parents se sont mariés [[document:mariage-1825-mazard-chastaing|la veille]]. Il a déjà une sœur et un frère, nés avant ce mariage. Il perd sa mère à 13 ans. Il épouse [[personne:rosalie-hugon|Rosalie Hugon]] en [[document:mariage-1848-mazard-hugon|1848]] et vit aux [[lieu:monniers|Monniers]], puis à Upie.",
+    "aChercher": "Son décès, après 1873, sans doute à Upie.",
+    "autour": "Il se marie en août 1848. La République n'a pas six mois, et l'acte appelle les gens « le citoyen » et « les citoyens »."
   },
   "rosalie-hugon": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Montoison le 4 mars 1831, d'après son [[document:mariage-1848-mazard-hugon|acte de mariage]]. Elle a 17 ans quand elle épouse [[personne:joseph-mazard-pere|Jean Joseph Mazard]].",
-    "aChercher": "Son acte de naissance et son décès."
+    "texte": "Née à Montoison le 4 mars 1831, d'après son [[document:mariage-1848-mazard-hugon|acte de mariage]]. Elle a 17 ans quand elle épouse [[personne:joseph-mazard-pere|Jean Joseph Mazard]]. Elle a vingt ans à la [[document:naissance-1851-joseph-mazard|naissance de Joseph]], en 1851.",
+    "aChercher": "Son acte de naissance et son décès.",
+    "autour": "Elle naît sept mois après les Trois Glorieuses et se marie l'année de la deuxième République. Le Code civil laisse alors une fille se marier dès 15 ans, avec l'accord de son père."
   },
-  "jean-frederic-bret": { "preuve": "acte", "vivant": false, "aChercher": "En 1897, le décès de sa fille le prénomme « Victor »." },
-  "marie-fumat": { "preuve": "acte", "vivant": false },
+  "jean-frederic-bret": {
+    "preuve": "acte",
+    "vivant": false,
+    "aChercher": "En 1897, le décès de sa fille le prénomme « Victor ».",
+    "texte": "Père de [[personne:marie-adelaide-bret-1854|Marie Adélaïde]], il a 24 ans à [[document:naissance-1854-marie-adelaide-bret|sa naissance]], en 1854, au quartier de [[lieu:rousset|Rousset]]. Il signe « Frédéric Bret ». Il signe encore à son [[document:mariage-1873-mazard-bret|mariage]], en 1873. On ne connaît pas encore ses parents.",
+    "autour": "Il a une vingtaine d'années quand la Drôme se soulève, en décembre 1851. Montoison est à une dizaine de kilomètres de Crest, où l'on se bat. Rien ne dit ce qu'il a fait."
+  },
+  "marie-fumat": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mère de [[personne:marie-adelaide-bret-1854|Marie Adélaïde Bret]], elle a 22 ans à [[document:naissance-1854-marie-adelaide-bret|sa naissance]], en 1854. Elle ne sait pas signer. Dite « Mariette », elle vit encore à Upie en [[document:deces-1897-marie-bret|1897]], à la mort de sa fille. On ne connaît pas encore ses parents.",
+    "autour": "Elle met Marie Adélaïde au monde l'année où le train arrive à Livron. Elle vit assez longtemps pour enterrer sa fille, à la fin du siècle."
+  },
   "catherine-eynard": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "L'acte de décès de sa fille Françoise, en 1880, la dit morte à [Roynac], de lecture incertaine."
+    "texte": "Femme de [[personne:jean-liotard-1778|Jean Liotard]], elle met [[personne:francoise-liotard-1810|Françoise]] au monde à Plan-de-Baix en [[document:naissance-1810-francoise-liotard|1810]]. L'acte de décès de sa fille Françoise, en 1880, la dit morte à [Roynac], de lecture incertaine.",
+    "autour": "À Plan-de-Baix, l'homme du château, monsieur de Montrond, est aussi le maire. En 1807, il y [[recit:arthaud/nobles|marie sa fille]]. En 1810, il inscrit la naissance de Françoise."
   },
-  "antoine-arthaud": { "preuve": "acte", "vivant": false },
-  "marguerite-gautier": { "preuve": "acte", "vivant": false },
+  "antoine-arthaud": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Père de [[personne:marguerite-arthaud-1763|Marguerite]], née vers 1763. On ne le connaît que par [[document:deces-1849-marguerite-arthaud|l'acte de décès de sa fille]], en 1849.",
+    "autour": "Il vit à Gigors au temps où la religion protestante est interdite. Des Arthaud du même hameau sont protestants. Rien ne prouve qu'ils soient de sa famille."
+  },
+  "marguerite-gautier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mère de [[personne:marguerite-arthaud-1763|Marguerite Arthaud]], à qui elle a donné son prénom. On ne la connaît que par [[document:deces-1849-marguerite-arthaud|l'acte de décès de sa fille]], en 1849.",
+    "autour": "Elle a une fille vers 1763, sous Louis XV. Cette année-là, le curé de Gigors note qu'un père dit son enfant baptisé « au desert », par un pasteur clandestin."
+  },
   "jean-pierre-courbier-1783": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Baptisé à Mirmande le jour de sa naissance. Cultivateur, journalier en 1814. Il ne sait pas signer. Des actes l'appellent Pierre.",
-    "aChercher": "Son décès, après mai 1834."
+    "texte": "Baptisé à Mirmande le jour de sa naissance. Cultivateur, journalier en 1814. Il ne sait pas signer. Des actes l'appellent Pierre. Il épouse [[personne:marie-robin|Marie Robin]] en 1806.",
+    "aChercher": "Son décès, après mai 1834.",
+    "autour": "Sur la page du registre où il est baptisé, le curé de Mirmande enterre un écuyer du roi, chevalier de Saint-Louis. Lui sera journalier : il loue ses bras à la journée. Il a cinq ou six ans à la prise de la Bastille."
   },
   "marie-robin": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Fille d'un serrurier de Loriol. Elle signe « mari robin » en 1806 et en 1834. Son mari ne sait pas écrire.",
-    "aChercher": "Son baptême à Livron, en 1786 ou vers 1783."
+    "aChercher": "Son baptême à Livron, en 1786 ou vers 1783.",
+    "autour": "Fille d'artisan, elle écrit son nom, quand son mari cultivateur ne le peut pas. Elle signe sous Napoléon, puis sous Louis-Philippe."
   },
   "francois-moulin-d1831": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Mort à Rompon le 11 mai 1831, d'après le mariage de sa fille.",
-    "aChercher": "Son acte de décès, en Ardèche."
+    "texte": "Mort à Rompon le 11 mai 1831, d'après le mariage de sa fille. Veuf depuis 1825, il laisse sa fille [[personne:marie-moulin|Marie]] orpheline à 17 ans.",
+    "aChercher": "Son acte de décès, en Ardèche.",
+    "autour": "À La Voulte, tout près de Rompon, les hauts fourneaux tournent depuis 1827 et changent le pays. Trois ans après sa mort, sa fille épouse un moulinier en soie."
   },
   "elisabeth-pralon-d1825": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Morte à Saint-Julien-en-Saint-Alban le 9 novembre 1825, d'après le mariage de sa fille, qui avait alors 12 ans.",
-    "aChercher": "Son acte de décès, en Ardèche."
+    "aChercher": "Son acte de décès, en Ardèche.",
+    "autour": "Le moulinage de la soie recrute dans les villages d'Ardèche. Orpheline, sa fille passera le Rhône pour y travailler."
   },
   "jean-courbier": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Mirmande, vivant en 1806.",
-    "aChercher": "Son mariage avec Marie Vallet, avant 1783."
+    "texte": "Père de [[personne:jean-pierre-courbier-1783|Jean Pierre]]. Cultivateur à Mirmande, vivant en 1806.",
+    "aChercher": "Son mariage avec Marie Vallet, avant 1783.",
+    "autour": "En 1783, le roi règne encore et le curé de Mirmande tient le registre. En 1806, le mariage de son fils se fait à la mairie, sous l'Empire. La Révolution est passée entre les deux."
   },
   "marie-vallet": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Nommée au baptême de son fils, en 1783, et à son mariage, en 1806."
+    "texte": "Mère de [[personne:jean-pierre-courbier-1783|Jean Pierre Courbier]]. Nommée au baptême de son fils, en 1783, et à son mariage, en 1806.",
+    "autour": "Elle met son fils au monde six ans avant la Révolution. Le baptême suit la naissance le jour même : on craint de voir mourir un enfant sans sacrement."
   },
-  "pierre-robin": { "preuve": "acte", "vivant": false, "texte": "Serrurier à Loriol en 1806." },
-  "louise-morel": { "preuve": "acte", "vivant": false, "texte": "Nommée au mariage de sa fille Marie, en 1806." },
+  "pierre-robin": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Père de [[personne:marie-robin|Marie]], qui sait signer. Serrurier à Loriol en 1806.",
+    "autour": "Loriol est sur la grande route de la vallée du Rhône, juste au sud du pont de Livron. Un serrurier y travaille pour le bourg et pour les fermes."
+  },
+  "louise-morel": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mère de [[personne:marie-robin|Marie Robin]]. Nommée au mariage de sa fille Marie, en 1806.",
+    "autour": "Sa fille est de ces rares femmes qui signent sous Napoléon. On ne sait pas si elle savait, elle aussi."
+  },
   "jean-bretouze": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il épouse Gabrielle Crespin à [[lieu:royas|Royas]], le 9 octobre 1703. Travailleur de terre à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], il ne sait pas signer. Le curé écrit son nom « bertouse ». Il est mort avant le mariage de son fils, en janvier 1728. Il est probablement le Jean Berthouze du [[document:mariage-1701-berthouze-chareyre|mariage de 1701]], veuf l'année suivante. Ses parents seraient alors [[personne:jean-berthouze|Jean Berthouze]] et [[personne:jeanne-faure|Jeanne Faure]].",
-    "aChercher": "Son contrat de mariage de 1703 : il prouverait qui sont ses parents."
+    "texte": "Il épouse Gabrielle Crespin à [[lieu:royas|Royas]], le 9 octobre 1703. Travailleur de terre à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], il ne sait pas signer. Le curé écrit son nom « bertouse ». Son fils [[personne:jean-bretouze-d1779|Jean]] est baptisé en juillet 1706. Il est mort avant le mariage de son fils, en janvier 1728. Il est probablement le Jean Berthouze du [[document:mariage-1701-berthouze-chareyre|mariage de 1701]], veuf l'année suivante. Ses parents seraient alors [[personne:jean-berthouze|Jean Berthouze]] et [[personne:jeanne-faure|Jeanne Faure]].",
+    "aChercher": "Son contrat de mariage de 1703 : il prouverait qui sont ses parents.",
+    "autour": "Quatre mois après son mariage, [[recit:bretouze/camisards|la guerre des camisards]] atteint la vallée : en février 1704, des églises brûlent à Gluiras et à Bruzac. Cinq ans plus tard vient le Grand Hiver, qui détruit les blés."
   },
   "gabrielle-crespin": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle est de [[lieu:prieuron|Priouron]], dans la paroisse de [[lieu:royas|Royas]], où elle se marie le 9 octobre 1703. Elle met Jean au monde en juillet 1706.",
-    "aChercher": "Son baptême, à Royas, et ses parents."
+    "texte": "Elle est de [[lieu:prieuron|Priouron]], dans la paroisse de [[lieu:royas|Royas]], où elle se marie le 9 octobre 1703. Elle met Jean au monde en juillet 1706. En 1769, sa petite-fille Catherine épouse un Jacques Crespin, de Royas lui aussi. Une parenté est possible, aucun acte lu ne la dit.",
+    "aChercher": "Son baptême, à Royas, et ses parents.",
+    "autour": "En février 1704, [[recit:bretouze/camisards|les enfants des paroisses voisines]] sont baptisés à Saint-Laurent, parce que leurs curés ont fui les camisards. Son fils a deux ans et demi pendant le Grand Hiver de 1709."
   },
   "jean-malaval": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il habite [[lieu:rompon|Rompon]], d'après le mariage de sa fille en 1728.",
-    "aChercher": "Son mariage avec Anne Balain, vers 1700."
+    "texte": "Père de [[personne:marianne-malaval|Marianne]]. Il habite [[lieu:rompon|Rompon]], d'après le mariage de sa fille en 1728.",
+    "aChercher": "Son mariage avec Anne Balain, vers 1700.",
+    "autour": "Rompon est au bord des Boutières, où [[recit:bretouze/camisards|protestants révoltés et soldats du roi]] s'affrontent en 1704. Sa fille se marie à La Voulte, à l'église, en 1728."
   },
   "anne-balain": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle est nommée en 1728 au mariage de sa fille Marianne, avec son mari, de [[lieu:rompon|Rompon]]."
+    "texte": "Elle est nommée en 1728 au mariage de sa fille Marianne, avec son mari, de [[lieu:rompon|Rompon]].",
+    "autour": "Elle élève sa fille au début du XVIIIe siècle, dans des années dures : la révolte des camisards en 1704, puis le Grand Hiver de 1709."
   },
   "jeanne-marie-louise-bretouze-1838": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Dite Marie, née [[document:naissance-1838-jeanne-marie-louise|dans la maison]] de [[lieu:giton|Giton]]. Elle épouse [[document:mariage-1866-dumont-bretouze|Jean Antoine Dumont]] en 1866 puis [[document:mariage-1875-batarre-bretouze|Antoine Batarre]] en 1875. Elle meurt le [[document:deces-1879-marie|23 décembre 1879]], dix mois après son père."
+    "texte": "Dite Marie, née [[document:naissance-1838-jeanne-marie-louise|dans la maison]] de [[lieu:giton|Giton]]. Elle épouse [[document:mariage-1866-dumont-bretouze|Jean Antoine Dumont]] en 1866 puis [[document:mariage-1875-batarre-bretouze|Antoine Batarre]] en 1875. Elle meurt le [[document:deces-1879-marie|23 décembre 1879]], dix mois après son père.",
+    "autour": "Une veuve ne reste pas longtemps seule : il faut des bras et un revenu. Elle se remarie quatorze mois après la mort de son premier mari. Pour le Code civil, une veuve doit attendre dix mois."
   },
   "jean-pierre-auguste-bretouze-1841": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à onze heures du soir au domaine de [[lieu:giton|Giton]], et c'est [[document:naissance-1841-jean-pierre-auguste|la sage-femme]] qui le déclare. Cultivateur, il épouse [[document:mariage-1869-bretouze-metifiot|Adélaïde Métifiot]] en 1869. Il ne sait pas signer. Il meurt à [[lieu:pommier|Pommier]] le [[document:deces-1912-jean-pierre-auguste|27 septembre 1912]], deux ans après [[document:deces-1910-adelaide-metifiot|sa femme]]. C'est son neveu Émile, le père de Martial, qui le déclare."
+    "texte": "Il naît à onze heures du soir au domaine de [[lieu:giton|Giton]], et c'est [[document:naissance-1841-jean-pierre-auguste|la sage-femme]] qui le déclare. Cultivateur, il épouse [[document:mariage-1869-bretouze-metifiot|Adélaïde Métifiot]] en 1869. Il ne sait pas signer. Au recensement de [[document:recensement-1906-auguste|1906]], on l'appelle « Augustin ». Il meurt à [[lieu:pommier|Pommier]] le [[document:deces-1912-jean-pierre-auguste|27 septembre 1912]], deux ans après [[document:deces-1910-adelaide-metifiot|sa femme]]. C'est son neveu Émile, le père de Martial, qui le déclare.",
+    "autour": "[[lieu:pommier|Pommier]], où il finit sa vie, a été envahi par le Rhône en 1856, et l'est encore en 1896. En 1906, il y est fermier et emploie un ouvrier, quand son frère et son neveu travaillent chez les autres."
   },
   "jeanne-victoire-bretouze-1843": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née au domaine de [[lieu:giton|Giton]], sous le prénom de [[document:naissance-1843-jeanne-victorine|Victorine]]. Elle épouse [[document:mariage-1867-parpaillon-bretouze|Louis Parpaillon]] en 1867."
+    "texte": "Née au domaine de [[lieu:giton|Giton]], sous le prénom de [[document:naissance-1843-jeanne-victorine|Victorine]]. Elle épouse [[document:mariage-1867-parpaillon-bretouze|Louis Parpaillon]] en 1867. Les deux mariés ont 24 ans et sont voisins, à [[lieu:pommier|Pommier]]. Ni eux ni leurs quatre parents ne savent écrire.",
+    "autour": "Son mari échappe à l'armée grâce au tirage au sort : un numéro élevé, et l'on reste chez soi. Le système dure presque tout le siècle."
   },
   "nesida-bretouze-1850": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Grane, [[document:naissance-1850-nesida|au quartier de Viron]], elle épouse [[document:mariage-1870-cliot-bretouze|Jean Cliot]] en 1870. D'après la table des décès de Livron, elle meurt le 17 mai 1895. L'acte n'est pas encore lu."
+    "texte": "Née à Grane, [[document:naissance-1850-nesida|au quartier de Viron]], elle épouse [[document:mariage-1870-cliot-bretouze|Jean Cliot]] en 1870. À son mariage, elle a vingt ans et vit avec ses parents au domaine de [[lieu:theolier|Théolier]]. Son oncle [[personne:jean-bretouze-d1887|Jean]] est témoin. D'après la table des décès de Livron, elle meurt le 17 mai 1895. L'acte n'est pas encore lu.",
+    "autour": "Elle a un an quand des habitants de [[lieu:grane|Grane]], son village natal, partent pour Crest contre le coup d'État. Elle se marie trois mois avant la guerre contre la Prusse."
   },
   "casimir-bretouze-1852": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Grane, [[document:naissance-1852-casimir|au quartier de]] [[lieu:trinquet|Trinquet]], il épouse [[document:mariage-1876-bretouze-durand|Marie Louise Henriette Durand]] en 1876. Il sait signer. Son acte de mariage le fait naître le 20 août, son acte de naissance le 19."
+    "texte": "Né à Grane, [[document:naissance-1852-casimir|au quartier de]] [[lieu:trinquet|Trinquet]], il épouse [[document:mariage-1876-bretouze-durand|Marie Louise Henriette Durand]] en 1876. Il sait signer. Son acte de mariage le fait naître le 20 août, son acte de naissance le 19. Son frère [[personne:louis-joseph-bretouze-1846|Louis Joseph]] est son témoin de mariage.",
+    "autour": "Il naît huit mois après le soulèvement de décembre 1851, dans un village qui y a pris part. En 1876, l'armée le dispense : la loi épargne celui dont un frère est déjà soldat."
   },
   "lena-marguerite-bretouze-1880": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle naît à [[lieu:pommier|Pommier]], d'après [[document:naissance-1880-lena|son acte de naissance]]. La table des naissances l'appelle Lina, son acte de mariage Léna, et elle signe Helena. Elle épouse [[document:mariage-1907-dufour-bretouze|Auguste Dufour]], agriculteur d'Étoile, en 1907. Elle meurt à Grenoble le 27 novembre 1950, d'après la marge du même acte."
+    "texte": "Elle naît à [[lieu:pommier|Pommier]], d'après [[document:naissance-1880-lena|son acte de naissance]]. La table des naissances l'appelle Lina, son acte de mariage Léna, et elle signe Helena. Elle épouse [[document:mariage-1907-dufour-bretouze|Auguste Dufour]], agriculteur d'Étoile, en 1907. Elle meurt à Grenoble le 27 novembre 1950, d'après la marge du même acte.",
+    "autour": "Elle a deux ans quand l'école devient obligatoire pour les filles. Elle naît à Pommier, où le Rhône déborde encore quand elle en a seize. Elle finit sa vie à Grenoble : la famille quitte peu à peu la plaine."
   },
   "albert-joseph-bretouze-1904": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Premier enfant connu d'Émile et de Flavie, il [[document:naissance-1904-albert-joseph|naît aux Petits Robins]] et [[document:deces-1907-albert-joseph|meurt à deux ans]], cinq ans avant la naissance de Martial."
+    "texte": "Premier enfant connu d'Émile et de Flavie, il [[document:naissance-1904-albert-joseph|naît aux Petits Robins]] et [[document:deces-1907-albert-joseph|meurt à deux ans]], cinq ans avant la naissance de Martial. Au recensement de [[document:recensement-1906-emile|1906]], il vit à [[lieu:dinetard|Dinetard]] avec ses parents.",
+    "autour": "En deux ans et deux mois de vie, il habite trois quartiers de Livron. Son père travaille à la journée, chez plusieurs patrons : on va où est le travail."
   },
   "alberta-germaine-bretouze-1906": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "La sœur de Martial. Elle se marie à Montmeyran le 10 novembre 1928 et meurt à Livron le 17 mai 1988, d'après la marge de son [[document:naissance-1906-alberta-germaine|acte de naissance]]."
+    "texte": "La sœur de Martial. Elle a cinq mois à la mort de son frère [[personne:albert-joseph-bretouze-1904|Albert]]. Elle se marie à Montmeyran le 10 novembre 1928 et meurt à Livron le 17 mai 1988, d'après la marge de son [[document:naissance-1906-alberta-germaine|acte de naissance]].",
+    "autour": "Elle a sept ans quand commence la Grande Guerre, et 38 ans quand les Françaises votent pour la première fois, en avril 1945."
   },
   "jean-antoine-imbert": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Chanéac, mort avant juin 1873.",
-    "aChercher": "Son mariage avec Marguerite Dupin."
+    "texte": "Père de [[personne:louis-imbert|Louis]]. Cultivateur à Chanéac, mort avant juin 1873.",
+    "aChercher": "Son mariage avec Marguerite Dupin.",
+    "autour": "Ses montagnes, les Boutières, sont un pays de petites fermes. L'état civil y a remplacé le registre du curé depuis 1792."
   },
   "marguerite-dupin": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Présente au mariage de son fils, en 1873. Elle ne sait pas signer."
+    "texte": "Mère de [[personne:louis-imbert|Louis Imbert]]. Présente au mariage de son fils, en 1873. Elle ne sait pas signer.",
+    "autour": "En 1873, la République vient de renaître et l'école n'est pas encore obligatoire. À Chanéac, une femme de son âge a rarement appris à écrire."
   },
   "jacques-bertrand": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur au hameau de Chambonnet haut, à Saint-Julien-Boutières. Il a 37 ans en 1842 et meurt avant juin 1873. Il ne sait pas signer.",
-    "aChercher": "Son mariage avec Victoire Plagnas."
+    "texte": "Père d'[[personne:eugenie-bertrand-d1899|Eugénie]]. Cultivateur au hameau de Chambonnet haut, à Saint-Julien-Boutières. Il a 37 ans en 1842 et meurt avant juin 1873. Il ne sait pas signer.",
+    "aChercher": "Son mariage avec Victoire Plagnas.",
+    "autour": "Né vers 1805, il a grandi sous Napoléon et sous les derniers rois. Son hameau, Chambonnet haut, est dans les Boutières, la montagne d'où sa petite-fille Flavie descendra travailler la soie."
   },
   "victoire-plagnas": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle a 32 ans en 1842 et vit à Chambonnet haut. Son nom s'écrit « planiat » en 1842 et en 1873, « Plagnas » en 1889. Elle ne sait pas signer. Elle est morte avant octobre 1889."
+    "texte": "Mère d'[[personne:eugenie-bertrand-d1899|Eugénie Bertrand]]. Elle a 32 ans en 1842 et vit à Chambonnet haut. Son nom s'écrit « planiat » en 1842 et en 1873, « Plagnas » en 1889. Elle ne sait pas signer. Elle est morte avant octobre 1889.",
+    "autour": "Son nom change d'un acte à l'autre. Le secrétaire l'écrit comme il l'entend, et elle ne peut pas le reprendre, car elle ne sait pas signer."
   },
-  "louise-bretouze-1811": { "preuve": "acte", "vivant": false, "texte": "Née à Livron [[document:naissance-1811-louise|en 1811]]." },
+  "louise-bretouze-1811": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Livron [[document:naissance-1811-louise|en 1811]]. C'est la première fille connue de [[personne:pierre-bretouze-1785|Pierre]] et de [[personne:louise-bastier|Louise Bastier]]. Elle naît à sept heures du matin. On ne sait pas ce qu'elle est devenue.",
+    "autour": "Elle naît sous Napoléon. Son père et sa mère se sont mariés six ans plus tôt, et c'est leur troisième enfant connu."
+  },
   "marie-bretouze-1813": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "[[document:naissance-1813-marie|Née en 1813]], elle meurt à [[lieu:giton|Giton]] [[document:deces-1834-marie|à 21 ans]]."
+    "texte": "[[document:naissance-1813-marie|Née en 1813]], elle meurt à [[lieu:giton|Giton]] [[document:deces-1834-marie|à 21 ans]]. Son père et un cordonnier déclarent sa mort.",
+    "autour": "Elle a seize mois quand on se bat au pont de Livron, en avril 1815. Elle meurt sous Louis-Philippe."
   },
   "pierre-bretouze-d1860": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il épouse [[document:mariage-1843-bretouze-baux|Marie Baux]] en 1843. L'acte le dit né le 16 janvier 1816 : c'est la date des [[document:deces-1816-jumeaux|jumeaux dits morts à un jour]]. L'énigme reste ouverte. Granger à [[lieu:etoile|Étoile]], il y meurt [[document:deces-1860-pierre-bretouze|le 19 août 1860]]. Il sait signer."
+    "texte": "Il épouse [[document:mariage-1843-bretouze-baux|Marie Baux]] en 1843. L'acte le dit né le 16 janvier 1816 : c'est la date des [[document:deces-1816-jumeaux|jumeaux dits morts à un jour]]. L'énigme reste ouverte. Granger à [[lieu:etoile|Étoile]], il y meurt [[document:deces-1860-pierre-bretouze|le 19 août 1860]]. Il sait signer.",
+    "autour": "Granger, il tient la ferme d'un propriétaire. Le train passe à Livron depuis 1854, à quelques kilomètres d'Étoile, et la maladie des vers à soie prive déjà les fermes d'un revenu."
   },
   "jean-bretouze-d1887": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Témoin au [[document:mariage-1843-bretouze-baux|mariage de son frère Pierre]], qui a 27 ans comme lui, puis à ceux de ses nièces. Il sait signer. Avec [[personne:jeanne-chafoix|Jeanne Chafoix]], il a [[personne:jeanne-marie-bretouze-1855|Jeanne Marie]] en 1855. Il meurt aux [[lieu:petits-robins|Petits Robins]] [[document:deces-1887-jean|en 1887]]. Est-il l'un des [[document:deces-1816-jumeaux|jumeaux de 1816]] ? On ne sait pas."
+    "texte": "Témoin au [[document:mariage-1843-bretouze-baux|mariage de son frère Pierre]], qui a 27 ans comme lui, puis à ceux de ses nièces. Il sait signer. Avec [[personne:jeanne-chafoix|Jeanne Chafoix]], il a [[personne:jeanne-marie-bretouze-1855|Jeanne Marie]] en 1855. Sa fille se marie en [[document:mariage-1873-rousset-bretouze|1873]], avec un contrat. Il meurt aux [[lieu:petits-robins|Petits Robins]] [[document:deces-1887-jean|en 1887]]. Est-il l'un des [[document:deces-1816-jumeaux|jumeaux de 1816]] ? On ne sait pas.",
+    "autour": "Lui et ses frères Pierre et Louis savent signer, alors que leur aîné Jean Pierre ne le peut pas. Avant l'école obligatoire, tous les enfants d'une famille n'apprennent pas à écrire."
   },
   "louis-bretouze-1817": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Grane en 1853, au [[document:deces-1853-louise-bastier|décès de sa mère]], puis à Livron en 1860, au [[document:deces-1860-pierre-bretouze|décès de son frère Pierre]]. Il signe les deux actes."
+    "texte": "Cultivateur à Grane en 1853, au [[document:deces-1853-louise-bastier|décès de sa mère]], puis à Livron en 1860, au [[document:deces-1860-pierre-bretouze|décès de son frère Pierre]]. En 1853, il ne sait plus le prénom de son grand-père, mort bien avant sa naissance. Il signe les deux actes.",
+    "autour": "Il vit à [[lieu:grane|Grane]] en juin 1853, un an et demi après le soulèvement qui a jeté des habitants du village sur la route de Crest. Aucun acte ne dit s'il y était."
   },
   "marie-baux": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Ouvrière à [[lieu:ambonil|Ambonil]], fille d'Antoine Baux et de Marie Blachier. Son nom s'écrit aussi Beaux ou Beau. Veuve en 1860, elle vit encore à Étoile en [[document:mariage-1866-bretouze-rambaud|janvier 1866]]."
+    "texte": "Ouvrière à [[lieu:ambonil|Ambonil]], fille d'Antoine Baux et de Marie Blachier. Son nom s'écrit aussi Beaux ou Beau. Veuve en 1860, elle vit encore à Étoile en [[document:mariage-1866-bretouze-rambaud|janvier 1866]].",
+    "autour": "En 1843, Ambonil est si petit que la mairie n'y célèbre que deux mariages dans l'année, dont le sien."
   },
   "louis-isidore-bretouze-1844": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cousin germain de Louis Joseph, [[document:naissance-1844-louis-isidore|né dans la plaine de Livron]]. Il perd son père à 16 ans et épouse [[document:mariage-1866-bretouze-rambaud|Louise Rambaud]] à [[lieu:etoile|Étoile]], en 1866.",
-    "aChercher": "Son décès : un arbre en ligne le dit recensé à Étoile en 1911."
+    "texte": "Cousin germain de Louis Joseph, [[document:naissance-1844-louis-isidore|né dans la plaine de Livron]]. Il perd son père à 16 ans et épouse [[document:mariage-1866-bretouze-rambaud|Louise Rambaud]] à [[lieu:etoile|Étoile]], en 1866. À son mariage, à 21 ans, il vit encore avec sa mère.",
+    "aChercher": "Son décès : un arbre en ligne le dit recensé à Étoile en 1911.",
+    "autour": "Il a une douzaine d'années lors de la grande crue de 1856, qui couvre la plaine où il est né. Le train passe à Livron depuis deux ans."
   },
   "zelie-ida-alberta-bretouze-1890": {
     "preuve": "acte",
     "vivant": false,
     "texte": "La petite sœur d'Émile, [[document:naissance-1890-zelie|née à Pommier]]. Ouvrière en soie, elle épouse [[document:mariage-1910-blache-bretouze|Ferdinand Blache]], charron à [[lieu:allex|Allex]]. Les marges disent leur divorce, à Carpentras en 1946, et son remariage à Marseille en 1963, avec Eugène Louis Bougnard.",
-    "aChercher": "Son décès, après 1963."
+    "aChercher": "Son décès, après 1963.",
+    "autour": "Sa vie suit le siècle : la soie, puis la ville. Le divorce, supprimé en 1816, est redevenu possible en 1884. Le sien est prononcé en 1946, un an après la fin de la guerre."
   },
   "jean-bretouze-pommeau": {
     "preuve": "lien-a-prouver",
@@ -398,13 +510,15 @@
       "legende": "Sa signature, au bas de l'acte de naissance de Lucie, en 1828"
     },
     "texte": "Cultivateur au domaine de Pommeau, à Livron, il sait signer son nom. En 1823, il déclare la [[document:deces-1823-jean-pommeau|mort de son père]], Jean lui aussi, époux de Marguerite Reboul. Avec Rosalie Brunet, il a [[document:naissance-1828-lucie|Lucie]] en 1828. [[personne:pierre-bretouze-1785|Pierre]], de Giton, est alors son témoin : les deux maisons se connaissent, mais aucun acte lu ne dit leur parenté.",
-    "enfantsConnus": "Outre Lucie : Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]]."
+    "enfantsConnus": "Outre Lucie : Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]].",
+    "autour": "Il naît dans les années de la Révolution, quand les registres passent du curé à la mairie. Des naissances s'y perdent : en 1820, il faut un jugement et sept témoins pour établir celle de Marie Magdeleine, née à Pommeau vingt ans plus tôt."
   },
   "rosalie-brunet": {
     "preuve": "lien-a-prouver",
     "vivant": false,
-    "texte": "Épouse de Jean Bretouze, elle vit au domaine de Pommeau, à Livron. Elle y met au monde [[document:naissance-1828-lucie|Lucie]] en 1828, Rosalie en 1830 et Jean François en 1836.",
-    "enfantsConnus": "Outre Lucie : Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]]."
+    "texte": "Épouse de Jean Bretouze, elle vit au domaine de Pommeau, à Livron. Elle y met au monde [[document:naissance-1828-lucie|Lucie]] en 1828, Rosalie en 1830 et Jean François en 1836. Elle perd la petite Rosalie à trois ans, en 1832.",
+    "enfantsConnus": "Outre Lucie : Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]].",
+    "autour": "À la campagne, on accouche à la maison. En 1836, c'est la sage-femme, Julie Carra, qui va déclarer l'enfant, et elle signe : c'est l'une des rares femmes à le faire dans ce registre."
   },
   "lucie-bretouze-1828": {
     "preuve": "lien-a-prouver",
@@ -415,58 +529,68 @@
       "legende": "Son nom en marge de l'acte : « Bretouze, Lucie »"
     },
     "texte": "Elle naît au domaine de Pommeau, à Livron, le samedi 18 octobre 1828 à sept heures du soir. Son père la déclare deux jours plus tard et [[document:naissance-1828-lucie|signe l'acte]]. On ne sait pas encore ce qu'elle est devenue.",
-    "fratrie": "Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]]."
+    "fratrie": "Rosalie, [[document:naissance-1830-rosalie|née en 1830]] et [[document:deces-1832-rosalie|morte en 1832]] ; Jean François, [[document:naissance-1836-jean-francois|né en 1836]].",
+    "autour": "Elle naît sous Charles X, le dernier roi sacré. Elle n'a pas deux ans quand il est renversé, en juillet 1830."
   },
   "jean-berthouze": {
     "preuve": "lien-a-prouver",
     "vivant": false,
     "texte": "Père probable de [[personne:jean-bretouze|Jean Bretouze]]. Le [[document:mariage-1701-berthouze-chareyre|mariage de 1701]] dit qu'il vivait à [Faugières], paroisse Saint-André, et qu'il est déjà mort. Ce lieu est sans doute [[lieu:fougere|Faugères]], sur le plateau, où [[recit:bretouze/faugeres|des Bertouze protestants]] vivent dès 1667.",
-    "aChercher": "Son mariage avec Jeanne Faure, et un acte qui prouve le lien avec Jean."
+    "aChercher": "Son mariage avec Jeanne Faure, et un acte qui prouve le lien avec Jean.",
+    "autour": "En 1685, Louis XIV interdit la religion protestante. À Faugères, [[recit:bretouze/faugeres|des Bertouze sont protestants]] et doivent désormais passer par l'église catholique. Le hameau est sur le plateau, près du Chambon-sur-Lignon."
   },
   "jeanne-faure": {
     "preuve": "lien-a-prouver",
     "vivant": false,
     "texte": "Mère probable de [[personne:jean-bretouze|Jean Bretouze]]. Elle est morte avant le [[document:mariage-1701-berthouze-chareyre|mariage de 1701]]. Un Jean Pierre Faure est témoin au mariage de Jean, en 1703.",
-    "aChercher": "Son lien avec Jean Pierre Faure, du lieu du Pape."
+    "aChercher": "Son lien avec Jean Pierre Faure, du lieu du Pape.",
+    "autour": "Elle vit au temps de Louis XIV et de la révocation de l'édit de Nantes, en 1685. Une autre Jeanne Faure meurt à Faugères en 1712 : ce n'est sans doute pas elle."
   },
   "jean-annet-bretouze-1745": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Frère de [[personne:mathieu-bretouze|Mathieu]], il naît à [[lieu:la-voulte|La Voulte]] le 23 février 1745. Il épouse Jeanne Chabert. Il meurt le 4 décembre 1772, à 27 ans, dix-sept jours après la naissance de son fils Jean Marie.",
-    "aChercher": "Son mariage avec Jeanne Chabert, vers 1770."
+    "texte": "Frère de [[personne:mathieu-bretouze|Mathieu]], il naît à [[lieu:la-voulte|La Voulte]] le 23 février 1745. Il épouse Jeanne Chabert. Il meurt le 4 décembre 1772, à 27 ans, dix-sept jours après la naissance de son fils Jean Marie. Son père est le [[document:bapteme-1772-jean-marie-bretouze|parrain de l'enfant]].",
+    "aChercher": "Son mariage avec Jeanne Chabert, vers 1770.",
+    "autour": "Il naît l'année où le parlement de Grenoble condamne des protestants de l'autre rive du Rhône. À La Voulte, sa famille est inscrite au registre catholique."
   },
   "jeanne-chabert": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Veuve de Jean Annet Bretouze à la fin de 1772, avec un nouveau-né. Elle se remarie en avril 1780 et vit encore à La Voulte en 1800."
+    "texte": "Veuve de Jean Annet Bretouze à la fin de 1772, avec un nouveau-né. Elle se remarie en avril 1780 et vit encore à La Voulte en 1800.",
+    "autour": "Elle reste veuve sept ans. Au mariage de son fils, en 1800, la Révolution a tout changé : on se marie devant la commune, un jour de décadi."
   },
   "jean-marie-bretouze-1772": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Il naît à [[lieu:la-voulte|La Voulte]] le 17 novembre 1772 et perd son père dix-sept jours plus tard. Il devient tailleur d'habits. Il épouse Marguerite Boissier le 1er mars 1800. Il ne sait pas signer. Il est le cousin germain de [[personne:pierre-bretouze-1785|Pierre]].",
-    "aChercher": "Son décès."
+    "aChercher": "Son décès.",
+    "autour": "Il se marie le décadi, jour de repos du calendrier républicain, dans le local des « Réunions décadaires ». Il a un métier d'artisan quand ses cousins, sur l'autre rive, cultivent la terre."
   },
   "marguerite-boissier": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fille de Jean Baptiste Boissier, agriculteur, et de Françoise [Greignac], de La Voulte. Elle a 21 ans à son mariage, en 1800."
+    "texte": "Fille de Jean Baptiste Boissier, agriculteur, et de Françoise [Greignac], de La Voulte. Elle a 21 ans à son mariage, en 1800.",
+    "autour": "Née vers 1779, elle a dix ans à la Révolution. Elle se marie quatre mois après le coup d'État de Bonaparte, sous un calendrier qui n'a plus que six ans à vivre."
   },
   "jean-baptiste-bretouze-1805": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Fils de Jean Marie, le tailleur, il naît à La Voulte le 9 octobre 1805. Son grand-père Boissier, dont il porte le prénom, est témoin.",
-    "aChercher": "La suite de sa vie."
+    "aChercher": "La suite de sa vie.",
+    "autour": "Il naît deux mois avant Austerlitz. Il a une vingtaine d'années quand s'allument les hauts fourneaux de La Voulte, en 1827, qui changent le bourg."
   },
   "basile-cesar-bretouze-1808": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Fils de Jean Marie, le tailleur, il naît à La Voulte le 7 juillet 1808, à quatre heures du soir. L'acte écrit « Baselle Cesar ».",
-    "aChercher": "La suite de sa vie."
+    "aChercher": "La suite de sa vie.",
+    "autour": "Il porte un prénom de saint et un prénom de Romain, sous l'Empire. Il a une vingtaine d'années quand s'allument les hauts fourneaux de La Voulte, en 1827."
   },
   "gilbert-bretouze": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fils de [[personne:martial-joseph-bretouze-1912|Martial]] et de [[personne:marie-arthaud|Marie Arthaud]], il naît à Montmeyran le 28 avril 1938. Il se marie à La Baume-Cornillane le [[document:mariage-1962-gilbert|10 mars 1962]], à seize heures, sans contrat. Il meurt à Valence le 11 décembre 2024, à 86 ans, d'après le fichier des décès de l'Insee (acte n° 1440) et un avis de décès paru à Crest."
+    "texte": "Fils de [[personne:martial-joseph-bretouze-1912|Martial]] et de [[personne:marie-arthaud|Marie Arthaud]], il naît à Montmeyran le 28 avril 1938. Il se marie à La Baume-Cornillane le [[document:mariage-1962-gilbert|10 mars 1962]], à seize heures, sans contrat. Il meurt à Valence le 11 décembre 2024, à 86 ans, d'après le fichier des décès de l'Insee (acte n° 1440) et un avis de décès paru à Crest.",
+    "autour": "Il a deux ans à l'armistice de juin 1940, six ans quand la Résistance fait sauter le pont de Livron, en août 1944. Il se marie huit jours avant les accords d'Évian, qui mettent fin à la guerre d'Algérie."
   },
   "epouse-de-gilbert": {
     "datesAffichees": "dates non montrées",
@@ -477,503 +601,611 @@
   "rene-andre-gabriel-charras-1914": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fils d'[[personne:elie-auguste-charras-1872|Élie Auguste]] et de [[personne:justine-marie-lydie-lombard-1877|Lydie Lombard]], il naît au quartier Perrot, à La Baume-Cornillane, le [[document:naissance-1914-rene-charras|22 mars 1914]], à midi. Il épouse [[personne:therese-louise-lydie-bertrand-1917|Thérèse Bertrand]] à Beaumont-lès-Valence le 9 novembre 1940. Il meurt à Bron le 9 novembre 1991, à 77 ans, d'après le fichier des décès de l'Insee."
+    "texte": "Fils d'[[personne:elie-auguste-charras-1872|Élie Auguste]] et de [[personne:justine-marie-lydie-lombard-1877|Lydie Lombard]], il naît au quartier Perrot, à La Baume-Cornillane, le [[document:naissance-1914-rene-charras|22 mars 1914]], à midi. Il épouse [[personne:therese-louise-lydie-bertrand-1917|Thérèse Bertrand]] à Beaumont-lès-Valence le 9 novembre 1940. Il meurt à Bron le 9 novembre 1991, à 77 ans, d'après le fichier des décès de l'Insee.",
+    "autour": "Il naît quatre mois avant la Grande Guerre. Il se marie à 26 ans, moins de cinq mois après l'armistice de juin 1940. Jeune homme, il a vu les congés payés et la semaine de 40 heures, en 1936."
   },
   "therese-louise-lydie-bertrand-1917": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Elle naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-therese-bertrand|1er octobre 1917]], à sept heures et demie du soir. Son jumeau [[personne:fernand-amedee-bertrand-1917|Fernand]] la suit trois quarts d'heure plus tard. Elle a 17 mois à la mort de son père et grandit à Clairac, dans la ferme de sa mère. Les recensements de [[document:recensement-1931-clairac|1931]] et de [[document:recensement-1936-clairac|1936]] ne lui donnent pas de métier. Elle épouse [[personne:rene-andre-gabriel-charras-1914|René Charras]] dans la même commune le 9 novembre 1940. Elle meurt à La Baume-Cornillane le 19 janvier 1990, à 72 ans, d'après le fichier des décès de l'Insee.",
-    "aChercher": "Son métier : l'acte de mariage de 1940, à la mairie de Beaumont-lès-Valence, doit le dire."
+    "aChercher": "Son métier : l'acte de mariage de 1940, à la mairie de Beaumont-lès-Valence, doit le dire.",
+    "autour": "Elle naît pendant la guerre et perd son père quatre mois après l'armistice. Dans toute la France, des mères seules tiennent alors les fermes. Elle se marie à 23 ans, sous l'Occupation."
   },
   "elie-auguste-charras-1872": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Combovin le [[document:naissance-1872-elie-auguste-charras|27 juillet 1872]], il est cultivateur à Allex quand il épouse [[personne:justine-marie-lydie-lombard-1877|Lydie Lombard]] en [[document:mariage-1898-charras-lombard|1898]]. Il s'installe dans le village de sa femme, où il est propriétaire. Il y meurt le 19 octobre 1948, à 76 ans. On l'appelait Auguste : c'est ainsi qu'il signe à son mariage."
+    "texte": "Né à Combovin le [[document:naissance-1872-elie-auguste-charras|27 juillet 1872]], il est cultivateur à Allex quand il épouse [[personne:justine-marie-lydie-lombard-1877|Lydie Lombard]] en [[document:mariage-1898-charras-lombard|1898]]. Il s'installe dans le village de sa femme, où il est propriétaire. Il y meurt le 19 octobre 1948, à 76 ans. On l'appelait Auguste : c'est ainsi qu'il signe à son mariage.",
+    "autour": "Combovin, son village natal, se vide : 686 habitants en 1872, 323 en 1936. En 1944, l'année de ses 72 ans, la guerre arrive à La Baume-Cornillane : un jeune homme y est abattu en mars, un cultivateur mortellement blessé dans un champ pendant l'été."
   },
   "justine-marie-lydie-lombard-1877": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle naît au quartier des Perrots, à La Baume-Cornillane, le [[document:naissance-1877-lydie-lombard|26 novembre 1877]]. Elle signe « Lombard Lydie » à son [[document:mariage-1898-charras-lombard|mariage]], à 20 ans. Elle vit encore en 1914, à la naissance de [[personne:rene-andre-gabriel-charras-1914|René]].",
-    "aChercher": "Son décès, après 1914."
+    "texte": "Elle naît au quartier des Perrots, à La Baume-Cornillane, le [[document:naissance-1877-lydie-lombard|26 novembre 1877]]. Elle signe « Lombard Lydie » à son [[document:mariage-1898-charras-lombard|mariage]], à 20 ans. Elle vit encore en 1914, à la naissance de [[personne:rene-andre-gabriel-charras-1914|René]]. Elle perd son père quatre mois après son mariage, et sa mère en 1913.",
+    "aChercher": "Son décès, après 1914.",
+    "autour": "Elle a l'âge d'aller à l'école juste après la loi de 1882, et elle signe. Le village perd quinze hommes pendant la Grande Guerre, dont cinq dès 1914, l'année de la naissance de René."
   },
   "louis-aime-bertrand-1888": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à la Plaine de Clairac, à Beaumont-lès-Valence, le [[document:naissance-1888-louis-aime-bertrand|30 juin 1888]], à une heure du matin. Ses parents, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:louise-bonnet-1859|Louise Bonnet]], sont cousins germains. Il épouse [[personne:marie-denise-perrier-1887|Marie Denise Perrier]] à Ourches le [[document:mariage-1916-bertrand-perrier|15 avril 1916]], en pleine guerre. Il cultive la terre au quartier de la Plaine à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], en 1917. Il y meurt le [[document:deces-1919-louis-aime-bertrand|13 mars 1919]], à 30 ans. L'acte ne dit pas de quoi. Les jumeaux ont 17 mois.",
-    "aChercher": "Son registre matricule (classe 1908) : a-t-il fait la guerre, et de quoi est-il mort en 1919 ?"
+    "texte": "Il naît à la Plaine de Clairac, à Beaumont-lès-Valence, le [[document:naissance-1888-louis-aime-bertrand|30 juin 1888]], à une heure du matin. Ses parents, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:louise-bonnet-1859|Louise Bonnet]], sont cousins germains. Le 2 avril 1916, il [[document:deces-1916-louis-bonnet|déclare la mort de son grand-père]] Louis Bonnet. Treize jours plus tard, il épouse [[personne:marie-denise-perrier-1887|Marie Denise Perrier]] à Ourches le [[document:mariage-1916-bertrand-perrier|15 avril]], en pleine guerre. Il cultive la terre au quartier de la Plaine à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], en 1917. Il y meurt le [[document:deces-1919-louis-aime-bertrand|13 mars 1919]], à 30 ans. L'acte ne dit pas de quoi. Les jumeaux ont 17 mois.",
+    "aChercher": "Son registre matricule (classe 1908) : a-t-il fait la guerre, et de quoi est-il mort en 1919 ?",
+    "autour": "Il se marie pendant la bataille de Verdun. Il meurt au début de 1919, quand une troisième vague de grippe espagnole frappe la France. Elle tue surtout de jeunes adultes, mais rien ne dit que ce soit elle."
   },
   "marie-denise-perrier-1887": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Fille d'[[personne:amedee-perrier-1849|Amédée Perrier]] et de [[personne:victoire-adye-reynaud-1844|Lydie Reynaud]], elle naît à Ourches le [[document:naissance-1887-marie-denise-perrier|10 septembre 1887]]. Couturière, elle perd son père moins de sept mois avant son [[document:mariage-1916-bertrand-perrier|mariage]], en 1916. Elle signe « Denise Perrier ». Elle a 30 ans à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], le 1er octobre 1917. Veuve à 31 ans, elle reste à Clairac et tient la ferme : en [[document:recensement-1931-clairac|1931]], elle est cultivatrice, avec ses jumeaux et un domestique.",
-    "aChercher": "Son décès, après 1936."
+    "aChercher": "Son décès, après 1936.",
+    "autour": "Une génération de femmes tient les fermes, pendant la guerre puis après elle. Au recensement, elle est « patronne ». Elle ne peut pourtant pas voter : les Françaises n'en ont le droit qu'en 1944."
   },
   "elie-charras-1839": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Cultivateur à Combovin, il a 33 ans à la [[document:naissance-1872-elie-auguste-charras|naissance d'Élie Auguste]]. En [[document:mariage-1898-charras-lombard|1898]], il est propriétaire à Allex.",
-    "aChercher": "Son mariage avec Émilie Coupier, avant 1872. Il n'est pas à Combovin entre 1863 et 1872."
+    "aChercher": "Son mariage avec Émilie Coupier, avant 1872. Il n'est pas à Combovin entre 1863 et 1872.",
+    "autour": "Il quitte Combovin pour Allex, comme bien d'autres descendent des plateaux vers la plaine : le village passe de 686 habitants en 1872 à 527 en 1896."
   },
   "emilie-coupier-1848": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle a 24 ans à la [[document:naissance-1872-elie-auguste-charras|naissance d'Élie Auguste]], à Combovin. Elle vit à Allex en [[document:mariage-1898-charras-lombard|1898]], au mariage de son fils."
+    "texte": "Elle a 24 ans à la [[document:naissance-1872-elie-auguste-charras|naissance d'Élie Auguste]], à Combovin. Elle vit à Allex en [[document:mariage-1898-charras-lombard|1898]], au mariage de son fils.",
+    "autour": "Elle naît l'année de la deuxième République. Elle quitte un village de montagne qui se dépeuple pour la plaine d'Allex."
   },
   "jean-pierre-lombard-1839": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Montmeyran, au quartier des [[lieu:mourayes|Mourayes]], le [[document:naissance-1839-jean-pierre-lombard|15 février 1839]], il est domestique au quartier Perrot, à La Baume-Cornillane, quand il y épouse [[personne:justine-valentin-1843|Justine Valentin]] en [[document:mariage-1862-lombard-valentin|1862]]. Quinze ans plus tard, il y est propriétaire. Il y meurt le [[document:deces-1898-jean-pierre-lombard|21 septembre 1898]], à 59 ans, quatre mois après le mariage de sa fille [[personne:justine-marie-lydie-lombard-1877|Lydie]]."
+    "texte": "Né à Montmeyran, au quartier des [[lieu:mourayes|Mourayes]], le [[document:naissance-1839-jean-pierre-lombard|15 février 1839]], il est domestique au quartier Perrot, à La Baume-Cornillane, quand il y épouse [[personne:justine-valentin-1843|Justine Valentin]] en [[document:mariage-1862-lombard-valentin|1862]]. Quinze ans plus tard, il y est propriétaire. Il y meurt le [[document:deces-1898-jean-pierre-lombard|21 septembre 1898]], à 59 ans, quatre mois après le mariage de sa fille [[personne:justine-marie-lydie-lombard-1877|Lydie]].",
+    "autour": "Il a douze ans quand la Drôme se soulève, en décembre 1851, et 31 ans à la guerre contre la Prusse. De domestique à propriétaire en quinze ans : la terre s'achète encore, à force de travail ou d'héritage."
   },
   "justine-valentin-1843": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à La Baume-Cornillane le [[document:naissance-1843-justine-valentin|16 mars 1843]], dans la maison de son père, elle se marie à 19 ans, en [[document:mariage-1862-lombard-valentin|1862]]. Elle signe, alors que l'acte dit ses parents illettrés. Elle meurt chez son gendre, au quartier des Granges, le [[document:deces-1913-justine-valentin|14 mars 1913]], deux jours avant ses 70 ans."
+    "texte": "Née à La Baume-Cornillane le [[document:naissance-1843-justine-valentin|16 mars 1843]], dans la maison de son père, elle se marie à 19 ans, en [[document:mariage-1862-lombard-valentin|1862]]. Elle signe, alors que l'acte dit ses parents illettrés. Elle meurt chez son gendre, au quartier des Granges, le [[document:deces-1913-justine-valentin|14 mars 1913]], deux jours avant ses 70 ans.",
+    "autour": "Fille de maçon, elle signe vingt ans avant l'école obligatoire. Du côté de sa mère, les Chazalet, on signe déjà. Son village compte beaucoup de protestants."
   },
   "jean-lombard": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à [[lieu:plan-de-baix|Plan-de-Baix]] le [[document:naissance-1810-jean-lombard|29 novembre 1810]]. Il perd son père à cinq ans. Tisseur de toile à Upie, il épouse [[personne:henriette-giraud|Henriette Giraud]] à Montmeyran en [[document:mariage-1838-lombard-giraud|1838]]. Ils vivent au quartier des [[lieu:mourayes|Mourayes]], où il devient cultivateur. Présent au [[document:mariage-1862-lombard-valentin|mariage de son fils]] en 1862, il ne sait pas signer. Il meurt à Montmeyran avant 1898.",
-    "aChercher": "Son décès à Montmeyran, entre 1862 et 1898."
+    "texte": "Il naît à [[lieu:plan-de-baix|Plan-de-Baix]] le [[document:naissance-1810-jean-lombard|29 novembre 1810]]. Il perd son père à cinq ans. Tisseur de toile à Upie, il épouse [[personne:henriette-giraud|Henriette Giraud]] à Montmeyran en [[document:mariage-1838-lombard-giraud|1838]]. Ils vivent au quartier des [[lieu:mourayes|Mourayes]], où il devient cultivateur. Présent au [[document:mariage-1862-lombard-valentin|mariage de son fils]] en 1862, il ne sait pas signer. Au mariage, son frère Joseph vient de Beaufort. Il meurt à Montmeyran avant 1898.",
+    "aChercher": "Son décès à Montmeyran, entre 1862 et 1898.",
+    "autour": "Il tisse la toile à la main, chez lui ou chez un maître. Le métier recule au XIXe siècle devant les fabriques, et lui aussi revient à la terre."
   },
   "henriette-giraud": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à La Baume-Cornillane le [[document:naissance-1811-henriette-giraud|22 mars 1811]], elle vit avec ses parents aux [[lieu:mourayes|Mourayes]], à Montmeyran, quand elle épouse [[personne:jean-lombard|Jean Lombard]] en [[document:mariage-1838-lombard-giraud|1838]]. Elle ne sait pas signer. Elle meurt à Montmeyran avant 1898."
+    "texte": "Née à La Baume-Cornillane le [[document:naissance-1811-henriette-giraud|22 mars 1811]], elle vit avec ses parents aux [[lieu:mourayes|Mourayes]], à Montmeyran, quand elle épouse [[personne:jean-lombard|Jean Lombard]] en [[document:mariage-1838-lombard-giraud|1838]]. Elle ne sait pas signer. Elle meurt à Montmeyran avant 1898.",
+    "autour": "Elle naît l'année de la grande comète de 1811, sous Napoléon. À son mariage, les jeunes époux s'installent dans le quartier de ses parents, où naît leur fils."
   },
   "louis-valentin": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Né à La Baume-Cornillane le [[document:naissance-1799-louis-valentin|29 décembre 1799]], il est maçon. Il épouse [[personne:justine-chazalet|Justine Chazalet]] en [[document:mariage-1833-valentin-chazalet|1833]]. Ils habitent la maison n° 111, section A, qui lui appartient. Sa mère, [[personne:marie-bouillanne-1760|Marie Bouillanne]], vit avec lui aux [[lieu:garis|Garis]] jusqu'à ses 92 ans. Il ne sait pas signer.",
-    "aChercher": "Son décès, après 1862."
+    "aChercher": "Son décès, après 1862.",
+    "autour": "Il naît sept semaines après le coup d'État de Bonaparte. L'agent municipal date sa naissance de nivôse an VIII. Maçon comme l'arrière-grand-père de ses enfants, [[personne:jean-david-drogue|Jean David Drogue]], il bâtit le village où il vit."
   },
   "justine-chazalet": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à La Baume-Cornillane le [[document:naissance-1812-justine-chazalet|16 mars 1812]], elle signe à son mariage, en [[document:mariage-1833-valentin-chazalet|1833]], alors que son mari ne sait pas écrire. Au [[document:mariage-1862-lombard-valentin|mariage de sa fille]], en 1862, l'acte dit pourtant qu'elle ne sait pas signer."
+    "texte": "Née à La Baume-Cornillane le [[document:naissance-1812-justine-chazalet|16 mars 1812]], elle signe à son mariage, en [[document:mariage-1833-valentin-chazalet|1833]], alors que son mari ne sait pas écrire. Au [[document:mariage-1862-lombard-valentin|mariage de sa fille]], en 1862, l'acte dit pourtant qu'elle ne sait pas signer.",
+    "autour": "Sa mère a été baptisée par [[recit:pasteurs|un pasteur clandestin]]. Elle naît vingt-quatre ans après l'édit de tolérance : être protestant n'est plus un délit."
   },
   "joseph-valentin-1745": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Mirabel vers 1745, il travaille la terre à La Baume-Cornillane. Il a environ 54 ans à la [[document:naissance-1799-louis-valentin|naissance de Louis]]. Il meurt à 80 ans, le [[document:deces-1825-joseph-valentin|25 juillet 1825]], dans la maison n° 111, section A. Sa petite-fille [[personne:justine-valentin-1843|Justine]] y naîtra en 1843.",
-    "aChercher": "Sa naissance à Mirabel, sans doute Mirabel-et-Blacons, et son mariage avec Marie Bouillanne."
+    "texte": "Né à Mirabel vers 1745, il travaille la terre à La Baume-Cornillane. Il a environ 54 ans à la [[document:naissance-1799-louis-valentin|naissance de Louis]]. Son métier est « travailleur de terre » : il loue ses bras. Il meurt à 80 ans, le [[document:deces-1825-joseph-valentin|25 juillet 1825]], dans la maison n° 111, section A. Sa petite-fille [[personne:justine-valentin-1843|Justine]] y naîtra en 1843.",
+    "aChercher": "Sa naissance à Mirabel, sans doute Mirabel-et-Blacons, et son mariage avec Marie Bouillanne.",
+    "autour": "Il a passé la moitié de sa vie sous les rois, l'autre dans la Révolution, l'Empire et le retour des rois. À La Baume, il vit parmi des familles protestantes."
   },
   "marie-bouillanne-1760": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à La Baume-Cornillane vers 1760, elle a environ 39 ans à la [[document:naissance-1799-louis-valentin|naissance de Louis]]. Elle meurt au quartier des [[lieu:garis|Garis]] le [[document:deces-1852-marie-bouillanne|6 avril 1852]], à 92 ans. Son père et son frère s'appellent « [[document:mariage-1779-boulliane-berard|de Boulliane]] ». C'est le nom d'une famille noble du Vercors, mais aucun acte ne prouve encore un lien."
+    "texte": "Née à La Baume-Cornillane vers 1760, elle a environ 39 ans à la [[document:naissance-1799-louis-valentin|naissance de Louis]]. On lui connaît une sœur, [[personne:therese-de-bouillanne-1757|Thérèse]], et deux frères, Pierre et Jean. Pierre se marie en 1779 devant un pasteur. Jean vit à Barcelonne en 1799. Elle meurt au quartier des [[lieu:garis|Garis]] le [[document:deces-1852-marie-bouillanne|6 avril 1852]], à 92 ans. Son père et son frère s'appellent « [[document:mariage-1779-boulliane-berard|de Boulliane]] ». C'est le nom d'une famille noble du Vercors, mais aucun acte ne prouve encore un lien.",
+    "autour": "À sa naissance, un protestant n'a pas d'état civil : [[recit:pasteurs|son baptême peut n'être connu que d'un pasteur clandestin]]. Elle a 27 ans à l'édit de tolérance, 29 à la prise de la Bastille. Elle meurt quatre mois après le soulèvement de la Drôme, sous le futur Napoléon III. Son nom est celui de nobles [[recit:titres/arret-1745|déchus en 1745 pour leur foi]]. Le lien n'est pas prouvé."
   },
   "antoine-valentin": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il n'est connu que par l'[[document:deces-1825-joseph-valentin|acte de décès de son fils Joseph]], qui est né à Mirabel vers 1745."
+    "texte": "Père de [[personne:joseph-valentin-1745|Joseph]]. Il n'est connu que par l'[[document:deces-1825-joseph-valentin|acte de décès de son fils Joseph]], qui est né à Mirabel vers 1745.",
+    "autour": "Il a un fils l'année où le parlement de Grenoble condamne des protestants de la vallée de Quint. On ne sait pas quelle était sa religion."
   },
   "elisabeth-sale": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle n'est connue que par l'[[document:deces-1825-joseph-valentin|acte de décès de son fils Joseph]]."
+    "texte": "Mère de [[personne:joseph-valentin-1745|Joseph Valentin]]. Elle n'est connue que par l'[[document:deces-1825-joseph-valentin|acte de décès de son fils Joseph]].",
+    "autour": "Elle vit au temps de Louis XV, quand seul le curé écrit les naissances. Son nom n'est venu jusqu'à nous que parce qu'on s'en souvenait encore en 1825."
   },
   "jean-pierre-de-boulliane": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il vit à La Baume-Cornillane. En [[document:mariage-1779-boulliane-berard|1779]], il signe au mariage protestant de son fils Pierre. L'acte écrit son nom avec une particule. Il semble encore en vie à la [[document:deces-1799-pierre-de-boulliane|mort de Pierre]], en 1799.",
-    "aChercher": "D'où il vient, et s'il descend des Bouillane nobles de la vallée de Quint."
+    "texte": "Il vit à La Baume-Cornillane. En 1757, il fait [[document:bapteme-1757-therese-de-bouillanne|baptiser Thérèse par un pasteur]]. En [[document:mariage-1779-boulliane-berard|1779]], il signe au mariage protestant de son fils Pierre. L'acte écrit son nom avec une particule. Il semble encore en vie à la [[document:deces-1799-pierre-de-boulliane|mort de Pierre]], en 1799. Un « pierre boulhiane » meurt à La Baume le 22 novembre 1800, à 80 ans : c'est peut-être lui.",
+    "aChercher": "D'où il vient, et s'il descend des Bouillane nobles de la vallée de Quint.",
+    "autour": "Faire bénir le mariage d'un fils par un pasteur est encore interdit en 1779. En 1745, le parlement de Grenoble avait déchu de leur noblesse [[recit:titres/arret-1745|des Bouillane de Quint]], pour avoir assisté à des assemblées protestantes. Que Jean Pierre soit de leur famille reste une hypothèse."
   },
   "anne-reynier": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle vit à La Baume-Cornillane en [[document:mariage-1779-boulliane-berard|1779]]. Elle meurt avant son fils Pierre, donc avant [[document:deces-1799-pierre-de-boulliane|novembre 1799]]."
+    "texte": "Elle vit à La Baume-Cornillane en [[document:mariage-1779-boulliane-berard|1779]]. Elle a au moins quatre enfants : Pierre, [[personne:therese-de-bouillanne-1757|Thérèse]], [[personne:marie-bouillanne-1760|Marie]] et Jean. Elle meurt avant son fils Pierre, donc avant [[document:deces-1799-pierre-de-boulliane|novembre 1799]].",
+    "autour": "Mère protestante au temps du [[recit:pasteurs/desert|Désert]], elle met ses enfants au monde sans que la loi reconnaisse son mariage, s'il a été béni par un pasteur. Ce mariage n'est pas retrouvé."
   },
   "pierre-chazalet-1778": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à La Baume-Cornillane le 8 avril 1778, il y est cultivateur. Il épouse [[personne:marie-madeleine-drogue-1779|Madeleine Drogue]] en [[document:mariage-1803-chazalet-drogue|1803]] ; un pasteur est témoin. Il a perdu ses deux parents. Il est encore en vie à la [[document:deces-1843-madeleine-drogue|mort de sa femme]], en 1843."
+    "texte": "Né à La Baume-Cornillane le 8 avril 1778, il y est cultivateur. Il épouse [[personne:marie-madeleine-drogue-1779|Madeleine Drogue]] en [[document:mariage-1803-chazalet-drogue|1803]] ; un pasteur est témoin. Il a perdu ses deux parents. En 1804, il déclare la mort de son beau-père et signe. Il est encore en vie à la [[document:deces-1843-madeleine-drogue|mort de sa femme]], en 1843.",
+    "autour": "Il se marie un an et demi après la loi de 1802 qui organise les Églises protestantes. [[recit:pasteurs/tolerance|Un pasteur signe parmi les témoins]], à la mairie : vingt ans plus tôt, il aurait dû se cacher."
   },
   "marie-madeleine-drogue-1779": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle naît le [[document:bapteme-1779-madeleine-drogue|21 juillet 1779]] et reçoit le même jour un baptême protestant, encore interdit. Fille de maçon, elle épouse [[personne:pierre-chazalet-1778|Pierre Chazalet]] en [[document:mariage-1803-chazalet-drogue|1803]]. Elle meurt au village le [[document:deces-1843-madeleine-drogue|16 janvier 1843]], à 63 ans."
+    "texte": "Elle naît le [[document:bapteme-1779-madeleine-drogue|21 juillet 1779]] et reçoit le même jour un baptême protestant, encore interdit. Fille de maçon, elle épouse [[personne:pierre-chazalet-1778|Pierre Chazalet]] en [[document:mariage-1803-chazalet-drogue|1803]]. C'est le [[document:bapteme-1779-madeleine-drogue|pasteur Marcel]] qui l'a baptisée. Elle a 14 ans à la mort de sa mère. Elle a au moins une fille, [[personne:justine-chazalet|Justine]]. Elle meurt au village le [[document:deces-1843-madeleine-drogue|16 janvier 1843]], à 63 ans.",
+    "autour": "Elle a huit ans quand l'édit de tolérance rend un état civil aux protestants. Née hors la loi, elle se marie à la mairie, [[recit:pasteurs/tolerance|un pasteur pour témoin]]."
   },
   "jean-chazalet": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il est mort avant le [[document:mariage-1803-chazalet-drogue|mariage de son fils Pierre]], en 1803."
+    "texte": "Père de [[personne:pierre-chazalet-1778|Pierre]], né en 1778. Il est mort avant le [[document:mariage-1803-chazalet-drogue|mariage de son fils Pierre]], en 1803.",
+    "autour": "Il élève ses enfants au temps où La Baume compte de nombreux protestants, et où leurs pasteurs passent encore en secret."
   },
   "marguerite-cheyssiere": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle est morte, comme son mari, avant le [[document:mariage-1803-chazalet-drogue|mariage de leur fils Pierre]], en 1803. Le nom s'écrit aussi « Chessière »."
+    "texte": "Mère de [[personne:pierre-chazalet-1778|Pierre Chazalet]]. Elle est morte, comme son mari, avant le [[document:mariage-1803-chazalet-drogue|mariage de leur fils Pierre]], en 1803. Le nom s'écrit aussi « Chessière ».",
+    "autour": "Une Marguerite Chessière vivait déjà à La Baume vers 1700. Aucun acte ne les relie encore."
   },
   "jean-david-drogue": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Maçon à La Baume-Cornillane, il ne sait pas signer. Il fait [[document:bapteme-1779-madeleine-drogue|baptiser Madeleine]] par un pasteur en 1779. Veuf en [[document:deces-1794-lucrece-serpeille|1794]], il meurt le [[document:deces-1804-jean-drogue|28 décembre 1804]]. Les actes l'appellent Jean, sauf le [[document:mariage-1803-chazalet-drogue|mariage de sa fille]], qui dit Jean David."
+    "texte": "Maçon à La Baume-Cornillane, il ne sait pas signer. Il fait [[document:bapteme-1779-madeleine-drogue|baptiser Madeleine]] par un pasteur en 1779. Veuf en [[document:deces-1794-lucrece-serpeille|1794]], il meurt le [[document:deces-1804-jean-drogue|28 décembre 1804]]. Les actes l'appellent Jean, sauf le [[document:mariage-1803-chazalet-drogue|mariage de sa fille]], qui dit Jean David. L'âge change selon les actes : il avait sans doute 68 ans, et non 60, à sa [[document:deces-1804-jean-drogue|mort]].",
+    "autour": "Il fait baptiser sa fille par un pasteur huit ans avant que ce soit permis. Il voit ensuite l'édit de tolérance, puis la Révolution, qui donne à tous le même état civil."
   },
   "lucrece-serpeille": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Femme du maçon [[personne:jean-david-drogue|Jean Drogue]], elle meurt chez elle à 53 ans, le [[document:deces-1794-lucrece-serpeille|26 février 1794]]. Son nom s'écrit de cinq façons, jusqu'à « Cherpaillie »."
+    "texte": "Femme du maçon [[personne:jean-david-drogue|Jean Drogue]], elle meurt chez elle à 53 ans, le [[document:deces-1794-lucrece-serpeille|26 février 1794]]. Son nom s'écrit de cinq façons, jusqu'à « Cherpaillie ». Elle a environ 38 ans à la naissance de [[personne:marie-madeleine-drogue-1779|Madeleine]].",
+    "autour": "Elle meurt en pleine Terreur, le 8 ventôse an II. L'acte n'est plus tenu par un curé : pour une protestante, c'est la fin d'un siècle de sépultures cachées."
   },
   "joseph-lombard-1762": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à [[lieu:plan-de-baix|Plan-de-Baix]], il sait signer. Il a environ 48 ans à la [[document:naissance-1810-jean-lombard|naissance de Jean]]. Il meurt le [[document:deces-1816-joseph-lombard|5 janvier 1816]], à 54 ans.",
-    "aChercher": "Son mariage avec Jeanne Marie Martin, avant 1797."
+    "texte": "Cultivateur à [[lieu:plan-de-baix|Plan-de-Baix]], il sait signer. Il a environ 48 ans à la [[document:naissance-1810-jean-lombard|naissance de Jean]]. Il meurt le [[document:deces-1816-joseph-lombard|5 janvier 1816]], à 54 ans. Son fils Joseph déclare sa mort.",
+    "aChercher": "Son mariage avec Jeanne Marie Martin, avant 1797.",
+    "autour": "Le maire de Plan-de-Baix est alors monsieur de Montrond : l'homme du château tient aussi l'état civil."
   },
   "jeanne-marie-martin-1774": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle vit au hameau de [[lieu:la-blache|la Blache]], à Plan-de-Baix. Veuve en 1816, elle y meurt le [[document:deces-1834-jeanne-marie-martin|10 décembre 1834]], à 60 ans."
+    "texte": "Elle vit au hameau de [[lieu:la-blache|la Blache]], à Plan-de-Baix. Veuve en 1816, elle y meurt le [[document:deces-1834-jeanne-marie-martin|10 décembre 1834]], à 60 ans. Quand son mari meurt, son fils [[personne:jean-lombard|Jean]] a cinq ans.",
+    "autour": "Elle a quinze ans à la Révolution. Sous l'Empire, elle élève ses enfants dans un hameau de montagne, au pied du Vercors."
   },
   "etienne-giraud": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Cultivateur à La Baume-Cornillane à la [[document:naissance-1811-henriette-giraud|naissance d'Henriette]], en 1811. En [[document:mariage-1838-lombard-giraud|1838]], il est propriétaire aux [[lieu:mourayes|Mourayes]], à Montmeyran. Il ne sait pas signer.",
-    "aChercher": "Son mariage avec Joséphine Escoffier, avant 1811."
+    "aChercher": "Son mariage avec Joséphine Escoffier, avant 1811.",
+    "autour": "De cultivateur à propriétaire, en une vingtaine d'années. La vente des terres après la Révolution a ouvert ce chemin à certains. On ne sait pas comment il a pris le sien."
   },
   "josephine-escoffier": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle vit à La Baume-Cornillane en [[document:naissance-1811-henriette-giraud|1811]], puis aux [[lieu:mourayes|Mourayes]], à Montmeyran. Elle assiste au [[document:mariage-1838-lombard-giraud|mariage d'Henriette]] en 1838."
+    "texte": "Elle vit à La Baume-Cornillane en [[document:naissance-1811-henriette-giraud|1811]], puis aux [[lieu:mourayes|Mourayes]], à Montmeyran. Elle assiste au [[document:mariage-1838-lombard-giraud|mariage d'Henriette]] en 1838.",
+    "autour": "Un prénom d'impératrice, porté bien avant la femme de Napoléon. Sa famille descend de La Baume vers la plaine de Montmeyran, à quelques kilomètres."
   },
   "fernand-bertrand-1860": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Dernier-né connu d'un épicier, il naît au quartier des Granges le [[document:naissance-1860-fernand-bertrand|18 novembre 1860]], à onze heures du soir. Il a dix ans à la mort de son père. Le [[document:mariage-1883-bertrand-bonnet|20 septembre 1883]], trois mois après avoir perdu sa mère, il épouse [[personne:louise-bonnet-1859|Louise Bonnet]], sa cousine germaine. Ils vivent à la Plaine de Clairac. Il est mort quand [[personne:louis-aime-bertrand-1888|Louis Aimé]] se marie, en 1916.",
-    "aChercher": "Son décès, entre 1888 et 1916."
+    "texte": "Dernier-né connu d'un épicier, il naît au quartier des Granges le [[document:naissance-1860-fernand-bertrand|18 novembre 1860]], à onze heures du soir. Il a dix ans à la mort de son père. Le [[document:mariage-1883-bertrand-bonnet|20 septembre 1883]], trois mois après avoir perdu sa mère, il épouse [[personne:louise-bonnet-1859|Louise Bonnet]], sa cousine germaine. La noce a lieu à huit heures du soir. Deux de ses frères sont témoins : Adrien, négociant, et Isaac, menuisier. Ils vivent à la Plaine de Clairac. Il est mort quand [[personne:louis-aime-bertrand-1888|Louis Aimé]] se marie, en 1916.",
+    "aChercher": "Son décès, entre 1888 et 1916.",
+    "autour": "Son père meurt en avril 1871, l'année de la défaite et de la Commune. Le mariage entre cousins germains est légal et assez courant dans les campagnes. L'acte, lui, n'en dit rien."
   },
   "louise-bonnet-1859": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle naît à la Plaine de Clairac le [[document:naissance-1859-louise-bonnet|16 janvier 1859]], à trois heures du matin, et perd sa mère à douze ans. Elle épouse en [[document:mariage-1883-bertrand-bonnet|1883]] [[personne:fernand-bertrand-1860|Fernand Bertrand]], le fils de sa tante [[personne:victoire-bonnet-1823|Victoire]]. Veuve, elle signe « Veuve Bertrand » au [[document:mariage-1916-bertrand-perrier|mariage de son fils]], en 1916. Elle survit quatre ans à son fils et meurt à Clairac le [[document:deces-1923-louise-bonnet|12 juin 1923]], à 64 ans."
+    "texte": "Elle naît à la Plaine de Clairac le [[document:naissance-1859-louise-bonnet|16 janvier 1859]], à trois heures du matin, et perd sa mère à douze ans. Elle épouse en [[document:mariage-1883-bertrand-bonnet|1883]] [[personne:fernand-bertrand-1860|Fernand Bertrand]], le fils de sa tante [[personne:victoire-bonnet-1823|Victoire]]. Veuve, elle signe « Veuve Bertrand » au [[document:mariage-1916-bertrand-perrier|mariage de son fils]], en 1916. Elle survit quatre ans à son fils et meurt à Clairac le [[document:deces-1923-louise-bonnet|12 juin 1923]], à 64 ans.",
+    "autour": "En six jours d'avril 1871, au lendemain de la guerre, elle perd sa mère et son oncle, père de son futur mari. En 1916, elle marie son fils en pleine guerre, et l'enterre trois ans après."
   },
   "joseph-bertrand-1815": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né le [[document:naissance-1815-joseph-bertrand|10 août 1815]], cinq mois après le mariage de ses parents. Cultivateur à son [[document:mariage-1843-bertrand-bonnet|mariage]], en 1843, il est le premier de sa lignée à signer. Il devient marchand épicier au quartier des Granges, où il meurt le [[document:deces-1871-joseph-bertrand|25 avril 1871]], à 55 ans."
+    "texte": "Né le [[document:naissance-1815-joseph-bertrand|10 août 1815]], cinq mois après le mariage de ses parents. Cultivateur à son [[document:mariage-1843-bertrand-bonnet|mariage]], en 1843, il est le premier de sa lignée à signer. Il devient marchand épicier au quartier des Granges, où il meurt le [[document:deces-1871-joseph-bertrand|25 avril 1871]], à 55 ans.",
+    "autour": "Il naît moins de deux mois après Waterloo. En trois générations, la famille passe de la laine à la terre, puis au commerce : son grand-père cardait, il tient une épicerie."
   },
   "victoire-bonnet-1823": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Toulaud, en Ardèche, elle perd sa mère à onze ans et son père à seize. Couturière à Beaumont, elle a 19 ans à son [[document:mariage-1843-bertrand-bonnet|mariage]] : le conseil de famille a chargé son frère Pierre de consentir pour elle. Elle meurt à Beaumont le 26 juin 1883, d'après le [[document:mariage-1883-bertrand-bonnet|mariage de son fils]].",
-    "aChercher": "Son acte de naissance, à Toulaud, et son acte de décès."
+    "texte": "Née à Toulaud, en Ardèche, elle perd sa mère à onze ans et son père à seize. Couturière à Beaumont, elle a 19 ans à son [[document:mariage-1843-bertrand-bonnet|mariage]] : le conseil de famille a chargé son frère Pierre de consentir pour elle. Elle meurt à Beaumont le 26 juin 1883, d'après le [[document:mariage-1883-bertrand-bonnet|mariage de son fils]]. Veuve en 1871, elle l'est encore douze ans à sa mort.",
+    "aChercher": "Son acte de naissance, à Toulaud, et son acte de décès.",
+    "autour": "Le Code civil la dit mineure jusqu'à 21 ans. Sans parents, elle a besoin d'un conseil de famille réuni devant le juge de paix. Coudre est l'un des rares métiers ouverts à une jeune femme seule."
   },
   "joseph-bertrand-1795": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Fils d'un cardeur de laine, il naît le [[document:naissance-1795-joseph-bertrand|29 ventôse an III]]. Orphelin de père, il se marie à [[document:mariage-1815-bertrand-jullien|20 ans]], le 8 mars 1815, avec [[personne:marie-jullien-1790|Marie Jullien]], enceinte de quatre mois. Il est cultivateur et ne sait pas signer. L'acte de [[document:deces-1871-joseph-bertrand|décès de son fils]], en 1871, ne le dit pas mort.",
-    "aChercher": "Son décès, entre 1871 et 1883 : le mariage de Fernand dit qu'il n'a plus d'aïeul."
+    "aChercher": "Son décès, entre 1871 et 1883 : le mariage de Fernand dit qu'il n'a plus d'aïeul.",
+    "autour": "Il naît sous la Révolution, un jour de ventôse. Il se marie une semaine après le débarquement de Napoléon, au lendemain de son entrée à Grenoble. Trois semaines plus tard, on se bat au pont de Livron."
   },
   "marie-jullien-1790": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Née à Romans, elle vit à Beaumont « depuis plusieurs années » quand elle épouse [[personne:joseph-bertrand-1795|Joseph Bertrand]], en [[document:mariage-1815-bertrand-jullien|1815]]. Elle est encore là au [[document:mariage-1843-bertrand-bonnet|mariage de son fils]], en 1843.",
-    "aChercher": "Son baptême à Romans, le 6 novembre 1790, et son décès, entre 1843 et 1871."
+    "aChercher": "Son baptême à Romans, le 6 novembre 1790, et son décès, entre 1843 et 1871.",
+    "autour": "Elle naît l'année où la Drôme est créée. Elle se marie pendant les Cent-Jours. Venir de Romans vivre à Beaumont « depuis plusieurs années », c'est souvent venir y travailler."
   },
   "francois-bertrand": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cardeur de laine à Beaumont en [[document:naissance-1795-joseph-bertrand|1795]], il ne sait pas signer. Il est mort avant le [[document:mariage-1815-bertrand-jullien|mariage de son fils]], en 1815.",
-    "aChercher": "Son mariage avec Catherine Delaye, avant 1795. Il n'est pas dans la table des mariages de Beaumont de 1792 à 1802."
+    "texte": "Père de [[personne:joseph-bertrand-1795|Joseph]]. Cardeur de laine à Beaumont en [[document:naissance-1795-joseph-bertrand|1795]], il ne sait pas signer. Il est mort avant le [[document:mariage-1815-bertrand-jullien|mariage de son fils]], en 1815.",
+    "aChercher": "Son mariage avec Catherine Delaye, avant 1795. Il n'est pas dans la table des mariages de Beaumont de 1792 à 1802.",
+    "autour": "Carder, c'est démêler la laine avant de la filer. Le métier se fait à la main, souvent en plus de la terre. Son fils naît en l'an III, au sortir de la Terreur."
   },
   "catherine-delaye": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle met au monde [[personne:joseph-bertrand-1795|Joseph]] en [[document:naissance-1795-joseph-bertrand|1795]]. Veuve et ménagère, elle autorise son [[document:mariage-1815-bertrand-jullien|mariage]] en 1815. Elle ne sait pas signer."
+    "texte": "Elle met au monde [[personne:joseph-bertrand-1795|Joseph]] en [[document:naissance-1795-joseph-bertrand|1795]]. Veuve et ménagère, elle autorise son [[document:mariage-1815-bertrand-jullien|mariage]] en 1815. Elle ne sait pas signer.",
+    "autour": "Le Code civil donne à la veuve le pouvoir de consentir au mariage de ses enfants. C'est elle, et non un oncle, qui autorise celui de Joseph."
   },
   "etienne-jullien": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur, mort avant le [[document:mariage-1815-bertrand-jullien|mariage de sa fille]], en 1815.",
-    "aChercher": "Son mariage, sans doute à Romans avant 1790."
+    "texte": "Père de [[personne:marie-jullien-1790|Marie]], née à Romans. Cultivateur, mort avant le [[document:mariage-1815-bertrand-jullien|mariage de sa fille]], en 1815.",
+    "aChercher": "Son mariage, sans doute à Romans avant 1790.",
+    "autour": "Sa fille naît à Romans en 1790, l'année où la Drôme est créée. Il est mort avant les Cent-Jours, pendant lesquels elle se marie."
   },
   "magdelaine-dusel": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Présente au [[document:mariage-1815-bertrand-jullien|mariage de sa fille]] en 1815, elle ne sait pas signer. Son nom, lu « Dusel », reste à vérifier dans un autre acte."
+    "texte": "Mère de [[personne:marie-jullien-1790|Marie Jullien]]. Présente au [[document:mariage-1815-bertrand-jullien|mariage de sa fille]] en 1815, elle ne sait pas signer. Son nom, lu « Dusel », reste à vérifier dans un autre acte.",
+    "autour": "Au mariage de 1815, deux veuves sont là pour consentir. Les deux pères sont morts, et aucun des quatre ne sait écrire."
   },
   "jean-pierre-bonnet-1784": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Né à Saint-Didier, en Ardèche, il vit à Toulaud entre 1823 et 1829, puis passe le Rhône. Il est cultivateur au domaine du Colombier, à Beaumont, où meurent sa femme, en [[document:deces-1835-therese-jourdan|1835]], et lui-même, le [[document:deces-1839-jean-pierre-bonnet|30 août 1839]]. Son frère Jacques vient de Charmes, en Ardèche, déclarer les deux décès. [[personne:victoire-bonnet-1823|Victoire]] et [[personne:louis-bonnet-1829|Louis]] sont ses enfants : par eux, il est deux fois l'ancêtre de [[personne:louis-aime-bertrand-1888|Louis Aimé Bertrand]].",
-    "aChercher": "Son mariage avec Thérèse Jourdan, avant 1812, en Ardèche. Quel Saint-Didier ? Peut-être Saint-Didier-de-Crussol, voisin d'Alboussière."
+    "aChercher": "Son mariage avec Thérèse Jourdan, avant 1812, en Ardèche. Quel Saint-Didier ? Peut-être Saint-Didier-de-Crussol, voisin d'Alboussière.",
+    "autour": "Il passe le Rhône comme avant lui [[personne:mathieu-bretouze|Mathieu Bretouze]] : de l'Ardèche vers les grands domaines de la plaine de Valence, qui ont besoin de bras."
   },
   "therese-jourdan-1790": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Saint-Péray, elle meurt au domaine du Colombier, à Beaumont, le [[document:deces-1835-therese-jourdan|7 mars 1835]], à 45 ans. [[personne:louis-bonnet-1829|Louis]] a six ans."
+    "texte": "Née à Saint-Péray, elle meurt au domaine du Colombier, à Beaumont, le [[document:deces-1835-therese-jourdan|7 mars 1835]], à 45 ans. [[personne:louis-bonnet-1829|Louis]] a six ans. Sa fille [[personne:victoire-bonnet-1823|Victoire]] a onze ans.",
+    "autour": "Elle naît quand la France se découpe en départements. Le Rhône, qu'elle passe avec son mari, est devenu une limite. Saint-Péray, son village, regarde Valence de l'autre rive."
   },
   "jean-francois-jourdan": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Saint-Péray, il est sans doute encore en vie à la [[document:deces-1835-therese-jourdan|mort de sa fille]], en 1835 : l'acte ne dit défunte que sa femme."
+    "texte": "Père de [[personne:therese-jourdan-1790|Thérèse]]. Cultivateur à Saint-Péray, il est sans doute encore en vie à la [[document:deces-1835-therese-jourdan|mort de sa fille]], en 1835 : l'acte ne dit défunte que sa femme.",
+    "autour": "Saint-Péray est un pays de vigne, face à Valence. Il vit assez longtemps pour perdre sa fille, partie sur l'autre rive."
   },
   "marianne-maisonneuve": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Connue par l'acte de [[document:deces-1835-therese-jourdan|décès de sa fille Thérèse]], en 1835. Elle est déjà morte."
+    "texte": "Mère de [[personne:therese-jourdan-1790|Thérèse Jourdan]]. Connue par l'acte de [[document:deces-1835-therese-jourdan|décès de sa fille Thérèse]], en 1835. Elle est déjà morte.",
+    "autour": "Elle met Thérèse au monde vers 1790, au tout début de la Révolution. Le curé écrit encore les baptêmes, pour deux ans."
   },
   "louis-bonnet-1829": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Toulaud, orphelin à dix ans, il est domestique aux Basseaux, à Étoile, quand il épouse [[personne:marie-therese-mas-1823|Thérèse Mas]] en [[document:mariage-1855-bonnet-mas|1855]]. Il s'installe à la Plaine de Clairac. Il est dit cultivateur, puis charron en [[document:mariage-1883-bertrand-bonnet|1883]]. Il ne sait pas signer. Il meurt à Clairac le [[document:deces-1916-louis-bonnet|2 avril 1916]], à 87 ans, treize jours avant le mariage de son petit-fils [[personne:louis-aime-bertrand-1888|Louis Aimé]]."
+    "texte": "Né à Toulaud, orphelin à dix ans, il est domestique aux Basseaux, à Étoile, quand il épouse [[personne:marie-therese-mas-1823|Thérèse Mas]] en [[document:mariage-1855-bonnet-mas|1855]]. Il s'installe à la Plaine de Clairac. Il est dit cultivateur, puis charron en [[document:mariage-1883-bertrand-bonnet|1883]]. Il ne sait pas signer. Il meurt à Clairac le [[document:deces-1916-louis-bonnet|2 avril 1916]], à 87 ans, treize jours avant le mariage de son petit-fils [[personne:louis-aime-bertrand-1888|Louis Aimé]]. Son petit-fils [[document:deces-1916-louis-bonnet|déclare sa mort]].",
+    "autour": "Il naît sous Charles X et meurt pendant la bataille de Verdun. Domestique, c'est alors un valet de ferme, logé et nourri. Il finit charron : il fabrique et répare les charrettes."
   },
   "marie-therese-mas-1823": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle naît au domaine de Mially, à Étoile, le [[document:naissance-1823-marie-therese-mas|26 mai 1823]], et vit à Blache-Ronde à son [[document:mariage-1855-bonnet-mas|mariage]]. Elle signe, son mari non. Elle meurt à la Plaine de Clairac le [[document:deces-1871-therese-marc|19 avril 1871]], six jours avant son beau-frère [[personne:joseph-bertrand-1815|Joseph Bertrand]]. Beaumont écrit son nom « Mat » puis « Marc » ; elle signait « Mas »."
+    "texte": "Elle naît au domaine de Mially, à Étoile, le [[document:naissance-1823-marie-therese-mas|26 mai 1823]], et vit à Blache-Ronde à son [[document:mariage-1855-bonnet-mas|mariage]]. Elle signe, son mari non. Quand elle se marie, ses deux parents sont morts, sa mère depuis cinq mois. Elle meurt à la Plaine de Clairac le [[document:deces-1871-therese-marc|19 avril 1871]], six jours avant son beau-frère [[personne:joseph-bertrand-1815|Joseph Bertrand]]. Beaumont écrit son nom « Mat » puis « Marc » ; elle signait « Mas ».",
+    "autour": "Elle se marie à 31 ans, tard pour l'époque, juste après l'arrivée du train à Livron. Avec un contrat : elle ou lui avait donc un peu de bien."
   },
   "pierre-mas-1781": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur au domaine de Mially, à Étoile, il a 42 ans à la [[document:naissance-1823-marie-therese-mas|naissance de Thérèse]] et signe. Il meurt à Étoile le 18 juin 1849, d'après le [[document:mariage-1855-bonnet-mas|mariage de sa fille]].",
-    "aChercher": "Son mariage avec Catherine Vallat, avant 1821."
+    "texte": "Père de [[personne:marie-therese-mas-1823|Thérèse]]. Cultivateur au domaine de Mially, à Étoile, il a 42 ans à la [[document:naissance-1823-marie-therese-mas|naissance de Thérèse]] et signe. Il meurt à Étoile le 18 juin 1849, d'après le [[document:mariage-1855-bonnet-mas|mariage de sa fille]].",
+    "aChercher": "Son mariage avec Catherine Vallat, avant 1821.",
+    "autour": "Il a huit ans à la Révolution. Cultiver un « domaine », c'est travailler une grande ferme, le plus souvent celle d'un propriétaire. Il signe : sa fille signera aussi."
   },
   "catherine-vallat": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Femme de [[personne:pierre-mas-1781|Pierre Mas]], elle meurt à Livron le 8 août 1854, d'après le [[document:mariage-1855-bonnet-mas|mariage de sa fille]].",
-    "aChercher": "Son décès à Livron, qui peut nommer ses parents."
+    "texte": "Mère de [[personne:marie-therese-mas-1823|Thérèse Mas]]. Femme de [[personne:pierre-mas-1781|Pierre Mas]], elle meurt à Livron le 8 août 1854, d'après le [[document:mariage-1855-bonnet-mas|mariage de sa fille]].",
+    "aChercher": "Son décès à Livron, qui peut nommer ses parents.",
+    "autour": "Elle meurt à Livron l'année où le train y arrive."
   },
   "amedee-perrier-1849": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît aux Pouyets, à Ourches, le [[document:naissance-1849-amedee-perrier|23 janvier 1849]], à deux heures du matin, et y meurt le [[document:deces-1915-amedee-perrier|26 septembre 1915]], à la même heure, 66 ans plus tard. Cultivateur, puis garde champêtre de la commune.",
-    "aChercher": "Son mariage avec Lydie Reynaud, avant 1876. Il n'est pas à Ourches."
+    "texte": "Il naît aux Pouyets, à Ourches, le [[document:naissance-1849-amedee-perrier|23 janvier 1849]], à deux heures du matin, et y meurt le [[document:deces-1915-amedee-perrier|26 septembre 1915]], à la même heure, 66 ans plus tard. Cultivateur, puis garde champêtre de la commune. Il est veuf depuis deux ans. L'instituteur était témoin à sa [[document:naissance-1849-amedee-perrier|naissance]].",
+    "aChercher": "Son mariage avec Lydie Reynaud, avant 1876. Il n'est pas à Ourches.",
+    "autour": "Le garde champêtre est l'homme de la loi au village : il surveille les récoltes, dresse des procès-verbaux et annonce les nouvelles au tambour. En août 1914, c'est souvent lui qui annonce la mobilisation."
   },
   "victoire-adye-reynaud-1844": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Née à Alboussière, en Ardèche. On l'appelle Lydie à la [[document:naissance-1887-marie-denise-perrier|naissance de sa fille]], en 1887 : elle a 43 ans. Elle meurt aux Pouyets le [[document:deces-1913-adye-reynaud|21 juillet 1913]]. Son fils Adrien, qui tient un bureau de tabac à Cairanne, dans le Vaucluse, vient déclarer le décès.",
-    "aChercher": "Son acte de naissance, à Alboussière."
+    "aChercher": "Son acte de naissance, à Alboussière.",
+    "autour": "Elle vient d'Alboussière, sur le plateau ardéchois : encore une famille qui passe le Rhône. Elle meurt un an avant la guerre. Son fils tient un bureau de tabac : c'est l'État qui accorde ces places."
   },
   "jean-louis-perrier-1796": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à Ourches le [[document:naissance-1796-jean-louis-perrier|23 thermidor an IV]]. Son père, qui porte le même prénom, meurt quand il a six ans. Propriétaire, il épouse [[personne:louise-peyrol-1802|Louise Peyrol]] en [[document:mariage-1824-perrier-peyrol|1824]] et sait signer. En [[document:naissance-1849-amedee-perrier|1849]], il vit au quartier des Pouyets.",
-    "aChercher": "Son décès, entre 1849 et 1915."
+    "texte": "Il naît à Ourches le [[document:naissance-1796-jean-louis-perrier|23 thermidor an IV]]. Son acte de naissance a été [[document:naissance-1796-jean-louis-perrier|écrit deux fois]] : le premier essai, rayé, lui donnait d'autres parents. Son père, qui porte le même prénom, meurt quand il a six ans. Propriétaire, il épouse [[personne:louise-peyrol-1802|Louise Peyrol]] en [[document:mariage-1824-perrier-peyrol|1824]] et sait signer. En [[document:naissance-1849-amedee-perrier|1849]], il vit au quartier des Pouyets.",
+    "aChercher": "Son décès, entre 1849 et 1915.",
+    "autour": "Il naît le 9 août 1796, sous le Directoire, à une date écrite dans le calendrier républicain. Il a 28 ans à son mariage : au-dessus de 25 ans, il pourrait passer outre un refus, mais sa mère consent."
   },
   "louise-peyrol-1802": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Née à Crest le 18 thermidor an X, elle est la « fille naturelle » de [[personne:louise-peyrol-mere|Louise Peyrol]], qui lui donne ses deux noms. À son [[document:mariage-1824-perrier-peyrol|mariage]], en 1824, c'est le mari de sa mère, Jean Joseph Bellon, qui vient consentir. Elle a 46 ans à la [[document:naissance-1849-amedee-perrier|naissance d’Amédée]].",
-    "aChercher": "Son acte de naissance à Crest, 18 thermidor an X."
+    "aChercher": "Son acte de naissance à Crest, 18 thermidor an X.",
+    "autour": "Elle naît la semaine où Bonaparte devient consul à vie. « Fille naturelle » veut dire née hors mariage : elle porte le nom de sa mère, et le père n'est pas nommé."
   },
   "jean-louis-perrier-d1803": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Ourches, il ne sait pas signer à la [[document:naissance-1796-jean-louis-perrier|naissance de son fils]]. Il meurt le [[document:deces-1803-jean-louis-perrier|19 nivôse an XI]], à quatre heures du matin. Il a 38 ans."
+    "texte": "Cultivateur à Ourches, il ne sait pas signer à la [[document:naissance-1796-jean-louis-perrier|naissance de son fils]]. Il meurt le [[document:deces-1803-jean-louis-perrier|19 nivôse an XI]], à quatre heures du matin. Il a 38 ans. Son frère déclare sa mort.",
+    "autour": "Il a environ 25 ans à la Révolution. Son fils naît sous le Directoire, et lui meurt sous le Consulat, le tout au calendrier républicain."
   },
   "lucrece-vincent": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Veuve à la mort de [[personne:jean-louis-perrier-d1803|Jean Louis Perrier]], en 1803, elle consent au [[document:mariage-1824-perrier-peyrol|mariage de son fils]] en 1824. Elle ne sait pas signer.",
-    "aChercher": "Son mariage, avant 1796, et son décès, après 1824."
+    "aChercher": "Son mariage, avant 1796, et son décès, après 1824.",
+    "autour": "Elle élève seule un garçon de six ans, sous Bonaparte. Vingt et un ans plus tard, c'est à elle que la loi demande son accord."
   },
   "thomas-perrier": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Connu par l'acte de [[document:deces-1803-jean-louis-perrier|décès de son fils]], en 1803. Il est le plus ancien Perrier trouvé.",
-    "aChercher": "Le baptême de son fils à Ourches, vers 1764."
+    "texte": "Père de [[personne:jean-louis-perrier-d1803|Jean Louis]], né vers 1764. Connu par l'acte de [[document:deces-1803-jean-louis-perrier|décès de son fils]], en 1803. Il est le plus ancien Perrier trouvé.",
+    "aChercher": "Le baptême de son fils à Ourches, vers 1764.",
+    "autour": "Il vit sous Louis XV et Louis XVI, dans un village entre Crest et Valence."
   },
   "marie-brenat": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Connue par l'acte de [[document:deces-1803-jean-louis-perrier|décès de son fils]], en 1803."
+    "texte": "Mère de [[personne:jean-louis-perrier-d1803|Jean Louis Perrier]]. Connue par l'acte de [[document:deces-1803-jean-louis-perrier|décès de son fils]], en 1803.",
+    "autour": "Elle met son fils au monde vers 1764. Le curé tient alors le registre. Son nom ne nous est connu que par la mairie, sous Bonaparte."
   },
   "jean-reynaud": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Père de [[personne:victoire-adye-reynaud-1844|Victoire Adye]], née à Alboussière en 1844. Connu par l'acte de [[document:deces-1913-adye-reynaud|décès de sa fille]]."
+    "texte": "Père de [[personne:victoire-adye-reynaud-1844|Victoire Adye]], née à Alboussière en 1844. Connu par l'acte de [[document:deces-1913-adye-reynaud|décès de sa fille]].",
+    "autour": "Alboussière est un village du plateau, au-dessus de la vallée du Rhône. Sa fille passera le fleuve pour vivre à Ourches."
   },
   "marguerite-mazeirac": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Mère de [[personne:victoire-adye-reynaud-1844|Victoire Adye]]. Connue par l'acte de [[document:deces-1913-adye-reynaud|décès de sa fille]]."
+    "texte": "Mère de [[personne:victoire-adye-reynaud-1844|Victoire Adye]]. Connue par l'acte de [[document:deces-1913-adye-reynaud|décès de sa fille]].",
+    "autour": "Elle a une fille en 1844, sous Louis-Philippe. En 1913, il faut la mémoire d'un petit-fils pour que son nom soit écrit."
   },
   "louise-peyrol-mere": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "De Cobonne. Elle met au monde à Crest, en 1802, une fille dont l'acte de [[document:mariage-1824-perrier-peyrol|mariage]] ne nomme pas le père. Elle a épousé depuis Jean Joseph Bellon, de Cobonne."
+    "texte": "Mère de [[personne:louise-peyrol-1802|Louise]]. De Cobonne. Elle met au monde à Crest, en 1802, une fille dont l'acte de [[document:mariage-1824-perrier-peyrol|mariage]] ne nomme pas le père. Elle a épousé depuis Jean Joseph Bellon, de Cobonne.",
+    "autour": "Elle donne à sa fille son nom et son prénom. Deux ans plus tard, le Code civil interdit de rechercher le père d'un enfant né hors mariage."
   },
   "fernand-amedee-bertrand-1917": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Second jumeau, il naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-fernand-bertrand|1er octobre 1917]], à huit heures et quart du soir, trois quarts d'heure après sa sœur [[personne:therese-louise-lydie-bertrand-1917|Thérèse]]. Il porte les prénoms de ses deux grands-pères, [[personne:fernand-bertrand-1860|Fernand Bertrand]] et [[personne:amedee-perrier-1849|Amédée Perrier]]. Il grandit à Clairac, dans la ferme de sa mère. Le recensement de [[document:recensement-1931-clairac|1931]] et celui de [[document:recensement-1936-clairac|1936]] ne lui donnent pas de métier. Il épouse [[personne:marguerite-madeleine-fraisse-1919|Marguerite Fraisse]] à Beaumont le 20 mars 1943. Il meurt à Valence le 15 octobre 2000, à 83 ans, d'après le fichier des décès de l'Insee.",
-    "aChercher": "Son métier : l'acte de mariage de 1943, à la mairie de Beaumont-lès-Valence, doit le dire."
+    "aChercher": "Son métier : l'acte de mariage de 1943, à la mairie de Beaumont-lès-Valence, doit le dire.",
+    "autour": "Il a 21 ans à la déclaration de guerre, en septembre 1939. Il se marie en mars 1943, quand toute la France est occupée depuis quatre mois."
   },
   "jean-pierre-mazard-1797": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né le 19 floréal an V. Il a deux enfants avec [[personne:marianne-chastaing-1791|Marianne Chastaing]] avant de l'épouser, en [[document:mariage-1825-mazard-chastaing|1825]]. En 1848, veuf, il est cultivateur à Upie.",
-    "aChercher": "Son décès, après 1848."
+    "texte": "Né le 19 floréal an V. Il a deux enfants avec [[personne:marianne-chastaing-1791|Marianne Chastaing]] avant de l'épouser, en [[document:mariage-1825-mazard-chastaing|1825]]. Ils s'appellent Marianne, née en 1820, et Jean Pierre, né en 1822. En 1848, veuf, il est cultivateur à Upie.",
+    "aChercher": "Son décès, après 1848.",
+    "autour": "Il naît sous le Directoire. En 1825, sous Charles X, son acte de mariage reconnaît les enfants déjà nés."
   },
   "marianne-chastaing-1791": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Journalière à Montoison. Elle a 33 ans et attend son troisième enfant quand elle [[document:mariage-1825-mazard-chastaing|se marie]], la veille de l'accouchement. Elle meurt à Upie le 14 avril 1839, d'après le [[document:mariage-1848-mazard-hugon|mariage de son fils]].",
-    "aChercher": "Son acte de décès, à Upie."
+    "texte": "Journalière à Montoison. Elle a 33 ans et attend son troisième enfant quand elle [[document:mariage-1825-mazard-chastaing|se marie]], la veille de l'accouchement. Elle meurt à Upie le 14 avril 1839, d'après le [[document:mariage-1848-mazard-hugon|mariage de son fils]]. Son fils [[personne:joseph-mazard-pere|Jean Joseph]] a 13 ans quand elle meurt.",
+    "aChercher": "Son acte de décès, à Upie.",
+    "autour": "Journalière, elle vit du travail qu'on lui donne au jour le jour. Elle a déjà deux enfants avec Jean Pierre : le mariage les rend légitimes."
   },
   "antoine-mazard": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Montoison, présent au [[document:mariage-1825-mazard-chastaing|mariage de son fils]] en 1825.",
-    "aChercher": "Son mariage avec Marguerite Sanial, avant 1797."
+    "texte": "Père de [[personne:jean-pierre-mazard-1797|Jean Pierre]]. Cultivateur à Montoison, présent au [[document:mariage-1825-mazard-chastaing|mariage de son fils]] en 1825.",
+    "aChercher": "Son mariage avec Marguerite Sanial, avant 1797.",
+    "autour": "Au mariage de son fils, deux petits-enfants sont déjà là, et un troisième naît dans la nuit."
   },
   "marguerite-sanial": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivatrice à Montoison, présente au [[document:mariage-1825-mazard-chastaing|mariage de son fils]] en 1825."
+    "texte": "Mère de [[personne:jean-pierre-mazard-1797|Jean Pierre Mazard]]. Cultivatrice à Montoison, présente au [[document:mariage-1825-mazard-chastaing|mariage de son fils]] en 1825.",
+    "autour": "Son fils naît en floréal an V, sous le Directoire. Elle le marie sous Charles X."
   },
   "simon-chastaing": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Montoison. Au [[document:mariage-1825-mazard-chastaing|mariage de sa fille]], il est le seul des deux familles à savoir signer : « simon Chastain »."
+    "texte": "Père de [[personne:marianne-chastaing-1791|Marianne]]. Cultivateur à Montoison. Au [[document:mariage-1825-mazard-chastaing|mariage de sa fille]], il est le seul des deux familles à savoir signer : « simon Chastain ».",
+    "autour": "Il a appris à signer avant la Révolution ou pendant. Personne d'autre ne sait le faire ce jour-là, dans les deux familles."
   },
   "marguerite-ravel": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Morte à Montoison le 5 avril 1817, d'après le [[document:mariage-1825-mazard-chastaing|mariage de sa fille]]."
+    "texte": "Mère de [[personne:marianne-chastaing-1791|Marianne Chastaing]]. Morte à Montoison le 5 avril 1817, d'après le [[document:mariage-1825-mazard-chastaing|mariage de sa fille]].",
+    "autour": "Elle met sa fille au monde en 1791, dans une Drôme qui n'a qu'un an."
   },
   "jean-hugon-1797": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né le 30 ventôse an V. Il signe à son [[document:mariage-1825-hugon-chastaing|mariage]], en 1825, et à celui de [[document:mariage-1848-mazard-hugon|sa fille]], en 1848.",
-    "aChercher": "Son décès, après 1848."
+    "texte": "Né le 30 ventôse an V. Il épouse [[personne:marie-chastaing|Marie Chastaing]]. Il signe à son [[document:mariage-1825-hugon-chastaing|mariage]], en 1825, et à celui de [[document:mariage-1848-mazard-hugon|sa fille]], en 1848.",
+    "aChercher": "Son décès, après 1848.",
+    "autour": "Il naît en ventôse an V, sous le Directoire. Sa fille se marie sous une autre République, en 1848 : l'acte dit « le citoyen »."
   },
   "marie-chastaing": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Journalière à Montoison, 25 ans à son [[document:mariage-1825-hugon-chastaing|mariage]]. Une autre Chastaing, [[personne:marianne-chastaing-1791|Marianne]], se marie onze jours plus tard : leurs enfants s'épouseront. Aucun acte ne dit si elles sont parentes.",
-    "aChercher": "Son lien avec Marianne Chastaing."
+    "texte": "Journalière à Montoison, 25 ans à son [[document:mariage-1825-hugon-chastaing|mariage]]. Une autre Chastaing, [[personne:marianne-chastaing-1791|Marianne]], se marie onze jours plus tard : leurs enfants s'épouseront. Aucun acte ne dit si elles sont parentes. Sa fille [[personne:rosalie-hugon|Rosalie]] naît en 1831.",
+    "aChercher": "Son lien avec Marianne Chastaing.",
+    "autour": "Comme Marianne, elle est journalière. En 1825, à Montoison, une femme de la campagne qui n'a pas de terre loue ses bras pour les moissons, la lessive ou les vers à soie."
   },
   "jean-hugon-pere": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Montoison, présent au [[document:mariage-1825-hugon-chastaing|mariage de son fils]] en 1825."
+    "texte": "Père de [[personne:jean-hugon-1797|Jean]]. Il est veuf depuis 1818. Cultivateur à Montoison, présent au [[document:mariage-1825-hugon-chastaing|mariage de son fils]] en 1825.",
+    "autour": "Il a un fils sous le Directoire et le marie sous Charles X. Entre les deux, il a vu passer l'Empire."
   },
   "marie-gasquet": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Morte à Montoison le 13 septembre 1818, d'après le [[document:mariage-1825-hugon-chastaing|mariage de son fils]]."
+    "texte": "Mère de [[personne:jean-hugon-1797|Jean Hugon]]. Morte à Montoison le 13 septembre 1818, d'après le [[document:mariage-1825-hugon-chastaing|mariage de son fils]].",
+    "autour": "Son fils a 21 ans quand elle meurt, trois ans après la chute de Napoléon."
   },
   "etienne-chastaing": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Montoison, présent au [[document:mariage-1825-hugon-chastaing|mariage de sa fille]] en 1825."
+    "texte": "Père de [[personne:marie-chastaing|Marie]]. Cultivateur à Montoison, présent au [[document:mariage-1825-hugon-chastaing|mariage de sa fille]] en 1825.",
+    "autour": "Montoison compte deux familles Chastaing dans cet arbre, mariées la même quinzaine. On ne sait pas si elles sont parentes."
   },
   "marie-mourier": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivatrice à Montoison, présente au [[document:mariage-1825-hugon-chastaing|mariage de sa fille]] en 1825."
+    "texte": "Mère de [[personne:marie-chastaing|Marie Chastaing]]. Cultivatrice à Montoison, présente au [[document:mariage-1825-hugon-chastaing|mariage de sa fille]] en 1825.",
+    "autour": "L'acte de 1825 lui donne un métier, cultivatrice. Beaucoup d'autres se contentent d'écrire « sans profession » pour des femmes qui travaillent autant."
   },
   "jean-mathieu-blache": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Propriétaire et cultivateur à Eygluy, 38 ans à la [[document:naissance-1824-jean-blache|naissance de Jean]]. Il ne sait pas écrire. Il est mort avant sa femme, en [[document:deces-1855-catherine-lombard|1855]].",
-    "aChercher": "Son acte de décès et ses parents."
+    "texte": "Père de [[personne:jean-blache|Jean]] et d'un autre Jean Mathieu. Propriétaire et cultivateur à Eygluy, 38 ans à la [[document:naissance-1824-jean-blache|naissance de Jean]]. Il ne sait pas écrire. Il est mort avant sa femme, en [[document:deces-1855-catherine-lombard|1855]].",
+    "aChercher": "Son acte de décès et ses parents.",
+    "autour": "Il a trois ans à la Révolution. Être propriétaire à Eygluy, c'est avoir sa ferme de montagne, sans être riche pour autant."
   },
   "catherine-lombard": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle meurt à 64 ans chez son fils Jean Mathieu, à Eygluy, le [[document:deces-1855-catherine-lombard|4 avril 1855]].",
-    "aChercher": "Son mariage, et un lien possible avec les Lombard de Plan-de-Baix de la branche Charras : même nom, communes voisines, rien de prouvé."
+    "texte": "Mère de [[personne:jean-blache|Jean Blache]]. Elle meurt à 64 ans chez son fils Jean Mathieu, à Eygluy, le [[document:deces-1855-catherine-lombard|4 avril 1855]].",
+    "aChercher": "Son mariage, et un lien possible avec les Lombard de Plan-de-Baix de la branche Charras : même nom, communes voisines, rien de prouvé.",
+    "autour": "Elle naît au début de la Révolution et meurt sous le second Empire. Une veuve âgée finit ses jours chez un enfant marié : c'est la règle, et la seule retraite."
   },
   "louis-lombard": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Eygluy, mort avant [[document:deces-1855-catherine-lombard|sa fille]]."
+    "texte": "Père de [[personne:catherine-lombard|Catherine]]. Cultivateur à Eygluy, mort avant [[document:deces-1855-catherine-lombard|sa fille]].",
+    "autour": "Il est du temps de la Révolution : sa fille naît vers 1791. Un autre Lombard, Joseph, vit alors à Plan-de-Baix. Aucun acte ne les relie."
   },
   "catherine-granjon": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivatrice à Eygluy, morte avant [[document:deces-1855-catherine-lombard|sa fille]]. L'acte écrit « grangon »."
+    "texte": "Mère de [[personne:catherine-lombard|Catherine Lombard]]. Cultivatrice à Eygluy, morte avant [[document:deces-1855-catherine-lombard|sa fille]]. L'acte écrit « grangon ».",
+    "autour": "L'acte de 1855 lui donne un métier, cultivatrice. Sa fille porte son prénom, comme souvent."
   },
   "joseph-bonnet": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à [[lieu:bellegarde|Bellegarde-en-Diois]], il arrive à [[lieu:rochefourchat|Rochefourchat]] vers 1815. Il s'y [[document:mariage-1818-bonnet-jean|marie]] en 1818, encore mineur, et y devient propriétaire.",
-    "aChercher": "Son décès, et son baptême à Bellegarde, après 1793."
+    "texte": "Père de [[personne:marie-bonnet|Marie]]. Il est déjà mort à la mort de sa fille, en 1875. Né à [[lieu:bellegarde|Bellegarde-en-Diois]], il arrive à [[lieu:rochefourchat|Rochefourchat]] vers 1815. Il s'y [[document:mariage-1818-bonnet-jean|marie]] en 1818, encore mineur, et y devient propriétaire.",
+    "aChercher": "Son décès, et son baptême à Bellegarde, après 1793.",
+    "autour": "Il arrive dans un village si petit que le registre de 1818 tient en trois mariages. Le Code civil le dit mineur jusqu'à 25 ans pour se marier : son père vient de Bellegarde donner son accord."
   },
   "marie-anne-jean": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Rochefourchat, elle perd son père vers 1803 et se [[document:mariage-1818-bonnet-jean|marie]] mineure. Les actes l'appellent aussi Marie Madeleine et Marianne."
+    "texte": "Née à Rochefourchat, elle perd son père vers 1803 et se [[document:mariage-1818-bonnet-jean|marie]] mineure. Les actes l'appellent aussi Marie Madeleine et Marianne. Son frère François est témoin à la [[document:naissance-1822-marie-madeleine-bonnet|naissance de Marie]].",
+    "autour": "Elle perd son père sous le Consulat. À son mariage, sa mère consent seule, comme le veut le Code civil quand le père est mort."
   },
   "hippolyte-bonnet": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il vit à [[lieu:bellegarde|Bellegarde]] et vient consentir au [[document:mariage-1818-bonnet-jean|mariage de son fils]] en 1818."
+    "texte": "Père de [[personne:joseph-bonnet|Joseph]]. Il vit à [[lieu:bellegarde|Bellegarde]] et vient consentir au [[document:mariage-1818-bonnet-jean|mariage de son fils]] en 1818.",
+    "autour": "Pour marier un fils mineur, il faut venir en personne ou envoyer un acte. Il fait le chemin de Bellegarde à Rochefourchat, à travers les montagnes du Diois."
   },
   "madeleine-parrat": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Connue par le [[document:mariage-1818-bonnet-jean|mariage de son fils]]. Son nom se lit Parrat ou Passat."
+    "texte": "Mère de [[personne:joseph-bonnet|Joseph Bonnet]]. Connue par le [[document:mariage-1818-bonnet-jean|mariage de son fils]]. Son nom se lit Parrat ou Passat.",
+    "autour": "Bellegarde et Rochefourchat sont deux villages du Diois. On y change de vallée pour un mariage ou pour un travail."
   },
   "antoine-jean": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Mort à Rochefourchat une quinzaine d'années avant le [[document:mariage-1818-bonnet-jean|mariage de sa fille]], en 1818. Son fils Antoine signe."
+    "texte": "Père de [[personne:marie-anne-jean|Marie Anne]]. Mort à Rochefourchat une quinzaine d'années avant le [[document:mariage-1818-bonnet-jean|mariage de sa fille]], en 1818. Son fils Antoine signe.",
+    "autour": "Il meurt vers 1803, sous le Consulat. Ses enfants grandissent sans lui, dans un village où presque personne ne sait écrire. Son fils, pourtant, signe."
   },
   "jeanne-barnier": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Veuve, elle consent au [[document:mariage-1818-bonnet-jean|mariage de sa fille]] en 1818."
+    "texte": "Mère de [[personne:marie-anne-jean|Marie Anne Jean]]. Veuve, elle consent au [[document:mariage-1818-bonnet-jean|mariage de sa fille]] en 1818.",
+    "autour": "Veuve à la fin de la Révolution, elle élève ses enfants seule pendant une quinzaine d'années. La loi fait d'elle le chef de famille le jour où sa fille se marie."
   },
   "marguerite-madeleine-fraisse-1919": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fille d'Élie Fernand Fraisse, cultivateur, et de Julie Pouyet, elle naît aux Granges, à Beaumont, le [[document:naissance-1919-marguerite-fraisse|23 août 1919]]. Elle épouse [[personne:fernand-amedee-bertrand-1917|Fernand Bertrand]] dans la même commune le 20 mars 1943. Elle meurt à Bourg-lès-Valence le 5 janvier 2014, à 94 ans, d'après le fichier des décès de l'Insee."
+    "texte": "Fille d'Élie Fernand Fraisse, cultivateur, et de Julie Pouyet, elle naît aux Granges, à Beaumont, le [[document:naissance-1919-marguerite-fraisse|23 août 1919]]. Elle épouse [[personne:fernand-amedee-bertrand-1917|Fernand Bertrand]] dans la même commune le 20 mars 1943. Elle meurt à Bourg-lès-Valence le 5 janvier 2014, à 94 ans, d'après le fichier des décès de l'Insee.",
+    "autour": "Elle naît moins de deux mois après le traité de Versailles, et elle a vingt ans quand la guerre revient, en 1939. Elle se marie sous l'Occupation."
   },
   "therese-de-bouillanne-1757": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Sœur de [[personne:marie-bouillanne-1760|Marie]]. Un pasteur clandestin la baptise à La Baume-Cornillane en [[document:bapteme-1757-therese-de-bouillanne|novembre 1757]]. On ne sait pas encore ce qu'elle est devenue."
+    "texte": "Sœur de [[personne:marie-bouillanne-1760|Marie]]. Un pasteur clandestin la baptise à La Baume-Cornillane en [[document:bapteme-1757-therese-de-bouillanne|novembre 1757]]. On ne sait pas encore ce qu'elle est devenue. Sa marraine s'appelle Thérèse de Bouillanne, comme elle.",
+    "autour": "Le pasteur, Ranc, exerce en secret. Il inscrit l'enfant dans son registre, sous le numéro 448. La loi, elle, ne reconnaît ni ce baptême ni le mariage que bénit un pasteur."
   },
   "jeanne-chafoix": {
     "preuve": "acte",
     "vivant": false,
     "texte": "Ménagère, elle a 32 ans à la [[document:naissance-1855-jeanne-marie|naissance de sa fille]], en 1855. Elle consent à son [[document:mariage-1873-rousset-bretouze|mariage]], en 1873, mais ne sait pas signer. En 1887, un acte écrit son nom « Chafoi ».",
-    "aChercher": "Son mariage avec Jean Bretouze, avant 1855 : il n'est pas à Livron."
+    "aChercher": "Son mariage avec Jean Bretouze, avant 1855 : il n'est pas à Livron.",
+    "autour": "Elle élève sa fille aux Robins, au bord du Rhône, un an avant la grande crue de 1856. Elle ne sait pas signer, mais sa fille, elle, écrira son nom en entier."
   },
   "jeanne-marie-bretouze-1855": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cousine germaine de [[personne:louis-joseph-bretouze-1846|Louis Joseph]], elle naît [[document:naissance-1855-jeanne-marie|aux Robins]] le 22 juin 1855. À 17 ans, elle [[document:mariage-1873-rousset-bretouze|épouse Régis Rousset]] et signe de son nom entier. En 1906, elle vit [[document:recensement-1906-marie|dans la section de]] [[lieu:dinetard|Dinetard]]."
+    "texte": "Cousine germaine de [[personne:louis-joseph-bretouze-1846|Louis Joseph]], elle naît [[document:naissance-1855-jeanne-marie|aux Robins]] le 22 juin 1855. À 17 ans, elle [[document:mariage-1873-rousset-bretouze|épouse Régis Rousset]] et signe de son nom entier. Au recensement de [[document:recensement-1906-marie|1906]], elle vit avec son mari et deux enfants dans la section de [[lieu:dinetard|Dinetard]].",
+    "autour": "Elle a onze mois lors de la crue de 1856, qui envahit la plaine de Livron. Elle signe à 17 ans, neuf ans avant l'école obligatoire, quand sa mère ne le peut pas."
   },
   "regis-rousset-1840": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Propriétaire cultivateur à Livron, il a 33 ans quand il [[document:mariage-1873-rousset-bretouze|épouse Jeanne Marie Bretouze]], qui en a 17. Son père s'appelle Victor. Il cultive encore ses terres [[document:recensement-1906-marie|en 1906]]."
+    "texte": "Propriétaire cultivateur à Livron, il a 33 ans quand il [[document:mariage-1873-rousset-bretouze|épouse Jeanne Marie Bretouze]], qui en a 17. Son père s'appelle Victor. Il cultive encore ses terres [[document:recensement-1906-marie|en 1906]].",
+    "autour": "Il possède la terre qu'il cultive, quand un cousin de sa femme, [[personne:emile-joseph-bretouze-1878|Émile]], travaille à la journée dans la même section de Livron."
   },
   "pierre-de-bouilliane": {
     "preuve": "lien-a-prouver",
     "vivant": false,
-    "texte": "« Noble » Pierre de Bouilliane épouse Marie Marquet à [[lieu:la-baume-cornillane|La Baume-Cornillane]] en [[document:mariage-1713-bouilliane-marquet|1713]]. Leur fils Jean Pierre est baptisé en [[document:bapteme-1723-jean-pierre-bouilliane|1723]]. Il est probablement le père de [[personne:marie-bouillanne-1760|Marie]], mais aucun acte ne le prouve.",
-    "aChercher": "Un acte qui relie son fils au Jean Pierre marié à Anne Reynier."
+    "texte": "Il est baptisé à La Baume-Cornillane le [[document:bapteme-1691-pierre-bouilliane|15 juillet 1691]]. « Noble » Pierre de Bouilliane y épouse Marie Marquet en [[document:mariage-1713-bouilliane-marquet|1713]]. Leur fils Jean Pierre est baptisé en [[document:bapteme-1723-jean-pierre-bouilliane|1723]]. Ce fils est probablement le père de [[personne:marie-bouillanne-1760|Marie]], mais aucun acte ne le prouve. Il ne sait pas signer, tout noble qu'il est dit. En [[document:deces-1752-marie-marquet|1752]], il vient annoncer au curé la mort de sa femme.",
+    "aChercher": "Un acte qui relie son fils au Jean Pierre marié à Anne Reynier.",
+    "autour": "Depuis 1685, un protestant ne peut se marier légalement qu'à l'église catholique : un mariage devant le curé ne prouve donc pas sa foi. En 1745, l'arrêt de Grenoble [[recit:titres/arret-1745|frappe des Bouillane de Quint]]. Pierre est né à La Baume et a 54 ans : rien ne dit qu'il l'ait touché."
   },
   "marie-marquet": {
     "preuve": "lien-a-prouver",
     "vivant": false,
-    "texte": "Femme de [[personne:pierre-de-bouilliane|Pierre de Bouilliane]]. Elle meurt en octobre 1752 et est [[document:deces-1752-marie-marquet|enterrée « en terre profane »]], comme les protestants qui refusaient les sacrements."
+    "texte": "Femme de [[personne:pierre-de-bouilliane|Pierre de Bouilliane]]. Elle meurt en octobre 1752 et est [[document:deces-1752-marie-marquet|enterrée « en terre profane »]], comme les protestants qui refusaient les sacrements. L'acte la dit âgée d'environ 60 ans.",
+    "autour": "Le cimetière catholique est fermé aux protestants : on les enterre dans un champ, souvent sur la terre de la famille. Sept semaines après sa mort, un pasteur marie en secret [[recit:pasteurs/quint|un de Boulliane et une de Richaud]], à Saint-Julien-en-Quint."
   },
   "josue-de-bouilliane": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Père de [[personne:pierre-de-bouilliane|Pierre]], nommé « Noble » au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]. Le prénom est de lecture incertaine (Josué ou Isaac)."
+    "texte": "Père de [[personne:pierre-de-bouilliane|Pierre]], nommé « Noble » au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]. Le prénom est de lecture incertaine (Josué ou Isaac). Il fait baptiser quatre fils à La Baume-Cornillane entre 1691 et 1698. Aucun de ces baptêmes ne le dit noble.",
+    "autour": "Il a sans doute vécu la révocation de l'édit de Nantes, en 1685 : son premier fils connu est baptisé six ans plus tard, par le curé, seul à tenir un registre reconnu. Les Bouillane du pays de Quint sont des [[recit:titres/nobles-pauvres|nobles pauvres]], dont les villages contestent les privilèges. On ne sait pas s'il est des leurs."
   },
   "eve-allouon": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Mère de [[personne:pierre-de-bouilliane|Pierre]]. Elle est déjà morte au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]."
+    "texte": "Mère de [[personne:pierre-de-bouilliane|Pierre]]. Elle est déjà morte au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]. Elle a quatre fils entre 1691 et 1698. L'un meurt [[document:deces-1695-jean-bouillane|à une semaine]].",
+    "autour": "Elle a sans doute vécu la révocation de l'édit de Nantes, en 1685. Autour d'elle, on s'appelle Ève, Sara ou Abraam : des prénoms de la Bible, fréquents chez les protestants. Ce n'est pas une preuve."
   },
   "pierre-marquet": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Père de [[personne:marie-marquet|Marie]], d'après le [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]."
+    "texte": "Père de [[personne:marie-marquet|Marie]], d'après le [[document:mariage-1713-bouilliane-marquet|mariage de 1713]].",
+    "autour": "Dans l'acte, on le dit « Sr », sieur : un habitant considéré, mais pas un noble. Sa fille entre dans une famille que le curé dit noble."
   },
   "marguerite-chessiere": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Mère de [[personne:marie-marquet|Marie]], d'après le [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]."
+    "texte": "Mère de [[personne:marie-marquet|Marie]], d'après le [[document:mariage-1713-bouilliane-marquet|mariage de 1713]].",
+    "autour": "Soixante ans plus tard, une autre femme de La Baume porte le même nom, [[personne:marguerite-cheyssiere|Marguerite Cheyssière]]. Leur parenté n'est pas établie."
+  },
+  "imbert-bouillane": {
+    "preuve": "acte",
+    "texte": "Frère de [[personne:pierre-de-bouilliane|Pierre]], il est baptisé à La Baume-Cornillane le [[document:bapteme-1693-imbert-bouillane|21 février 1693]]. On ne sait pas ce qu'il est devenu.",
+    "autour": "Il naît l'année où commence une grande crise : le froid et la faim de 1693 et 1694 tuent plus de 1,3 million de personnes en France."
+  },
+  "jean-bouillane-1695": {
+    "preuve": "acte",
+    "texte": "Frère de [[personne:pierre-de-bouilliane|Pierre]], il naît le [[document:bapteme-1695-jean-bouillane|9 décembre 1695]] et meurt [[document:deces-1695-jean-bouillane|à une semaine]]. Sa marraine s'appelle Sara Alouon, du même nom que sa mère.",
+    "autour": "Sous Louis XIV, beaucoup d'enfants meurent dans leurs premiers jours. On les baptise vite : lui l'est à deux jours. Son prénom est redonné trois ans plus tard à [[personne:jean-bouillane-1698|un petit frère]]."
+  },
+  "jean-bouillane-1698": {
+    "preuve": "acte",
+    "texte": "Frère de [[personne:pierre-de-bouilliane|Pierre]], il est baptisé à La Baume-Cornillane le [[document:bapteme-1698-jean-bouillane|3 août 1698]]. On ne sait pas ce qu'il est devenu.",
+    "autour": "Il porte le prénom d'[[personne:jean-bouillane-1695|un frère mort trois ans plus tôt]], comme cela se fait souvent. Il a dix ans pendant le Grand Hiver de 1709."
   }
 }
