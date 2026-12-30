@@ -1159,9 +1159,9 @@
   "pierre-de-bouilliane": {
     "preuve": "lien-a-prouver",
     "vivant": false,
-    "texte": "« Noble » Pierre de Bouilliane épouse Marie Marquet à [[lieu:la-baume-cornillane|La Baume-Cornillane]] en [[document:mariage-1713-bouilliane-marquet|1713]]. Leur fils Jean Pierre est baptisé en [[document:bapteme-1723-jean-pierre-bouilliane|1723]]. Il est probablement le père de [[personne:marie-bouillanne-1760|Marie]], mais aucun acte ne le prouve. Il ne sait pas signer, tout noble qu'il est dit. En [[document:deces-1752-marie-marquet|1752]], il vient annoncer au curé la mort de sa femme.",
+    "texte": "Il est baptisé à La Baume-Cornillane le [[document:bapteme-1691-pierre-bouilliane|15 juillet 1691]]. « Noble » Pierre de Bouilliane y épouse Marie Marquet en [[document:mariage-1713-bouilliane-marquet|1713]]. Leur fils Jean Pierre est baptisé en [[document:bapteme-1723-jean-pierre-bouilliane|1723]]. Ce fils est probablement le père de [[personne:marie-bouillanne-1760|Marie]], mais aucun acte ne le prouve. Il ne sait pas signer, tout noble qu'il est dit. En [[document:deces-1752-marie-marquet|1752]], il vient annoncer au curé la mort de sa femme.",
     "aChercher": "Un acte qui relie son fils au Jean Pierre marié à Anne Reynier.",
-    "autour": "Depuis 1685, un protestant ne peut se marier légalement qu'à l'église catholique : un mariage devant le curé ne prouve donc pas sa foi. En 1745, l'arrêt de Grenoble [[recit:titres/arret-1745|frappe des Bouillane de Quint]]. Pierre vit à La Baume depuis plus de trente ans : rien ne dit qu'il l'ait touché."
+    "autour": "Depuis 1685, un protestant ne peut se marier légalement qu'à l'église catholique : un mariage devant le curé ne prouve donc pas sa foi. En 1745, l'arrêt de Grenoble [[recit:titres/arret-1745|frappe des Bouillane de Quint]]. Pierre est né à La Baume et a 54 ans : rien ne dit qu'il l'ait touché."
   },
   "marie-marquet": {
     "preuve": "lien-a-prouver",
@@ -1172,14 +1172,14 @@
   "josue-de-bouilliane": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Père de [[personne:pierre-de-bouilliane|Pierre]], nommé « Noble » au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]. Le prénom est de lecture incertaine (Josué ou Isaac).",
-    "autour": "Il a sans doute vécu la révocation de l'édit de Nantes, en 1685. Les Bouillane du pays de Quint sont des [[recit:titres/nobles-pauvres|nobles pauvres]], dont les villages contestent les privilèges. On ne sait pas s'il est des leurs."
+    "texte": "Père de [[personne:pierre-de-bouilliane|Pierre]], nommé « Noble » au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]. Le prénom est de lecture incertaine (Josué ou Isaac). Il fait baptiser quatre fils à La Baume-Cornillane entre 1691 et 1698. Aucun de ces baptêmes ne le dit noble.",
+    "autour": "Il a sans doute vécu la révocation de l'édit de Nantes, en 1685 : son premier fils connu est baptisé six ans plus tard, par le curé, seul à tenir un registre reconnu. Les Bouillane du pays de Quint sont des [[recit:titres/nobles-pauvres|nobles pauvres]], dont les villages contestent les privilèges. On ne sait pas s'il est des leurs."
   },
   "eve-allouon": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Mère de [[personne:pierre-de-bouilliane|Pierre]]. Elle est déjà morte au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]].",
-    "autour": "Elle a connu le règne de Louis XIV et sans doute la révocation de 1685. Ève est un prénom de la Bible, comme on en donne volontiers chez les protestants. Ce n'est pas une preuve."
+    "texte": "Mère de [[personne:pierre-de-bouilliane|Pierre]]. Elle est déjà morte au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]. Elle a quatre fils entre 1691 et 1698. L'un meurt [[document:deces-1695-jean-bouillane|à une semaine]].",
+    "autour": "Elle a sans doute vécu la révocation de l'édit de Nantes, en 1685. Autour d'elle, on s'appelle Ève, Sara ou Abraam : des prénoms de la Bible, fréquents chez les protestants. Ce n'est pas une preuve."
   },
   "pierre-marquet": {
     "preuve": "acte",
@@ -1192,5 +1192,20 @@
     "vivant": false,
     "texte": "Mère de [[personne:marie-marquet|Marie]], d'après le [[document:mariage-1713-bouilliane-marquet|mariage de 1713]].",
     "autour": "Soixante ans plus tard, une autre femme de La Baume porte le même nom, [[personne:marguerite-cheyssiere|Marguerite Cheyssière]]. Leur parenté n'est pas établie."
+  },
+  "imbert-bouillane": {
+    "preuve": "acte",
+    "texte": "Frère de [[personne:pierre-de-bouilliane|Pierre]], il est baptisé à La Baume-Cornillane le [[document:bapteme-1693-imbert-bouillane|21 février 1693]]. On ne sait pas ce qu'il est devenu.",
+    "autour": "Il naît l'année où commence une grande crise : le froid et la faim de 1693 et 1694 tuent plus de 1,3 million de personnes en France."
+  },
+  "jean-bouillane-1695": {
+    "preuve": "acte",
+    "texte": "Frère de [[personne:pierre-de-bouilliane|Pierre]], il naît le [[document:bapteme-1695-jean-bouillane|9 décembre 1695]] et meurt [[document:deces-1695-jean-bouillane|à une semaine]]. Sa marraine s'appelle Sara Alouon, du même nom que sa mère.",
+    "autour": "Sous Louis XIV, beaucoup d'enfants meurent dans leurs premiers jours. On les baptise vite : lui l'est à deux jours. Son prénom est redonné trois ans plus tard à [[personne:jean-bouillane-1698|un petit frère]]."
+  },
+  "jean-bouillane-1698": {
+    "preuve": "acte",
+    "texte": "Frère de [[personne:pierre-de-bouilliane|Pierre]], il est baptisé à La Baume-Cornillane le [[document:bapteme-1698-jean-bouillane|3 août 1698]]. On ne sait pas ce qu'il est devenu.",
+    "autour": "Il porte le prénom d'[[personne:jean-bouillane-1695|un frère mort trois ans plus tôt]], comme cela se fait souvent. Il a dix ans pendant le Grand Hiver de 1709."
   }
 }

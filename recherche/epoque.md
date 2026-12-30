@@ -132,7 +132,7 @@ Sources du champ `autour` de `donnees/personnes.json`, en plus de celles du haut
 
 | Fait | Source |
 |---|---|
-| Grand Hiver de 1709 : vagues de froid dès le 6 janvier, blés détruits, environ 600 000 morts jusqu'en 1710 | [Météo-France](https://meteofrance.com/magazine/meteo-histoire/meteo-fait-histoire/le-grand-hiver-1709), d'après Marcel Lachiver |
+| Grand Hiver de 1709 : vagues de froid dès le 6 janvier, blés détruits, environ 600 000 morts jusqu'en 1710. Crise de 1693-1694 : plus de 1,3 million | [Météo-France](https://meteofrance.com/magazine/meteo-histoire/meteo-fait-histoire/le-grand-hiver-1709), d'après Marcel Lachiver |
 | Protestants exclus des cimetières après 1685, enterrés dans les champs, souvent sur la terre de la famille | [Musée protestant](https://museeprotestant.org/en/notice/les-lieux-denterrement-des-protestants-3/) |
 | Hauts fourneaux de La Voulte, 1827 à 1896 | [Guide touristique](https://www.guide-tourisme-france.com/VISITER/fonderies-voulte-rhone--voulte-rhone-36478.htm), source fragile, dates à recouper |
 | Décembre 1851 : une colonne de Grane arrive à Crest le 4 décembre ; combats les 5 et 7 | [Geneawiki](https://fr.geneawiki.com/wiki/Les_insurgés_de_1851) |
