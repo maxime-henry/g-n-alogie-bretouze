@@ -1063,9 +1063,19 @@
 2 DATE 7 JUL 1808
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
 1 FAMC @F35@
+0 @I88@ INDI
+1 NAME Gilbert /Bretouze/
+2 GIVN Gilbert
+2 SURN Bretouze
+1 SEX M
+1 REFN gilbert-bretouze-d2025
+1 DEAT
+2 DATE 2025
+1 FAMC @F1@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
+1 CHIL @I88@
 1 MARR
 2 DATE 20 MAY 1936
 2 PLAC Montoison, Drôme, Auvergne-Rhône-Alpes, France
