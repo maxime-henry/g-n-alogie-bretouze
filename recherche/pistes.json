@@ -777,25 +777,50 @@
     },
     {
       "id": "francois-tailleur-1800",
-      "question": "Qui est François Bretouze, tailleur à La Voulte, 48 ans en mars 1800 ?",
-      "priorite": "basse",
+      "question": "François Bretouze, le tailleur de La Voulte, est-il parent des Bretouze de Livron ?",
+      "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Inconnu. Il est témoin au mariage de Jean Marie, tailleur comme lui, sans lien de parenté dit. Son baptême n'est pas à La Voulte de 1748 à juillet 1753, d'après les marges. Aucun Bretouze ne meurt à La Voulte de 1802 à 1822, d'après les tables : il est mort avant l'automne 1802, ou ailleurs.",
+      "reponse_actuelle": "Ses parents sont prouvés : Jean Bertouze et Isabeau Vallas, de Faugères, à Saint-André-des-Effangeas (aujourd'hui Saint-André-en-Vivarais). Il meurt à La Voulte le 16 février 1826. Le lien avec Jean Bretouze, né en 1706, n'est pas prouvé. Avant cette découverte, on notait : inconnu, baptême absent de La Voulte de 1748 à 1753, mort avant 1802 ou ailleurs. C'était faux : il vivait encore.",
       "candidats": [],
       "indices_pour": [
-        "Une autre maison de Bretouze vit à La Voulte en 1748 : Pierre Brestouse et Françon [Cremiere]. François pourrait en venir, mais rien ne le dit."
+        "Le Jean Berthouze marié en 1701 à Saint-Laurent-du-Pape est fils d'un Jean de « [Augières] », paroisse Saint-André. Le mot pourrait se lire « Faugières », et la paroisse être celle-ci : à relire.",
+        "En 1800, François est témoin du petit-fils de Jean Bretouze, tailleur comme lui."
       ],
       "indices_contre": [
-        "Marianne Malaval, mariée en 1728, aurait eu plus de 40 ans en 1752 : il est peu probable que François soit son fils."
+        "L'acte de 1800 dit les témoins « amis », pas parents.",
+        "Il y a plusieurs paroisses Saint-André en Ardèche."
       ],
-      "actes_lus": ["mariage-1800-bretouze-boissier", "sepulture-1748-antoine-brestouse"],
+      "actes_lus": [
+        "mariage-1800-bretouze-boissier",
+        "sepulture-1748-antoine-brestouse",
+        "deces-1826-francois-bretouze",
+        "bapteme-1735-jean-faugeres",
+        "sepulture-1735-jean-bertouze",
+        "bapteme-1736-jean-bertouze",
+        "bapteme-1738-louis-bertouze",
+        "bapteme-1740-jacques-bertouze",
+        "sepulture-1740-jacques-bertouze",
+        "bapteme-1741-jacques-bertouze",
+        "sepulture-1743-jacques-bertouze",
+        "bapteme-1743-jeanne-marie-bertouze",
+        "bapteme-1744-marguerite-bertouze",
+        "sepulture-1745-marguerite-bertouze",
+        "bapteme-1745-isabeau-bertouze",
+        "sepulture-1759-paul-bertouze",
+        "mariage-1746-gire-reboul"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Son décès à La Voulte entre mars 1800 et septembre 1802 (table 1800-1802 des actes omis comprise), puis après 1822.",
-          "lien": "https://archives.ardeche.fr/ark:/39673/vta2390d90e62daae72/daogrp/0/1"
+          "texte": "Saint-André-en-Vivarais, 1636-1698 et 1704-1730 : le Jean Berthouze de 1701 et le père de François.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0"
         },
-        { "texte": "Royas et Saint-Laurent-du-Pape vers 1752, d'où viennent d'autres Bretouze." }
+        {
+          "texte": "Pourquoi des enfants « naturels » pendant dix ans : chercher un mariage protestant, ou un mariage tardif de Jean et d'Isabeau après 1745."
+        },
+        {
+          "texte": "Mariage de François et de Jeanne Marie Pourchaire, et naissance de leurs enfants. Son neveu par alliance, Jean Baptiste Douard, gendarme retraité, a épousé une nièce."
+        }
       ]
     },
     {
