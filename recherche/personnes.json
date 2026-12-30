@@ -15,6 +15,18 @@
       "actes": ["naissance-1912-martial"]
     },
     {
+      "id": "bretouze-gilbert-d2025",
+      "prenom": "Gilbert",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "2025 (témoignage de la famille)",
+      "lieux": [],
+      "variantes": [],
+      "note": "Fils de Martial et de Marie Arthaud, d'après le témoignage du responsable, le 30 décembre 2026. Aucun acte lu.",
+      "actes": []
+    },
+    {
       "id": "bretouze-emile-1878",
       "prenom": "Émile Joseph",
       "nom": "Bretouze",
