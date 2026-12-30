@@ -1064,14 +1064,24 @@
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
 1 FAMC @F35@
 0 @I88@ INDI
-1 NAME Gilbert /Bretouze/
-2 GIVN Gilbert
+1 NAME Gilbert Martial /Bretouze/
+2 GIVN Gilbert Martial
 2 SURN Bretouze
 1 SEX M
-1 REFN gilbert-bretouze-d2025
+1 REFN gilbert-bretouze
+1 BIRT
+2 DATE 28 APR 1938
+2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
 1 DEAT
-2 DATE 2025
+2 DATE 11 DEC 2024
 1 FAMC @F1@
+1 FAMS @F36@
+0 @I89@ INDI
+1 NAME /Nom caché/
+2 SURN Nom caché
+1 SEX F
+1 REFN epouse-de-gilbert
+1 FAMS @F36@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -1315,4 +1325,13 @@
 1 MARR
 2 DATE 1 MAR 1800
 2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
+0 @F36@ FAM
+1 HUSB @I88@
+1 WIFE @I89@
+1 MARR
+2 DATE 10 MAR 1962
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
 0 TRLR

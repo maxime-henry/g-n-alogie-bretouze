@@ -3281,5 +3281,18 @@
       "texte": "Carte postale LL n° 27. Via Wikimedia Commons, domaine public",
       "lien": "https://commons.wikimedia.org/wiki/File:Crest_Drome_-_Vue.jpg"
     }
+  },
+  {
+    "id": "mariage-1962-gilbert",
+    "genre": "acte",
+    "annee": 1962,
+    "date": "10 mars 1962",
+    "titre": "Mariage de Gilbert Bretouze (livret de famille)",
+    "personnes": ["gilbert-bretouze", "martial-joseph-bretouze-1912", "marie-arthaud"],
+    "texte": "Le dix mars mil neuf cent soixante deux à seize heures devant Nous ont comparu publiquement en la maison commune.\nÉPOUX. Nom et Prénoms : BRETOUZE Gilbert Martial. Né à Montmeyran, Le vingt huit avril mil neuf cent trente huit. Fils de Bretouze Martial Joseph [ajouté au stylo bleu : 20/11/1912] et de Arthaud Marie Marcelle [ajouté au stylo bleu : né le 8 Mai 1916].\nLes futurs conjoints ont déclaré qu'il n'a pas été fait de contrat de mariage.\nLes futurs conjoints ont déclaré l'un après l'autre vouloir se prendre pour époux et nous avons prononcé au nom de la loi qu'ils sont unis par le mariage.\n[La page de l'épouse n'est pas transcrite.]\nDélivré conforme au registre, le dix mars mil neuf cent soixante deux. L'Officier de l'État Civil. [Cachet : Mairie de La Baume-Cornillane (Drôme)]",
+    "aujourdhui": "Gilbert Martial Bretouze, né à Montmeyran le 28 avril 1938, fils de Martial Joseph Bretouze et de Marie Marcelle Arthaud, se marie le 10 mars 1962 à seize heures, sans contrat. Le livret porte le cachet de la mairie de La Baume-Cornillane.",
+    "note": "Le livret prouve les parents de Gilbert. Les dates de naissance de Martial et de Marie, ajoutées plus tard au stylo bleu, sont celles de leurs actes. La page de l'épouse n'est ni montrée ni transcrite.",
+    "lecture": "sûre",
+    "source": { "texte": "Livret de famille, mairie de La Baume-Cornillane, page 2. Archives de la famille" }
   }
 ]

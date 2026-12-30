@@ -310,6 +310,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Marie Marcelle Arthaud | 8 mai 1916 | 4 juin 2019 | prouvé | [1916](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40) |
 
+### Martial Joseph Bretouze et Marie Marcelle Arthaud
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Gilbert Martial Bretouze | 28 avril 1938, Montmeyran | 11 décembre 2024 (avis de décès). 2025 (témoignage de la famille) | prouvé | [1962](null) |
+
 ## Les liens à confirmer
 
 Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est l'adulte retrouvé vingt ans plus tard. Ces rapprochements sont donc notés à part.
@@ -3240,6 +3246,23 @@ Marie Émilie meurt à trois heures du matin, à 69 ans, au quartier de Barnaire
 Pourquoi il compte : La grand-mère de Martial est morte quand il avait bientôt sept ans : il a pu la connaître. Une rue Barnaire existe encore à Allex.
 
 Source : Archives départementales de la Drôme, Allex, 4 E 4806, vue 105, page de gauche, 3e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/wj2xmsdbvn0t/870ab96b-38c4-496b-b3f9-dda757f1a7be) et avancer jusqu'à la vue 105.
+
+### 10 mars 1962 : Mariage de Gilbert Bretouze (livret de famille)
+
+La Baume-Cornillane. Lecture sûre.
+
+> Le dix mars mil neuf cent soixante deux à seize heures devant Nous ont comparu publiquement en la maison commune.
+> ÉPOUX. Nom et Prénoms : BRETOUZE Gilbert Martial. Né à Montmeyran, Le vingt huit avril mil neuf cent trente huit. Fils de Bretouze Martial Joseph [ajouté au stylo bleu : 20/11/1912] et de Arthaud Marie Marcelle [ajouté au stylo bleu : né le 8 Mai 1916].
+> Les futurs conjoints ont déclaré qu'il n'a pas été fait de contrat de mariage.
+> Les futurs conjoints ont déclaré l'un après l'autre vouloir se prendre pour époux et nous avons prononcé au nom de la loi qu'ils sont unis par le mariage.
+> [La page de l'épouse n'est pas transcrite.]
+> Délivré conforme au registre, le dix mars mil neuf cent soixante deux. L'Officier de l'État Civil. [Cachet : Mairie de La Baume-Cornillane (Drôme)]
+
+Gilbert Martial Bretouze, né à Montmeyran le 28 avril 1938, fils de Martial Joseph Bretouze et de Marie Marcelle Arthaud, se marie le 10 mars 1962 à seize heures, sans contrat. Le livret porte le cachet de la mairie de La Baume-Cornillane.
+
+Pourquoi il compte : Le livret prouve les parents de Gilbert. Les dates de naissance de Martial et de Marie, ajoutées plus tard au stylo bleu, sont celles de leurs actes. La page de l'épouse n'est ni montrée ni transcrite.
+
+Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'original](null)
 
 ## Les pages déjà lues
 

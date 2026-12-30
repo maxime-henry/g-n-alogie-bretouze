@@ -5035,6 +5035,30 @@
       "scans": [],
       "document_de_la_page": "deces-1919-marie-emilie-courbier",
       "filiations": ["courbier-emilie-1850"]
+    },
+    {
+      "id": "mariage-1962-gilbert",
+      "type": "mariage",
+      "date": "1962-03-10",
+      "date_affichee": "10 mars 1962",
+      "lieu": "La Baume-Cornillane",
+      "titre": "Mariage de Gilbert Bretouze (livret de famille)",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-gilbert-1938" },
+        { "role": "père de l'époux", "personne": "bretouze-martial-1912" },
+        { "role": "mère de l'époux", "personne": "arthaud-marie-1916" }
+      ],
+      "transcription": "Le dix mars mil neuf cent soixante deux à seize heures devant Nous ont comparu publiquement en la maison commune.\nÉPOUX. Nom et Prénoms : BRETOUZE Gilbert Martial. Né à Montmeyran, Le vingt huit avril mil neuf cent trente huit. Fils de Bretouze Martial Joseph [ajouté au stylo bleu : 20/11/1912] et de Arthaud Marie Marcelle [ajouté au stylo bleu : né le 8 Mai 1916].\nLes futurs conjoints ont déclaré qu'il n'a pas été fait de contrat de mariage.\nLes futurs conjoints ont déclaré l'un après l'autre vouloir se prendre pour époux et nous avons prononcé au nom de la loi qu'ils sont unis par le mariage.\n[La page de l'épouse n'est pas transcrite.]\nDélivré conforme au registre, le dix mars mil neuf cent soixante deux. L'Officier de l'État Civil. [Cachet : Mairie de La Baume-Cornillane (Drôme)]",
+      "francais": "Gilbert Martial Bretouze, né à Montmeyran le 28 avril 1938, fils de Martial Joseph Bretouze et de Marie Marcelle Arthaud, se marie le 10 mars 1962 à seize heures, sans contrat. Le livret porte le cachet de la mairie de La Baume-Cornillane.",
+      "interet": "Le livret prouve les parents de Gilbert. Les dates de naissance de Martial et de Marie, ajoutées plus tard au stylo bleu, sont celles de leurs actes. La page de l'épouse n'est ni montrée ni transcrite.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        { "registre": "livret-famille-1962", "image": null, "page": null, "rang": null, "lien": null }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1962-gilbert",
+      "filiations": ["bretouze-gilbert-1938"]
     }
   ]
 }

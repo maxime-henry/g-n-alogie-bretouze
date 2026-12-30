@@ -110,6 +110,7 @@ Ce que le GEDCOM ne dit pas, rangé par identifiant. Tout est facultatif.
 | `nomAffiche`, `court`, `datesAffichees` | pour remplacer ce que la page calcule |
 | `alias` | d'autres identifiants calculés pour la même personne |
 | `vivant` | `true` cache la personne quoi qu'il arrive, `false` la montre |
+| `anonyme` | `true` garde une place dans l'arbre pour une personne vivante, à la demande du responsable. Dans `arbre.ged`, elle s'appelle `/Nom caché/`, sans date ni lieu. Son vrai nom ne s'écrit nulle part dans ce dépôt |
 
 Sans `texte`, la fiche raconte la vie en quelques phrases, d'après les dates de l'arbre. « Ce qui se passe de son vivant » vient d'`histoire.json`.
 

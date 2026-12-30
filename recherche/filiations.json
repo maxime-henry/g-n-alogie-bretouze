@@ -3,6 +3,16 @@
   "mode_d_emploi": "LISEZMOI.md",
   "filiations": [
     {
+      "id": "bretouze-gilbert-1938",
+      "enfant": "bretouze-gilbert-1938",
+      "pere": "bretouze-martial-1912",
+      "mere": "arthaud-marie-1916",
+      "niveau": "prouvé",
+      "actes": ["mariage-1962-gilbert"],
+      "documents_de_la_page": ["mariage-1962-gilbert"],
+      "confirme": true
+    },
+    {
       "id": "bretouze-martial-1912",
       "enfant": "bretouze-martial-1912",
       "pere": "bretouze-emile-1878",
