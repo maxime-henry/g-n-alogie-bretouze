@@ -177,7 +177,7 @@ Une photo sous licence Creative Commons a aussi `source.licence` (`nom`, `lien`)
 
 **`recits/<famille>.json`** (annoncé par `recit` dans `familles.json`) : un nom `court` pour son bouton, et des chapitres (`titre`, `date`, `blocs`, et un `id` si un lien y mène). À partir de quatre chapitres, une table reste en haut de l'écran. Les fiches des personnes et des lieux renvoient d'elles-mêmes aux chapitres qui les citent par un lien `[[personne:…]]` ou `[[lieu:…]]`. Un bloc est un `texte`, un `extrait` d'acte, une `image`, une `vue-du-ciel`, une `liste`, un `encadre`, une `source`, ou :
 
-- `piece`, un texte d'origine : `titre`, `date`, `nature` (`epoque`, `temoignage` ou `recit` pour ce qui est écrit bien plus tard), `textes`, `source` et `lien`. Un interrogatoire ajoute un `dialogue` (`question`, `reponse`). Ne mettre que des textes libres de droits, et dire si l'original a été lu ;
+- `piece`, un texte d'origine : `titre`, `date`, `nature` (`epoque`, `temoignage` ou `recit` pour ce qui est écrit bien plus tard), `textes`, `source` et `lien`. Un interrogatoire ajoute un `dialogue` (`question`, `reponse`). Au-delà de 400 signes, le texte est replié et s'ouvre d'un geste. Ne mettre que des textes libres de droits, et dire si l'original a été lu ;
 - `carte`, une carte propre au récit : `image`, ses limites (`ouest`, `est`, `nord`, `sud`, en Mercator), des `points` (`lieu`, `nom`, `cote` de l'étiquette : `droite`, `gauche` ou `bas`), un `chemin` facultatif (des lieux) et une `legende` ;
 - `renvoi`, un bouton vers un autre récit : `recit` (`le-moulin` ou `le-moulin/les-meuniers`) et `texte` ;
 - `sources`, la liste des sources, par `groupes` (`titre`, `textes`).

@@ -1,6 +1,6 @@
 /* Les récits, écrits par blocs dans donnees/recits/. */
 import { $, $$, etat, icone, image } from './outils.js';
-import { ecrit, enrichi } from './texte.js';
+import { brut, ecrit, enrichi } from './texte.js';
 import { comparaison, ouvreExtrait, vueDuCiel } from './morceaux.js';
 
 const legende = t => t ? `<p class="legende">${ecrit(t)}</p>` : '';
@@ -23,8 +23,20 @@ const BLOCS = {
 const NATURES = { epoque: 'Pièce d\'époque', temoignage: 'Témoignage', recit: 'Récit plus tardif' };
 const dehors = (lien, mots) => lien ? ` <a href="${ecrit(lien)}" target="_blank" rel="noopener">${mots}</a>` : '';
 
+/* Au-delà de tant de signes, une pièce s'ouvre d'un geste : on n'en voit d'abord que les premiers mots. */
+const LONGUE = 400, DEBUT = 130;
+
+/** Le texte d'une pièce, replié s'il est long. */
+function corps(b) {
+  const dit = b.dialogue ?? [], long = [...b.textes, ...dit.flatMap(d => [d.question, d.reponse])].reduce((s, t) => s + brut(t).length, 0);
+  const tout = `${b.textes.map(t => `<p class="texte">${enrichi(t)}</p>`).join('')}${dit.length ? `<dl>${dit.map(d => `<dt>${ecrit(d.question)}</dt><dd>${ecrit(d.reponse)}</dd>`).join('')}</dl>` : ''}`;
+  if (long <= LONGUE) return tout;
+  const debut = brut(b.textes[0] ?? dit[0].question).slice(0, DEBUT).replace(/[\s,;.]*\S*$/, '');
+  return `<details class="deplie"><summary><span class="texte debut">${ecrit(debut)}…</span><span class="geste"><span class="ouvrir">${b.nature === 'epoque' ? 'Lire la transcription' : 'Lire le texte'}</span><span class="fermer">Replier</span>${icone('bas')}</span></summary>${tout}<button class="geste" data-replie>Replier${icone('bas')}</button></details>`;
+}
+
 Object.assign(BLOCS, {
-  piece: b => `<section class="piece" data-nature="${b.nature}"><p class="nature"><b>${ecrit(NATURES[b.nature])}</b> ${ecrit(b.date)}</p><h3>${ecrit(b.titre)}</h3>${b.textes.map(t => `<p class="texte">${enrichi(t)}</p>`).join('')}${b.dialogue ? `<dl>${b.dialogue.map(d => `<dt>${ecrit(d.question)}</dt><dd>${ecrit(d.reponse)}</dd>`).join('')}</dl>` : ''}<p class="source">${ecrit(b.source)}.${dehors(b.lien, 'Ouvrir la source')}</p></section>`,
+  piece: b => `<section class="piece" data-nature="${b.nature}"><p class="nature"><b>${ecrit(NATURES[b.nature])}</b> ${ecrit(b.date)}</p><h3>${ecrit(b.titre)}</h3>${corps(b)}<p class="source">${ecrit(b.source)}.${dehors(b.lien, 'Ouvrir la source')}</p></section>`,
   carte(b) {
     const { image: { fichier, largeur, hauteur }, ouest, est, nord, sud, points, chemin = [] } = b, { lieux } = etat.donnees;
     const y = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
@@ -73,6 +85,16 @@ export function centrePuce(section) {
   if (choisie) rangee.scrollLeft = choisie.offsetLeft - (rangee.clientWidth - choisie.offsetWidth) / 2;
 }
 
+/** Le bouton du bas referme une longue pièce, et ramène à son titre. */
+function replie(e) {
+  const boite = e.target.closest('[data-replie]')?.closest('details');
+  if (!boite) return;
+  const titre = boite.closest('.piece');
+  boite.open = false;
+  if (titre.getBoundingClientRect().top < 120) titre.scrollIntoView();
+  $('summary', boite).focus({ preventScroll: true });
+}
+
 let montre = null;
 
 function dessine(section) {
@@ -84,6 +106,7 @@ function dessine(section) {
   centrePuce(section);
   /* Avant de passer à un autre récit, l'adresse retient le chapitre quitté : le bouton Retour y ramène. */
   section.onclick = e => {
+    replie(e);
     const boite = $('.table', section);
     if (boite?.open && (!e.target.closest('.table') || e.target.closest('.table a'))) boite.open = false;
     const quitte = e.target.closest('a[href^="#recit-"]')?.closest('.chapitre');

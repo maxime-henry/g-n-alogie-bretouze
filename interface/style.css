@@ -538,7 +538,7 @@ img { display: block; filter: var(--image); }
 .encadre p { margin-top: 10px; font: 400 19px/1.5 var(--livre); }
 .chapitre .source { margin-top: 18px; font-size: 15px; }
 
-.piece { margin: 32px 0; padding: 2px 0 2px 22px; border-left: 3px solid var(--bois); }
+.piece { scroll-margin-top: calc(var(--tete) + 76px); margin: 32px 0; padding: 2px 0 2px 22px; border-left: 3px solid var(--bois); }
 .piece[data-nature="temoignage"] { border-left-color: var(--canard); }
 .piece[data-nature="recit"] { border-left-color: var(--filet); }
 .piece .nature { font-size: 14px; line-height: 1.4; color: var(--encre-2); }
@@ -548,6 +548,14 @@ img { display: block; filter: var(--image); }
 .piece dl { display: grid; gap: 4px; }
 .piece dt { margin-top: 12px; font-style: italic; color: var(--encre-2); }
 .piece dd { margin: 0; }
+.deplie summary { cursor: pointer; list-style: none; }
+.deplie summary::-webkit-details-marker { display: none; }
+.deplie .debut { display: block; color: var(--encre-2); }
+.deplie .geste { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; font-size: 16px; font-weight: 500; color: var(--teinte-texte); }
+.deplie .geste .icone { transition: transform .2s; }
+.deplie[open] .geste .icone { transform: rotate(180deg); }
+.deplie[open] .debut, .deplie[open] .ouvrir, .deplie:not([open]) .fermer { display: none; }
+.deplie[open] .texte:first-of-type { margin-top: 0; }
 .chapitre .piece .source { margin-top: 12px; font-size: 14px; }
 .bloc-carte > div { position: relative; overflow: hidden; border-radius: var(--rayon); }
 .chapitre .bloc-carte img { display: block; border-radius: 0; filter: var(--image); }
