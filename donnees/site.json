@@ -5,5 +5,8 @@
   "arbre": "arbre.ged",
   "familleDepart": "bretouze",
   "focus": "bretouze",
+  "recits": [
+    { "id": "arthaud", "titre": "Les Arthaud", "recit": "recits/arthaud.json" }
+  ],
   "motifs": { "Drôme": "lavande", "Ardèche": "chataigne" }
 }
