@@ -5642,5 +5642,85 @@
       "page": "gauche",
       "lien": "https://archives.ladrome.fr/ark:/24626/dsh08kf6ljrw/dfa23012-e913-4023-b8b9-931f60582ce7"
     }
+  },
+  {
+    "id": "recensement-1906-emile",
+    "genre": "acte",
+    "annee": 1906,
+    "date": "1906",
+    "titre": "Émile Bretouze au recensement de 1906, à Dinetard",
+    "personnes": ["emile-joseph-bretouze-1878", "marie-victoire-flavie-imbert-1875", "albert-joseph-bretouze-1904"],
+    "lieu": "dinetard",
+    "texte": "[Les Renoncées, Dinetard.] Maison 19, ménage 28.\n101. Bretouze Émile, 1878, Livron, française, cultivateur [journalier], employé par divers\n102. Bretouze Flavie, 1875, Chanéac, française, épouse, sans profession\n103. Bretouze Albert, 1905, Livron, française, fils, sans profession",
+    "aujourdhui": "Émile et Flavie vivent dans la section « Les Renoncées, Dinetard » avec leur petit Albert. Émile travaille la terre à la journée, chez plusieurs patrons.",
+    "note": "Albert est né le 27 décembre 1904 ; la liste écrit 1905. Leur fille Alberta, née à Dinetard le 6 octobre 1906, n'y est pas.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, recensement de 1906, vue 95",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "1 Num 995",
+      "vue": 95,
+      "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/651fd844-af13-4a68-b538-628720ad807d"
+    }
+  },
+  {
+    "id": "recensement-1906-louis-joseph",
+    "genre": "acte",
+    "annee": 1906,
+    "date": "1906",
+    "titre": "Louis Joseph Bretouze au recensement de 1906, aux Petits Robins",
+    "personnes": ["louis-joseph-bretouze-1846", "marie-emilie-courbier-1850"],
+    "lieu": "petits-robins",
+    "texte": "[Les Petits Robins.] Maison 41, ménage 43.\n105. Bretouze Joseph, 1846, Livron, française, ouvrier agricole, employé par divers\n106. Bretouze Émilie, 1849, Mirmande, française, épouse, sans profession",
+    "aujourdhui": "Louis Joseph et Marie Émilie vivent seuls aux Petits Robins. À près de 60 ans, il est ouvrier agricole chez plusieurs patrons.",
+    "note": "Marie Émilie est née en 1850 ; la liste écrit 1849. Leur fille Zélie, 15 ans, n'est pas inscrite chez eux.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, recensement de 1906, vue 87",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "1 Num 995",
+      "vue": 87,
+      "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/efc5277c-9f68-422b-8c18-2c2e85c0e7af"
+    }
+  },
+  {
+    "id": "recensement-1906-auguste",
+    "genre": "acte",
+    "annee": 1906,
+    "date": "1906",
+    "titre": "« Augustin » Bretouze au recensement de 1906, aux Pommiers",
+    "personnes": ["jean-pierre-auguste-bretouze-1841"],
+    "lieu": "pommier",
+    "texte": "[Les Pommiers.] Maison 36, ménage 39.\n145. Bretouze Augustin, 1841, Livron, française, fermier\n146. Métifiot Célina, 1848, Livron, française, épouse, sans profession\nMême maison, ménage 40.\n147. Chautard Eugène, 1870, Livron, française, ouvrier agricole, employé par Bretouze\n148. Grangeon Marie, 1881, Livron, française, épouse, sans profession",
+    "aujourdhui": "Jean Pierre Auguste, 64 ou 65 ans, est fermier aux Pommiers. Sous le même toit vit Eugène Chautard, l'ouvrier agricole qu'il emploie, avec sa femme.",
+    "note": "La liste dit « Augustin » et « Célina » ; les actes disent Jean Pierre Auguste et Adélaïde. Les noms de famille, les années et le quartier concordent.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, recensement de 1906, vue 112",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "1 Num 995",
+      "vue": 112,
+      "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/f4d1f8fa-3356-4bd2-b247-3e6aa104db9d"
+    }
+  },
+  {
+    "id": "recensement-1906-marie",
+    "genre": "acte",
+    "annee": 1906,
+    "date": "1906",
+    "titre": "Marie Bretouze, épouse Rousset, au recensement de 1906",
+    "personnes": [],
+    "lieu": "dinetard",
+    "texte": "[Les Renoncées, Dinetard.] Maison 50, ménage 69.\n236. Rousset Régis, 1840, Livron, française, cultivateur propriétaire\n237. Bretouze Marie, 1855, Livron, française, épouse, sans profession\n238. Rousset Madeleine, 1890, Livron, française, fils [sic], sans profession\n239. Rousset Maurice, 1892, Livron, française, fils, sans profession",
+    "aujourdhui": "Dans la même section qu'Émile, une Marie Bretouze, née à Livron en 1855, vit avec son mari Régis Rousset et deux enfants.",
+    "note": "Son lien avec la famille n'est pas connu. Seul son mariage ou sa naissance le dirait.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, recensement de 1906, vue 97",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "1 Num 995",
+      "vue": 97,
+      "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/134ef887-864e-435b-b330-6abdcb92b19e"
+    }
   }
 ]

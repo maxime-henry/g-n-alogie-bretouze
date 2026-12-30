@@ -1518,6 +1518,91 @@
       ]
     },
     {
+      "id": "recensement-1906",
+      "titre": "Livron, porte à porte",
+      "date": "1906",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En 1906, on compte les habitants de Livron maison par maison. Trois ménages de la famille y sont, chacun dans son quartier."
+        },
+        {
+          "type": "texte",
+          "texte": "[[personne:louis-joseph-bretouze-1846|Louis Joseph]] et [[personne:marie-emilie-courbier-1850|Marie Émilie]] vivent seuls aux [[lieu:petits-robins|Petits Robins]]. Leur fille Zélie n'est pas inscrite avec eux."
+        },
+        {
+          "type": "piece",
+          "titre": "Louis Joseph Bretouze au recensement de 1906, aux Petits Robins",
+          "date": "1906",
+          "nature": "epoque",
+          "textes": [
+            "[Les Petits Robins.] Maison 41, ménage 43.",
+            "105. Bretouze Joseph, 1846, Livron, française, ouvrier agricole, employé par divers",
+            "106. Bretouze Émilie, 1849, Mirmande, française, épouse, sans profession"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, recensement de 1906, vue 87",
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/efc5277c-9f68-422b-8c18-2c2e85c0e7af"
+        },
+        {
+          "type": "texte",
+          "texte": "Leur fils [[personne:emile-joseph-bretouze-1878|Émile]] est dans la section des Renoncées et de [[lieu:dinetard|Dinetard]], avec Flavie et le petit Albert. Père et fils travaillent chez les autres : la liste dit « divers »."
+        },
+        {
+          "type": "piece",
+          "titre": "Émile Bretouze au recensement de 1906, à Dinetard",
+          "date": "1906",
+          "nature": "epoque",
+          "textes": [
+            "[Les Renoncées, Dinetard.] Maison 19, ménage 28.",
+            "101. Bretouze Émile, 1878, Livron, française, cultivateur [journalier], employé par divers",
+            "102. Bretouze Flavie, 1875, Chanéac, française, épouse, sans profession",
+            "103. Bretouze Albert, 1905, Livron, française, fils, sans profession"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, recensement de 1906, vue 95",
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/651fd844-af13-4a68-b538-628720ad807d"
+        },
+        {
+          "type": "texte",
+          "texte": "L'aîné, [[personne:jean-pierre-auguste-bretouze-1841|Jean Pierre Auguste]], est fermier aux [[lieu:pommier|Pommiers]] et emploie un ouvrier. La liste l'appelle Augustin, et sa femme Célina."
+        },
+        {
+          "type": "piece",
+          "titre": "« Augustin » Bretouze au recensement de 1906, aux Pommiers",
+          "date": "1906",
+          "nature": "epoque",
+          "textes": [
+            "[Les Pommiers.] Maison 36, ménage 39.",
+            "145. Bretouze Augustin, 1841, Livron, française, fermier",
+            "146. Métifiot Célina, 1848, Livron, française, épouse, sans profession",
+            "Même maison, ménage 40.",
+            "147. Chautard Eugène, 1870, Livron, française, ouvrier agricole, employé par Bretouze",
+            "148. Grangeon Marie, 1881, Livron, française, épouse, sans profession"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, recensement de 1906, vue 112",
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/f4d1f8fa-3356-4bd2-b247-3e6aa104db9d"
+        },
+        {
+          "type": "texte",
+          "texte": "Une autre Bretouze habite la même section qu'Émile : Marie, femme de Régis Rousset. Son lien avec la famille n'est pas connu."
+        },
+        {
+          "type": "piece",
+          "titre": "Marie Bretouze, épouse Rousset, au recensement de 1906",
+          "date": "1906",
+          "nature": "epoque",
+          "textes": [
+            "[Les Renoncées, Dinetard.] Maison 50, ménage 69.",
+            "236. Rousset Régis, 1840, Livron, française, cultivateur propriétaire",
+            "237. Bretouze Marie, 1855, Livron, française, épouse, sans profession",
+            "238. Rousset Madeleine, 1890, Livron, française, fils [sic], sans profession",
+            "239. Rousset Maurice, 1892, Livron, française, fils, sans profession"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, recensement de 1906, vue 97",
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/134ef887-864e-435b-b330-6abdcb92b19e"
+        }
+      ]
+    },
+    {
       "id": "pommier-1912",
       "titre": "Le neveu Émile",
       "date": "1910-1912",
@@ -2153,8 +2238,12 @@
               "texte": "[[lieu:petits-robins|Émile et Flavie]] y ont [[document:naissance-1904-albert-joseph|leur premier enfant connu]]."
             },
             {
+              "titre": "1906, Petits Robins et Pommiers",
+              "texte": "[[document:recensement-1906-louis-joseph|Louis Joseph et Marie Émilie]] sont aux [[lieu:petits-robins|Petits Robins]], [[document:recensement-1906-auguste|Jean Pierre Auguste]] aux [[lieu:pommier|Pommiers]]."
+            },
+            {
               "titre": "1906, Dinetard",
-              "texte": "[[lieu:dinetard|Un autre quartier]], pour [[document:naissance-1906-alberta-germaine|la naissance d'Alberta]]."
+              "texte": "[[lieu:dinetard|Un autre quartier]], au [[document:recensement-1906-emile|recensement]] et pour [[document:naissance-1906-alberta-germaine|la naissance d'Alberta]]."
             },
             {
               "titre": "1907, Miraillet",
@@ -2279,6 +2368,10 @@
             {
               "titre": "Victoire ou Victorine",
               "texte": "Elle est Victorine à sa [[document:naissance-1843-jeanne-victorine|naissance]], Victoire à son [[document:mariage-1867-parpaillon-bretouze|mariage]]. C'est la même personne : même jour, mêmes parents."
+            },
+            {
+              "titre": "Augustin et Célina",
+              "texte": "Le [[document:recensement-1906-auguste|recensement de 1906]] nomme ainsi le couple des Pommiers. L'état civil dit [[document:mariage-1869-bretouze-metifiot|Jean Pierre Auguste et Adélaïde]]. Retenu : l'état civil. Les noms de famille, les années et le quartier concordent."
             }
           ]
         }

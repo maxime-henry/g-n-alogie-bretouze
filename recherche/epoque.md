@@ -65,7 +65,7 @@ Coordonnées : IGN, BD Topo, Géoplateforme, et lieux-dits du [cadastre](https:/
 ## Pistes
 
 - **Drôme, 1851** : chercher un Bretouze parmi les personnes arrêtées. Aucun fichier nominatif n'a été ouvert.
-- **Soie** : où travaillait Flavie Imbert en 1902 ? Le recensement de Livron de 1901 ou de 1906 pourrait nommer son employeur.
+- **Soie** : où travaillait Flavie Imbert en 1902 ? Le recensement de Livron de 1901 ou de 1906 pourrait nommer son employeur. Celui de 1906 la dit sans profession (lu le 30 décembre 2026).
 - **1914-1918** : le registre matricule d'Émile Joseph, classe 1898, aux Archives de la Drôme.
 - **1940** : retrouver le parcours du 11e régiment de zouaves. Rien de sûr trouvé en ligne ; voir la piste `carnet-de-captivite`.
 
