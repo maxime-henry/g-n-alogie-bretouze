@@ -680,6 +680,27 @@
       "cote": "2 E 8112",
       "lien": "https://archives.ladrome.fr/ark:/24626/n6k9r7wltvxc",
       "periode_affichee": "mars 1786 - mai 1788 (minutes d'Étienne Royané)"
+    },
+    "la-voulte-deces-1826": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "4 E 349 9",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta76c9f3b80fb8c60c/daogrp/0/1",
+      "periode_affichee": "1826 (décès)"
+    },
+    "saint-andre-bms-1731-1777": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-André-en-Vivarais",
+      "cote": "BMS 1731-1777",
+      "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/1",
+      "periode_affichee": "1731-1777 (paroisse catholique de Saint-André-des-Effangeas ; baptêmes et mariages jusqu'en 1747 environ, presque uniquement des sépultures ensuite)"
+    },
+    "la-voulte-tables-deces-1823-1832": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 12468",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta86af0ffc49a9383e/daogrp/0/1",
+      "periode_affichee": "1823-1832 (table des décès)"
     }
   }
 }

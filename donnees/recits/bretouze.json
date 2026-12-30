@@ -1371,7 +1371,7 @@
         },
         {
           "type": "texte",
-          "texte": "L'enfant devient tailleur d'habits. À 27 ans, l'âge où son père est mort, il épouse [[personne:marguerite-boissier|Marguerite Boissier]] dans le local des « Réunions Décadaires » : sous le calendrier républicain, on se marie le décadi. Parmi les témoins, un autre tailleur, François Bretouze, 48 ans. C'est peut-être un parent, et peut-être celui qui lui a appris le métier, mais l'acte ne le dit pas."
+          "texte": "L'enfant devient tailleur d'habits. À 27 ans, l'âge où son père est mort, il épouse [[personne:marguerite-boissier|Marguerite Boissier]] dans le local des « Réunions Décadaires » : sous le calendrier républicain, on se marie le décadi. Parmi les témoins, un autre tailleur, François Bretouze, 48 ans. C'est peut-être un parent, et peut-être celui qui lui a appris le métier, mais l'acte ne le dit pas. Le chapitre suivant raconte d'où il venait."
         },
         {
           "type": "piece",
@@ -1413,6 +1413,187 @@
           ],
           "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, 4 E 349 6, vue 17",
           "lien": "https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/17"
+        }
+      ]
+    },
+    {
+      "id": "francois-tailleur",
+      "titre": "François, l'autre tailleur",
+      "date": "1735-1826",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "François Bretouze, le tailleur témoin au mariage de 1800, meurt à [[lieu:la-voulte|La Voulte]] le 16 février 1826, à 76 ans. Son acte de décès nomme ses parents. Ils vivaient à Saint-André-des-Effangeas, aujourd'hui Saint-André-en-Vivarais, au nord de l'Ardèche, sur les hauteurs."
+        },
+        {
+          "type": "piece",
+          "titre": "Mort de François Bretouze, tailleur",
+          "date": "17 février 1826",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent vingt six, le Dix sept du mois de fevrier par-devant nous appollinaire Moliere Maire Officier de l'état civil de la Commune d Lavoulte, département de l'Ardèche, canton d Lavoulte sont comparus jean baptiste Douard âgé de quarante cinq ans, profession de gendarme retraité demeurant à Lavoulte qui a dit être neveu par aliance du défunt et Pierre Vernusson, âgé de cinquante quatre ans, profession de horloger demeurant à Lavoulte qui a dit être voisin du défunt lesquels nous ont déclaré que françoi bretouze veuf de jeanne marie Pourchaire âgé de soixante seize ans, profession d tailleur d'habit demeurant à Lavoulte fils de deffunts jean bretouze et de isabeau Vallas demeurant à St. andré des effangeas est décédé le seize du mois de fevrier heure de six du matin en sa maison à Lavoulte. Et les déclarans ont signé le présent acte, après que lecture leur en a été faite. vernusson. Douard. Moliere maire"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, décès 1826, 4 E 349 9, vue 6",
+          "lien": "https://archives.ardeche.fr/ark:/39673/vta76c9f3b80fb8c60c/daogrp/0/6"
+        },
+        {
+          "type": "texte",
+          "texte": "Le registre de cette paroisse les montre. Jean Bertouze et Isabeau Vallas habitent le hameau de Faugères, sans doute le lieu-dit « Fougère » des cartes d'aujourd'hui. De 1735 à 1745, ils y ont huit enfants. Quatre meurent avant trois ans. Deux fois, le prénom de l'enfant mort est redonné au suivant. Le premier baptême n'écrit pas « Bertouze », mais tout le reste concorde."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'un premier Jean, à Faugères",
+          "date": "20 février 1735",
+          "nature": "epoque",
+          "textes": [
+            "Jean [jamet] fils naturel a Jean et a Izabeau valon du lieu de faugere parroisse de St. andré des Effangeas etant né le dixneufvieme jour du mois de fevrier mil sept cens trente cinq a eté baptisé le vingtieme desd. mois et an. son parrain jaques fournier sa marrainne Marie fayes tous du lieu de faugeres parroisse de St. andré illiteres. Mezard curé. En marge : faugeres. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 37",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/37"
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de Jean Bertouze, sept mois",
+          "date": "25 septembre 1735",
+          "nature": "epoque",
+          "textes": [
+            "Jean Bertouze du lieu de faugeres parroisse de St. andré des Effangeas agé d'environt sept mois etant decedé le vingt quatrieme jour du mois de septembre mil sept cens trente cinq fut inhumé dans le cimetiere dud. St. andré le vingt cinquieme desd. mois et an en presence de jaques fournier demeurant a faugeres susd. parroisse et de Sr. Baptiste Escoffier du lieu de la Celette parroisse dud. St. andre. Mezard curé. En marge : faugeres. Enterr."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 44",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/44"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'un second Jean Bertouze",
+          "date": "14 juillet 1736",
+          "nature": "epoque",
+          "textes": [
+            "Jean Bertouze fils naturel a Jean Bertouze et a Izabeau vallas du lieu de faugeres parroisse de St. andré des Effangeas etant né le trezieme jour du mois de juillet mil sept cens trente six a eté baptisé le quatorzieme desd. mois et an. son parrain françois Reboul. sa marraine Marie Drevet tous deux demeurant au lieu de faugeres susd. parroisse illiterés de ce enquis et requis. Mezard vic. En marge : Bapt. faugeres"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 51",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/51"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Louis Bertouze",
+          "date": "15 octobre 1738",
+          "nature": "epoque",
+          "textes": [
+            "Louis Bertouze fils naturel a Jean Bertouze et a Izabeau vallas du lieu de faugeres parroisse de St. andrée des Effangeas est né et baptisé le quinzieme jour du mois d'octobre mil sept cens trente huit son parrain jean Debarges du lieu du Barjon susd. parroisse sa marraine Marie Meallier demeurant au lieu du grand vacheresse [parroisse] de St. andré qui ont declaré ne sçavoir signer de ce enquis. Mezard vic. En marge : Bapt. faugere"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 85",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/85"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'un premier Jacques Bertouze",
+          "date": "5 février 1740",
+          "nature": "epoque",
+          "textes": [
+            "Jaques Bertouze fils naturel a Jean Bertouze et a Izabeau vallas du lieu de faugeres parroisse de St. andré des Effangeas etant né le quatrieme jour du mois de fevrier mil sept cens quarante a eté baptisé le cinquieme desd. mois et an. son parrain Sr. francois Carpot sa marrainne Damoiselle Catherinne de fraix tous deux du lieu des Effangeas susd. parroisse soubnez. Carpot. de fraix. Mezard vic. En marge : Bapt. faugeres"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 99",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/99"
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de Jacques Bertouze, vingt jours",
+          "date": "20 février 1740",
+          "nature": "epoque",
+          "textes": [
+            "Jaques Bertouze du lieu de faugeres parroisse de St. andre des Effangeas agé denviront vingt jours etant decedé le dixneufvieme jour du mois de fevrier mil sept cens quarante a eté enterré dans le cimetiere dud. St. andre le vingtieme desd. mois et an en presence de Sr. francois Carpot du lieu des Effangeas sus. parroisse de St. andre et de francois Reboul demeurant a faugeres susd. parroisse qui n'a signé. Mezard vic. En marge : faugeres. Enter."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 100",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/100"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'un second Jacques Bertouze",
+          "date": "20 avril 1741",
+          "nature": "epoque",
+          "textes": [
+            "1741. Jaques Bertouse fils naturel a Jean Bertouze et a isabeau vallas du lieu de faugeres parroisse de St. andré des Effangeas etant né le dixneuvieme jour d'avril 1741 a eté baptisé le vingtieme desd. mois et an. son parrain jean Debarges. la marraine Marie Rose Reynaud. du lieu de Barjon susd. parroisse illiterés enquis. Mezard curé. En marge : faugeres. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 121",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/121"
+        },
+        {
+          "type": "texte",
+          "texte": "À chaque baptême ou presque, le curé écrit « fils naturel », alors que les autres enfants de la page sont dits légitimes. En 1743, pour Jeanne Marie, il commence le mot « légitime », puis le raye. Pour l'Église, Jean et Isabeau n'étaient donc pas mariés. On ne sait pas pourquoi. Un mariage protestant, sans valeur aux yeux du curé, est une explication possible, mais aucun acte ne le dit."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Jeanne Marie Bertouze",
+          "date": "11 mars 1743",
+          "nature": "epoque",
+          "textes": [
+            "Jeannemarie Bertouze fille [leg. rayé] a Jean et a Izabeau Vallas du lieu de faugeres parroisse de St. andre des Effangeas etant née le dixieme jour du mois de ma[rs] mil sept cens quarante trois a eté baptisée le onzieme desd. mois et an. son parrain Sr. françois Carpot sa marrainne Damlle Catherinne De fraix [mot rayé] soubnez. du lieu des Effangeas parroisse dud. St. andré. Carpot. de fraix. Mezard [vic.]. En marge : faugeres. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 150",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/150"
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de Jacques Bertouze, deux ans",
+          "date": "20 juin 1743",
+          "nature": "epoque",
+          "textes": [
+            "Jaques Bertouze du lieu de faugeres parroisse de St. andré des Effangeas agé denviron vingt six mois etant decedé le dixhuitieme jour du mois de juin mil sept cens quarante trois a eté enterré dans le cimetiere dud. St. andré le vingtieme desd. mois et an en presence de Jean Debarges du lieu de barjon susd. parroisse et de Gabriel mezard demeurant au lieu et parroisse de St. andré qui n'ont signé. Mezard vic. En marge : faugeres. Enter."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 152",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/152"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Marguerite Bertouze",
+          "date": "5 septembre 1744",
+          "nature": "epoque",
+          "textes": [
+            "Marguerite Bertouze fille naturelle a Jean Bertouze et a isabeau [blanc] du lieu de faugeres parroisse de St. andré des Effageas etant née le 3e jour du mois de septembre 1744 a eté baptisée le cinquieme jour desd. mois et an : son parrain jaques fournier sa marraine anne Bourrete tous deux hnts aud. lieu de faugeres illiterés de cé enquis. Mezard curé. En marge : Bapt. faugere"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 170",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/170"
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de Marguerite Bertouze, dix mois",
+          "date": "30 juin 1745",
+          "nature": "epoque",
+          "textes": [
+            "Marguerite Bertouze du lieu de faugeres parroisse de St. andre des Effangeas agée environ de dix mois etant decedée le vingt huitieme jour du mois de juin mil sept cens [mot rayé] quarante cinq a eté enterrée dans le cimetiere dud. St. andre le trentieme desd. mois et an en presence de Jaques fournier du lieu de faugeres et de Barthelemy Escoffier du lieu de Beaudiner illiteres de ce enquis et requis. Mezard vic. En marge : faugeres. Enter."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 189",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/189"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'Isabeau Bertouze",
+          "date": "26 octobre 1745",
+          "nature": "epoque",
+          "textes": [
+            "Isabeau Bertouze fille naturelle de Jean et d'isabeau valla du lieu de faugeres parroisse de St. andré des Effangeas est née et baptisée le 26e 8bre 1745 son parrain Claude Lermet hnt aud. St. andré sa marraine Anthoinette Escofier du lieu de Beaudiner susd. parroisse illiterés de cé enquis et requis. Mezard curé. En marge : [faugeres]. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 196",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/196"
+        },
+        {
+          "type": "texte",
+          "texte": "Des protestants, il y en a dans le voisinage. En 1746, Paul Gire, laboureur du Chambon, abjure « la religion prétendue réformée » pour épouser Marianne Reboul, de Faugères. Le père de Marianne était le parrain du petit Jean de 1736, et sa mère la marraine."
+        },
+        {
+          "type": "piece",
+          "titre": "Abjuration et mariage de Paul Gire, à Faugères",
+          "date": "25 mai 1746",
+          "nature": "epoque",
+          "textes": [
+            "Paul Gyre laboureur fils legitime de jean et de Marie valla du lieu de Chomier parroisse de Chambon Dioceze du Puy d'une part et Marianne [mots rayés] Reboul fille legitime de francois Reboul, et de Marie drevet demeurant au lieu de faugeres parroisse de St. andré des Effangeas Dioceze de valence d'autre part ayant eté duement publiez trois fois dans cette parroisse et celle dud. Chambon comme il conste par l'attestaon de Mr. [nom taché] Curé de lad. parroisse de Chambon en datte du 23 de May 1746 sans quil soit intervenu aucun Empechement ni canonique ni Civil. Led. paul Gire ayant cy devant fait abjuration de la religion pretendue reformée publiquement embrassé la religion Catholique apostolique et romaine avec toutes les protestations requises et s'etant instruit de ce qui est necessaire pour professer lad. Religion Catholique et Apostolique Romaine ce jourd'huy vingt Cinquieme jour du mois de May mil sept cens quarente six ont recu la benediction nuptiale en presence de francois Reboul pere de lad. Epouse, de Jean francois Choudier soubne., de jaques fournier demeurant aud. lieu de faugeres et de pierre Celette demeurant aud. St. andre. les scachant ecrire ont ecrire ont signé, et les autres ont declaré ne scavoir faire avec l'epouse de ce enquis et requis. gire. Choudier. Mezard curé. En marge : faugeres et Choumier. Mariage"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1731-1777, vue 210",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/210"
+        },
+        {
+          "type": "texte",
+          "texte": "Le baptême de François, vers 1750, n'est pas retrouvé : le registre n'a presque plus de baptêmes après 1747. Son lien avec [[personne:jean-bretouze-d1779|Jean Bretouze]], l'ancêtre de La Voulte, n'est pas prouvé non plus. François et les siens ne figurent donc pas dans l'arbre."
         }
       ]
     },
