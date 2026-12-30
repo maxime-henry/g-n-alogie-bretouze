@@ -17,9 +17,13 @@
     "preuve": "acte",
     "vivant": false,
     "fratrie": "Il a deux sœurs et un frère aînés, [[document:mariage-1866-dumont-bretouze|Jeanne Marie Louise]], [[document:mariage-1869-bretouze-metifiot|Jean Pierre Auguste]] et [[document:mariage-1867-parpaillon-bretouze|Jeanne Victoire]], puis une sœur et un frère cadets, [[document:mariage-1870-cliot-bretouze|Nésida]] et [[document:mariage-1876-bretouze-durand|Casimir]]. On l'appelle Joseph au [[document:deces-1879-marie|décès de sa sœur]], en 1879.",
-    "texte": "Cultivateur puis propriétaire à Livron, on l'appelle Joseph. Il assiste au [[document:mariage-1907-dufour-bretouze|mariage de sa fille Léna]] en novembre 1907. Un arbre en ligne le dit mort en 1913 ; les tables de Livron ne le montrent pas, l'acte reste à trouver."
+    "texte": "Cultivateur puis propriétaire à Livron, on l'appelle Joseph. Il assiste au [[document:mariage-1907-dufour-bretouze|mariage de sa fille Léna]] en 1907, puis à celui de [[document:mariage-1910-blache-bretouze|sa fille Zélie]] en 1910. Il vit alors à [[lieu:allex|Allex]]. Il y meurt [[document:deces-1913-louis-joseph|le 7 décembre 1913]], le jour de ses 67 ans."
   },
-  "marie-emilie-courbier-1850": { "preuve": "acte", "vivant": false },
+  "marie-emilie-courbier-1850": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Couturière à son mariage, puis ménagère. Elle suit son mari à [[lieu:allex|Allex]] et y meurt [[document:deces-1919-marie-emilie-courbier|le 3 novembre 1919]], au quartier de Barnaire, à 69 ans."
+  },
   "louis-imbert": {
     "preuve": "acte",
     "vivant": false,
@@ -58,7 +62,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Fils de Mathieu Bretouze et de Marianne Desenfants, né à « St Michel (Ardèche) » : le domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Un Jean Pierre, fils du même couple, y naît le 12 février 1783. C'est sans doute lui, mais ce n'est pas encore confirmé. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton le 21 avril 1836, à 51 ans d'après l'acte. Les autres actes le font naître entre 1780 et 1785 environ.",
-    "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés et morts en janvier 1816. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808). Deux autres fils apparaissent plus tard : Louis, 36 ans en [[document:deces-1853-louise-bastier|1853]], et Jean, mort en [[document:deces-1887-jean|1887]] à 71 ans. Marie est morte à Giton en [[document:deces-1834-marie|1834]]."
+    "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés en janvier 1816 et dits morts le lendemain. Pourtant un Pierre, né le même jour d'après son [[document:mariage-1843-bretouze-baux|mariage de 1843]], vit jusqu'en 1860. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808). Deux autres fils apparaissent plus tard : Louis, 36 ans en [[document:deces-1853-louise-bastier|1853]], et Jean, mort en [[document:deces-1887-jean|1887]] à 71 ans. Marie est morte à Giton en [[document:deces-1834-marie|1834]]."
   },
   "louise-bastier": {
     "preuve": "acte",
@@ -320,5 +324,43 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Elle a 32 ans en 1842 et vit à Chambonnet haut. Son nom s'écrit « planiat » en 1842 et en 1873, « Plagnas » en 1889. Elle ne sait pas signer. Elle est morte avant octobre 1889."
+  },
+  "louise-bretouze-1811": { "preuve": "acte", "vivant": false, "texte": "Née à Livron [[document:naissance-1811-louise|en 1811]]." },
+  "marie-bretouze-1813": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "[[document:naissance-1813-marie|Née en 1813]], elle meurt à [[lieu:giton|Giton]] [[document:deces-1834-marie|à 21 ans]]."
+  },
+  "pierre-bretouze-d1860": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il épouse [[document:mariage-1843-bretouze-baux|Marie Baux]] en 1843. L'acte le dit né le 16 janvier 1816 : c'est la date des [[document:deces-1816-jumeaux|jumeaux dits morts à un jour]]. L'énigme reste ouverte. Granger à [[lieu:etoile|Étoile]], il y meurt [[document:deces-1860-pierre-bretouze|le 19 août 1860]]. Il sait signer."
+  },
+  "jean-bretouze-d1887": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Témoin au [[document:mariage-1843-bretouze-baux|mariage de son frère Pierre]], qui a 27 ans comme lui, puis à ceux de ses nièces. Il sait signer. Il meurt aux [[lieu:petits-robins|Petits Robins]] [[document:deces-1887-jean|en 1887]]. Est-il l'un des [[document:deces-1816-jumeaux|jumeaux de 1816]] ? On ne sait pas."
+  },
+  "louis-bretouze-1817": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Grane en 1853, au [[document:deces-1853-louise-bastier|décès de sa mère]], puis à Livron en 1860, au [[document:deces-1860-pierre-bretouze|décès de son frère Pierre]]. Il signe les deux actes."
+  },
+  "marie-baux": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Ouvrière à [[lieu:ambonil|Ambonil]], fille d'Antoine Baux et de Marie Blachier. Son nom s'écrit aussi Beaux ou Beau. Veuve en 1860, elle vit encore à Étoile en [[document:mariage-1866-bretouze-rambaud|janvier 1866]]."
+  },
+  "louis-isidore-bretouze-1844": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cousin germain de Louis Joseph, [[document:naissance-1844-louis-isidore|né dans la plaine de Livron]]. Il perd son père à 16 ans et épouse [[document:mariage-1866-bretouze-rambaud|Louise Rambaud]] à [[lieu:etoile|Étoile]], en 1866.",
+    "aChercher": "Son décès : un arbre en ligne le dit recensé à Étoile en 1911."
+  },
+  "zelie-ida-alberta-bretouze-1890": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "La petite sœur d'Émile, [[document:naissance-1890-zelie|née à Pommier]]. Ouvrière en soie, elle épouse [[document:mariage-1910-blache-bretouze|Ferdinand Blache]], charron à [[lieu:allex|Allex]]. Les marges disent leur divorce, à Carpentras en 1946, et son remariage à Marseille en 1963, avec Eugène Louis Bougnard.",
+    "aChercher": "Son décès, après 1963."
   }
 }

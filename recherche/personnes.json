@@ -59,8 +59,8 @@
       "nom": "Bretouze",
       "sexe": "M",
       "naissance": "7 décembre 1846, Livron-sur-Drôme",
-      "deces": null,
-      "lieux": ["Livron-sur-Drôme"],
+      "deces": "7 décembre 1913, Allex, au village",
+      "lieux": ["Livron-sur-Drôme", "Allex"],
       "variantes": ["Joseph (1878, 1902)"],
       "note": "Cultivateur.",
       "actes": [
@@ -68,8 +68,12 @@
         "mariage-1876-bretouze-courbier",
         "naissance-1878-emile",
         "deces-1879-marie",
+        "naissance-1890-zelie",
         "mariage-1902-bretouze-imbert",
-        "mariage-1907-dufour-bretouze"
+        "mariage-1907-dufour-bretouze",
+        "mariage-1910-blache-bretouze",
+        "deces-1913-louis-joseph",
+        "deces-1919-marie-emilie-courbier"
       ]
     },
     {
@@ -78,7 +82,7 @@
       "nom": "Courbier",
       "sexe": "F",
       "naissance": "4 mai 1850, Mirmande",
-      "deces": null,
+      "deces": "3 novembre 1919, Allex, quartier de Barnaire",
       "lieux": ["Mirmande, quartier des Fougères", "Livron-sur-Drôme"],
       "variantes": ["Émilie (1902)"],
       "note": "Couturière en 1876. Elle signe « Emilie Bretouze » en 1902.",
@@ -86,8 +90,12 @@
         "naissance-1850-marie-emilie-courbier",
         "mariage-1876-bretouze-courbier",
         "naissance-1878-emile",
+        "naissance-1890-zelie",
         "mariage-1902-bretouze-imbert",
-        "mariage-1907-dufour-bretouze"
+        "mariage-1907-dufour-bretouze",
+        "mariage-1910-blache-bretouze",
+        "deces-1913-louis-joseph",
+        "deces-1919-marie-emilie-courbier"
       ]
     },
     {
@@ -171,6 +179,7 @@
       "actes": [
         "naissance-1808-jean-pierre",
         "mariage-1836-bretouze-favet",
+        "mariage-1843-bretouze-baux",
         "mariage-1866-dumont-bretouze",
         "mariage-1867-parpaillon-bretouze",
         "mariage-1869-bretouze-metifiot",
@@ -179,7 +188,8 @@
         "mariage-1876-bretouze-durand",
         "mariage-1876-bretouze-courbier",
         "deces-1879-jean-pierre",
-        "deces-1912-jean-pierre-auguste"
+        "deces-1912-jean-pierre-auguste",
+        "deces-1913-louis-joseph"
       ]
     },
     {
@@ -204,7 +214,8 @@
         "mariage-1876-bretouze-courbier",
         "deces-1879-jean-pierre",
         "deces-1879-marie",
-        "deces-1912-jean-pierre-auguste"
+        "deces-1912-jean-pierre-auguste",
+        "deces-1913-louis-joseph"
       ]
     },
     {
@@ -230,6 +241,7 @@
         "deces-1834-marie",
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet",
+        "mariage-1843-bretouze-baux",
         "deces-1887-jean"
       ]
     },
@@ -254,6 +266,7 @@
         "deces-1834-marie",
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet",
+        "mariage-1843-bretouze-baux",
         "deces-1853-louise-bastier",
         "deces-1887-jean"
       ]
@@ -786,7 +799,7 @@
       "deces": "17 janvier 1816, près du hameau des Robins",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
-      "note": null,
+      "note": "Mort à un jour d'après l'acte de 1816. Mais un frère du même prénom et du même âge vit en 1843 : voir contradictions.md.",
       "actes": ["naissance-1816-jumeaux", "deces-1816-jumeaux"]
     },
     {
@@ -798,7 +811,7 @@
       "deces": "17 janvier 1816, près du hameau des Robins",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
-      "note": null,
+      "note": "Mort à un jour d'après l'acte de 1816. Mais un frère du même prénom et du même âge vit en 1843 : voir contradictions.md.",
       "actes": ["naissance-1816-jumeaux", "deces-1816-jumeaux"]
     },
     {
@@ -1264,24 +1277,29 @@
       "prenom": "Louis",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "vers 1817 (36 ans en juin 1853)",
+      "naissance": "vers 1817 (36 ans en juin 1853, 43 ans en août 1860)",
       "deces": null,
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Fils de Pierre et de Louise Bastier. Cultivateur à Grane en 1853. Il sait signer. Naissance absente de la table 1813-1822 de Livron.",
-      "actes": ["deces-1853-louise-bastier"]
+      "actes": ["deces-1853-louise-bastier", "deces-1860-pierre-bretouze"]
     },
     {
       "id": "bretouze-jean-d1887",
       "prenom": "Jean",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "vers 1816 (51 ans en 1867, 54 en 1870, 71 en 1887)",
+      "naissance": "vers 1816 (27 ans en 1843, 51 en 1867, 54 en 1870, 71 en 1887)",
       "deces": "25 novembre 1887, Livron-sur-Drôme, Petits Robins",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Fils de Pierre et de Louise Bastier, époux de Jeanne Chafoi. Il sait signer. Peut-être un jumeau de 1816 : voir contradictions.md.",
-      "actes": ["mariage-1867-parpaillon-bretouze", "mariage-1870-cliot-bretouze", "deces-1887-jean"]
+      "actes": [
+        "mariage-1843-bretouze-baux",
+        "mariage-1867-parpaillon-bretouze",
+        "mariage-1870-cliot-bretouze",
+        "deces-1887-jean"
+      ]
     },
     {
       "id": "broutet-joseph",
@@ -1792,6 +1810,88 @@
         "mariage-1873-imbert-bertrand",
         "deces-1889-eugenie-bertrand"
       ]
+    },
+    {
+      "id": "bretouze-pierre-d1860",
+      "prenom": "Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "16 janvier 1816, Livron-sur-Drôme (d'après son mariage)",
+      "deces": "19 août 1860, Étoile-sur-Rhône, domaine de la [Vinouille]",
+      "lieux": ["Livron-sur-Drôme", "Ambonil", "Étoile-sur-Rhône"],
+      "variantes": [],
+      "note": "Fils de Pierre et de Louise Bastier. Peut-être le jumeau de 1816 que les registres disent mort à un jour : voir contradictions.md. Il sait signer.",
+      "actes": [
+        "mariage-1843-bretouze-baux",
+        "naissance-1844-louis-isidore",
+        "deces-1860-pierre-bretouze",
+        "mariage-1866-bretouze-rambaud"
+      ]
+    },
+    {
+      "id": "baux-marie",
+      "prenom": "Marie",
+      "nom": "Baux",
+      "sexe": "F",
+      "naissance": "22 septembre 18[17], Ambonil",
+      "deces": null,
+      "lieux": ["Ambonil", "Étoile-sur-Rhône"],
+      "variantes": ["Beaux (1844, 1866)", "Beau (1860)"],
+      "note": "Fille d'Antoine Baux et de Marie Blachier. Vit encore en janvier 1866.",
+      "actes": [
+        "mariage-1843-bretouze-baux",
+        "naissance-1844-louis-isidore",
+        "deces-1860-pierre-bretouze",
+        "mariage-1866-bretouze-rambaud"
+      ]
+    },
+    {
+      "id": "bretouze-louis-isidore-1844",
+      "prenom": "Louis Isidore",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "25 juillet 1844, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme", "Étoile-sur-Rhône"],
+      "variantes": [],
+      "note": "Cultivateur. L'arbre bridget2607 le dit recensé à Étoile en 1911 : non vérifié.",
+      "actes": ["naissance-1844-louis-isidore", "mariage-1866-bretouze-rambaud"]
+    },
+    {
+      "id": "rambaud-louise-1845",
+      "prenom": "Louise",
+      "nom": "Rambaud",
+      "sexe": "F",
+      "naissance": "22 septembre 1845, Étoile-sur-Rhône",
+      "deces": null,
+      "lieux": ["Étoile-sur-Rhône"],
+      "variantes": [],
+      "note": "Fille de Louis Rambaud et de Jeanne Bravais, fermiers.",
+      "actes": ["mariage-1866-bretouze-rambaud"]
+    },
+    {
+      "id": "bretouze-zelie-1890",
+      "prenom": "Zélie Ida Alberta",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "11 août 1890, Livron-sur-Drôme, Pommier",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme", "Allex"],
+      "variantes": ["Zélie Ida Albertine (table décennale)"],
+      "note": "Sœur d'Émile, ouvrière en soie. Remariée à Marseille en 1963.",
+      "actes": ["naissance-1890-zelie", "mariage-1910-blache-bretouze"]
+    },
+    {
+      "id": "blache-ferdinand-1878",
+      "prenom": "Ferdinand Frédéric",
+      "nom": "Blache",
+      "sexe": "M",
+      "naissance": "3 mars 1878, Allex",
+      "deces": null,
+      "lieux": ["Allex"],
+      "variantes": [],
+      "note": "Charron, fils de Ferdinand Frédéric Blache et de Pauline Porte. L'arbre pascaline4 le dit mort en 1947 : non vérifié.",
+      "actes": ["mariage-1910-blache-bretouze", "deces-1913-louis-joseph", "deces-1919-marie-emilie-courbier"]
     }
   ]
 }

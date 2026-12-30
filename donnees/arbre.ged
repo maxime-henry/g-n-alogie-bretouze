@@ -84,6 +84,12 @@
 1 BIRT
 2 DATE 7 DEC 1846
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 7 DEC 1913
+2 PLAC Allex, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.765
+4 LONG E4.9155
 1 OCCU Cultivateur
 1 FAMC @F5@
 1 FAMS @F3@
@@ -96,6 +102,9 @@
 1 BIRT
 2 DATE 4 MAY 1850
 2 PLAC Mirmande, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 3 NOV 1919
+2 PLAC Allex, Drôme, Auvergne-Rhône-Alpes, France
 1 OCCU Couturière
 1 FAMC @F6@
 1 FAMS @F3@
@@ -844,6 +853,97 @@
 1 REFN victoire-plagnas
 1 OCCU Ménagère
 1 FAMS @F30@
+0 @I69@ INDI
+1 NAME Louise /Bretouze/
+2 GIVN Louise
+2 SURN Bretouze
+1 SEX F
+1 REFN louise-bretouze-1811
+1 BIRT
+2 DATE 21 JUL 1811
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F7@
+0 @I70@ INDI
+1 NAME Marie /Bretouze/
+2 GIVN Marie
+2 SURN Bretouze
+1 SEX F
+1 REFN marie-bretouze-1813
+1 BIRT
+2 DATE 2 DEC 1813
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 14 MAR 1834
+2 PLAC Giton, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F7@
+0 @I71@ INDI
+1 NAME Pierre /Bretouze/
+2 GIVN Pierre
+2 SURN Bretouze
+1 SEX M
+1 REFN pierre-bretouze-d1860
+1 BIRT
+2 DATE 16 JAN 1816
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 19 AUG 1860
+2 PLAC Étoile-sur-Rhône, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8373
+4 LONG E4.8936
+1 FAMC @F7@
+1 FAMS @F31@
+0 @I72@ INDI
+1 NAME Jean /Bretouze/
+2 GIVN Jean
+2 SURN Bretouze
+1 SEX M
+1 REFN jean-bretouze-d1887
+1 BIRT
+2 DATE ABT 1816
+1 DEAT
+2 DATE 25 NOV 1887
+2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F7@
+0 @I73@ INDI
+1 NAME Louis /Bretouze/
+2 GIVN Louis
+2 SURN Bretouze
+1 SEX M
+1 REFN louis-bretouze-1817
+1 BIRT
+2 DATE ABT 1817
+1 FAMC @F7@
+0 @I74@ INDI
+1 NAME Marie /Baux/
+2 GIVN Marie
+2 SURN Baux
+1 SEX F
+1 REFN marie-baux
+1 BIRT
+2 DATE ABT 1817
+2 PLAC Ambonil, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMS @F31@
+0 @I75@ INDI
+1 NAME Louis Isidore /Bretouze/
+2 GIVN Louis Isidore
+2 SURN Bretouze
+1 SEX M
+1 REFN louis-isidore-bretouze-1844
+1 BIRT
+2 DATE 25 JUL 1844
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F31@
+0 @I76@ INDI
+1 NAME Zélie Ida Alberta /Bretouze/
+2 GIVN Zélie Ida Alberta
+2 SURN Bretouze
+1 SEX F
+1 REFN zelie-ida-alberta-bretouze-1890
+1 BIRT
+2 DATE 11 AUG 1890
+2 PLAC Pommier, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F3@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -870,6 +970,7 @@
 1 WIFE @I6@
 1 CHIL @I3@
 1 CHIL @I62@
+1 CHIL @I76@
 1 MARR
 2 DATE 27 MAY 1876
 2 PLAC Mirmande, Drôme, Auvergne-Rhône-Alpes, France
@@ -906,6 +1007,11 @@
 1 HUSB @I13@
 1 WIFE @I14@
 1 CHIL @I9@
+1 CHIL @I69@
+1 CHIL @I70@
+1 CHIL @I71@
+1 CHIL @I72@
+1 CHIL @I73@
 1 MARR
 2 DATE 5 FEB 1805
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
@@ -1037,4 +1143,14 @@
 1 HUSB @I67@
 1 WIFE @I68@
 1 CHIL @I8@
+0 @F31@ FAM
+1 HUSB @I71@
+1 WIFE @I74@
+1 CHIL @I75@
+1 MARR
+2 DATE 21 SEP 1843
+2 PLAC Ambonil, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7948
+4 LONG E4.9074
 0 TRLR
