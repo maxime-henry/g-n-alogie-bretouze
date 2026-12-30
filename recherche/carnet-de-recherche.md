@@ -56,6 +56,18 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Françoise Bertouze | 21 février 1716 | fin mars 1716 | prouvé | [1716](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/125) |
 | Jacques Bertouze | 6 mars 1717 |  | prouvé | [1717](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/138) |
 
+### [Josué] de Bouilliane et Eve Allouon
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Pierre de Bouilliane |  |  | prouvé | [1713](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) |
+
+### Pierre Marquet et Marguerite Chessière
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Marquet |  | 1 octobre 1752, La Baume-Cornillane | prouvé | [1713](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) |
+
 ### Jacques Béal et Marie Bertouze
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -1543,10 +1555,10 @@ Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 
 
 La Baume-Cornillane. Lecture bonne.
 
-> Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feu Eue [allouoy] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence des Srs pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.
+> Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feu Eue [allouon] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence des Srs pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.
 > Signé : Berengier, Jaquet curé.
 
-Le 23 février 1713, Noble Pierre de Bouilliane, habitant du mandement de La Baume, fils légitime de Noble [Ysüe] de Bouilliene et de feue Eue [Allouoy], d'une part, et honnête Marie Marquet, fille légitime du sieur Pierre et de Marguerite Chessiere, du même lieu, ont reçu la bénédiction nuptiale. Leur mariage avait été annoncé trois fois aux messes de la paroisse de La Baume, sans empêchement selon les règles de l'Église. Tout s'est fait en présence des sieurs Pierre Penel, maître de la jeunesse (instituteur) de ce lieu, et Jean Berengier, qui ont signé avec moi, mais pas les mariés, illettrés.
+Le 23 février 1713, Noble Pierre de Bouilliane, habitant du mandement de La Baume, fils légitime de Noble [Ysüe] de Bouilliene et de feue Eue [Allouon], d'une part, et honnête Marie Marquet, fille légitime du sieur Pierre et de Marguerite Chessiere, du même lieu, ont reçu la bénédiction nuptiale. Leur mariage avait été annoncé trois fois aux messes de la paroisse de La Baume, sans empêchement selon les règles de l'Église. Tout s'est fait en présence des sieurs Pierre Penel, maître de la jeunesse (instituteur) de ce lieu, et Jean Berengier, qui ont signé avec moi, mais pas les mariés, illettrés.
 Signé : Berengier, Jaquet, curé.
 
 Pourquoi il compte : Parents probables de Jean Pierre de Boulliane.
