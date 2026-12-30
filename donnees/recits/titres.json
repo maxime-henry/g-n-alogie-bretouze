@@ -102,6 +102,11 @@
           "texte": "**Prouvé par les actes** : à La Baume-Cornillane, en 1713, le curé écrit « Noble » devant le nom de [[personne:pierre-de-bouilliane|Pierre de Bouilliane]] et de son père ([[document:mariage-1713-bouilliane-marquet|mariage]]). En 1779, son nom s'écrit encore avec la particule au [[document:mariage-1779-boulliane-berard|mariage de Pierre, frère de Marie]]."
         },
         {
+          "type": "image",
+          "document": "mariage-1713-bouilliane-marquet",
+          "legende": "Le mariage du 23 février 1713 : « Noble » est écrit devant le nom de Pierre et de son père. Touchez l'image pour l'explorer mot à mot. Archives départementales de la Drôme."
+        },
+        {
           "type": "texte",
           "texte": "**Probable** : que Pierre soit le grand-père de [[personne:marie-bouillanne-1760|Marie Bouillanne]], par [[personne:jean-pierre-de-boulliane|Jean Pierre]]."
         },

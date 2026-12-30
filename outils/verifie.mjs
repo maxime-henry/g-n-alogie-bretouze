@@ -157,6 +157,14 @@ export function verifie() {
     if (x.genre === 'vue-du-ciel' ? !x.images || !x.lieu || !x.epoques : x.genre === 'carte' ? !d.cartes.some(c => c.fonds.some(f => f.id === x.fond)) : x.genre === 'acte' && x.texte ? false : !x.image) erreur(ou, 'l\'image manque.');
     if (Boolean(x.texte) !== Boolean(x.aujourdhui)) erreur(ou, '« texte » et « aujourdhui » vont ensemble.');
     for (const [i, m] of (x.mots ?? []).entries()) if (x.image) cadre(`${ou}, mot ${i + 1}`, m.cadre, x.image);
+    for (const [cle, ou2] of [['passage', 'texte'], ['actuel', 'aujourdhui']]) {
+      let fin = 0;
+      for (const [de, m] of (x.mots ?? []).filter(m => m[cle]).map(m => [(x[ou2] ?? '').indexOf(m[cle]), m]).sort((a, b) => a[0] - b[0])) {
+        if (de < 0) erreur(ou, `« ${m[cle]} » n'est pas dans « ${ou2} ».`);
+        else if (de < fin) erreur(ou, `« ${m[cle]} » chevauche un autre passage de « ${ou2} ».`);
+        fin = Math.max(fin, de + m[cle].length);
+      }
+    }
     if (x.page?.cadre) cadre(`${ou}, page`, x.page.cadre, x.page);
     for (const m of x.comparaison?.morceaux ?? []) if (m.document) extrait(ou, m);
     for (const i of [x.image, x.page, x.images && { ...x.images, fichier: x.images.hier }].filter(Boolean)) {

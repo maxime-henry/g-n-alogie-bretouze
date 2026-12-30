@@ -1543,16 +1543,17 @@ Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 
 
 La Baume-Cornillane. Lecture bonne.
 
-> Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouoy] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.
+> Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feu Eue [allouoy] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence des Srs pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.
 > Signé : Berengier, Jaquet curé.
 
-Noble Pierre de Bouilliane épouse Marie Marquet.
+Le 23 février 1713, Noble Pierre de Bouilliane, habitant du mandement de La Baume, fils légitime de Noble [Ysüe] de Bouilliene et de feue Eue [Allouoy], d'une part, et honnête Marie Marquet, fille légitime du sieur Pierre et de Marguerite Chessiere, du même lieu, ont reçu la bénédiction nuptiale. Leur mariage avait été annoncé trois fois aux messes de la paroisse de La Baume, sans empêchement selon les règles de l'Église. Tout s'est fait en présence des sieurs Pierre Penel, maître de la jeunesse (instituteur) de ce lieu, et Jean Berengier, qui ont signé avec moi, mais pas les mariés, illettrés.
+Signé : Berengier, Jaquet, curé.
 
 Pourquoi il compte : Parents probables de Jean Pierre de Boulliane.
 
-Doutes : Mots entre crochets incertains.
+Doutes : Mots entre crochets incertains. Relu sur l'image le 30 décembre 2026 : « feu Eue » (d'abord lu « feue Eue »), « des Srs pierre penel » (d'abord lu « de Sr »), page de gauche (d'abord notée page de droite).
 
-Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 60, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) et avancer jusqu'à la vue 60.
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 60, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) et avancer jusqu'à la vue 60.
 
 ### 4 juin 1714 : Baptême de Marie Bertouze, fille de Claude
 
