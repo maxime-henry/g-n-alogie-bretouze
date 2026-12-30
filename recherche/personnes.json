@@ -2821,6 +2821,7 @@
       "variantes": ["de Boulliane", "De Bollane", "Bouilhanne", "Boulhiane"],
       "note": "Un « pierre boulhiane » de 80 ans meurt le 22 novembre 1800 à La Baume-Cornillane, déclaré par sa belle-fille Jeanne Mounier : sans doute lui, non prouvé.",
       "actes": [
+        "bapteme-1723-jean-pierre-bouilliane",
         "bapteme-1757-therese-de-bouillanne",
         "mariage-1779-boulliane-berard",
         "deces-1799-pierre-de-boulliane",
@@ -3765,6 +3766,27 @@
       "variantes": ["Régis"],
       "note": "Fils de Victor Rousset et de Marguerite [Beroule]. Propriétaire cultivateur, vivant en 1906.",
       "actes": ["mariage-1873-rousset-bretouze", "recensement-1906-marie"]
+    },
+    {
+      "id": "bouilliane-pierre",
+      "prenom": "Pierre",
+      "nom": "de Bouilliane",
+      "sexe": "M",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Bouilliane", "Boulliane"],
+      "note": "Dit « Noble » en 1713.",
+      "actes": ["mariage-1713-bouilliane-marquet", "bapteme-1723-jean-pierre-bouilliane", "deces-1752-marie-marquet"]
+    },
+    {
+      "id": "marquet-marie",
+      "prenom": "Marie",
+      "nom": "Marquet",
+      "sexe": "F",
+      "deces": "1 octobre 1752, La Baume-Cornillane",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1713-bouilliane-marquet", "bapteme-1723-jean-pierre-bouilliane", "deces-1752-marie-marquet"]
     }
   ]
 }
