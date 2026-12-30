@@ -659,6 +659,27 @@
       "cote": "5 Mi 380/R19 (film marqué R17)",
       "lien": "https://archives.ladrome.fr/ark:/24626/vscrbql7npxj",
       "periode_affichee": "1749-1785 (registres du Désert, pasteur Descours)"
+    },
+    "notaire-pourtier-1777-1787": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Cobonne",
+      "cote": "2 E 6918",
+      "lien": "https://archives.ladrome.fr/ark:/24626/5lhk1m8vj0sz",
+      "periode_affichee": "1777-1787 (minutes de Pierre Alexandre Pourtier, notaire pour Cobonne, Gigors et Suze)"
+    },
+    "notaire-raspail-1786-1787": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Crest",
+      "cote": "2 E 7118",
+      "lien": "https://archives.ladrome.fr/ark:/24626/4zd0r17hftjk",
+      "periode_affichee": "juin 1786 - avril 1787 (minutes de Jean Jacques Pons Raspail)"
+    },
+    "notaire-royane-1786-1788": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Crest",
+      "cote": "2 E 8112",
+      "lien": "https://archives.ladrome.fr/ark:/24626/n6k9r7wltvxc",
+      "periode_affichee": "mars 1786 - mai 1788 (minutes d'Étienne Royané)"
     }
   }
 }
