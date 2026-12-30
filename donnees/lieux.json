@@ -140,7 +140,8 @@
     "genre": "bourg",
     "lat": 44.8135,
     "lon": 5.1651,
-    "familles": ["bretouze", "arthaud"]
+    "familles": ["bretouze", "arthaud", "charras"],
+    "texte": "[[personne:jean-lombard|Jean Lombard]] y naît en 1810."
   },
   "giton": {
     "nom": "Giton",
@@ -285,7 +286,7 @@
     "lat": 44.8233,
     "lon": 5.0393,
     "familles": ["charras"],
-    "texte": "Village au pied du Vercors. [[personne:justine-valentin-1843|Justine Valentin]] y naît en 1843. La famille vit au quartier des Perrots, que les actes écrivent aussi « Perrot »."
+    "texte": "Village au pied du Vercors. [[personne:justine-valentin-1843|Justine Valentin]] y naît en 1843. Ses aïeux, des maçons et des cultivateurs, y vivaient déjà avant la Révolution, et plusieurs étaient protestants. La famille vit ensuite au quartier des Perrots, que les actes écrivent aussi « Perrot »."
   },
   "combovin": {
     "nom": "Combovin",
@@ -382,5 +383,32 @@
     "texte": "[[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] y meurt le [[document:deces-1919-marie-emilie-courbier|3 novembre 1919]], six ans après son mari.",
     "maison": ["bretouze"],
     "familles": ["bretouze"]
+  },
+  "garis": {
+    "nom": "Les Garis",
+    "commune": "La Baume-Cornillane",
+    "genre": "hameau",
+    "lat": 44.8449,
+    "lon": 5.0312,
+    "familles": ["charras"],
+    "texte": "Quartier de [[lieu:la-baume-cornillane|La Baume-Cornillane]], au nord du village. [[personne:marie-bouillanne-1760|Marie Bouillanne]] y meurt en [[document:deces-1852-marie-bouillanne|1852]], à 92 ans."
+  },
+  "la-blache": {
+    "nom": "La Blache",
+    "commune": "Plan-de-Baix",
+    "genre": "hameau",
+    "lat": 44.8281,
+    "lon": 5.1521,
+    "familles": ["charras"],
+    "texte": "Hameau de [[lieu:plan-de-baix|Plan-de-Baix]]. [[personne:jeanne-marie-martin-1774|Jeanne Marie Martin]] y meurt en [[document:deces-1834-jeanne-marie-martin|1834]]."
+  },
+  "mourayes": {
+    "nom": "Les Mourayes",
+    "commune": "Montmeyran",
+    "genre": "hameau",
+    "lat": 44.8317,
+    "lon": 5.0198,
+    "familles": ["charras"],
+    "texte": "Quartier de [[lieu:montmeyran|Montmeyran]], écrit aussi « le Mourayé ». Il est placé ici près du chemin du Mourayer : c'est probable, pas certain. [[personne:jean-pierre-lombard-1839|Jean Pierre Lombard]] y naît en [[document:naissance-1839-jean-pierre-lombard|1839]]."
   }
 }

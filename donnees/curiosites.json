@@ -375,6 +375,61 @@
         "texte": "Archives départementales de l'Ardèche, Chanéac, NC 17236, vue 18, page de gauche",
         "lien": "https://archives.ardeche.fr/ark:/39673/vtad82a8e04795a75f9/daogrp/0/18"
       }
+    },
+    {
+      "id": "ours-bouillanne",
+      "annee": 1779,
+      "date": "27 juin 1779, La Baume-Cornillane",
+      "titre": "L'ours, le dauphin et les Bouillane",
+      "theme": "prenoms",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["marie-bouillanne-1760", "jean-pierre-de-boulliane"],
+      "note": "[[personne:marie-bouillanne-1760|Marie Bouillanne]] porte un nom de légende. Dans le Vercors, on raconte que deux bûcherons de la vallée de Quint, un Bouillane et un Richaud, sauvèrent d'un ours le futur Louis XI, qui les fit nobles. La noblesse des deux familles est ancienne, mais l'ours n'est qu'une tradition : des Bouillane rendaient déjà hommage dès 1345. Ici, le père et le frère de Marie signent un mariage avec la particule. Rien ne prouve encore qu'ils descendent de ceux de Quint.",
+      "autour": {
+        "titre": "Les Bouillane et les Richaud",
+        "date": "Histoire et patrimoine aoustois",
+        "texte": "L'article raconte la légende, puis les preuves : hommages de 1345 et 1349, arrêt de 1554 qui confirme leur noblesse, mémoire de Barnave en 1787.",
+        "source": "Histoire et patrimoine aoustois",
+        "lien": "https://histoire-patrimoine-aoustois.fr/?p=8375"
+      },
+      "texte": "Lan Mil sept Cent soixante & dix neuf & le vingt septieme juin : jay benit selon La forme de nos Eglises Le Mariage de Jean pierre [Jean rayé] DeBoulliane fils Legitime à autre Jean pierre DeBoulliane & de anne Renier du mand. de La Beaume Cornilliane Dioseze de valance. Dune part & de honnete Marie Berard native de Montmeyrand fille Legitime de feu Jean francois Berard & de Defunte francoise Cherfil : Dautre En presence de sr Jean francois Berard oncle a lad. mariée du Mand. de Chateaudouble & de pierre Chessiere & simon Berrard de Chateaudouble & de sr Pierre Beranguier hânt a la Beaume Cornilliane [ainsi] que Led. pierre Chessiere temoins Requis & signés avec Lepoux Le pere dud. Epoux & non Lepouse pour ne scavoir de ce Enquis & Requis : pierre de Boulhane, f Berard, Simond Berard, pierre Cheissiere, Berengier, De Bollane, Marcel ministre du saint evangile.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R8, 1778-1783, vue 35, pages de gauche et de droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/ca1ed2ea-ccd1-421a-b59e-b090b4fc3488"
+      }
+    },
+    {
+      "id": "divorce-an-6",
+      "annee": 1798,
+      "date": "26 juin 1798, La Baume-Cornillane",
+      "titre": "Un divorce au village",
+      "theme": "registres",
+      "qui": "Peut-être la famille",
+      "famille": false,
+      "personnes": [],
+      "note": "Étienne Giraud et Madeleine Amblard, mariés depuis quatre ans et demi, font dissoudre leur mariage : la loi de 1792 le permettait. Leurs parents, réunis, n'ont pas pu les réconcilier. [[personne:etienne-giraud|Le père d'Henriette]] portait le même nom, mais rien ne prouve que ce soit lui : un Étienne Giraud meurt aussi au village en 1799.",
+      "texte": "Aujourd'huy huitieme messidor an sixieme de la Republique une & indivisible huit heures du matin pardevant moy Jean antoine Leygat agent municipal de la Commune de La Beaume Cornilhanne élu en Germinal dernier pour recevoir les actes destinés à constater la naissance les mariages & le décès des citoyens. Sont volontairement comparus en la Maison commune d'une part etienne Giraud Cultivateur habitant a la Beaume Cornilhanne age de trente cinq ans, d'autre part Madelaine amblard Son epouse agée de trente [huit] ans & domiciliée audit la beaume Cornilhanne l'un & l'autre assistés des Citoyens Jean Muret Cultivateur agé de soixante cinq ans, Jean Berenger la [freyne] Cultivateur agé de quarante neuf ans habitans la Beaume Cornilhanne, antoine Giraud Cultivateur habitant a Chabeuil agé de trente sept ans, joseph moulin Cultivateur agé de quarante neuf ans, henri amblard Cultivateur agé de quarante [un] & andré amblard aussi Cultivateur agé de quarante trois ans Cultivateurs tous habitans a [ourches], lesquels etienne Giraud & madelaine amblard m'ont Requis de prononcer la dissolution de leur mariage contracté le treize frimaire an deux a [ourches] canton d'alex departement de la drôme. Vu par moi les actes qui constatent que led. etienne Giraud & madelaine amblard ont observé les delais exigés par la loi sur le mode du divorce. Vu l'acte de non conciliation qui leur [a été] delivré le sept floreal an six par leurs parens assemblés. En vertu des pouvoirs qui me sont delegués j'ai declaré au nom de la loi que le Mariage entre lesdits Etienne Giraud & madelaine amblard est dissous & qu'ils sont libres de leurs personnes comme ils l'etoient avant de l'avoir contracté & j'ai dressé le present acte que les parties dissidentes n'ont signé pour être illiterées enquises & requises. antoine Giraud l'un des temoins a aussi declaré etre illiteré enquis & requis les autres temoins ont signé avec moi. Fait a la Beaume Cornilhanne en Maison commune le jour mois & an que dessus.\nSigné : moulin, amblard, heury amblard, J Beranger, J Muret, antoine Leygat agent.\nEn marge : « Le present a été enregistré a Chabeuil le 9 messidor an 6 par Germain qui a recu douze francs ».",
+      "source": {
+        "texte": "Archives départementales de la Drôme, La Baume-Cornillane, 1 Mi 1241/R1, 1793-an X, vues 97 et 98, page de droite, puis page de gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp/15c3f9c7-76e1-4df7-a133-54dbb7a1f063"
+      }
+    },
+    {
+      "id": "pasteur-temoin-1803",
+      "annee": 1803,
+      "date": "15 novembre 1803, La Baume-Cornillane",
+      "titre": "Le pasteur en témoin",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["pierre-chazalet-1778", "marie-madeleine-drogue-1779"],
+      "note": "[[personne:marie-madeleine-drogue-1779|Madeleine Drogue]] avait reçu en 1779 un baptême interdit. À son [[document:mariage-1803-chazalet-drogue|mariage]], vingt-quatre ans plus tard, un « ministre du culte protestant » de Livron, Hippolyte Feyne, signe au grand jour parmi les témoins.",
+      "texte": "Mairie De la beaume Cornilliane arrondissemant Communal, De valance Du vingte troisieme jour du mois De brumaire l'an douzieme de la Republique francoise acte de mariage de pierre Chazalet, cultivateur agé de vingte Cinq an né à la beaume Cornilliane Departemant De la Drome, le huitieme avril mille Sept Cent Septente huit Demeurant à la beaume Cornilliane Departemant Susd. fils legitime de feux Jean Chazalet, & de Marguerite Chessiere, Et De Marie Madelaine Drogue agéé de vingte quatre an néé à la beaume Cornilliane, Departemant de la Drome, le vingte unieme jour du mois de Juilliet mille Sept Cent Septente neuf, demeurant à la beaume Cornilliane Departemant Susdit filles legitime de Jean David Drogue, & de füe lucresse Serpeille Mineure agissant Du Consentemant De Son pere, les acte preliminaire Sonts Extraits Des Registre des publication faites a la prote de la Maison Commune des partie Contratante & affiche aux termes De la loi le tout en formes de tous l'ésquel actes il à été donné lecture par moy off. public au terme de la loi. Lesd. Epoux présant, ont Déclaré, prandre en mariage, l'un, la Citoyenne Marie Madelaine Drogue, l'autre le Citoyen pierre Chazalet, En présence de antoine Cornand, Secretaire De la mairie Dud. lieu agé de quarante un an de Jean pierre alovon Macon agé de vingte un an, de Jean Cornand Cultivateur agé de trante un an, domicilié a la beaume Cornilliane & De hypolite feyne Ministre Du culte protestant agé de trante an Demeurant a livron Departemant De la Drome. Apres quoy moy loüis Etienne Jmbert Dumairis Maire De la beaume Cornilliane fesant les fonction D'off. public De letat Civil, ay prononcé qu'au non de la loi lesd. Epoux Sont unis En mariage, & ont les temoins Signé avec Moy non aucune Des partie pour ne Savoir De Ce Enqui & Requi.\nSigné : A Cornand, hypolyte Feyne, J Louis Leygat, JP Allovon, [J. Cont], pierre Leygat, Dumairie maire.\nEn marge : « 23 brumaire an 12. pierre Chazalet Marie Madelaine Drogue. 3 ».",
+      "source": {
+        "texte": "Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R12, an XI-1812, vue 28, page de droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/5b4de77c-b782-42ee-9efe-a61b7d0ced76"
+      }
     }
   ]
 }

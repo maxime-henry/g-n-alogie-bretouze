@@ -1487,10 +1487,10 @@
 1 REFN jean-pierre-lombard-1839
 1 BIRT
 2 DATE 15 FEB 1839
-2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
+2 PLAC Les Mourayes, Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
 3 MAP
-4 LATI N44.834
-4 LONG E4.9745
+4 LATI N44.8317
+4 LONG E5.0198
 1 DEAT
 2 DATE 21 SEP 1898
 2 PLAC Les Perrots, La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
@@ -1525,12 +1525,19 @@
 2 SURN Lombard
 1 SEX M
 1 REFN jean-lombard
+1 BIRT
+2 DATE 29 NOV 1810
+2 PLAC Plan-de-Baix, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8272
+4 LONG E5.1715
 1 DEAT
 2 DATE BEF 1898
 2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
 3 MAP
 4 LATI N44.834
 4 LONG E4.9745
+1 FAMC @F50@
 1 FAMS @F42@
 0 @I101@ INDI
 1 NAME Henriette /Giraud/
@@ -1538,12 +1545,19 @@
 2 SURN Giraud
 1 SEX F
 1 REFN henriette-giraud
+1 BIRT
+2 DATE 22 MAR 1811
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
 1 DEAT
 2 DATE BEF 1898
 2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
 3 MAP
 4 LATI N44.834
 4 LONG E4.9745
+1 FAMC @F51@
 1 FAMS @F42@
 0 @I102@ INDI
 1 NAME Louis /Valentin/
@@ -1551,8 +1565,15 @@
 2 SURN Valentin
 1 SEX M
 1 REFN louis-valentin
+1 BIRT
+2 DATE 29 DEC 1799
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
 1 DEAT
 2 DATE BEF 1913
+1 FAMC @F44@
 1 FAMS @F43@
 0 @I103@ INDI
 1 NAME Justine /Chazalet/
@@ -1560,9 +1581,218 @@
 2 SURN Chazalet
 1 SEX F
 1 REFN justine-chazalet
+1 BIRT
+2 DATE 16 MAR 1812
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
 1 DEAT
 2 DATE BEF 1913
+1 FAMC @F45@
 1 FAMS @F43@
+0 @I104@ INDI
+1 NAME Joseph /Valentin/
+2 GIVN Joseph
+2 SURN Valentin
+1 SEX M
+1 REFN joseph-valentin-1745
+1 BIRT
+2 DATE ABT 1745
+1 DEAT
+2 DATE 25 JUL 1825
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 FAMC @F46@
+1 FAMS @F44@
+0 @I105@ INDI
+1 NAME Marie /Bouillanne/
+2 GIVN Marie
+2 SURN Bouillanne
+1 SEX F
+1 REFN marie-bouillanne-1760
+1 BIRT
+2 DATE ABT 1760
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 DEAT
+2 DATE 6 APR 1852
+2 PLAC Les Garis, La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8449
+4 LONG E5.0312
+1 FAMC @F47@
+1 FAMS @F44@
+0 @I106@ INDI
+1 NAME Antoine /Valentin/
+2 GIVN Antoine
+2 SURN Valentin
+1 SEX M
+1 REFN antoine-valentin
+1 DEAT
+2 DATE BEF 1825
+1 FAMS @F46@
+0 @I107@ INDI
+1 NAME Élisabeth /Sale/
+2 GIVN Élisabeth
+2 SURN Sale
+1 SEX F
+1 REFN elisabeth-sale
+1 DEAT
+2 DATE BEF 1825
+1 FAMS @F46@
+0 @I108@ INDI
+1 NAME Jean Pierre /de Boulliane/
+2 GIVN Jean Pierre
+2 SURN de Boulliane
+1 SEX M
+1 REFN jean-pierre-de-boulliane
+1 DEAT
+2 DATE AFT NOV 1799
+1 FAMS @F47@
+0 @I109@ INDI
+1 NAME Anne /Reynier/
+2 GIVN Anne
+2 SURN Reynier
+1 SEX F
+1 REFN anne-reynier
+1 DEAT
+2 DATE BEF NOV 1799
+1 FAMS @F47@
+0 @I110@ INDI
+1 NAME Pierre /Chazalet/
+2 GIVN Pierre
+2 SURN Chazalet
+1 SEX M
+1 REFN pierre-chazalet-1778
+1 BIRT
+2 DATE 8 APR 1778
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 DEAT
+2 DATE AFT JAN 1843
+1 FAMC @F48@
+1 FAMS @F45@
+0 @I111@ INDI
+1 NAME Marie Madeleine /Drogue/
+2 GIVN Marie Madeleine
+2 SURN Drogue
+1 SEX F
+1 REFN marie-madeleine-drogue-1779
+1 BIRT
+2 DATE 21 JUL 1779
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 DEAT
+2 DATE 16 JAN 1843
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 FAMC @F49@
+1 FAMS @F45@
+0 @I112@ INDI
+1 NAME Jean /Chazalet/
+2 GIVN Jean
+2 SURN Chazalet
+1 SEX M
+1 REFN jean-chazalet
+1 DEAT
+2 DATE BEF NOV 1803
+1 FAMS @F48@
+0 @I113@ INDI
+1 NAME Marguerite /Cheyssière/
+2 GIVN Marguerite
+2 SURN Cheyssière
+1 SEX F
+1 REFN marguerite-cheyssiere
+1 DEAT
+2 DATE BEF NOV 1803
+1 FAMS @F48@
+0 @I114@ INDI
+1 NAME Jean David /Drogue/
+2 GIVN Jean David
+2 SURN Drogue
+1 SEX M
+1 REFN jean-david-drogue
+1 DEAT
+2 DATE 28 DEC 1804
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 FAMS @F49@
+0 @I115@ INDI
+1 NAME Lucrèce /Serpeille/
+2 GIVN Lucrèce
+2 SURN Serpeille
+1 SEX F
+1 REFN lucrece-serpeille
+1 BIRT
+2 DATE ABT 1741
+1 DEAT
+2 DATE 26 FEB 1794
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 FAMS @F49@
+0 @I116@ INDI
+1 NAME Joseph /Lombard/
+2 GIVN Joseph
+2 SURN Lombard
+1 SEX M
+1 REFN joseph-lombard-1762
+1 BIRT
+2 DATE ABT 1762
+1 DEAT
+2 DATE 5 JAN 1816
+2 PLAC Plan-de-Baix, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8272
+4 LONG E5.1715
+1 FAMS @F50@
+0 @I117@ INDI
+1 NAME Jeanne Marie /Martin/
+2 GIVN Jeanne Marie
+2 SURN Martin
+1 SEX F
+1 REFN jeanne-marie-martin-1774
+1 BIRT
+2 DATE ABT 1774
+1 DEAT
+2 DATE 10 DEC 1834
+2 PLAC La Blache, Plan-de-Baix, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8281
+4 LONG E5.1521
+1 FAMS @F50@
+0 @I118@ INDI
+1 NAME Étienne /Giraud/
+2 GIVN Étienne
+2 SURN Giraud
+1 SEX M
+1 REFN etienne-giraud
+1 DEAT
+2 DATE AFT JUN 1838
+1 FAMS @F51@
+0 @I119@ INDI
+1 NAME Joséphine /Escoffier/
+2 GIVN Joséphine
+2 SURN Escoffier
+1 SEX F
+1 REFN josephine-escoffier
+1 DEAT
+2 DATE AFT JUN 1838
+1 FAMS @F51@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -1857,8 +2087,58 @@
 1 HUSB @I100@
 1 WIFE @I101@
 1 CHIL @I98@
+1 MARR
+2 DATE 28 JUN 1838
+2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.834
+4 LONG E4.9745
 0 @F43@ FAM
 1 HUSB @I102@
 1 WIFE @I103@
 1 CHIL @I99@
+1 MARR
+2 DATE 19 MAR 1833
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+0 @F44@ FAM
+1 HUSB @I104@
+1 WIFE @I105@
+1 CHIL @I102@
+0 @F45@ FAM
+1 HUSB @I110@
+1 WIFE @I111@
+1 CHIL @I103@
+1 MARR
+2 DATE 15 NOV 1803
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+0 @F46@ FAM
+1 HUSB @I106@
+1 WIFE @I107@
+1 CHIL @I104@
+0 @F47@ FAM
+1 HUSB @I108@
+1 WIFE @I109@
+1 CHIL @I105@
+0 @F48@ FAM
+1 HUSB @I112@
+1 WIFE @I113@
+1 CHIL @I110@
+0 @F49@ FAM
+1 HUSB @I114@
+1 WIFE @I115@
+1 CHIL @I111@
+0 @F50@ FAM
+1 HUSB @I116@
+1 WIFE @I117@
+1 CHIL @I100@
+0 @F51@ FAM
+1 HUSB @I118@
+1 WIFE @I119@
+1 CHIL @I101@
 0 TRLR

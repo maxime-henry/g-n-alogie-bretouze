@@ -22,6 +22,9 @@ Recherche du 30 décembre 2026, aux Archives départementales de la Drôme.
 - Livron, Mirmande, Plan-de-Baix, Eygluy, Montoison, Upie et Vaunaveys figurent aussi dans les registres des pasteurs. Cela ne dit rien de nos familles tant qu'un acte n'est pas lu.
 - Les actes Bretouze lus à La Voulte et à Saint-Laurent-du-Pape sont catholiques.
 
+- La Baume-Cornillane : les Drogue, les Serpeille et les Boulliane sont protestants. Le pasteur Gaspard Marcel baptise Madeleine Drogue en 1779 (`bapteme-1779-madeleine-drogue`) et marie Pierre de Boulliane la même année. Hippolyte Feyne, pasteur à Livron, est témoin en 1803 (`mariage-1803-chazalet-drogue`).
+- Son registre de 1760 s'ouvre ainsi : « Livre des Baptêmes et Mariages commencé le 27 Avril 1760 par moy Gaspard Marcel, Ministre du St Evangile et pasteur des Eglises Réformées et protestantes du Dauphiné sous la Croix » ([5 Mi 25/R5](https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46), vue 2).
+
 ## Registres protestants à lire
 
 Classés par pasteur et non par commune, sans index des noms. Le registre du pasteur Ranc (1753-1792) a des tables en tête, qui commencent en 1753. Seules quelques pages en ont été vues, surtout l'année 1764 : aucun Arthaud sur les vues 103 à 107.

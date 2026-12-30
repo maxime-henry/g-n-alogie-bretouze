@@ -922,13 +922,13 @@
       "question": "Jusqu'où remontent les Charras de Combovin, les Lombard de Montmeyran et les Bertrand de Beaumont-lès-Valence ?",
       "priorite": "haute",
       "statut": "en cours",
-      "reponse_actuelle": "Prouvé jusqu'à Élie Charras et Émilie Coupier, Jean Lombard et Henriette Giraud, Louis Valentin et Justine Chazalet, Louis Aimé Bertrand et Marie Denise Perrier.",
+      "reponse_actuelle": "Prouvé jusqu'à Élie Charras et Émilie Coupier ; Joseph Lombard et Jeanne Marie Martin (Plan-de-Baix) ; Étienne Giraud et Joséphine Escoffier ; Antoine Valentin et Élisabeth Sale ; Jean Pierre de Boulliane et Anne Reynier ; Jean Chazalet et Marguerite Cheyssière ; Jean David Drogue et Lucrèce Serpeille ; Louis Aimé Bertrand et Marie Denise Perrier.",
       "candidats": [],
       "indices_pour": [
         "Tables décennales de La Baume-Cornillane : trois autres enfants Charras, sans doute du même couple. Auguste Samuel (8 mai 1899 - 18 février 1900), René Auguste (17 mai 1901 - 22 août 1901), Emma Émilie Lydie (14 juin 1904, morte à Montélimar le 19 décembre 1988, fichier des décès). Actes à lire."
       ],
       "indices_contre": [
-        "Le mariage d'Élie Charras et d'Émilie Coupier n'est pas à la table de Combovin de 1863 à 1872.",
+        "Le mariage d'Élie Charras et d'Émilie Coupier n'est pas aux tables de 1863 à 1872 de Combovin, de La Baume-Cornillane, de Montmeyran, ni d'Allex (lue en petit).",
         "Aucun lien trouvé entre les Bertrand de Beaumont et ceux de Saint-Julien-Boutières (Flavie Imbert) : le nom est courant."
       ],
       "actes_lus": [
@@ -939,7 +939,26 @@
         "deces-1898-jean-pierre-lombard",
         "naissance-1877-lydie-lombard",
         "naissance-1872-elie-auguste-charras",
-        "mariage-1862-lombard-valentin"
+        "mariage-1862-lombard-valentin",
+        "bapteme-1779-madeleine-drogue",
+        "mariage-1779-boulliane-berard",
+        "deces-1794-lucrece-serpeille",
+        "deces-1799-pierre-de-boulliane",
+        "naissance-1799-louis-valentin",
+        "mariage-1803-chazalet-drogue",
+        "deces-1804-jean-drogue",
+        "naissance-1810-jean-lombard",
+        "naissance-1811-henriette-giraud",
+        "naissance-1812-justine-chazalet",
+        "deces-1816-joseph-lombard",
+        "deces-1825-joseph-valentin",
+        "mariage-1833-valentin-chazalet",
+        "deces-1834-jeanne-marie-martin",
+        "mariage-1838-lombard-giraud",
+        "naissance-1839-jean-pierre-lombard",
+        "deces-1843-madeleine-drogue",
+        "naissance-1843-justine-valentin",
+        "deces-1852-marie-bouillanne"
       ],
       "documents_de_la_page": [
         "naissance-1917-therese-bertrand",
@@ -949,23 +968,43 @@
         "deces-1898-jean-pierre-lombard",
         "naissance-1877-lydie-lombard",
         "naissance-1872-elie-auguste-charras",
-        "mariage-1862-lombard-valentin"
+        "mariage-1862-lombard-valentin",
+        "bapteme-1779-madeleine-drogue",
+        "mariage-1779-boulliane-berard",
+        "deces-1794-lucrece-serpeille",
+        "deces-1799-pierre-de-boulliane",
+        "naissance-1799-louis-valentin",
+        "mariage-1803-chazalet-drogue",
+        "deces-1804-jean-drogue",
+        "naissance-1810-jean-lombard",
+        "naissance-1811-henriette-giraud",
+        "naissance-1812-justine-chazalet",
+        "deces-1816-joseph-lombard",
+        "deces-1825-joseph-valentin",
+        "mariage-1833-valentin-chazalet",
+        "deces-1834-jeanne-marie-martin",
+        "mariage-1838-lombard-giraud",
+        "naissance-1839-jean-pierre-lombard",
+        "deces-1843-madeleine-drogue",
+        "naissance-1843-justine-valentin",
+        "deces-1852-marie-bouillanne"
       ],
       "prochaines_etapes": [
         {
-          "texte": "Montmeyran, naissances de 1839 : Jean Pierre Lombard, 15 février. Puis le mariage de Jean Lombard et d'Henriette Giraud.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j"
-        },
-        {
-          "texte": "La Baume-Cornillane, naissance de Justine Valentin, 16 mars 1843, et mariage de ses parents.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv"
-        },
-        {
-          "texte": "Mariage d'Élie Charras et d'Émilie Coupier, avant 1872 : la table d'Allex, puis celles de Combovin et des communes voisines."
+          "texte": "Mariage d'Élie Charras et d'Émilie Coupier, avant 1872 : tables de Chabeuil, Barcelonne, Upie, Peyrus et Châteaudouble."
         },
         {
           "texte": "Beaumont-lès-Valence, mariage de Louis Aimé Bertrand et de Marie Denise Perrier, avant 1917.",
           "lien": "https://archives.ladrome.fr/ark:/24626/37sgdl4qtv06"
+        },
+        {
+          "texte": "Plan-de-Baix : mariage de Joseph Lombard et de Jeanne Marie Martin, avant 1797. Registres de l'an II à l'an X, puis pasteurs.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/2kxtb4m7pv38"
+        },
+        { "texte": "Mirabel : naissance de Joseph Valentin, vers 1745." },
+        {
+          "texte": "La Baume-Cornillane, an V : décès de Marguerite Cheyssière, 9 pluviôse.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp"
         }
       ]
     },
@@ -998,6 +1037,34 @@
         },
         {
           "texte": "Confirmer ou écarter Pommeau = Pommet, [la faure] = les Vaures, domaine Blache = les Blaches (voir epoque.md)."
+        }
+      ]
+    },
+    {
+      "id": "bouillanne-de-quint",
+      "question": "Marie Bouillanne descend-elle des Bouillane nobles de la vallée de Quint ?",
+      "priorite": "haute",
+      "statut": "en cours",
+      "reponse_actuelle": "Non prouvé. Son père est « Jean Pierre de Boulliane », de La Baume-Cornillane, protestant.",
+      "candidats": [],
+      "indices_pour": [
+        "La particule « de Boulliane » dans deux actes, en 1779 et en 1799, et la signature « De Bollane » du père.",
+        "Le nom est rare et vient de la vallée de Quint, à une vingtaine de kilomètres à vol d'oiseau. Des branches ont essaimé dans la Drôme, d'après [Histoire et patrimoine aoustois](https://histoire-patrimoine-aoustois.fr/?p=8375)."
+      ],
+      "indices_contre": ["Aucun acte lu ne dit d'où vient Jean Pierre, ni le qualifie de noble."],
+      "actes_lus": ["mariage-1779-boulliane-berard", "deces-1799-pierre-de-boulliane", "deces-1852-marie-bouillanne"],
+      "documents_de_la_page": ["mariage-1779-boulliane-berard", "deces-1799-pierre-de-boulliane", "deces-1852-marie-bouillanne"],
+      "prochaines_etapes": [
+        {
+          "texte": "Mariage de Jean Pierre de Boulliane et d'Anne Reynier, vers 1750 : registres du Désert de La Baume-Cornillane, 1747-1769.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/5qg2rc94v0f7"
+        },
+        {
+          "texte": "Baptême de Marie, vers 1760 : registre du pasteur Marcel, 1760-1764. Seules les vues 1 à 8 sont lues.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46"
+        },
+        {
+          "texte": "Mémoire de Barnave sur les familles de Richaud et de Bouillanne, Archives de la Drôme, J 692/2 : une généalogie y figure peut-être."
         }
       ]
     }

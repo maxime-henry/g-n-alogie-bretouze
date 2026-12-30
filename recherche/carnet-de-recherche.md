@@ -93,11 +93,23 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Isabeau Bertouze | 26 octobre 1745, Faugères |  | prouvé | [1745](https://archives.ardeche.fr/ark:/39673/ddf3016b70d436ab918d057839b445a2/daoloc/0/196) |
 | François Bretouze | vers 1750-1752 | 16 février 1826, La Voulte-sur-Rhône | prouvé | [1826](https://archives.ardeche.fr/ark:/39673/vta76c9f3b80fb8c60c/daogrp/0/6) |
 
+### Antoine Valentin et Élisabeth Sale
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Joseph Valentin | vers 1745, Mirabel | 25 juillet 1825, La Baume-Cornillane | prouvé | [1825](https://archives.ladrome.fr/ark:/24626/l4zs291qdjgk/265249ab-85fd-4250-9f3b-5e3f652e33b7) |
+
 ### Jacques Desenfants et Marianne Payot
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Marianne Desenfants | vers 1752, Saint-Maurice (paroisse à situer) |  | prouvé | [1779](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) |
+
+### Jean Pierre de Boulliane et Anne Reynier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Bouillanne | vers 1760, La Baume-Cornillane | 6 avril 1852, La Baume-Cornillane | prouvé | [1852](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/387215df-48d7-474f-99f7-8877e4327d94) |
 
 ### Antoine Arthaud et Marguerite Gautier
 
@@ -122,6 +134,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Anne Marie Bretouse | novembre 1771 (acte du 26), La Voulte-sur-Rhône |  | prouvé | [1794](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106), [1771](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/253) |
 
+### Jean Chazalet et Marguerite Cheyssière
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Pierre Chazalet | 8 avril 1778, La Baume-Cornillane | après janvier 1843 | prouvé | [1803](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/5b4de77c-b782-42ee-9efe-a61b7d0ced76) |
+
 ### Mathieu Bretouze et Marianne Desenfants
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -133,6 +151,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Marie Bretouze | 15 juillet 1786, Saint-Michel, La Voulte-sur-Rhône | 16 mars 1859, Livron-sur-Drôme, quartier de l'Évangile | prouvé | [1786](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/95), [1811](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/c9cc9549-e536-4489-8582-52016a478a3e) |
 | Marianne Bretouze | 19 mars 1789, grange de Giton | 20 mars 1789 | prouvé | [1789](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/185) |
 | Jacques Bretouze | 18 octobre 1790, domaine de [Donzol] |  | prouvé | [1790](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/221) |
+
+### Jean David Drogue et Lucrèce Serpeille
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Madeleine Drogue | 21 juillet 1779, La Baume-Cornillane | 16 janvier 1843, La Baume-Cornillane | prouvé | [1779](https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/3709aba8-059c-4340-a811-855b9ff882da), [1803](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/5b4de77c-b782-42ee-9efe-a61b7d0ced76), [1843](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/cd139ffd-c783-48e4-87df-33449ebfaa79) |
 
 ### Jean Courbier et Marie Vallet
 
@@ -158,6 +182,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Jean Bretouze | vers 1796-1797 |  | probable | [1823](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc) |
 | Marie Magdeleine Bretouze | 31 janvier 1800, Livron-sur-Drôme, domaine de Pommeau |  | prouvé | [1820](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/1db81874-e83f-495d-8b15-fb3e3bc2675b) |
+
+### Joseph Valentin et Marie Bouillanne
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Louis Valentin | 29 décembre 1799, La Baume-Cornillane | avant mars 1913 | prouvé | [1799](https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp/6ec1a815-5c75-466f-9b17-1c57a15328c0), [1825](https://archives.ladrome.fr/ark:/24626/l4zs291qdjgk/265249ab-85fd-4250-9f3b-5e3f652e33b7), [1833](https://archives.ladrome.fr/ark:/24626/r31q26vjxs70/87f6a84b-6d9e-4619-ae81-10e4b7f98514), [1852](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/387215df-48d7-474f-99f7-8877e4327d94) |
 
 ### André Arthaud et Marguerite Arthaud
 
@@ -185,11 +215,29 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Françoise Liotard | vers 1810 | 21 février 1880 | prouvé | [1831](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec) |
 
+### Joseph Lombard et Jeanne Marie Martin
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Lombard | 29 novembre 1810, Plan-de-Baix | avant septembre 1898, Montmeyran | prouvé | [1810](https://archives.ladrome.fr/ark:/24626/21gfpwqdxn4t/9b9109a0-dcfd-4831-8fa7-1c9bc07a2c3e), [1838](https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j/6522a2ab-9811-44b2-8316-85d986723ff9) |
+
+### Étienne Giraud et Joséphine Escoffier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Henriette Giraud | 22 mars 1811, La Baume-Cornillane | avant septembre 1898, Montmeyran | prouvé | [1811](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/05055e59-50d3-4a01-830e-2a84332a1832), [1838](https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j/6522a2ab-9811-44b2-8316-85d986723ff9) |
+
 ### François Favet et Marie [Liou]
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Jeanne Favet | 2 mars 1812, Livron-sur-Drôme |  | prouvé | [1836](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) |
+
+### Pierre Chazalet et Marie Madeleine Drogue
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Justine Chazalet | 16 mars 1812, La Baume-Cornillane | avant mars 1913 | prouvé | [1812](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/beafbbc6-aa7f-4b55-ac58-7a071d9dfb66), [1833](https://archives.ladrome.fr/ark:/24626/r31q26vjxs70/87f6a84b-6d9e-4619-ae81-10e4b7f98514) |
 
 ### François Moulin et Élisabeth Pralon
 
@@ -605,18 +653,19 @@ Cinq arbres Geneanet lus le 30 décembre 2026 : michelemarieg, saintland, olliou
 
 En cours. Priorité haute.
 
-Prouvé jusqu'à Élie Charras et Émilie Coupier, Jean Lombard et Henriette Giraud, Louis Valentin et Justine Chazalet, Louis Aimé Bertrand et Marie Denise Perrier.
+Prouvé jusqu'à Élie Charras et Émilie Coupier ; Joseph Lombard et Jeanne Marie Martin (Plan-de-Baix) ; Étienne Giraud et Joséphine Escoffier ; Antoine Valentin et Élisabeth Sale ; Jean Pierre de Boulliane et Anne Reynier ; Jean Chazalet et Marguerite Cheyssière ; Jean David Drogue et Lucrèce Serpeille ; Louis Aimé Bertrand et Marie Denise Perrier.
 
 - Pour : Tables décennales de La Baume-Cornillane : trois autres enfants Charras, sans doute du même couple. Auguste Samuel (8 mai 1899 - 18 février 1900), René Auguste (17 mai 1901 - 22 août 1901), Emma Émilie Lydie (14 juin 1904, morte à Montélimar le 19 décembre 1988, fichier des décès). Actes à lire.
-- Contre : Le mariage d'Élie Charras et d'Émilie Coupier n'est pas à la table de Combovin de 1863 à 1872.
+- Contre : Le mariage d'Élie Charras et d'Émilie Coupier n'est pas aux tables de 1863 à 1872 de Combovin, de La Baume-Cornillane, de Montmeyran, ni d'Allex (lue en petit).
 - Contre : Aucun lien trouvé entre les Bertrand de Beaumont et ceux de Saint-Julien-Boutières (Flavie Imbert) : le nom est courant.
 
 À faire :
 
-- Montmeyran, naissances de 1839 : Jean Pierre Lombard, 15 février. Puis le mariage de Jean Lombard et d'Henriette Giraud. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j)
-- La Baume-Cornillane, naissance de Justine Valentin, 16 mars 1843, et mariage de ses parents. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv)
-- Mariage d'Élie Charras et d'Émilie Coupier, avant 1872 : la table d'Allex, puis celles de Combovin et des communes voisines.
+- Mariage d'Élie Charras et d'Émilie Coupier, avant 1872 : tables de Chabeuil, Barcelonne, Upie, Peyrus et Châteaudouble.
 - Beaumont-lès-Valence, mariage de Louis Aimé Bertrand et de Marie Denise Perrier, avant 1917. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/37sgdl4qtv06)
+- Plan-de-Baix : mariage de Joseph Lombard et de Jeanne Marie Martin, avant 1797. Registres de l'an II à l'an X, puis pasteurs. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2kxtb4m7pv38)
+- Mirabel : naissance de Joseph Valentin, vers 1745.
+- La Baume-Cornillane, an V : décès de Marguerite Cheyssière, 9 pluviôse. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp)
 
 ### Où vivent les Bretouze à Livron, tous les cinq ans, de 1836 à 1936 ?
 
@@ -633,6 +682,22 @@ Les actes donnent leurs quartiers de 1789 à 1912, avec des trous. Les recenseme
 - 1846 (6 M 309, 138 vues) : Giton et Pommeau, l'un près de l'autre ? [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/ph02x3jdvt9z)
 - 1872 et 1876 : Théolier ou Pommier ? [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/mvzhgr1cb9xq)
 - Confirmer ou écarter Pommeau = Pommet, [la faure] = les Vaures, domaine Blache = les Blaches (voir epoque.md).
+
+### Marie Bouillanne descend-elle des Bouillane nobles de la vallée de Quint ?
+
+En cours. Priorité haute.
+
+Non prouvé. Son père est « Jean Pierre de Boulliane », de La Baume-Cornillane, protestant.
+
+- Pour : La particule « de Boulliane » dans deux actes, en 1779 et en 1799, et la signature « De Bollane » du père.
+- Pour : Le nom est rare et vient de la vallée de Quint, à une vingtaine de kilomètres à vol d'oiseau. Des branches ont essaimé dans la Drôme, d'après [Histoire et patrimoine aoustois](https://histoire-patrimoine-aoustois.fr/?p=8375).
+- Contre : Aucun acte lu ne dit d'où vient Jean Pierre, ni le qualifie de noble.
+
+À faire :
+
+- Mariage de Jean Pierre de Boulliane et d'Anne Reynier, vers 1750 : registres du Désert de La Baume-Cornillane, 1747-1769. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/5qg2rc94v0f7)
+- Baptême de Marie, vers 1760 : registre du pasteur Marcel, 1760-1764. Seules les vues 1 à 8 sont lues. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46)
+- Mémoire de Barnave sur les familles de Richaud et de Bouillanne, Archives de la Drôme, J 692/2 : une généalogie y figure peut-être.
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -1789,6 +1854,33 @@ Doutes : La paroisse de Saint-Maurice : plusieurs portent ce nom en Ardèche.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 172, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) et avancer jusqu'à la vue 172.
 
+### 27 juin 1779 : Pierre de Boulliane, frère de Marie, épouse Marie Berard
+
+La Baume-Cornillane. Lecture bonne.
+
+> Lan Mil sept Cent soixante & dix neuf & le vingt septieme juin : jay benit selon La forme de nos Eglises Le Mariage de Jean pierre [Jean rayé] DeBoulliane fils Legitime à autre Jean pierre DeBoulliane & de anne Renier du mand. de La Beaume Cornilliane Dioseze de valance. Dune part & de honnete Marie Berard native de Montmeyrand fille Legitime de feu Jean francois Berard & de Defunte francoise Cherfil : Dautre En presence de sr Jean francois Berard oncle a lad. mariée du Mand. de Chateaudouble & de pierre Chessiere & simon Berrard de Chateaudouble & de sr Pierre Beranguier hânt a la Beaume Cornilliane [ainsi] que Led. pierre Chessiere temoins Requis & signés avec Lepoux Le pere dud. Epoux & non Lepouse pour ne scavoir de ce Enquis & Requis : pierre de Boulhane, f Berard, Simond Berard, pierre Cheissiere, Berengier, De Bollane, Marcel ministre du saint evangile.
+
+Pierre est le fils de Jean Pierre de Boulliane et d'Anne Reynier, du mandement de La Baume-Cornillane. Il épouse Marie Berard, de Montmeyran, devant le pasteur Marcel. Le marié et son père signent.
+
+Pourquoi il compte : Mêmes parents que Marie Bouillanne : c'est son frère. Le nom porte ici la particule, comme celui des Bouillane nobles de la vallée de Quint. Aucun acte lu ne relie les deux familles.
+
+Doutes : Le nom de la mère de la mariée : [Cherfil].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R8, vue 35, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/ca1ed2ea-ccd1-421a-b59e-b090b4fc3488) et avancer jusqu'à la vue 35.
+
+### 21 juillet 1779 : Baptême protestant de Madeleine Drogue
+
+La Baume-Cornillane. Lecture bonne.
+
+> L'an mil sept Cent soixante dizeneuf & le vingte unnieme juillet jai Baptisé selon la forme de nos Eglises Marie Magdelaine drogue du mandement de la Beaume Cornillanne diocèse de valence née le meme jour fille legitime de jean drogue & de lucresse Cerpeille son parrain a eté jean pierre lioutard & sa maraine Magdelaine faure sa femme du Mandement de la Beaume en presence de Charle Banc & de pierre Marquet tous habitans dudit la Beaume temoins requis & signés avec le parain & non le pere ni la maraine pour ne savoir de ce enquis & requis.
+> Signé : J P liotard, Charles banct, pierre marquet, Marcel ministre du saint evangile. Marge « expedié ».
+
+Le pasteur Marcel baptise Madeleine le jour de sa naissance, « selon la forme de nos Églises ». Ses parents sont Jean Drogue et Lucrèce Serpeille. Son père ne sait pas signer.
+
+Pourquoi il compte : En 1779, ces baptêmes sont encore interdits : l'édit de tolérance ne viendra qu'en 1787. L'acte prouve les parents de Madeleine, et que la famille était protestante.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R8, vue 38, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/3709aba8-059c-4340-a811-855b9ff882da) et avancer jusqu'à la vue 38.
+
 ### 21 septembre 1779 : Baptême d'Antoine Bretouze
 
 La Voulte-sur-Rhône. Lecture bonne.
@@ -2021,6 +2113,22 @@ Pourquoi il compte : Constance vit encore aux îles en octobre 1790.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 222, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/222) et avancer jusqu'à la vue 222.
 
+### 26 février 1794 (8 ventôse an II) : Décès de Lucrèce Serpeille
+
+La Baume-Cornillane. Lecture bonne.
+
+> aujourdhui neuvieme jour du moy de Vantose L'an Secon de La republique francaise a Cinq heure du Soir pardevant moy jean pierre Clement membre du conseil general de la municipalité de La Baume Cornilhanne departemant de La drome Elu pour Recevoir Les actes destiné a Costater Les naissance Et mariage Et decé des Citoyens Son comparut En La maison Comune jean drogue mason agé de Cinquante huit an Et antoyne Cornand Secretaire de La municipalite du Lieu agee de trente deux an En an domicilie habitant tous Les deux dans La municipalité Le premier Epoux de feue Luchresse Cherpeillie agee de Cinquante troy an Epouse de jean drogue Lequel jean drogue Et antoyne Cornand mon declarer que Lad. Luchresse Cherpaillie Et morte hier a Cinq heure du Soir dans Sa maison d'abitation d'apres Cette declaration je me Suit Sur le Chanp transporte dans le Lieu dudit domicile je me Suis assure du decé de Lad. Luchresse Cherpaillie Et j'en ai dresser Le present acte que antoine Cornand Signe avec moy non Led. drogue qui a declaré Etre ilitere fait a la maison Comune Led. jour Et an Cy dessus Enoncé.
+> Signé : A Cornand, J P Clement off. publis.
+> En marge : « Luchresse Cherpailie ».
+
+Lucrèce meurt chez elle à cinq heures du soir, à 53 ans. Son mari Jean Drogue, maçon de 58 ans, déclare le décès. Il ne sait pas signer.
+
+Pourquoi il compte : Le nom est écrit « Cherpeillie » et « Cherpaillie ». C'est la femme de Jean Drogue, maçon : la même personne que « Lucresse Serpeille ».
+
+Doutes : Encre très pâle, fin de l'acte difficile à lire.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 1 Mi 1241/R1, vue 117, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp/e21906b6-63e2-440d-a400-7a4f12807c56) et avancer jusqu'à la vue 117.
+
 ### 4 floréal an II (23 avril 1794) : Mariage de Jean Charles Bastier et d'Anne Marie Bretouse
 
 La Voulte-sur-Rhône. Lecture bonne.
@@ -2037,6 +2145,34 @@ Doutes : « dans les [isles] » : mot écrit « jsles », abrégé. Nom du beau-
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 106, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/106) et avancer jusqu'à la vue 106.
 
 Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 107, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/107) et avancer jusqu'à la vue 107.
+
+### 28 novembre 1799 (7 frimaire an VIII) : Décès de Pierre de Boulliane, frère de Marie
+
+La Baume-Cornillane. Lecture bonne.
+
+> Aujourd'hui huitieme jour du moi De frimaire an huitieme De La Répe. française apres midi pardevant Moi jean antoine Leygat agent Municipal De La Commune De La Beaume Cornillane Département De La drôme ; Elut an Comformement à La Loi Pour Recevoir Les actes déstineé à Costrater Les Naiscances Et Les déces Des Citoyen Et Compagrut an La maisont Commune jean Boulliane âgé De trante Cinquand habittint Domicillier De La Commune De Barcelonne ; Et Maurige faure Cultivateur âgé De quarante Six an habittent domicillier De La Beaume Cornillane toux Deux Meme Département Sur Enoncé ; Lequel Le Cegont frere De feut pierre Boulliane Et Le Cegont temoint de pierre Boulliane âgé de quarante Six an fils Legetime De jean pierre De Boulliane Et De defunte anne Renier Lequel Mont déclare que pierre de Boulliane Et Mort hier à onze heure du Soir Dan Sont Domicille Situye Dans La ditte Commune ; Dapres Cette declaration gee me Suit Sur Le Champ transporte au Lieux De Ce Domicille Et jean Ey dresse Le present actes que Maurige faure a Signe avec moi Non Ledi jean Boulliane qui à déclare De Ne Le Savoir faire de Cet anquis Et Requix fait an La Maisont Commune De La Beaume Cornillan Les jour Mois Et an que Si desus.
+> Signé : Maurice faure, antoine Leygat agent.
+> En marge : « 8 frimaire pierre Boullian ».
+
+Pierre meurt chez lui à onze heures du soir, à 46 ans. Son frère Jean, qui vit à Barcelonne, déclare le décès.
+
+Pourquoi il compte : L'acte dit la mère « défunte », pas le père : Jean Pierre de Boulliane vivait sans doute encore.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 1 Mi 1241/R1, vue 149, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp/a2185cfa-7f9e-4af3-a4f2-832c3b552678) et avancer jusqu'à la vue 149.
+
+### 29 décembre 1799 (8 nivôse an VIII) : Naissance de Louis Valentin
+
+La Baume-Cornillane. Lecture bonne.
+
+> Aujourdhui Neuvieme jour Du Mois De Nivose an Vuitieme De La Rep.e française à Six heure Du Soir pardevant Moi jean antoine Leygat agent municipal De La Commune De La Beaume Cornillane Département De La Drôme ; Elut en Comformement à La Loi pour Récévoir Les actes Destiné à Costrater Les Naissence & Décés Des Citoyen Son Compagrut an La maisont Commun[e] josphe valantaien travalieur De tere habiltent Domici[lié] De La Commune Dudi La Beaume, Lequel Eté à Compagnie De jean Pierre Leygat fils marechal âg[é] De vaingt Six an ; Et De gabriel Pairant garnissair âgé De Soisante an Domicillier an La ville De val[ence] Meme Département ; à declare à moi jean antoine Leygat que Mariyé Boulliane Sont Epouse en Legit[ime] Mariyage Sept à Coucé hier Dans Sont Domicille D'un fils au quel il à Donne Le prenom de Loüis Valantaien D'apres Cétte Déclaration que Citoyen jean pierre Leygat Et. Gabriel Pairant on Sertifiye Comforme à La verité Et à La Representationt qui M'à été faitte De L'enfant Denomme jéai Redige Le présent actes que Les Citoyen jean pierre Leyg[at] Et Gabriel pairent on Signe a vecmoi Nom Le pere De L'enfant pour Ne Savoir De Cet an quix Et Requx. Fait à La Beaume Cornillane Les jours mois Et an que Si Desus.
+> Signé : P Leygat, Perrin, antoine Leygat agent.
+> En marge : « 9 Nivose Louis Valantain ».
+
+Marie Bouillanne a mis au monde un garçon la veille. Le père, Joseph Valentin, travailleur de terre, le présente à l'agent municipal et l'appelle Louis. Un maréchal-ferrant et un garnisseur de Valence sont témoins.
+
+Pourquoi il compte : L'acte prouve les parents de Louis. L'orthographe est celle de l'agent municipal, qui écrit comme il parle.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 1 Mi 1241/R1, vue 57, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp/6ec1a815-5c75-466f-9b17-1c57a15328c0) et avancer jusqu'à la vue 57.
 
 ### 10 ventôse an VIII (1er mars 1800) : Mariage de Jean Marie Bretouze et de Marguerite Boissier
 
@@ -2056,6 +2192,22 @@ Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue
 
 Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 992, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/992) et avancer jusqu'à la vue 992.
 
+### 15 novembre 1803 (23 brumaire an XII) : Pierre Chazalet épouse Madeleine Drogue
+
+La Baume-Cornillane. Lecture bonne.
+
+> Mairie De la beaume Cornilliane arrondissemant Communal, De valance Du vingte troisieme jour du mois De brumaire l'an douzieme de la Republique francoise acte de mariage de pierre Chazalet, cultivateur agé de vingte Cinq an né à la beaume Cornilliane Departemant De la Drome, le huitieme avril mille Sept Cent Septente huit Demeurant à la beaume Cornilliane Departemant Susd. fils legitime de feux Jean Chazalet, & de Marguerite Chessiere, Et De Marie Madelaine Drogue agéé de vingte quatre an néé à la beaume Cornilliane, Departemant de la Drome, le vingte unieme jour du mois de Juilliet mille Sept Cent Septente neuf, demeurant à la beaume Cornilliane Departemant Susdit filles legitime de Jean David Drogue, & de füe lucresse Serpeille Mineure agissant Du Consentemant De Son pere, les acte preliminaire Sonts Extraits Des Registre des publication faites a la prote de la Maison Commune des partie Contratante & affiche aux termes De la loi le tout en formes de tous l'ésquel actes il à été donné lecture par moy off. public au terme de la loi. Lesd. Epoux présant, ont Déclaré, prandre en mariage, l'un, la Citoyenne Marie Madelaine Drogue, l'autre le Citoyen pierre Chazalet, En présence de antoine Cornand, Secretaire De la mairie Dud. lieu agé de quarante un an de Jean pierre alovon Macon agé de vingte un an, de Jean Cornand Cultivateur agé de trante un an, domicilié a la beaume Cornilliane & De hypolite feyne Ministre Du culte protestant agé de trante an Demeurant a livron Departemant De la Drome. Apres quoy moy loüis Etienne Jmbert Dumairis Maire De la beaume Cornilliane fesant les fonction D'off. public De letat Civil, ay prononcé qu'au non de la loi lesd. Epoux Sont unis En mariage, & ont les temoins Signé avec Moy non aucune Des partie pour ne Savoir De Ce Enqui & Requi.
+> Signé : A Cornand, hypolyte Feyne, J Louis Leygat, JP Allovon, [J. Cont], pierre Leygat, Dumairie maire.
+> En marge : « 23 brumaire an 12. pierre Chazalet Marie Madelaine Drogue. 3 ».
+
+Pierre a 25 ans, il est cultivateur. Madeleine a 24 ans. Tous deux sont nés à La Baume-Cornillane. Les parents de Pierre et la mère de Madeleine sont morts. Un pasteur, Hippolyte Feyne, est venu de Livron comme témoin.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux. C'est le seul qui appelle le père de Madeleine « Jean David ».
+
+Doutes : Une signature : [J. Cont].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R12, vue 28, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/5b4de77c-b782-42ee-9efe-a61b7d0ced76) et avancer jusqu'à la vue 28.
+
 ### 7 nivôse an XII (29 décembre 1803) : Décès de Mathieu Bretouze
 
 Livron-sur-Drôme. Lecture bonne.
@@ -2071,6 +2223,20 @@ Doutes : La table décennale donne le 6 nivôse, l'acte est du 7 : « aujourd'hu
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 114, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/e7839b23-6489-4a18-8b4d-85377b7f1fc9) et avancer jusqu'à la vue 114.
 
 Autre exemplaire : Archives départementales de la Drôme, Livron-sur-Drôme, table décennale, vue 22, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gcwq0k479vt8/8bac82ad-5977-4908-85f9-1c404e501707) et avancer jusqu'à la vue 22.
+
+### 28 décembre 1804 (7 nivôse an XIII) : Décès de Jean Drogue
+
+La Baume-Cornillane. Lecture sûre.
+
+> L'an traize de la Republique huitieme jour du Mois De nivose pardevant nous loüis Etienne Imbert dumairis Maire officier de letat civil de la Commune de la beaume Cornilliane departemant de la drome canton de chabeuil Municipalité de la beaume Cornilliane sont comparuts pierre chazalet gendre du defunt & antoine Cornand voisin lesquels nous ont declaré que le septieme du present Mois nivose à six heure du soir jean drogue agé de soixante an profession de macon habitant cette Commune veuf est decédé dans sa Maison d'habitation & les declarants on signé avec nous le presant acte apres que lecture leur en à été faite.
+> Signé : Dumairie, maire, A Cornand, Chazalet.
+> En marge : « 7 Nivose an 13 Jean Drogue 4 ».
+
+Jean Drogue, maçon et veuf, meurt chez lui à six heures du soir. Son gendre Pierre Chazalet déclare le décès et signe.
+
+Pourquoi il compte : L'acte lui donne 60 ans. Dix ans plus tôt, à la mort de sa femme, il en déclarait 58 : il en avait plutôt 68.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R12, vue 56, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/8a861caf-c4b9-4aaf-99fe-ea268bd9cf86) et avancer jusqu'à la vue 56.
 
 ### 16 pluviôse an XIII (5 février 1805) : Mariage de Pierre Bretouze et de Louise Bastier
 
@@ -2179,6 +2345,34 @@ Doutes : Le prénom est écrit « Baselle » dans l'acte.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, 4 E 349 6, vue 17, page de droite, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/17) et avancer jusqu'à la vue 17.
 
+### 29 novembre 1810 : Naissance de Jean Lombard
+
+Plan-de-Baix. Lecture sûre.
+
+> L'an mil huit cent dix & le trente Novembre Pardevant nous maire officier de L'etat civil de La Commune du plan de baix Canton de crest Nord. département de La drome est Comparu Joseph Lombard majeur cultivateur habitant Sur Le terroir du Plan de baix Lequel nous à présenté un enfant du Sexe Masculin né Le vingt neuf du present à Six heures du matin de lui déclarant & de Jeanne Marie Martin Son épouze auquel il a déclaré Vouloir donner Le prenom de Jean. Lesdittes Présentations & Déclarations faites en presence de Nicolas frezel & Jean Pierre Raillon tous Les deux Majeurs habitans au Plan de baix qui ont Signé avec nous après Lecture faite du present acte.
+> Signé : Joseph Lombard, N. frezel, J P Raillon, Mont-Rond Maire.
+> En marge : « Jean Lombard ».
+
+Jean naît à six heures du matin à Plan-de-Baix. Son père, Joseph Lombard, cultivateur, sait signer. Le maire signe « Mont-Rond », le nom du château de la commune.
+
+Pourquoi il compte : L'acte prouve les parents de Jean.
+
+Source : Archives départementales de la Drôme, Plan-de-Baix, 5 Mi 212/R11, vue 129, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/21gfpwqdxn4t/9b9109a0-dcfd-4831-8fa7-1c9bc07a2c3e) et avancer jusqu'à la vue 129.
+
+### 22 mars 1811 : Naissance d'Henriette Giraud
+
+La Baume-Cornillane. Lecture sûre.
+
+> L'an Septieme De L'empire Le vingte Troisieme jour du Mois de mars a Six heure du matin pardevant nous jean Cornand maire officier de Letat civil de La Commune de La Beaume Cornilliane Canton de Chabeuil departemant De La drome Et comparus Etienne Giraud Cultivateur Domicilié dans Cette Commune Lequel nous a présenté un Enfant du Sexe femenin né Le jour d'hier a Cinq heure du Soir de Lui déclarant & de Josephine Escofier Son Epouse & a Laquelle Il a déclaré vouloir donner Le prenon de Enriette Lesditte declaration & presentation faite En presence de antoine Cornand agé de quarante neuf an Secretaire de Notre Mairie, De felix Saïn agé de vingte quatre an cultivateur tous deux domicilié dans Cette Commune & ont Les temoins Signé avec Moy Le present acte de naissance apres quil Leur En a été fait Lecture Non Le père pour Ne Savoir.
+> Signé : Cornand Maire, A Cornand, félix Sayn.
+> En marge : « 22.me Mars 1811 Enriette Giraud N° 5 ».
+
+Henriette naît à cinq heures du soir à La Baume-Cornillane. Son père Étienne est cultivateur et ne sait pas signer.
+
+Pourquoi il compte : L'acte prouve les parents d'Henriette.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R12, vue 139, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/05055e59-50d3-4a01-830e-2a84332a1832) et avancer jusqu'à la vue 139.
+
 ### 21 juillet 1811 : Naissance de Louise Bretouze
 
 Livron-sur-Drôme. Lecture bonne.
@@ -2223,6 +2417,20 @@ Doutes : Le nom de la mère se lit « Lioux » ou « Liou ». Le mariage de 1836
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 233, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/5d104152-0ba5-4e65-a737-e40644bc0088) et avancer jusqu'à la vue 233.
 
+### 16 mars 1812 : Naissance de Justine Chazalet
+
+La Baume-Cornillane. Lecture sûre.
+
+> L'an huitieme de L'empire dix huit cent douze Le Dixseptieme jour du Mois de Mars a Midy pardevant Nous jean Cornand Maire officier de L'etat civil de La Commune De La Beaume Cornilliane Canton de Chabeuil Departemant De La drome & comparus pierre Chazalet agé de Trante deux an Cultivateur domicilié dans Cette Commune Lequel nous à presenté un Enfant du Sexe feminin De Lui déclarant, & de Madelaine drogue Son Epouse Née Le jour d'hier a Cinq heure du Matin & a Laquelle Il à déclaré vouloir donner Le prenom de Justine Lesditte déclaration & presentation faite En presence de antoine Cornand agé quarante neuf an Secretaire De Notre Mairie, de felix Sain agé de Vingt Sept an Cultivateur Tous deux domicilié dans cette Commune & ont Les temoins Signé avec Nous Le present acte apres quil Leur En à été fait Lecture Non Le pere pour Ne Savoir.
+> Signé : felix Sayn, Chazalet, Cornand Maire, A Cornand.
+> En marge : « 16 Mars 1812 Justine Chazalet N° 2 ».
+
+Justine naît à cinq heures du matin. Son père, Pierre Chazalet, la présente le lendemain au maire.
+
+Pourquoi il compte : L'acte prouve les parents de Justine. Il dit que le père ne sait pas signer, mais « Chazalet » figure au bas de la page.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R12, vue 152, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/beafbbc6-aa7f-4b55-ac58-7a071d9dfb66) et avancer jusqu'à la vue 152.
+
 ### 2 décembre 1813 : Naissance de Marie Bretouze
 
 Livron-sur-Drôme. Lecture bonne.
@@ -2256,6 +2464,22 @@ Doutes : Le père est appelé « Pierre » ici et en 1834, « Jean Pierre » en 
 Source : Archives départementales de la Drôme, Mirmande, 5 Mi 67/R8, vue 77, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h5mcv7pqsbwg/fddc7ebc-ac39-408d-89fa-65643a98320a) et avancer jusqu'à la vue 77.
 
 Suite : Archives départementales de la Drôme, Mirmande, 5 Mi 67/R8, vue 78, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h5mcv7pqsbwg/91c926d8-4dd3-48ce-a475-cc09b2741217) et avancer jusqu'à la vue 78.
+
+### 5 janvier 1816 : Décès de Joseph Lombard
+
+Plan-de-Baix. Lecture sûre.
+
+> L'an Mil huit Cent Seize et Le six Janvier pardevant Nous maire officier de L'état civil de la Commune de plandebaix Canton de Crest Nord Departement de la drome est Comparu, Joseph lombard accompagné de jacques Maillet et françois lynard Majeurs habitans audit Lieu, Lesquels nous ont Déclaré que Joseph lombard père du déclarant est Décédé au plan de baix Le Cinq du présent à dix heures Du soir agé de Cinquante quatre ans. Les Déclarants ont signé avec nous Le présent acte après Lecture faite.
+> Signé : J Lombard, françois Lynard, jacque maillet, Mont-Rond Maire.
+> En marge : « Joseph Lombard ».
+
+Joseph Lombard meurt à dix heures du soir à Plan-de-Baix, à 54 ans. Son fils Joseph déclare le décès et signe.
+
+Pourquoi il compte : Le mariage de son fils Jean, en 1838, donne la même mort : Plan-de-Baix, janvier 1816.
+
+Doutes : Le témoin [Lynard] signe peut-être Eynard.
+
+Source : Archives départementales de la Drôme, Plan-de-Baix, 5 Mi 212/R12, vue 71, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/9vxzfmcs85d2/494a35f2-21ad-4fc2-8d96-1da2488ce9ce) et avancer jusqu'à la vue 71.
 
 ### 16 janvier 1816 : Naissance des jumeaux Pierre et Jean
 
@@ -2403,6 +2627,20 @@ Doutes : 47 ans en 1823 le fait naître vers 1776, comme Jean Pierre né à La V
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 43, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc) et avancer jusqu'à la vue 43.
 
+### 25 juillet 1825 : Décès de Joseph Valentin
+
+La Baume-Cornillane. Lecture sûre.
+
+> Lan Mil huit Cent vingt Cinq, le vingt Sixieme du Mois de Juillet a une heure apres Midi pardevant nous Jean pierre Elie Muret Maire officier de letat Civil de la Commune de la Baume Cornillanne département de la drome Canton & Municipalité de Chabeuil Sont Comparus louis Vallantin, agé, de vingt Cinq ans Cultivateur domicilier dans Cette Commune fils du décédé & Jean pierre Crozat agé de quarante huit ans Cultivateur domicilier dans Cette Commune voisin du defun lesquels nous ont declaré que le jour dhier à Sept heures du Matin Joseph Vallantin agé de quatre vingt ans né à Mirabel Cultivateur domicilier à la Baume Cornillanne fils des défuns antoine Vallentin & d'Elizabeth Sale Epoux de vivante Marie Bouillanne, Est décédé le vingt Cinq de ce présent Mois a Sept heures du Matin En la Maison N° 111. Section A - & les declarant ont Signé avec nous le présent acte de décés apres que lecture leur En a été faite, Epepté ledit louis vallentin quil nous a declaré Etre illiteré.
+> Signé : Crozat, E Muret Maire.
+> En marge : « 26 Juillet Vallentin Joseph Epoux de Marie Bouillanne N° 9 ».
+
+Joseph meurt à 80 ans, à sept heures du matin, dans la maison n° 111, section A. Il était né à Mirabel. Ses parents, morts eux aussi, étaient Antoine Valentin et Élisabeth Sale. Son fils Louis déclare le décès.
+
+Pourquoi il compte : L'acte prouve les parents de Joseph. « Mirabel » est peut-être Mirabel-et-Blacons, dans la Drôme : l'acte ne précise pas.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R14, vue 43, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/l4zs291qdjgk/265249ab-85fd-4250-9f3b-5e3f652e33b7) et avancer jusqu'à la vue 43.
+
 ### 17 février 1826 : Mort de François Bretouze, tailleur
 
 La Voulte-sur-Rhône. Lecture bonne.
@@ -2489,6 +2727,22 @@ Doutes : Il aurait 26 ans : Jean Pierre, fils de Pierre, né en 1808, en a 24. C
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 605, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/8c72e84c-0863-4243-9f02-99a564833313) et avancer jusqu'à la vue 605.
 
+### 19 mars 1833 : Louis Valentin épouse Justine Chazalet
+
+La Baume-Cornillane. Lecture bonne.
+
+> Lan Mil huit cent trente trois le dix neuvieme jour du Mois de Mars, dans la Maison Commune a deux heures du Soir pardevant nous jean pierre Elie Muret Maire officier de l'Etat Civil de la Commune de la Baume Cornillanne Canton Et Municipalité de Chabeuil département de la drome Sont Comparus louis Valentin agé de trente deux ans né dans Cette Commune le huit nivose an huit, Maçon domicilié dans Cette Commune, Majeur fils de joseph Valentin décédé dans Cette Commune le vingt [cinq] juillet année Mil huit Cent vingt cinq par nous enregistré Sur les Registres de l'état Civil de Cette Commune, et de vivante Marie Bouillanne propriétaire domiciliée en Cette Commune ici presente et Consentante ; et demoiselle Chazalet Justine, agée de vingt [un ans], née dans Cette Commune le [Sizieme] jour du Mois de Mars année Mil huit cent douze, enregistré Sur les Registres de l'Etat Civil de Cette Commune par nous vérifié. fille Majeure de chazalet pierre et de Magdelaine drogue, propriétaires Cultivateurs domiciliés en Cette Commune ici present et Consentant ; lesquels nous ont Requis de proceder a la Célébration du Mariage projeté entre eux et dont les publications ont été faites devant la principale porte de notre Maison Commune, Savoir la premiere le trois du present Mois de Mars a dix heures du Matin et la Seconde le dix du Même Mois de Mars aussi a dix heures du Matin, aucune opposition audit Mariage ne nous ayant été Signifiée, fesant droit a leur Réquisition, apres avoir donné lecture de toutes les pieces ci dessus Mentionnées, et du Chapitre Six [du] titre du Code Civil intitulé du Mariage avons demandé au futur epoux et a la future epouse S'ils veulent Se prendre pour Mari et pour femme ; Chacun d'eux ayant répondu Séparément et affirmativement, déclarons au nom de la loi, que louis Valentin et la demoiselle Justine Chazalet, Sont unis par le Mariage. de quoi avons dressé acte en presence de Sieurs jean jugé adjoint a cette Mairie agé de vingt Sept ans, de jean pierre Berenger Cousin Germain de la future epouse agé de vingt trois ans, de jean pierre Mesquion [instituteur] agé de Cinquante quatre ans et de Maurice faure agé de trente deux ans tous les quatre propriétaires domiciliés dans cette Commune, lesquels apres qu'il leur en a été donné lecture l'ont Signé avec nous, non le futur epoux ni la Mère du futur epoux ni celle de la future epouse qui nous ont déclaré etre illitérés, lesdits temoins ont été Choisis par les parties Contractantes. Cinq renvois approuvés.
+> Signé : J Jugé, J P Beranger, Chazalet, Justine Chazalet, [Cornand], [Mesquiond], m faure, Beranger, E Muret Maire
+> En marge : 1833. 19me Mars. Valentin louis et Chazalet justine. N° 1re
+
+Louis est maçon et a 33 ans. Justine a 21 ans. Tous deux sont nés au village. Louis ne sait pas signer ; Justine signe, comme son père.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux. En 1862, l'officier écrira que Justine ne sait pas signer.
+
+Doutes : Le jour de naissance de Justine : « Sizieme », sixième ou seizième. Son acte de naissance dit le 16. Quelques mots en bout de ligne.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R15, vue 8, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/r31q26vjxs70/87f6a84b-6d9e-4619-ae81-10e4b7f98514) et avancer jusqu'à la vue 8.
+
 ### 14 mars 1834 : Marie Bretouze meurt à Giton, à 21 ans
 
 Livron-sur-Drôme. Lecture bonne.
@@ -2525,6 +2779,19 @@ Doutes : Il dit Joseph né le 31 juillet 1814 : c'est la date de l'acte de naiss
 Source : Archives départementales de la Drôme, Mirmande, 5 Mi 67/R10, vue 62, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/l5k8tfpr7jvq/85d25c77-b75e-451c-a549-dd2f5e02272d) et avancer jusqu'à la vue 62.
 
 Suite : Archives départementales de la Drôme, Mirmande, 5 Mi 67/R10, vue 62, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/l5k8tfpr7jvq/85d25c77-b75e-451c-a549-dd2f5e02272d) et avancer jusqu'à la vue 62.
+
+### 10 décembre 1834 : Décès de Jeanne Marie Martin
+
+Plan-de-Baix. Lecture sûre.
+
+> L'an mil huit cent trente quatre, le dixième jour du mois de décembre, à quatre heures de l'après-midi, par devant nous maire, officier de l'Etat civil de la commune de Plan de baix, canton de Crest-nord, département de la Drôme, sont comparus Jean Pierre Lombard, âgé de trente trois ans, cultivateur, domicilié à la Blache, hameau de cette commune, et Louis Martin son cousin, âgé de trente huit ans, cultivateur, domicilié dans cette commune, lesquels nous ont déclaré que aujourd'hui, à dix heures du matin, Jeanne Marie Martin, âgée de soixante ans, cultivatrice et domiciliée audit hameau de la Blache, mère dudit Lombard, est décédée dans son domicile, et avons signé le présent acte de décès, après lecture faite, non les déclarans étant illitérés. Le Maire Vieux.
+> En marge : « N° 11 Martin Jeanne Marie décédée le 10 décembre âgée de 60 ans ».
+
+Jeanne Marie meurt chez elle, au hameau de la Blache, à 60 ans. Son fils Jean Pierre et un cousin, Louis Martin, déclarent le décès.
+
+Pourquoi il compte : Le mariage de son fils Jean, en 1838, donne la même date.
+
+Source : Archives départementales de la Drôme, Plan-de-Baix, 5 Mi 212/R14, vue 30, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/80fgzmh3lpnc/f415c599-71ad-40a8-a959-fcdafc52c123) et avancer jusqu'à la vue 30.
 
 ### 15 février 1836 : Naissance de Jean François Bretouze, à Pommeau
 
@@ -2574,6 +2841,22 @@ Doutes : Le nom de la mère de Jeanne Favet, [Liou], et les deux domaines, [Gito
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 226, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/7bc35d49-223a-44e6-a5ab-a5f8d28f2016) et avancer jusqu'à la vue 226.
 
+### 28 juin 1838 : Jean Lombard épouse Henriette Giraud
+
+Montmeyran. Lecture bonne.
+
+> L'an mil huit cent trente huit et le vingt huit Juin à six heures du soir, Pardevant nous Moyse Thibaud Maire remplissant les fonctions d'officier de l'état civil de la commune de Montmeyrant, canton de Chabeuil, arrondissement de Valence, département de la Drome, sont comparus en la mairie le sieur Jean Lombard, tisseur de toile, âgé de vingt huit ans, domicilié et habitant sur la commune d'Upie, canton de Chabeuil, né au Plan de Baix, canton de Crest Nord, le trente novembre, mil huit cent dix, ainsi qu'il est constaté par un extrait des registres de l'état civil de ladite commune du Plan de Baix, fils majeur et légitime, à feu Joseph Lombard, décédé au Plan de Baix le [mot surchargé] Janvier, mil huit cent seize, et à Jeanne Marie Martin, décédée aussi au Plan de Baix le dix décembre, mil huit cent trente quatre, ainsi que ces deux décès sont constatés par deux extraits des registres de l'état civil de la commune du Plan de Baix d'une part, et d'autre part, demoiselle Henriette Giraud, agée de vingt sept ans née à la Beaume Cornillanne canton de Chabeuil, le vingt deux mars, mil huit cent onze, ainsi qu'il est constaté par un extrait des registres de l'état civil de la dite commune de la Beaume Cornillanne, fille majeure et légitime à sieur Ettienne Giraud, et à Joséphine Escoffier, propriétaires, cultivateurs, domiciliés et habitans avec leur dite fille au Mourayé, commune de Montmeyrant, ici présens et consentant au présent mariage de leur dite fille. Les formalités cidessus étant remplies les futurs époux nous ont requis de procéder à la célébration du présent mariage projeté entr'eux, et dont les publications ont été faites, affichées et posées à la principale porte d'entrée de la maison commune de Montmeyrant, les dimanches, dix, et dix sept de ce présent mois de juin, à dix heures du matin, les publications du présent ayant été faites, et affichées aussi à la principale porte d'entrée de la maison commune d'Upie les dimanches dix sept et vingt quatre de ce présent mois de juin, à dix heures du matin, ainsi qu'il résulte des certificats de publications, délivrés par les Maires desdits Upie et Montmeyrant, aucune opposition n'ayant été signiffiée au présent mariage, toutes les pièces cidessus mentionnées y étant annexées, et faisant droit à la réquisition desdits futurs époux, après avoir donné lecture des pièces et du chapitre six du titre du code civil, intitulé du mariage, depuis l'article deux cent douze à celui deux cent vingt six dudit chapitre, avons demandé au futur époux et à la future épouse s'ils veulent se prendre pour mari et pour femme, chacun d'eux ayant répondu séparément et affirmativement, déclarons au nom de la loi que Jean Lombard et demoiselle Henriette Giraud, futurs époux, sont unis par le présent mariage, de tout quoi, nous avons dressé le présent acte en présence des sieurs, Joseph Lombard, agé de quarante un ans, [tireur] de long, domicilié à Beaufort canton de Crest Nord, frère du futur, premier témoin, Coupier Louis, agé de quarante sept ans, marchand en draperie, second témoin, Reinaud Victor, cordonnier, âgé de vingt trois ans, troisième témoin, et Romieux Jean fils cordonnier agé de vingt deux ans, quatrième témoin, les trois derniers témoins domiciliés et habitans à Montmeyrant, non parens des futurs, et choisis par eux, lesquels témoins après avoir donné lecture du présent acte de mariage, l'ont signé avec nous officier de l'état civil, non les futurs, ni les père et mère de la future pour ne savoir le faire, ainsi qu'ils l'ont déclaré de ce enquis. [Cinq] renvois approuvés et approuvé aussi deux ratures.
+> Signé : Coupier, Victor Reynaud, Lombard, Romieux Jean, M Thibaud Maire.
+> En marge : « N° 17. Jean Lombard et Henriette Giraud ».
+
+Jean, tisseur de toile, a 27 ans. Il est né à Plan-de-Baix, où ses parents sont morts, et il vit à Upie. Henriette a 27 ans et vit avec ses parents au Mourayé, à Montmeyran. Le frère de Jean, Joseph, vient de Beaufort.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux et donne leurs lieux de naissance.
+
+Doutes : Le jour de la mort de Joseph Lombard, surchargé. Le métier du frère : [tireur] de long.
+
+Source : Archives départementales de la Drôme, Montmeyran, undefined, vue 220, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j/6522a2ab-9811-44b2-8316-85d986723ff9) et avancer jusqu'à la vue 220.
+
 ### 11 août 1838 : Naissance de Jeanne Marie Louise Bretouze, à Giton
 
 Livron-sur-Drôme. Lecture sûre.
@@ -2589,6 +2872,20 @@ Pourquoi il compte : L'aînée connue naît à Giton, deux ans après la mort du
 Doutes : L'acte appelle le père Pierre, et non Jean Pierre.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 316, page de gauche, 3e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/05423d56-a29c-4ba7-bef8-cd2f45a01c83) et avancer jusqu'à la vue 316.
+
+### 15 février 1839 : Naissance de Jean Pierre Lombard
+
+Montmeyran. Lecture sûre.
+
+> L'an mil huit cent trente neuf et le seize février à trois [heures] du soir, pardevant nous Moïse Thibaud, maire officier de l'état civil de la Commune de Montmeyran, canton de Chabeuil, arrondissement de Valence, Drôme, est comparu en mairie le sieur Lombard Jean, cultivateur, âgé de vingt neuf ans habitant et domicilié au dit Montmeyrant, quartier des Mourayes, lequel nous a présenté un enfant du sexe masculin qu'il nous a déclaré être né le jour d'hier quinze du courant, a onze heures du soir en sa maison d'habitation de lui déclarant et de Henriette Giraud son épouse âgée de vingt huit ans ; auquel il a donné les prénoms de Jean Pierre. Les dites présentation et déclaration faites en presence du sr Reynaud george, propriétaire, âgé de quarante deux ans, et du sr Francois Reynaud propriétaire, marchand âgé de trente six ans, tous deux habitans et domiciliés au dit Montmeyran. Après qu'il a été fait lecture du présent acte de naissance au déclarant et aux témoins, ces derniers l'ont signé avec nous officier de l'état civil, non le déclarant pour ne le savoir.
+> Signé : reynaud george, reynaud françoi, M Thibaud maire.
+> En marge : « N° 11. Jean Pierre Lombard fils à Lombard Jean et à Henriette Giraud ».
+
+Jean Pierre naît à onze heures du soir, dans la maison de ses parents, au quartier des Mourayes, à Montmeyran.
+
+Pourquoi il compte : L'acte confirme ses parents et sa date de naissance.
+
+Source : Archives départementales de la Drôme, Montmeyran, undefined, vue 246, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j/c0e691f1-6c08-4b28-a906-31697a19834e) et avancer jusqu'à la vue 246.
 
 ### 22 août 1841 : Naissance de Jean Pierre Arthaud
 
@@ -2639,6 +2936,20 @@ Doutes : Nom de la mère : « planiat », comme en 1873. L'acte de décès d'Eug
 
 Source : Archives départementales de l'Ardèche, Saint-Julien-Boutières, NC 17036, vue 8, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta2a90582bd5bce387/daogrp/0/8) et avancer jusqu'à la vue 8.
 
+### 16 janvier 1843 : Décès de Madeleine Drogue
+
+La Baume-Cornillane. Lecture sûre.
+
+> L'an Mil huit cent quarante trois et le dix Septième jour du Mois de janvier a Cinq heures du Soir, pardevant nous jean pierre Elie Muret maire officier de l'état civil de la Commune de la Baume Cornillanne, Canton de Chabeuil département de la drome, sont comparus En la Mairie Sieurs, pierre Chazalet agé de Soixante deux ans epoux de la décédée ci après nommée et jean pierre Crozat agé de trente trois ans, propriétaires Cultivateurs domiciliés dans Cette Commune, lesquels nous ont declaré que le jour d'hier a Minuit, Magdelaine drogues, agée de Soixante trois ans, Ménagere, née et decédée dans cette Commune, Epouse dudit Sr pierre Chazalet, fille des défunts jean drogues et de lucresse Serpielle, y est décédée le jour d'hier à Minuit en la Maison N° 208 Section C. et après nous être assuré dudit décès les declarants ont Signé avec nous le present acte de décès après que lecture leur en a été faite.
+> Signé : Chazalet, Crozat, E Muret Maire.
+> En marge : « 17 janvier drogues Magdelaine Epouse de Chazalet pierre N° 1.re ».
+
+Madeleine meurt à minuit, à 63 ans, dans la maison n° 208, section C. Son mari Pierre Chazalet déclare le décès et signe.
+
+Pourquoi il compte : L'acte confirme ses parents.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 2 Mi 703/R1, vue 38, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/cd139ffd-c783-48e4-87df-33449ebfaa79) et avancer jusqu'à la vue 38.
+
 ### 10 février 1843 : Naissance de Jeanne Victoire Bretouze, à Giton
 
 Livron-sur-Drôme. Lecture sûre.
@@ -2654,6 +2965,22 @@ Pourquoi il compte : Ici l'enfant s'appelle Victorine. À son mariage, en 1867, 
 Doutes : Prénom : Victorine ici, Victoire au mariage de 1867.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R15, vue 9, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/3cfe3c52-7938-4fbd-a392-f456e3999ed2) et avancer jusqu'à la vue 9.
+
+### 16 mars 1843 : Naissance de Justine Valentin
+
+La Baume-Cornillane. Lecture sûre.
+
+> L'an Mil huit cent quarante trois et le dix Septième jour du Mois de Mars a huit heures du [matin, surchargé] pardevant nous jean pierre Elie Muret, Maire officier de l'Etat Civil de la Commune de la Baume Cornillanne Canton de Chabeuil département de la drome, est Comparu En la Mairie Sieur louis Valentin, agé de quarante trois ans, Maçon, habitant Cette Commune, lequel nous a présenté un Enfant du Sexe feminin, qu'il a declaré Etre né hier a huit heures du Soir En la Maison N° 111 Section A [de lui appartenant, renvoi] et de Son epouse justine Chazalet, agée de trente deux ans, auquel il donne le prenom de justine, lesdites présentation et declaration faites En présence des Sieurs, jean pierre Crozat agé de trente trois ans et de pierre paul leygat agé de vingt huit ans propriétaires Cultivateurs domiciliés audit lieu, et après qu'il a été fait au declarant et aux temoins lecture du present acte de naissance l'ont Signé avec nous, hormis valentin père de l'enfant qu'il a declaré Etre illitere. De lui appartenant, Renvois approuvé.
+> Signé : P. P. Leygat, Crozat, E Muret Maire.
+> En marge : « 17 Mars Valentin justine N° 4 ».
+
+Justine naît à huit heures du soir dans la maison n° 111, section A, qui appartient à son père Louis, maçon. Son grand-père Joseph Valentin y est mort en 1825.
+
+Pourquoi il compte : L'acte confirme ses parents et sa date de naissance.
+
+Doutes : L'heure de la déclaration, surchargée.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 2 Mi 703/R1, vue 30, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/50469fc1-b88c-458b-89e5-494024f1161d) et avancer jusqu'à la vue 30.
 
 ### 21 septembre 1843 : Pierre Bretouze épouse Marie Baux, à Ambonil
 
@@ -2762,6 +3089,20 @@ Joseph Mazard naît à huit heures du matin, au quartier « des Moniers », à M
 Pourquoi il compte : Les Monniers sont toujours un lieu-dit de Montoison, au sud du bourg.
 
 Source : Archives départementales de la Drôme, Montoison, 2 Mi 919/R1, vue 191, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/0ca4e444-4f59-44df-8781-316da1ea731f) et avancer jusqu'à la vue 191.
+
+### 6 avril 1852 : Décès de Marie Bouillanne
+
+La Baume-Cornillane. Lecture sûre.
+
+> L'an mil huit cent cinquante-deux, le six du mois d'avril, à six heures du soir, par-devant nous, Jean-Pierre-Elie Muret, maire, Officier de l'Etat-civil de la commune de la Baume-Cornillanne, canton de Chabeuil, arrondissement de Valence (Drôme), sont comparus, à la mairie, le sieur Valantin, Louis, propriétaire-cultivateur, âgé de cinquante-deux ans, fils de la décédée ci-dessous désignée, domicilié avec elle, et le sieur Cornand, Eliel, instituteur public et secrétaire de la mairie, âgé de trente ans, ni parent ni voisin de la décédée, l'un et l'autre domiciliés en cette commune, lesquels nous ont déclaré que aujourd'hui, à deux heures du soir, Bouilhanne, Marie, ménagère, âgée de quatre-vingt-douze ans, née et domiciliée en cette commune, veuve de Valantin Joseph, fille de feu Bouilhanne Jean-Pierre et de défunte Anne Reynier, est décédée au quartier des Garis, en la maison N° 130 Section A. Et après nous être assuré du décès, nous en avons dressé le présent acte que le sieur Cornand Eliel a signé avec nous, après que lecture leur en a été faite, non le premier déclarant qui a déclaré ne le savoir.
+> Signé : E. Cornand, Le Maire E Muret.
+> En marge : « 6 Avril Bouilhanne, Marie veuve de Valantin, Joseph N° 1er ».
+
+Marie meurt à 92 ans au quartier des Garis, où elle vit avec son fils Louis. Elle était née à La Baume-Cornillane.
+
+Pourquoi il compte : L'acte prouve ses parents, Jean Pierre Bouilhanne et Anne Reynier.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 2 Mi 703/R1, vue 144, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/387215df-48d7-474f-99f7-8877e4327d94) et avancer jusqu'à la vue 144.
 
 ### 19 août 1852 : Naissance de Casimir Bretouze, à Trinquet, commune de Grane
 
@@ -3724,3 +4065,13 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Livron-sur-Drôme, 2 Mi 878/R3 | 194, 196 | 1880 (naissances de février à avril) |
 | Montoison, 2 Mi 919/R1 | 188-193, 262-266 | 1851, 1854 (naissances, pour les lieux-dits) |
 | Grane, 5 Mi 221/R15 | 295-297, 388-390 | 1850, 1852 (naissances de Nésida et de Casimir) |
+| La Baume-Cornillane, 1 Mi 1241/R1 | 48-70, 92-99, 114-122, 149-157 | 1794, an VI-an X (naissances de l'an VIII, divorce de l'an VI, décès) |
+| La Baume-Cornillane, 5 Mi 25/R12 | 15-33, 55, 56, 138, 139, 147-154 | an XII-1812 (mariage de l'an XII, décès de l'an XIII, naissances de 1811 et 1812) |
+| La Baume-Cornillane, 5 Mi 25/R14 | 28-43 | 1825 (décès de 1825) |
+| La Baume-Cornillane, 5 Mi 25/R15 | 8 | 1833 (mariages de 1833) |
+| La Baume-Cornillane, 2 Mi 703/R1 | 14-39, 68-73, 144, 145 | 1842-1852 (naissance et décès de 1843, décès de 1852) |
+| La Baume-Cornillane, 5 Mi 25/R8 | 1-8, 33-40 | 1778-1779 (registre du pasteur Marcel, juin et juillet 1779) |
+| Montmeyran, undefined | 218-229, 245-247 | 1838-1839 (mariage n° 17 de 1838, naissance n° 11 de 1839) |
+| Plan-de-Baix, 5 Mi 212/R11 | 126-165 (une sur trois) | 1810 (naissances de 1810) |
+| Plan-de-Baix, 5 Mi 212/R12 | 60-90 (une sur quatre), 71, 73 | 1816 (décès de 1816) |
+| Plan-de-Baix, 5 Mi 212/R14 | 24-40 | 1834 (décès de 1834) |

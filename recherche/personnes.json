@@ -2596,10 +2596,11 @@
       "sexe": "M",
       "naissance": "15 février 1839, Montmeyran",
       "deces": "21 septembre 1898, La Baume-Cornillane",
-      "lieux": ["Montmeyran", "La Baume-Cornillane, quartier des Perrots"],
+      "lieux": ["Montmeyran, quartier des Mourayes", "La Baume-Cornillane, quartier des Perrots"],
       "variantes": [],
       "note": null,
       "actes": [
+        "naissance-1839-jean-pierre-lombard",
         "mariage-1862-lombard-valentin",
         "naissance-1877-lydie-lombard",
         "mariage-1898-charras-lombard",
@@ -2618,6 +2619,7 @@
       "variantes": ["Valantin"],
       "note": null,
       "actes": [
+        "naissance-1843-justine-valentin",
         "mariage-1862-lombard-valentin",
         "naissance-1877-lydie-lombard",
         "mariage-1898-charras-lombard",
@@ -2630,48 +2632,299 @@
       "prenom": "Jean",
       "nom": "Lombard",
       "sexe": "M",
-      "naissance": null,
+      "naissance": "29 novembre 1810, Plan-de-Baix",
       "deces": "avant septembre 1898, Montmeyran",
-      "lieux": ["Montmeyran"],
+      "lieux": ["Plan-de-Baix", "Upie", "Montmeyran, quartier des Mourayes"],
       "variantes": [],
       "note": null,
-      "actes": ["mariage-1862-lombard-valentin", "deces-1898-jean-pierre-lombard"]
+      "actes": [
+        "naissance-1810-jean-lombard",
+        "mariage-1838-lombard-giraud",
+        "naissance-1839-jean-pierre-lombard",
+        "mariage-1862-lombard-valentin",
+        "deces-1898-jean-pierre-lombard"
+      ]
     },
     {
       "id": "giraud-henriette",
       "prenom": "Henriette",
       "nom": "Giraud",
       "sexe": "F",
-      "naissance": null,
+      "naissance": "22 mars 1811, La Baume-Cornillane",
       "deces": "avant septembre 1898, Montmeyran",
-      "lieux": ["Montmeyran"],
+      "lieux": ["La Baume-Cornillane", "Montmeyran, quartier des Mourayes"],
       "variantes": [],
       "note": null,
-      "actes": ["mariage-1862-lombard-valentin", "deces-1898-jean-pierre-lombard"]
+      "actes": [
+        "naissance-1811-henriette-giraud",
+        "mariage-1838-lombard-giraud",
+        "naissance-1839-jean-pierre-lombard",
+        "mariage-1862-lombard-valentin",
+        "deces-1898-jean-pierre-lombard"
+      ]
     },
     {
       "id": "valentin-louis",
       "prenom": "Louis",
       "nom": "Valentin",
       "sexe": "M",
-      "naissance": null,
+      "naissance": "29 décembre 1799, La Baume-Cornillane",
       "deces": "avant mars 1913",
-      "lieux": ["La Baume-Cornillane"],
+      "lieux": ["La Baume-Cornillane, maison n° 111, section A, puis quartier des Garis"],
       "variantes": [],
       "note": null,
-      "actes": ["mariage-1862-lombard-valentin", "deces-1913-justine-valentin"]
+      "actes": [
+        "naissance-1799-louis-valentin",
+        "deces-1825-joseph-valentin",
+        "mariage-1833-valentin-chazalet",
+        "naissance-1843-justine-valentin",
+        "deces-1852-marie-bouillanne",
+        "mariage-1862-lombard-valentin",
+        "deces-1913-justine-valentin"
+      ]
     },
     {
       "id": "chazalet-justine",
       "prenom": "Justine",
       "nom": "Chazalet",
       "sexe": "F",
-      "naissance": null,
+      "naissance": "16 mars 1812, La Baume-Cornillane",
       "deces": "avant mars 1913",
       "lieux": ["La Baume-Cornillane"],
       "variantes": [],
       "note": null,
-      "actes": ["mariage-1862-lombard-valentin", "deces-1913-justine-valentin"]
+      "actes": [
+        "naissance-1812-justine-chazalet",
+        "mariage-1833-valentin-chazalet",
+        "naissance-1843-justine-valentin",
+        "mariage-1862-lombard-valentin",
+        "deces-1913-justine-valentin"
+      ]
+    },
+    {
+      "id": "valentin-joseph-1745",
+      "prenom": "Joseph",
+      "nom": "Valentin",
+      "sexe": "M",
+      "naissance": "vers 1745, Mirabel",
+      "deces": "25 juillet 1825, La Baume-Cornillane",
+      "lieux": ["Mirabel", "La Baume-Cornillane, maison n° 111, section A"],
+      "variantes": ["Valantin", "Vallantin", "Vallentin", "Valantaien"],
+      "note": null,
+      "actes": [
+        "naissance-1799-louis-valentin",
+        "deces-1825-joseph-valentin",
+        "mariage-1833-valentin-chazalet",
+        "deces-1852-marie-bouillanne"
+      ]
+    },
+    {
+      "id": "bouillanne-marie-1760",
+      "prenom": "Marie",
+      "nom": "Bouillanne",
+      "sexe": "F",
+      "naissance": "vers 1760, La Baume-Cornillane",
+      "deces": "6 avril 1852, La Baume-Cornillane",
+      "lieux": ["La Baume-Cornillane, quartier des Garis"],
+      "variantes": ["Bouilhanne", "Boulliane", "de Boulliane"],
+      "note": "Lien avec les Bouillane nobles de Quint : non prouvé.",
+      "actes": [
+        "naissance-1799-louis-valentin",
+        "deces-1825-joseph-valentin",
+        "mariage-1833-valentin-chazalet",
+        "deces-1852-marie-bouillanne"
+      ]
+    },
+    {
+      "id": "valentin-antoine",
+      "prenom": "Antoine",
+      "nom": "Valentin",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant juillet 1825",
+      "lieux": [],
+      "variantes": ["Vallentin"],
+      "note": null,
+      "actes": ["deces-1825-joseph-valentin"]
+    },
+    {
+      "id": "sale-elisabeth",
+      "prenom": "Élisabeth",
+      "nom": "Sale",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant juillet 1825",
+      "lieux": [],
+      "variantes": [],
+      "note": null,
+      "actes": ["deces-1825-joseph-valentin"]
+    },
+    {
+      "id": "boulliane-jean-pierre",
+      "prenom": "Jean Pierre",
+      "nom": "de Boulliane",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "après novembre 1799",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["de Boulliane", "De Bollane", "Bouilhanne", "Boulhiane"],
+      "note": "Un « pierre boulhiane » de 80 ans meurt le 22 novembre 1800 à La Baume-Cornillane, déclaré par sa belle-fille Jeanne Mounier : sans doute lui, non prouvé.",
+      "actes": ["mariage-1779-boulliane-berard", "deces-1799-pierre-de-boulliane", "deces-1852-marie-bouillanne"]
+    },
+    {
+      "id": "reynier-anne",
+      "prenom": "Anne",
+      "nom": "Reynier",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant novembre 1799",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Renier"],
+      "note": null,
+      "actes": ["mariage-1779-boulliane-berard", "deces-1799-pierre-de-boulliane", "deces-1852-marie-bouillanne"]
+    },
+    {
+      "id": "chazalet-pierre-1778",
+      "prenom": "Pierre",
+      "nom": "Chazalet",
+      "sexe": "M",
+      "naissance": "8 avril 1778, La Baume-Cornillane",
+      "deces": "après janvier 1843",
+      "lieux": ["La Baume-Cornillane, maison n° 208, section C"],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "mariage-1803-chazalet-drogue",
+        "deces-1804-jean-drogue",
+        "naissance-1812-justine-chazalet",
+        "mariage-1833-valentin-chazalet",
+        "deces-1843-madeleine-drogue"
+      ]
+    },
+    {
+      "id": "drogue-madeleine-1779",
+      "prenom": "Marie Madeleine",
+      "nom": "Drogue",
+      "sexe": "F",
+      "naissance": "21 juillet 1779, La Baume-Cornillane",
+      "deces": "16 janvier 1843, La Baume-Cornillane",
+      "lieux": ["La Baume-Cornillane, maison n° 208, section C"],
+      "variantes": ["drogues"],
+      "note": null,
+      "actes": [
+        "bapteme-1779-madeleine-drogue",
+        "mariage-1803-chazalet-drogue",
+        "naissance-1812-justine-chazalet",
+        "mariage-1833-valentin-chazalet",
+        "deces-1843-madeleine-drogue"
+      ]
+    },
+    {
+      "id": "chazalet-jean",
+      "prenom": "Jean",
+      "nom": "Chazalet",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant novembre 1803",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1803-chazalet-drogue"]
+    },
+    {
+      "id": "cheyssiere-marguerite",
+      "prenom": "Marguerite",
+      "nom": "Cheyssière",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant novembre 1803",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Chessiere", "Cheissiere"],
+      "note": "La table donne une Marguerite Chessière morte à La Baume-Cornillane le 9 pluviôse an V : acte à lire.",
+      "actes": ["mariage-1803-chazalet-drogue"]
+    },
+    {
+      "id": "drogue-jean-david",
+      "prenom": "Jean David",
+      "nom": "Drogue",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "28 décembre 1804, La Baume-Cornillane",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Jean Drogue"],
+      "note": null,
+      "actes": [
+        "bapteme-1779-madeleine-drogue",
+        "deces-1794-lucrece-serpeille",
+        "mariage-1803-chazalet-drogue",
+        "deces-1804-jean-drogue",
+        "deces-1843-madeleine-drogue"
+      ]
+    },
+    {
+      "id": "serpeille-lucrece",
+      "prenom": "Lucrèce",
+      "nom": "Serpeille",
+      "sexe": "F",
+      "naissance": "vers 1741",
+      "deces": "26 février 1794, La Baume-Cornillane",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Cerpeille", "Serpielle", "Cherpeillie", "Cherpaillie"],
+      "note": null,
+      "actes": [
+        "bapteme-1779-madeleine-drogue",
+        "deces-1794-lucrece-serpeille",
+        "mariage-1803-chazalet-drogue",
+        "deces-1843-madeleine-drogue"
+      ]
+    },
+    {
+      "id": "lombard-joseph-1762",
+      "prenom": "Joseph",
+      "nom": "Lombard",
+      "sexe": "M",
+      "naissance": "vers 1762",
+      "deces": "5 janvier 1816, Plan-de-Baix",
+      "lieux": ["Plan-de-Baix"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1810-jean-lombard", "deces-1816-joseph-lombard", "mariage-1838-lombard-giraud"]
+    },
+    {
+      "id": "martin-jeanne-marie-1774",
+      "prenom": "Jeanne Marie",
+      "nom": "Martin",
+      "sexe": "F",
+      "naissance": "vers 1774",
+      "deces": "10 décembre 1834, Plan-de-Baix",
+      "lieux": ["Plan-de-Baix, hameau de la Blache"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1810-jean-lombard", "deces-1834-jeanne-marie-martin", "mariage-1838-lombard-giraud"]
+    },
+    {
+      "id": "giraud-etienne",
+      "prenom": "Étienne",
+      "nom": "Giraud",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "après juin 1838",
+      "lieux": ["La Baume-Cornillane", "Montmeyran, les Mourayes"],
+      "variantes": [],
+      "note": "Un Étienne Giraud de 35 ans divorce de Madeleine Amblard à La Baume-Cornillane en 1798. Même homme : non prouvé. La table donne un Étienne Giraud mort dans la commune le 23 thermidor an VII.",
+      "actes": ["naissance-1811-henriette-giraud", "mariage-1838-lombard-giraud"]
+    },
+    {
+      "id": "escoffier-josephine",
+      "prenom": "Joséphine",
+      "nom": "Escoffier",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "après juin 1838",
+      "lieux": ["La Baume-Cornillane", "Montmeyran, les Mourayes"],
+      "variantes": ["Escofier"],
+      "note": null,
+      "actes": ["naissance-1811-henriette-giraud", "mariage-1838-lombard-giraud"]
     }
   ]
 }
