@@ -149,7 +149,13 @@
 2 SURN Courbier
 1 SEX M
 1 REFN joseph-courbier
+1 BIRT
+2 DATE 30 JUL 1814
+2 PLAC Mirmande, Drôme, Auvergne-Rhône-Alpes, France
+1 OCCU Moulinier en soie
+1 OCCU Cultivateur
 1 OCCU Propriétaire
+1 FAMC @F23@
 1 FAMS @F6@
 0 @I12@ INDI
 1 NAME Marie /Moulin/
@@ -157,6 +163,14 @@
 2 SURN Moulin
 1 SEX F
 1 REFN marie-moulin
+1 BIRT
+2 DATE 24 AUG 1813
+2 PLAC Saint-Julien-en-Saint-Alban, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7544
+4 LONG E4.6974
+1 OCCU Ouvrière en soie
+1 FAMC @F24@
 1 FAMS @F6@
 0 @I13@ INDI
 1 NAME Pierre /Bretouze/
@@ -559,6 +573,85 @@
 1 SEX F
 1 REFN marguerite-gautier
 1 FAMS @F22@
+0 @I45@ INDI
+1 NAME Jean Pierre /Courbier/
+2 GIVN Jean Pierre
+2 SURN Courbier
+1 SEX M
+1 REFN jean-pierre-courbier-1783
+1 BIRT
+2 DATE 7 SEP 1783
+2 PLAC Mirmande, Drôme, Auvergne-Rhône-Alpes, France
+1 OCCU Cultivateur
+1 FAMC @F25@
+1 FAMS @F23@
+0 @I46@ INDI
+1 NAME Marie /Robin/
+2 GIVN Marie
+2 SURN Robin
+1 SEX F
+1 REFN marie-robin
+1 BIRT
+2 DATE BET 1783 AND 1786
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F26@
+1 FAMS @F23@
+0 @I47@ INDI
+1 NAME François /Moulin/
+2 GIVN François
+2 SURN Moulin
+1 SEX M
+1 REFN francois-moulin-d1831
+1 DEAT
+2 DATE 11 MAY 1831
+2 PLAC Rompon, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7621
+4 LONG E4.7218
+1 FAMS @F24@
+0 @I48@ INDI
+1 NAME Élisabeth /Pralon/
+2 GIVN Élisabeth
+2 SURN Pralon
+1 SEX F
+1 REFN elisabeth-pralon-d1825
+1 DEAT
+2 DATE 9 NOV 1825
+2 PLAC Saint-Julien-en-Saint-Alban, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7544
+4 LONG E4.6974
+1 FAMS @F24@
+0 @I49@ INDI
+1 NAME Jean /Courbier/
+2 GIVN Jean
+2 SURN Courbier
+1 SEX M
+1 REFN jean-courbier
+1 OCCU Cultivateur
+1 FAMS @F25@
+0 @I50@ INDI
+1 NAME Marie /Vallet/
+2 GIVN Marie
+2 SURN Vallet
+1 SEX F
+1 REFN marie-vallet
+1 FAMS @F25@
+0 @I51@ INDI
+1 NAME Pierre /Robin/
+2 GIVN Pierre
+2 SURN Robin
+1 SEX M
+1 REFN pierre-robin
+1 OCCU Serrurier
+1 FAMS @F26@
+0 @I52@ INDI
+1 NAME Louise /Morel/
+2 GIVN Louise
+2 SURN Morel
+1 SEX F
+1 REFN louise-morel
+1 FAMS @F26@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -600,6 +693,9 @@
 1 HUSB @I11@
 1 WIFE @I12@
 1 CHIL @I6@
+1 MARR
+2 DATE 21 MAY 1834
+2 PLAC Mirmande, Drôme, Auvergne-Rhône-Alpes, France
 0 @F7@ FAM
 1 HUSB @I13@
 1 WIFE @I14@
@@ -697,4 +793,23 @@
 1 HUSB @I43@
 1 WIFE @I44@
 1 CHIL @I40@
+0 @F23@ FAM
+1 HUSB @I45@
+1 WIFE @I46@
+1 CHIL @I11@
+1 MARR
+2 DATE 14 SEP 1806
+2 PLAC Mirmande, Drôme, Auvergne-Rhône-Alpes, France
+0 @F24@ FAM
+1 HUSB @I47@
+1 WIFE @I48@
+1 CHIL @I12@
+0 @F25@ FAM
+1 HUSB @I49@
+1 WIFE @I50@
+1 CHIL @I45@
+0 @F26@ FAM
+1 HUSB @I51@
+1 WIFE @I52@
+1 CHIL @I46@
 0 TRLR

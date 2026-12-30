@@ -295,6 +295,62 @@
       "cote": "3 P 3417 (section A, les Îles)",
       "lien": "https://archives.ladrome.fr/ark:/24626/wvd6zjktsm75",
       "periode_affichee": "25 août 1809 (cadastre napoléonien)"
+    },
+    "mirmande-1741-1784": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "5 Mi 67/R3",
+      "lien": "https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q",
+      "periode_affichee": "1741-1784 (paroisse catholique)"
+    },
+    "mirmande-1802-1812": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "5 Mi 67/R7",
+      "lien": "https://archives.ladrome.fr/ark:/24626/hm2d3s5x6lrq",
+      "periode_affichee": "an XI-1812"
+    },
+    "mirmande-1813-1822": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "5 Mi 67/R8",
+      "lien": "https://archives.ladrome.fr/ark:/24626/h5mcv7pqsbwg",
+      "periode_affichee": "1813-1822"
+    },
+    "mirmande-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "5 Mi 67/R10",
+      "lien": "https://archives.ladrome.fr/ark:/24626/l5k8tfpr7jvq",
+      "periode_affichee": "1833-1842"
+    },
+    "mirmande-1843-1852": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "5 Mi 67/R11",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3c2bkpxrvtlg",
+      "periode_affichee": "1843-1852"
+    },
+    "mirmande-tables-1802-1812": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/sgl5vxjw3tzq",
+      "periode_affichee": "an XI-1812 (table décennale)"
+    },
+    "mirmande-tables-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/1d0htvsz65fb",
+      "periode_affichee": "1833-1842 (table décennale)"
+    },
+    "mirmande-tables-1843-1852": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Mirmande",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/6mzpj49wqkrg",
+      "periode_affichee": "1843-1852 (table décennale)"
     }
   }
 }

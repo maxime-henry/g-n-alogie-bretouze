@@ -21,7 +21,8 @@
     "genre": "bourg",
     "lat": 44.6986,
     "lon": 4.8349,
-    "familles": ["bretouze"]
+    "familles": ["bretouze"],
+    "texte": "La famille de [[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] y vit depuis 1783 au moins. En 1850, elle habite le village même."
   },
   "chaneac": {
     "nom": "Chanéac",
@@ -149,5 +150,25 @@
     "texte": "Les Bretouze y vivent de 1789 à 1836 au moins. [[personne:mathieu-bretouze|Mathieu]] y meurt en 1803, [[personne:pierre-bretouze-1785|Pierre]] en 1836. Le plan cadastral du 25 août 1809 dessine la « maison Giton » au bord du Rhône, contre le vieux chemin de halage. D'après sa place sur ce plan, c'est sans doute le lieu-dit actuel de Jeton.",
     "maison": ["bretouze"],
     "familles": ["bretouze"]
+  },
+  "saint-julien": {
+    "nom": "Saint-Julien-en-Saint-Alban",
+    "commune": "Saint-Julien-en-Saint-Alban",
+    "genre": "bourg",
+    "lat": 44.7544,
+    "lon": 4.6974,
+    "texte": "[[personne:marie-moulin|Marie Moulin]] y naît le 24 août 1813. Sa mère y meurt en 1825.",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
+  },
+  "rompon": {
+    "nom": "Rompon",
+    "commune": "Rompon",
+    "genre": "bourg",
+    "lat": 44.7621,
+    "lon": 4.7218,
+    "texte": "[[personne:francois-moulin-d1831|François Moulin]] y meurt le 11 mai 1831.",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
   }
 }

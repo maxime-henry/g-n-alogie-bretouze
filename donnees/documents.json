@@ -1766,5 +1766,124 @@
       "rang": 1,
       "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/4427fc0d-8ccd-44bd-87db-1dedd2634fa6"
     }
+  },
+  {
+    "id": "bapteme-1783-jean-pierre-courbier",
+    "genre": "acte",
+    "annee": 1783,
+    "date": "7 septembre 1783",
+    "titre": "Baptême de Jean Pierre Courbier",
+    "personnes": ["jean-pierre-courbier-1783", "jean-courbier", "marie-vallet"],
+    "lieu": "mirmande",
+    "texte": "Ce septieme septembre année mil sept cent quatre vingt trois à été Baptisé dans l'eglise paroissialle de ce Lieu Jean pierre né le même jour fils Legitime de Jean Courbier et de marie vallet son parrain à été pierre courbier et La maraine marguerite [Chiffe] tous deux illiterés\nSigné : escoffier vic[aire]",
+    "aujourdhui": "Jean Pierre naît et reçoit le baptême le même jour. Son parrain est Pierre Courbier, sa marraine Marguerite [Chiffe]. Aucun des deux ne sait écrire.",
+    "note": "Il confirme les parents donnés par le mariage de 1806. Le nom de la marraine se lit « Chiffe » ou « Cliffe ». Le lien entre Pierre Courbier, le parrain, et l'enfant n'est pas dit.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R3, vue 464, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 67/R3",
+      "vue": 464,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q/2cdb41c8-b702-426a-a6f5-54b1e1298725"
+    }
+  },
+  {
+    "id": "mariage-1806-courbier-robin",
+    "genre": "acte",
+    "annee": 1806,
+    "date": "14 septembre 1806",
+    "titre": "Mariage de Jean Pierre Courbier et de Marie Robin",
+    "personnes": [
+      "jean-pierre-courbier-1783",
+      "marie-robin",
+      "jean-courbier",
+      "marie-vallet",
+      "pierre-robin",
+      "louise-morel"
+    ],
+    "lieu": "mirmande",
+    "texte": "Du quatorsieme jour du mois de septembre, de L'an dix huit Cent Six, a neuf heures du matin\nActe de mariage de jean pierre Courbier agé de vingt trois ans, etant né a mirmande Departement de La Drôme le sept septembre, de lan dix sept Cent quatre vingt trois Cultivateur demeurant a mirmande Departement de la Drôme fils majeur de jean Courbier, Cultivateur demeurant a mirmande departement de la Drôme et de marie valet.\nEt De Marie Robin, agée de vingt trois ans, etant née a Livron, Departement de la Drôme le premier septembre, de l'an mille sept Cent quatre vingt six, demeurant a Clionsclat, departement de la Drôme, fille majeure, de pierre Robin serrurier, demeurant a loriol Departement de la Drôme et de louise morel.\nLes actes preliminaires sont, L'acte de naissance de l'epoux, delivré le trente et un du mois Daoust, par nous joseph alexandre jacques Bayle maire de la Commune de mirmande. L'acte de naissance de l'epouse delivré le vingt huit du mois Daoust, de l'an dix huit Cent six, par simond morel, secretaire de la Commune de livron. Les actes de publication de mariage faites a mirmande Departement de la Drôme et a loriol Departement de la Drome, desquels il Resulte que les promesses de mariage y ont eté publiées, les dimanches, treise juillet, et vingt juillet et que les dts actes, y ont eté affichés pendent le tems prescrit par La loi. Les peres et meres, ayant Consenti au mariage, de tous lesquels actes, il a eté donné lecture aux parties ainsi que du Chapitre six de la loi, du vingt cinq ventose an onze, Contenant les droits et les devoirs Respectifs des epoux.\nLes epoux présents, ont declaré prendre en mariage, L'un marie Robin, L'autre jean pierre Courbier, En presence de\npremier temoin, jean louis Chamboncel, demeurant a mirmande Departement de la Drôme Cultivateur, agé de quarante ans, lequel a declaré n'être ny parent ny alié de l'epoux, ny de l'epouse. second temoin jean pierre Barratier demeurant a mirmande Departement de la Drôme Cultivateur, agé de vingt trois ans Lequel a declaré, n'être ny parent, ny alié de l'epoux ny de l'epouse. troisieme temoin jacques Bressac demeurant a mirmande Departement de la Drome Cultivateur, agé de vingt Cinq ans, lequel a declaré, n'être ny parent, ny alié de l'epoux, ny de l'epouse. quatrieme temoin Louis martin demeurant a mirmande departement de la Drome, Cultivateur, agé de vingt deux ans, lequel a declaré n'être ny parent, ny alié de l'epoux, ny de l'epouse.\naprès quoy nous joseph alexandre jacques Bayle maire de la Commune de mirmande faisant les fonctions Dofficier public de l'etat Civil, avons prononcé au nom de la loi, que les dts epoux, etoient unis en mariage dont acte qui a eté lu et que L'epouse a signé avec nous, ainsi que deux temoins, non L'epoux, ny les deux autres temoins, pour ne savoir.\nSigné : mari robin, J. L. Chamboncel, Baratier, Bayle Lozon\nEn marge : jean pierre Courbier",
+    "aujourdhui": "Jean Pierre Courbier, cultivateur, épouse Marie Robin, fille d'un serrurier de Loriol. Elle vit à Cliousclat. La mariée signe, le marié ne sait pas écrire.",
+    "note": "Il nomme les parents des deux époux. Marie Robin a 23 ans, mais l'acte la dit née le 1er septembre 1786 : elle n'aurait que 20 ans. Son baptême, à Livron, est à lire. « Clionsclat » : sans doute Cliousclat, commune voisine.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R7, vue 151, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 67/R7",
+      "vue": 151,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/hm2d3s5x6lrq/ed87a3bd-8eb6-404d-8ac2-b255b6fa1cd2"
+    }
+  },
+  {
+    "id": "naissance-1814-joseph-courbier",
+    "genre": "acte",
+    "annee": 1814,
+    "date": "31 juillet 1814",
+    "titre": "Naissance de Joseph Courbier",
+    "personnes": ["joseph-courbier", "jean-pierre-courbier-1783", "marie-robin"],
+    "lieu": "mirmande",
+    "texte": "De l'an dix huit Cent quatorze le trente un Juillet à dix heures du matin Acte de naissance de Joseph Courbier né le trente à dix heures du matin fils de pierre Courbier Demeurant à Mirmande prof. de Journalier Et de marie Robin Son épouse. l'Enfant a été Reconnu du Sexe masculin.\n1er temoin Joseph [devif] demeurant à Mirmande prof. de Journalier agé de Cinquante Six ans. 2d temoin Claude Chapuy Demeurant à Mirmande prof. de Journalier agé quarante neuf ans.\nConstaté Suivant la loi par nous Joseph alexandre D'afflon adjoint à la mairie de Mirmande faisant les fonctions d'officier Public de l'Etat Civil Sur la declaration du Pere de l'Enfant. lecture faite du Present acte de naissance que le pere et les temoins ne Signent faute de ne Savoir Ecrire\nSigné : Alexd D'afflon [adj.]\nEn marge : Courbier Joseph",
+    "aujourdhui": "Joseph naît le 30 juillet 1814. Son père, journalier, déclare la naissance le lendemain. Il ne sait pas écrire.",
+    "note": "Il relie Joseph à Pierre Courbier et à Marie Robin. Le père est appelé « Pierre » ici et en 1834, « Jean Pierre » en 1783 et en 1806. Nom du premier témoin de lecture incertaine.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R8, vue 77, page de droite",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 67/R8",
+      "vue": 77,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/h5mcv7pqsbwg/fddc7ebc-ac39-408d-89fa-65643a98320a"
+    }
+  },
+  {
+    "id": "mariage-1834-courbier-moulin",
+    "genre": "acte",
+    "annee": 1834,
+    "date": "21 mai 1834",
+    "titre": "Mariage de Joseph Courbier et de Marie Moulin",
+    "personnes": [
+      "joseph-courbier",
+      "marie-moulin",
+      "jean-pierre-courbier-1783",
+      "marie-robin",
+      "francois-moulin-d1831",
+      "elisabeth-pralon-d1825"
+    ],
+    "lieu": "mirmande",
+    "texte": "L'an Mil huit Cent trente quatre & le vingt un mai à onze heures avant midi, pardevant nous pierre Casimir Peillard, maire officier de l'état Civil de la Commune de Mirmande, Canton de loriol (Drôme). Sont Comparus joseph Courbier, Moulinier en soie demeurant à Mirmande où il est né le trente un juillet Mil huit Cent quatorze, suivant son acte de naissance aux registres de l'état Civil de cette Commune, fils legitime & mineur à pierre Courbier Cultivateur & à marie Robin demeurants au même lieu de Mirmande ici presens & Consentants d'une part.\nEt marie Moulin (dite Jeanne) ouvriere en soie demeurant depuis un an sur la Commune de Mirmande née en la Commune de St. Jullien en St. alban, departement de l'ardêche le vingt quatre aout Mil huit Cent treize, fille mineure & legitime de feu françois Moulin décédé à Rompon (ardêche) le onze mai Mil huit Cent trente un & de feue elizabeth Pralon, decedée audit St. Jullien en St. alban le neuf novembre Mil huit Cent vingt Cinq, les epoux & les temoins Nous ont affirmé avec serment que les ayeuls & ayeules de l'epouse etaient décédés. & Conformement à l'article 160 du Code Civil, il nous a été remis Expedition d'une deliberation du Conseil de famille prise sous la presidence de Mr. le juge de paix du Canton de lavoulte departement de l'ardeche le sept avril dernier qui a été deposé aux minutes de Me. Jullien Notaire à Mirmande suivant l'acte de mariage du quatorze même mois & que ledit Notaire a delivrée expedition qui restera annexée au present acte, par laquelle il est donné Consentement au present Mariage, d'autre part.\nlesquels Nous ont requis de proceder à la Célébration du Mariage projetté entr'eux & dont les publications ont été faites devant la principale porte de Notre Maison Commune à l'heure de dix du matin, les dimanches quatre & onze du Courant. aucune opposition audit Mariage, ne nous ayant été signifiée, faisant droit à leur requisition, après avoir donné lecture de toutes les pièces Ci-dessus mentionnées & du Chapitre Six du titre du Code Civil intitulé du Mariage, avons demandé au futur époux & à la future epouse s'ils veulent se prendre pour mari & pour femme ; Chacun d'eux ayant repondu Separément & affirmativement declarons au Nom de la loi que lesdits joseph Courbier & marie Moulin dite Jeanne sont unis par le mariage.\nde tout ce que dessus Nous avons dressé acte en presence 1° de Sr. antoine thurion Etaminier agé de Soixante Cinq ans, 2° de Sr. Noël adrien Collet, tailleur d'habits agé de vingt huit ans, 3° de Sr. françois Combe etaminier agé de vingt Cinq ans, 4° & de jacques Brotet Cordonnier agé de Cinquante ans, demeurants tous à Mirmande, temoins requis du Choix des parties & non parens d'elles. lecture faite du present acte de Mariage dans la salle de la Mairie, Nous avons Signé avec l'epoux sa mère & les temoins Non l'epouse, ni le père de l'époux pour ne savoir, ainsi que Chacun l'a declaré separément.\nSigné : courbier joseph, mari robin, thurion, jacque brotet, Collet, Combe f., Peillard maire\nEn marge : N° 6. Courbier Joseph Et Marie Moulin (dite jeanne)",
+    "aujourdhui": "Joseph, 19 ans, prépare le fil de soie. Marie, dite Jeanne, 20 ans, est ouvrière en soie, venue d'Ardèche depuis un an. Elle a perdu ses parents et tous ses grands-parents : un conseil de famille, réuni devant le juge de paix de La Voulte, a donné son accord.",
+    "note": "Il nomme les parents des deux époux. Il dit Joseph né le 31 juillet 1814 : c'est la date de l'acte de naissance. Il est né la veille. Nom de la mère de l'épouse : « Pralon », lecture probable.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R10, vue 62, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 67/R10",
+      "vue": 62,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/l5k8tfpr7jvq/85d25c77-b75e-451c-a549-dd2f5e02272d"
+    }
+  },
+  {
+    "id": "naissance-1850-marie-emilie-courbier",
+    "genre": "acte",
+    "annee": 1850,
+    "date": "5 mai 1850",
+    "titre": "Naissance de Marie Émilie Courbier",
+    "personnes": ["marie-emilie-courbier-1850", "joseph-courbier", "marie-moulin"],
+    "lieu": "mirmande",
+    "texte": "L'an mil huit cent cinquante & le cinq mai à onze heures du matin, pardevant nous Collet noël adrien, adjoint remplissant par délégation du Maire les fonctions d'officier de l'Etat civil de la commune de Mirmande, canton de Loriol (Drôme). Est comparu en la mairie le Sr. Courbier Joseph cultivateur âgé de trente six ans, domicilié à Mirmande, lequel nous a presenté un enfant du sexe féminin qu'il a declaré être né hier à quatre heures du soir, de lui declarant en sa maison au village, & de son épouse marie Moulin ménagère âgée de trente sept ans, domiciliée avec son epoux à Mirmande & auquel il donne les prénoms de Marie Emilie. Lesdites déclaration & présentation faites en présence du Sr. Clutier louis, boulanger âgé de vingt huit ans, & du Sr. Pize pierre Eugène, cultivateur âgé de vingt deux ans, demeurant tous deux à Mirmande, & après qu'il a été fait lecture au déclarant & aux témoins du présent acte de naissance, ils l'ont tous signé avec nous.\nSigné : courbier joseph, Clutier, Eugne Pize, Collet\nEn marge : 31. Courbier marie Emilie",
+    "aujourdhui": "Marie Émilie naît le 4 mai 1850, dans la maison de ses parents, au village de Mirmande. Son père, devenu cultivateur, signe l'acte.",
+    "note": "Il confirme ses parents. En 1850, la famille habite le village, pas encore les Fougères.",
+    "lecture": "sûre",
+    "source": {
+      "texte": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R11, vue 352, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 67/R11",
+      "vue": 352,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3c2bkpxrvtlg/ac12ffda-85b7-4a41-9ef3-3545defc6f2c"
+    }
   }
 ]

@@ -323,6 +323,40 @@
         "texte": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 764, page de droite",
         "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/147c1764-e4fc-42f0-826c-0429f9e33d45"
       }
+    },
+    {
+      "id": "orpheline-conseil-famille",
+      "annee": 1834,
+      "date": "21 mai 1834, Mirmande",
+      "titre": "L'orpheline et le conseil de famille",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["marie-moulin", "joseph-courbier"],
+      "note": "[[personne:marie-moulin|Marie Moulin]] a 20 ans, et ni parents ni grands-parents. Pour l'autoriser à se marier, un conseil de famille se réunit devant le juge de paix de La Voulte. Les témoins jurent que ses aïeux sont bien morts.",
+      "texte": "L'an Mil huit Cent trente quatre & le vingt un mai à onze heures avant midi, pardevant nous pierre Casimir Peillard, maire officier de l'état Civil de la Commune de Mirmande, Canton de loriol (Drôme). Sont Comparus joseph Courbier, Moulinier en soie demeurant à Mirmande où il est né le trente un juillet Mil huit Cent quatorze, suivant son acte de naissance aux registres de l'état Civil de cette Commune, fils legitime & mineur à pierre Courbier Cultivateur & à marie Robin demeurants au même lieu de Mirmande ici presens & Consentants d'une part.\nEt marie Moulin (dite Jeanne) ouvriere en soie demeurant depuis un an sur la Commune de Mirmande née en la Commune de St. Jullien en St. alban, departement de l'ardêche le vingt quatre aout Mil huit Cent treize, fille mineure & legitime de feu françois Moulin décédé à Rompon (ardêche) le onze mai Mil huit Cent trente un & de feue elizabeth Pralon, decedée audit St. Jullien en St. alban le neuf novembre Mil huit Cent vingt Cinq, les epoux & les temoins Nous ont affirmé avec serment que les ayeuls & ayeules de l'epouse etaient décédés. & Conformement à l'article 160 du Code Civil, il nous a été remis Expedition d'une deliberation du Conseil de famille prise sous la presidence de Mr. le juge de paix du Canton de lavoulte departement de l'ardeche le sept avril dernier qui a été deposé aux minutes de Me. Jullien Notaire à Mirmande suivant l'acte de mariage du quatorze même mois & que ledit Notaire a delivrée expedition qui restera annexée au present acte, par laquelle il est donné Consentement au present Mariage, d'autre part.\nlesquels Nous ont requis de proceder à la Célébration du Mariage projetté entr'eux & dont les publications ont été faites devant la principale porte de Notre Maison Commune à l'heure de dix du matin, les dimanches quatre & onze du Courant. aucune opposition audit Mariage, ne nous ayant été signifiée, faisant droit à leur requisition, après avoir donné lecture de toutes les pièces Ci-dessus mentionnées & du Chapitre Six du titre du Code Civil intitulé du Mariage, avons demandé au futur époux & à la future epouse s'ils veulent se prendre pour mari & pour femme ; Chacun d'eux ayant repondu Separément & affirmativement declarons au Nom de la loi que lesdits joseph Courbier & marie Moulin dite Jeanne sont unis par le mariage.\nde tout ce que dessus Nous avons dressé acte en presence 1° de Sr. antoine thurion Etaminier agé de Soixante Cinq ans, 2° de Sr. Noël adrien Collet, tailleur d'habits agé de vingt huit ans, 3° de Sr. françois Combe etaminier agé de vingt Cinq ans, 4° & de jacques Brotet Cordonnier agé de Cinquante ans, demeurants tous à Mirmande, temoins requis du Choix des parties & non parens d'elles. lecture faite du present acte de Mariage dans la salle de la Mairie, Nous avons Signé avec l'epoux sa mère & les temoins Non l'epouse, ni le père de l'époux pour ne savoir, ainsi que Chacun l'a declaré separément.\nSigné : courbier joseph, mari robin, thurion, jacque brotet, Collet, Combe f., Peillard maire\nEn marge : N° 6. Courbier Joseph Et Marie Moulin (dite jeanne)",
+      "aujourdhui": "Joseph, 19 ans, prépare le fil de soie. Marie, dite Jeanne, 20 ans, est ouvrière en soie, venue d'Ardèche depuis un an. Elle a perdu ses parents et tous ses grands-parents : un conseil de famille, réuni devant le juge de paix de La Voulte, a donné son accord.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R10, vue 62, page de gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/l5k8tfpr7jvq/85d25c77-b75e-451c-a549-dd2f5e02272d"
+      }
+    },
+    {
+      "id": "chevalier-saint-louis-1783",
+      "annee": 1783,
+      "date": "13 septembre 1783, Mirmande",
+      "titre": "Un chevalier de Saint-Louis au cimetière",
+      "theme": "registres",
+      "qui": "Un voisin",
+      "famille": false,
+      "personnes": [],
+      "note": "Six jours après le baptême de [[personne:jean-pierre-courbier-1783|Jean Pierre Courbier]], sur la même page, on enterre un noble de Mirmande. Aucun lien connu avec la famille.",
+      "texte": "ce tresieme septembre anne mil sept cent quatre vingt trois à été enseveli au cimetiere de ce lieu monsieur jean Baptiste [Leo] de chabrier equier du Roi chevalier de l'ordre militaire de saint Loüis decedé le jours precedant agé d'anviron soisente dix ans ont été present Les confreres et confreresses du saint sacrement mesire mathieu [giry] curé des [ettangas] et mesire jacques escoffier vicaire de cette parroisse et pierre rial signé\nSigné : [giry] curé, escoffier vic., P. Rial, Gleizolle curé",
+      "aujourdhui": "Jean-Baptiste de Chabrier, écuyer du roi et chevalier de Saint-Louis, une décoration militaire, meurt à environ 70 ans. Les confrères et consœurs du Saint-Sacrement suivent l'enterrement.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R3, vue 464, page de gauche",
+        "lien": "https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q/2cdb41c8-b702-426a-a6f5-54b1e1298725"
+      }
     }
   ]
 }
