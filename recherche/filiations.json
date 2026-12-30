@@ -1020,7 +1020,7 @@
       "question": "Jean Annet Bretouze, mort en 1772, est-il un fils de Jean Bretouze et de Marianne Malaval ?",
       "personne_a": "bretouze-jean-annet-d1772",
       "personne_b": "bretouze-jean-d1779",
-      "niveau": "probable",
+      "niveau": "prouvé",
       "pour": [
         "Baptême du 24 février 1745 à La Voulte : Jean Annet, fils de Jean Bretouse et de Marianne Malaval. Mort en décembre 1772 à environ 27 ans : l'âge est exact.",
         "Le parrain de Jean Marie, en 1772, est « jean bretouze Son grand pere » : le père de Jean Annet s'appelle donc Jean et vit encore.",
@@ -1039,9 +1039,15 @@
         "mariage-1800-bretouze-boissier",
         "sepulture-1779-jean-bretouze"
       ],
-      "documents_de_la_page": [],
-      "confirme": false,
-      "consequence": "Jean Annet est le frère de Mathieu, et Jean Marie, le tailleur, le cousin germain de Pierre. Le responsable a choisi le 30 décembre 2026 d'attendre une preuve ; la preuve est trouvée le même jour. En attente de son accord pour l'arbre."
+      "documents_de_la_page": [
+        "bapteme-1745-jean-annet-bretouze",
+        "bapteme-1772-jean-marie-bretouze",
+        "sepulture-1772-jean-annet-bretouze",
+        "mariage-1800-bretouze-boissier"
+      ],
+      "confirme": true,
+      "consequence": "Jean Annet est le frère de Mathieu, et Jean Marie, le tailleur, le cousin germain de Pierre. Ajout à l'arbre accepté par le responsable le 30 décembre 2026, après la lecture du baptême de 1745.",
+      "confirmation": { "date": "2026-12-30" }
     }
   ]
 }
