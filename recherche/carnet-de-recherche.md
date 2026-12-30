@@ -314,7 +314,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Gilbert Martial Bretouze | 28 avril 1938, Montmeyran | 11 décembre 2024 (avis de décès). 2025 (témoignage de la famille) | prouvé | [1962](null) |
+| Gilbert Martial Bretouze | 28 avril 1938, Montmeyran | 11 décembre 2024, Valence (fichier des décès de l'Insee, acte n° 1440, et avis de décès). 2025 (témoignage de la famille) | prouvé | [1962](null) |
 
 ## Les liens à confirmer
 
