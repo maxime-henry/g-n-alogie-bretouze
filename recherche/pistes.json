@@ -512,6 +512,68 @@
           "texte": "Son mariage avec Jeanne Chafoi : aucun à Livron de 1833 à 1862, chercher à Grane et à Loriol."
         }
       ]
+    },
+    {
+      "id": "courbier-moulin-robin",
+      "question": "Jusqu'où remontent les Courbier, les Moulin et les Robin ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "Marie Émilie Courbier est remontée jusqu'à Pierre Courbier et Marie Robin. Au-dessus, Jean Courbier et Marie Vallet, de Mirmande, et Pierre Robin, serrurier à Loriol, et Louise Morel sont probables. Sa mère Marie Moulin vient de Saint-Julien-en-Saint-Alban, en Ardèche.",
+      "candidats": [],
+      "indices_pour": [
+        "Pierre Courbier, parrain en 1783, est peut-être le grand-père ou un oncle.",
+        "Antoine Mathieu Courbier, Jean Jacques Courbier et Jean François Courbier ont aussi des enfants à Mirmande vers 1781-1814 : parenté inconnue."
+      ],
+      "indices_contre": [],
+      "actes_lus": [
+        "bapteme-1783-jean-pierre-courbier",
+        "mariage-1806-courbier-robin",
+        "naissance-1814-joseph-courbier",
+        "mariage-1834-courbier-moulin",
+        "naissance-1850-marie-emilie-courbier"
+      ],
+      "documents_de_la_page": [
+        "bapteme-1783-jean-pierre-courbier",
+        "mariage-1806-courbier-robin",
+        "naissance-1814-joseph-courbier",
+        "mariage-1834-courbier-moulin",
+        "naissance-1850-marie-emilie-courbier"
+      ],
+      "prochaines_etapes": [
+        {
+          "texte": "Mirmande, paroisse catholique : mariage de Jean Courbier et de Marie Vallet, avant septembre 1783, en remontant depuis la vue 464.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q"
+        },
+        {
+          "texte": "Livron, paroisse catholique : baptême de Marie Robin, 1er septembre 1786, sinon vers 1783."
+        },
+        {
+          "texte": "Ardèche : décès de François Moulin (Rompon, 11 mai 1831) et d'Élisabeth Pralon (Saint-Julien-en-Saint-Alban, 9 novembre 1825), naissance de Marie (24 août 1813)."
+        },
+        {
+          "texte": "Mirmande : décès de Joseph Courbier et de Marie Moulin après mai 1876, tables 1873-1882 puis 1883-1892.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/s042h16tcrpx"
+        }
+      ]
+    },
+    {
+      "id": "imbert-chaneac",
+      "question": "Qui sont les parents de Louis Imbert et d'Eugénie Bertrand, de Chanéac ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "Pas encore cherché : les registres de Chanéac sont aux Archives de l'Ardèche, qui se lisent par le navigateur de l'ordinateur du responsable.",
+      "candidats": [],
+      "indices_pour": [
+        "Le mariage de 1902 dit Eugénie Bertrand morte à Chanéac le 28 octobre 1899, et Louis Imbert vivant."
+      ],
+      "indices_contre": [],
+      "actes_lus": ["mariage-1902-bretouze-imbert"],
+      "documents_de_la_page": ["mariage-1902-bretouze-imbert"],
+      "prochaines_etapes": [
+        {
+          "texte": "Chanéac : naissance de Flavie (25 septembre 1875), puis mariage de Louis Imbert et d'Eugénie Bertrand avant 1875, et décès d'Eugénie en 1899."
+        }
+      ]
     }
   ]
 }

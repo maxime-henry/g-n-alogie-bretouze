@@ -17,8 +17,18 @@
   "marie-emilie-courbier-1850": { "preuve": "acte", "vivant": false },
   "louis-imbert": { "preuve": "acte", "vivant": false },
   "eugenie-bertrand-d1899": { "preuve": "acte", "vivant": false },
-  "joseph-courbier": { "preuve": "acte", "vivant": false },
-  "marie-moulin": { "preuve": "acte", "vivant": false },
+  "joseph-courbier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à Mirmande le 30 juillet 1814. À 19 ans, il est moulinier en soie : il prépare le fil. Il devient cultivateur, puis propriétaire. Il signe ses actes.",
+    "aChercher": "Son décès, après mai 1876."
+  },
+  "marie-moulin": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Ouvrière en soie, dite Jeanne, née à Saint-Julien-en-Saint-Alban, en Ardèche. Elle arrive à Mirmande vers 1833. Orpheline, elle se marie avec l'accord d'un conseil de famille.",
+    "aChercher": "Son décès, après mai 1876."
+  },
   "jean-pierre-bretouze-1808": {
     "preuve": "acte",
     "vivant": false,
@@ -174,5 +184,42 @@
     "texte": "L'acte de décès de sa fille Françoise, en 1880, la dit morte à [Roynac], de lecture incertaine."
   },
   "antoine-arthaud": { "preuve": "acte", "vivant": false },
-  "marguerite-gautier": { "preuve": "acte", "vivant": false }
+  "marguerite-gautier": { "preuve": "acte", "vivant": false },
+  "jean-pierre-courbier-1783": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Baptisé à Mirmande le jour de sa naissance. Cultivateur, il ne sait pas signer. Le père de Joseph est appelé Pierre en 1814 et en 1834. Le couple de 1806 et les parents de Joseph sont probablement les mêmes : Marie Robin a la même signature en 1806 et en 1834. Cela reste à confirmer.",
+    "aChercher": "Son décès, après mai 1834."
+  },
+  "marie-robin": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fille d'un serrurier de Loriol. Elle signe « mari robin » en 1806 et en 1834. Son mari ne sait pas écrire. Le couple de 1806 et les parents de Joseph sont probablement les mêmes : Marie Robin a la même signature en 1806 et en 1834. Cela reste à confirmer.",
+    "aChercher": "Son baptême à Livron, en 1786 ou vers 1783."
+  },
+  "francois-moulin-d1831": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mort à Rompon le 11 mai 1831, d'après le mariage de sa fille.",
+    "aChercher": "Son acte de décès, en Ardèche."
+  },
+  "elisabeth-pralon-d1825": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Morte à Saint-Julien-en-Saint-Alban le 9 novembre 1825, d'après le mariage de sa fille, qui avait alors 12 ans.",
+    "aChercher": "Son acte de décès, en Ardèche."
+  },
+  "jean-courbier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Mirmande, vivant en 1806.",
+    "aChercher": "Son mariage avec Marie Vallet, avant 1783."
+  },
+  "marie-vallet": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Nommée au baptême de son fils, en 1783, et à son mariage, en 1806."
+  },
+  "pierre-robin": { "preuve": "acte", "vivant": false, "texte": "Serrurier à Loriol en 1806." },
+  "louise-morel": { "preuve": "acte", "vivant": false, "texte": "Nommée au mariage de sa fille Marie, en 1806." }
 }

@@ -21,6 +21,17 @@
     "demeure": true
   },
   {
+    "annee": 1783,
+    "date": "7 septembre 1783",
+    "titre": "Jean Pierre Courbier naît et est baptisé",
+    "texte": "Son parrain et sa marraine ne savent pas écrire.",
+    "personnes": ["jean-pierre-courbier-1783", "jean-courbier", "marie-vallet"],
+    "lieu": "mirmande",
+    "document": "bapteme-1783-jean-pierre-courbier",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
     "annee": 1787,
     "date": "28 avril 1787",
     "titre": "Jean Pierre Bastier meurt aux Petits Robins",
@@ -41,6 +52,17 @@
     "demeure": true
   },
   {
+    "annee": 1806,
+    "date": "14 septembre 1806",
+    "titre": "La mariée signe, pas le marié",
+    "texte": "Marie Robin, fille d'un serrurier de Loriol, épouse Jean Pierre Courbier.",
+    "personnes": ["jean-pierre-courbier-1783", "marie-robin"],
+    "lieu": "mirmande",
+    "document": "mariage-1806-courbier-robin",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
     "annee": 1811,
     "date": "3 septembre 1811",
     "titre": "Marie Bretouze se marie",
@@ -49,6 +71,17 @@
     "lieu": "livron",
     "document": "mariage-1811-metifiot-bretouze",
     "preuve": "acte"
+  },
+  {
+    "annee": 1814,
+    "date": "30 juillet 1814",
+    "titre": "Naissance de Joseph Courbier",
+    "texte": "Son père est journalier à Mirmande.",
+    "personnes": ["joseph-courbier", "jean-pierre-courbier-1783", "marie-robin"],
+    "lieu": "mirmande",
+    "document": "naissance-1814-joseph-courbier",
+    "preuve": "acte",
+    "demeure": true
   },
   {
     "annee": 1816,
@@ -72,12 +105,34 @@
     "demeure": true
   },
   {
+    "annee": 1834,
+    "date": "21 mai 1834",
+    "titre": "Deux jeunes de la soie se marient",
+    "texte": "Joseph prépare le fil, Marie est ouvrière. Elle a 20 ans et n'a plus de parents.",
+    "personnes": ["joseph-courbier", "marie-moulin"],
+    "lieu": "mirmande",
+    "document": "mariage-1834-courbier-moulin",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
     "annee": 1836,
     "date": "21 avril 1836",
     "titre": "Pierre Bretouze meurt à Livron",
     "texte": "Il avait 51 ans et venait d'Ardèche. Sa maison était au quartier de Giton.",
     "personnes": ["pierre-bretouze-1785"],
     "lieu": "livron",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1850,
+    "date": "4 mai 1850",
+    "titre": "Naissance de Marie Émilie Courbier",
+    "texte": "Elle naît dans la maison de ses parents, au village.",
+    "personnes": ["marie-emilie-courbier-1850", "joseph-courbier", "marie-moulin"],
+    "lieu": "mirmande",
+    "document": "naissance-1850-marie-emilie-courbier",
     "preuve": "acte",
     "demeure": true
   },

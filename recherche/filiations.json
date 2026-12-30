@@ -48,7 +48,7 @@
       "pere": "courbier-joseph",
       "mere": "moulin-marie",
       "niveau": "prouvé",
-      "actes": ["mariage-1876-bretouze-courbier"],
+      "actes": ["mariage-1876-bretouze-courbier", "naissance-1850-marie-emilie-courbier"],
       "documents_de_la_page": [],
       "confirme": false
     },
@@ -541,6 +541,46 @@
       "actes": ["naissance-1836-jean-francois"],
       "documents_de_la_page": ["naissance-1836-jean-francois"],
       "confirme": false
+    },
+    {
+      "id": "courbier-joseph",
+      "enfant": "courbier-joseph",
+      "pere": "courbier-jean-pierre-1783",
+      "mere": "robin-marie",
+      "niveau": "prouvé",
+      "actes": ["naissance-1814-joseph-courbier", "mariage-1834-courbier-moulin"],
+      "documents_de_la_page": ["naissance-1814-joseph-courbier", "mariage-1834-courbier-moulin"],
+      "confirme": false
+    },
+    {
+      "id": "moulin-marie",
+      "enfant": "moulin-marie",
+      "pere": "moulin-francois-d1831",
+      "mere": "pralon-elisabeth-d1825",
+      "niveau": "prouvé",
+      "actes": ["mariage-1834-courbier-moulin"],
+      "documents_de_la_page": ["mariage-1834-courbier-moulin"],
+      "confirme": false
+    },
+    {
+      "id": "courbier-jean-pierre-1783",
+      "enfant": "courbier-jean-pierre-1783",
+      "pere": "courbier-jean",
+      "mere": "vallet-marie",
+      "niveau": "probable",
+      "actes": ["bapteme-1783-jean-pierre-courbier", "mariage-1806-courbier-robin"],
+      "documents_de_la_page": ["bapteme-1783-jean-pierre-courbier", "mariage-1806-courbier-robin"],
+      "confirme": false
+    },
+    {
+      "id": "robin-marie",
+      "enfant": "robin-marie",
+      "pere": "robin-pierre",
+      "mere": "morel-louise",
+      "niveau": "probable",
+      "actes": ["mariage-1806-courbier-robin"],
+      "documents_de_la_page": ["mariage-1806-courbier-robin"],
+      "confirme": false
     }
   ],
   "rapprochements": [
@@ -757,6 +797,23 @@
       "documents_de_la_page": [],
       "confirme": false,
       "consequence": "Si oui, les Bretouze de Giton et ceux de Pommeau sont cousins. À confirmer par le responsable."
+    },
+    {
+      "id": "pierre-jean-pierre-courbier",
+      "question": "Pierre Courbier (1814, 1834) est-il Jean Pierre, marié en 1806 ?",
+      "personne_a": "courbier-joseph",
+      "personne_b": "courbier-jean-pierre-1783",
+      "niveau": "probable",
+      "pour": [
+        "Même épouse, Marie Robin, dans la même commune.",
+        "Elle signe « mari robin », de la même main, en 1806 et en 1834.",
+        "La table des mariages d'an XI à 1812 n'a qu'un couple Courbier et Robin."
+      ],
+      "contre": ["Les actes de 1814 et de 1834 disent Pierre, pas Jean Pierre."],
+      "actes": ["mariage-1806-courbier-robin", "naissance-1814-joseph-courbier", "mariage-1834-courbier-moulin"],
+      "documents_de_la_page": ["mariage-1806-courbier-robin", "mariage-1834-courbier-moulin"],
+      "confirme": false,
+      "consequence": "Si oui, Joseph Courbier est le petit-fils de Jean Courbier et de Marie Vallet, et de Pierre Robin et Louise Morel. En attente de la confirmation du responsable."
     }
   ]
 }
