@@ -994,10 +994,6 @@
           "texte": "Mariage d'Élie Charras et d'Émilie Coupier, avant 1872 : tables de Chabeuil, Barcelonne, Upie, Peyrus et Châteaudouble."
         },
         {
-          "texte": "Beaumont-lès-Valence, mariage de Louis Aimé Bertrand et de Marie Denise Perrier, avant 1917.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/37sgdl4qtv06"
-        },
-        {
           "texte": "Plan-de-Baix : mariage de Joseph Lombard et de Jeanne Marie Martin, avant 1797. Registres de l'an II à l'an X, puis pasteurs.",
           "lien": "https://archives.ladrome.fr/ark:/24626/2kxtb4m7pv38"
         },
@@ -1065,6 +1061,98 @@
         },
         {
           "texte": "Mémoire de Barnave sur les familles de Richaud et de Bouillanne, Archives de la Drôme, J 692/2 : une généalogie y figure peut-être."
+        }
+      ]
+    },
+    {
+      "id": "bertrand-perrier",
+      "question": "Jusqu'où remontent les Bertrand de Beaumont et les Perrier d'Ourches ? Y a-t-il un ancêtre noble ?",
+      "priorite": "moyenne",
+      "statut": "ouverte",
+      "reponse_actuelle": "Prouvé jusqu'à François Bertrand et Catherine Delaye (1795), Étienne Jullien et Magdelaine [Dusel], Jean Pierre Bonnet et Thérèse Jourdan, Pierre Mas et Catherine Vallat, Thomas Perrier et Marie Brenat, Jean Reynaud et Marguerite Mazeirac. Aucun ancêtre noble trouvé.",
+      "candidats": [],
+      "indices_pour": [
+        "Beaumont a des registres protestants depuis 1609 : la lignée Bertrand pourrait y remonter, si elle est protestante. La religion de la famille n'est pas établie."
+      ],
+      "indices_contre": [
+        "Le mariage de François Bertrand et de Catherine Delaye n'est pas dans la table de Beaumont de 1792 à 1802.",
+        "Celui d'Amédée Perrier et de Lydie Reynaud n'est pas dans les tables d'Ourches de 1863 à 1882.",
+        "Bertrand est un nom très courant à Beaumont : ne rien relier sans acte."
+      ],
+      "actes_lus": [
+        "mariage-1916-bertrand-perrier",
+        "naissance-1888-louis-aime-bertrand",
+        "naissance-1887-marie-denise-perrier",
+        "mariage-1883-bertrand-bonnet",
+        "naissance-1860-fernand-bertrand",
+        "naissance-1859-louise-bonnet",
+        "mariage-1855-bonnet-mas",
+        "deces-1871-therese-marc",
+        "deces-1871-joseph-bertrand",
+        "mariage-1843-bertrand-bonnet",
+        "deces-1839-jean-pierre-bonnet",
+        "deces-1835-therese-jourdan",
+        "naissance-1823-marie-therese-mas",
+        "naissance-1815-joseph-bertrand",
+        "mariage-1815-bertrand-jullien",
+        "naissance-1795-joseph-bertrand",
+        "deces-1915-amedee-perrier",
+        "deces-1913-adye-reynaud",
+        "naissance-1849-amedee-perrier",
+        "mariage-1824-perrier-peyrol",
+        "deces-1803-jean-louis-perrier",
+        "naissance-1796-jean-louis-perrier"
+      ],
+      "documents_de_la_page": [
+        "mariage-1916-bertrand-perrier",
+        "naissance-1888-louis-aime-bertrand",
+        "naissance-1887-marie-denise-perrier",
+        "mariage-1883-bertrand-bonnet",
+        "naissance-1860-fernand-bertrand",
+        "naissance-1859-louise-bonnet",
+        "mariage-1855-bonnet-mas",
+        "deces-1871-therese-marc",
+        "deces-1871-joseph-bertrand",
+        "mariage-1843-bertrand-bonnet",
+        "deces-1839-jean-pierre-bonnet",
+        "deces-1835-therese-jourdan",
+        "naissance-1823-marie-therese-mas",
+        "naissance-1815-joseph-bertrand",
+        "mariage-1815-bertrand-jullien",
+        "naissance-1795-joseph-bertrand",
+        "deces-1915-amedee-perrier",
+        "deces-1913-adye-reynaud",
+        "naissance-1849-amedee-perrier",
+        "mariage-1824-perrier-peyrol",
+        "deces-1803-jean-louis-perrier",
+        "naissance-1796-jean-louis-perrier"
+      ],
+      "prochaines_etapes": [
+        {
+          "texte": "Beaumont, mariage de François Bertrand et de Catherine Delaye, avant 1792 : registre catholique 1779-1790.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/jtp4zl30g59m"
+        },
+        {
+          "texte": "Même recherche au registre protestant de 1790-1792.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/zd5871nlchq2"
+        },
+        {
+          "texte": "Crest, naissance de Louise Peyrol, 18 thermidor an X.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/6bq03xmwsnpv"
+        },
+        {
+          "texte": "Ourches, baptême de Jean Louis Perrier, vers 1764, et mariage de Thomas Perrier et de Marie Brenat."
+        },
+        {
+          "texte": "Livron, décès de Catherine Vallat, 8 août 1854.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/3v5x1h8zgk6t"
+        },
+        {
+          "texte": "Ardèche (par le navigateur du responsable) : Alboussière, naissance de Victoire Adye Reynaud, 21 août 1844 ; Toulaud, naissances de Victoire (13 juin 1823) et de Louis Bonnet (15 février 1829) ; Saint-Péray, Thérèse Jourdan, vers 1790."
+        },
+        {
+          "texte": "Ourches en décembre 1851 : deux habitants enfermés à la Tour de Crest après le coup d'État. Leurs noms ne sont pas connus ; chercher si un Perrier en est.",
+          "lien": "https://fr.geneawiki.com/wiki/26224_-_Ourches"
         }
       ]
     }

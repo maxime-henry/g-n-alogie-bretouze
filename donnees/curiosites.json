@@ -430,6 +430,40 @@
         "texte": "Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R12, an XI-1812, vue 28, page de droite",
         "lien": "https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/5b4de77c-b782-42ee-9efe-a61b7d0ced76"
       }
+    },
+    {
+      "id": "cousins-germains-1883",
+      "annee": 1883,
+      "date": "20 septembre 1883, Beaumont-lès-Valence",
+      "titre": "Les cousins dont l’acte ne dit rien",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["fernand-bertrand-1860", "louise-bonnet-1859"],
+      "note": "La mère du marié et le père de la mariée sont frère et sœur, enfants de [[personne:jean-pierre-bonnet-1784|Jean Pierre Bonnet]] et de [[personne:therese-jourdan-1790|Thérèse Jourdan]]. L'acte cite deux témoins « non parents des époux », mais ne signale pas que les mariés sont cousins germains. Il faut lire [[document:mariage-1843-bertrand-bonnet|1843]] et [[document:mariage-1855-bonnet-mas|1855]] pour le voir.",
+      "texte": "L'an mil huit cent quatre-vingt-trois, le vingt septembre, à huit heures du soir, pardevant nous Alcide Chanas, adjoint au Maire de la commune de Beaumont, canton de Valence département de la Drôme, remplissant les fonctions d'officier de l'Etat-civil en remplacement du Maire démissionnaire, sont comparus publiquement dans la maison commune Fernand Bertrand, cultivateur, âgé de vingt-deux ans, domicilié et né en cette commune le dix-huit novembre mil huit cent soixante, fils majeur de Joseph Bertrand, négociant, décédé à Beaumont le vingt-cinq avril mil huit cent soixante onze et de Victoire Bonnet, ménagère, décédée au même lieu le vingt-six juin dernier d'une part. Et Louise Bonnet sans profession, âgée de vingt-quatre ans, domiciliée et née en cette commune le seize janvier mil huit cent cinquante neuf fille majeure de Louis Bonnet, charron, domicilié au même lieu, ici présent et consentant et de Thérèse Mar[c], ménagère, décédée audit Beaumont le dix-neuf avril mil huit cent soixante onze, d'autre part. Les comparants nous ont requis de procéder à la célébration de leur mariage dont les publications ont été faites en notre commune les dimanches neuf et seize septembre courant, à l'heure de midi, sans qu'aucune opposition nous ait été signifiée. Après avoir fait lecture des actes de naissance des futurs époux, des actes de décès constatant que le futur n'a plus ni père, ni mère, ni aïeul, ni aïeule, de l'acte de décès de la mère de la future et du chapitre six du code civil intitulé du mariage, nous avons demandé au futur époux et à la future épouse s'ils veulent se prendre pour mari et pour femme ; chacun d'eux ayant répondu séparément et affirmativement, nous avons déclaré au nom de la loi que Fernand Bertrand et Louise Bonnet, sont unis par le mariage. Les nouveaux époux nous ont ensuite déclaré, sur notre interpellation, qu'ils n'ont pas passé de contrat de mariage devant notaire, et nous avons immédiatement dressé le présent acte en présence d'Adrien Bertrand, négociant, âgé de trente-huit ans, frère du nouvel époux, d'Isaac Bertrand, menuisier, âgé de vingt-six ans, autre frère de l'époux, de François Victor Gaude, instituteur en retraite âgé de soixante ans et de Ferdinand Sausse garde champêtre, âgé de trente-huit ans, ces deux derniers non parents des époux, tous quatre domiciliés en cette commune, témoins choisis par les parties, lesquels ont signé avec nous et les nouveaux époux le présent acte de mariage, non le père de l'épouse pour ne le savoir faire, après que lecture leur en a été faite.\nSigné : Bertrand Fernand, Louise Bonnet, Bertrand Adrien, Bertrand Isaac, Sausse, Gaude, Alcide Chanas\nEn marge : N° 7. Bertrand Fernand et Bonnet Louise",
+      "aujourdhui": "Fernand a 22 ans et n'a plus ni parents ni grands-parents. Louise a 24 ans ; son père, charron, est là mais ne sait pas signer. Le mariage a lieu à huit heures du soir. Deux frères du marié sont témoins : Adrien, négociant, et Isaac, menuisier.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Beaumont-lès-Valence, 2 Mi 708/R2, 1863-1889, vues 591 et 592, page droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/e2bde126-4587-434e-9b1b-2b6d54cebffd"
+      }
+    },
+    {
+      "id": "naissance-recommencee-1796",
+      "annee": 1796,
+      "date": "24 thermidor an IV, Ourches",
+      "titre": "La naissance écrite deux fois",
+      "theme": "registres",
+      "qui": "La famille",
+      "famille": true,
+      "personnes": ["jean-louis-perrier-1796"],
+      "note": "L'officier d'Ourches commence l'acte en donnant l'enfant à Charles Perier et à Marie Nicon. Il raye tout et recommence, avec les bons parents : [[personne:jean-louis-perrier-d1803|Jean Louis Perrier]] et [[personne:lucrece-vincent|Lucrèce Vincent]]. Il écrit comme il parle : « ant quatre », « la maison commune », « mois presante » pour « moi présent ».",
+      "texte": "Le vient quatrieme jour du mois de thermidor ant quatre a comparu a dix heurre du matin a la maison commune Jean Louis Perier qui mas dellare que Lucrese Vencint sont epouse le a coulhe hier a huit heurre du matin du legetime mariage du fils qui lea donne le prenon de Jean Louis que d'apres sette dellaration de Jean Lombard agee de cenquante cinq ant de Baptiste Baumont age [de] quarante cinq an tous deux culltivateur a Ourche d'apres la represantation de l'anfand a mois presante j'ay redire le presan acte que j'ay signe non le perre de l'anfand et les temoins pour non savoirs fait a la maison commune le jour et ant que dessu\nSigné : Moulin officier public\nEn marge : Jean Louis Perier. [D'une autre main, sur un papillon :] Perrier Jn Louis de Lucrece 3 Thermidor an 4. 21 Juillet 1796",
+      "aujourdhui": "Jean Louis Perrier déclare que sa femme Lucrèce Vincent a accouché hier, à huit heures du matin, d'un garçon qu'il nomme Jean Louis.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, Ourches, 5 Mi 211/R3, 1793-an X, vue 25, page droite",
+        "lien": "https://archives.ladrome.fr/ark:/24626/crhmbpqltvkx/1d65b073-19b0-4b26-9c92-99324ccd0157"
+      }
     }
   ]
 }

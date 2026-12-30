@@ -238,7 +238,7 @@
     "lat": 44.8373,
     "lon": 4.8936,
     "texte": "[[personne:pierre-bretouze-d1860|Pierre Bretouze]] y est granger et y meurt en 1860. Son fils [[personne:louis-isidore-bretouze-1844|Louis Isidore]] s'y marie en 1866.",
-    "familles": ["bretouze"]
+    "familles": ["bretouze", "charras"]
   },
   "royas": {
     "nom": "Royas",
@@ -304,7 +304,7 @@
     "lat": 44.8609,
     "lon": 4.9414,
     "familles": ["charras"],
-    "texte": "[[personne:therese-louise-lydie-bertrand-1917|Thérèse Bertrand]] y naît en 1917, au quartier de la Plaine, et s'y marie en 1940."
+    "texte": "Les Bertrand y sont dès [[document:naissance-1795-joseph-bertrand|1795]]. Le bourg a une église partagée en deux depuis 1806 : le chœur aux catholiques, la nef aux protestants. [[personne:therese-louise-lydie-bertrand-1917|Thérèse Bertrand]] y naît en 1917, au quartier de la Plaine, et s'y marie en 1940."
   },
   "dinetard": {
     "nom": "Dinetard",
@@ -410,5 +410,68 @@
     "lon": 5.0198,
     "familles": ["charras"],
     "texte": "Quartier de [[lieu:montmeyran|Montmeyran]], écrit aussi « le Mourayé ». Il est placé ici près du chemin du Mourayer : c'est probable, pas certain. [[personne:jean-pierre-lombard-1839|Jean Pierre Lombard]] y naît en [[document:naissance-1839-jean-pierre-lombard|1839]]."
+  },
+  "ourches": {
+    "nom": "Ourches",
+    "commune": "Ourches",
+    "genre": "bourg",
+    "lat": 44.8047,
+    "lon": 5.0407,
+    "texte": "Petit village entre Crest et Valence. Les Perrier y vivent au moins depuis [[personne:jean-louis-perrier-d1803|Jean Louis]], né vers 1764. En 1860, le curé rapporte une tradition : l'église serait la chapelle d'une maison de Templiers. Rien ne le prouve.",
+    "familles": ["charras", "bretouze"]
+  },
+  "pouyets": {
+    "nom": "Les Pouyets",
+    "commune": "Ourches",
+    "genre": "hameau",
+    "lat": 44.8109,
+    "lon": 5.0234,
+    "texte": "Hameau des Perrier. [[personne:amedee-perrier-1849|Amédée]] y naît en [[document:naissance-1849-amedee-perrier|1849]] et y meurt en [[document:deces-1915-amedee-perrier|1915]], deux ans après sa femme, [[personne:victoire-adye-reynaud-1844|Lydie]]. Le nom n'a pas changé.",
+    "familles": ["charras", "bretouze"]
+  },
+  "plaine-de-clairac": {
+    "nom": "Plaine de Clairac",
+    "commune": "Beaumont-lès-Valence",
+    "genre": "hameau",
+    "lat": 44.8874,
+    "lon": 4.9202,
+    "texte": "[[personne:louise-bonnet-1859|Louise Bonnet]] y naît en [[document:naissance-1859-louise-bonnet|1859]], son fils [[personne:louis-aime-bertrand-1888|Louis Aimé]] en [[document:naissance-1888-louis-aime-bertrand|1888]]. [[personne:therese-louise-lydie-bertrand-1917|Thérèse]] naît en 1917 au « quartier de la Plaine », sans doute le même. C'est aujourd'hui une zone d'activités, près du hameau de Clairac.",
+    "familles": ["charras", "bretouze"]
+  },
+  "granges-beaumont": {
+    "nom": "Les Granges",
+    "commune": "Beaumont-lès-Valence",
+    "genre": "hameau",
+    "lat": 44.8621,
+    "lon": 4.9433,
+    "texte": "Quartier où vit [[personne:joseph-bertrand-1815|Joseph Bertrand]], marchand épicier. [[personne:fernand-bertrand-1860|Fernand]] y naît en [[document:naissance-1860-fernand-bertrand|1860]]. Joseph y meurt en [[document:deces-1871-joseph-bertrand|1871]].",
+    "familles": ["charras", "bretouze"]
+  },
+  "colombier-beaumont": {
+    "nom": "Le Colombier",
+    "commune": "Beaumont-lès-Valence",
+    "genre": "hameau",
+    "lat": 44.8638,
+    "lon": 4.9313,
+    "texte": "Domaine où [[personne:jean-pierre-bonnet-1784|Jean Pierre Bonnet]], venu d'Ardèche, est cultivateur. [[personne:therese-jourdan-1790|Thérèse Jourdan]] y vit quand elle meurt, en [[document:deces-1835-therese-jourdan|1835]], et lui y meurt en [[document:deces-1839-jean-pierre-bonnet|1839]].",
+    "familles": ["charras", "bretouze"]
+  },
+  "basseaux": {
+    "nom": "Les Basseaux",
+    "commune": "Étoile-sur-Rhône",
+    "genre": "hameau",
+    "lat": 44.8509,
+    "lon": 4.8745,
+    "texte": "[[personne:louis-bonnet-1829|Louis Bonnet]] y est domestique en [[document:mariage-1855-bonnet-mas|1855]].",
+    "familles": ["charras", "bretouze"]
+  },
+  "blacheronde": {
+    "nom": "Blacheronde",
+    "commune": "Étoile-sur-Rhône",
+    "genre": "hameau",
+    "lat": 44.8469,
+    "lon": 4.8792,
+    "texte": "« Blache-Ronde » dans les actes. [[personne:marie-therese-mas-1823|Thérèse Mas]] y vit en [[document:mariage-1855-bonnet-mas|1855]], à moins d'un kilomètre des Basseaux, où travaille Louis Bonnet.",
+    "familles": ["charras", "bretouze"]
   }
 }

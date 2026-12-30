@@ -832,6 +832,90 @@
       "cote": "5 Mi 212/R14",
       "lien": "https://archives.ladrome.fr/ark:/24626/80fgzmh3lpnc",
       "periode_affichee": "1833-1842"
+    },
+    "beaumont-les-valence-1863-1889": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "2 Mi 708/R2",
+      "lien": "https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx",
+      "periode_affichee": "1863-1889"
+    },
+    "beaumont-les-valence-1845-1862": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "2 Mi 708/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/nd8vwcm267kl",
+      "periode_affichee": "1845-1862"
+    },
+    "beaumont-les-valence-1843-1852": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "5 Mi 2/R18",
+      "lien": "https://archives.ladrome.fr/ark:/24626/jgchf2t169bv",
+      "periode_affichee": "1843-1852"
+    },
+    "beaumont-les-valence-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "5 Mi 2/R17",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3hkvr0xzdwc4",
+      "periode_affichee": "1833-1842"
+    },
+    "beaumont-les-valence-1813-1822": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "5 Mi 2/R15",
+      "lien": "https://archives.ladrome.fr/ark:/24626/16w0rv5jtcf9",
+      "periode_affichee": "1813-1822"
+    },
+    "beaumont-les-valence-1792-1802": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "cote": "5 Mi 2/R13",
+      "lien": "https://archives.ladrome.fr/ark:/24626/dc8vtrlfhxqn",
+      "periode_affichee": "1792-an X"
+    },
+    "ourches-1906-1918": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Ourches",
+      "cote": "4 E 5612",
+      "lien": "https://archives.ladrome.fr/ark:/24626/gx7r312npms4",
+      "periode_affichee": "1906-1918"
+    },
+    "ourches-1839-1894": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Ourches",
+      "cote": "2 Mi 937/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/gs0jx9pm17nq",
+      "periode_affichee": "1839-1894"
+    },
+    "ourches-1823-1832": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Ourches",
+      "cote": "5 Mi 211/R6",
+      "lien": "https://archives.ladrome.fr/ark:/24626/m72xz6lbh94g",
+      "periode_affichee": "1823-1832"
+    },
+    "ourches-1802-1812": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Ourches",
+      "cote": "5 Mi 211/R4",
+      "lien": "https://archives.ladrome.fr/ark:/24626/v1thscmfk3np",
+      "periode_affichee": "an XI-1812"
+    },
+    "ourches-1793-1802": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Ourches",
+      "cote": "5 Mi 211/R3",
+      "lien": "https://archives.ladrome.fr/ark:/24626/crhmbpqltvkx",
+      "periode_affichee": "1793-an X"
+    },
+    "etoile-1823-1827": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Étoile-sur-Rhône",
+      "cote": "5 Mi 5/R18",
+      "lien": "https://archives.ladrome.fr/ark:/24626/f1pqgn7834j6",
+      "periode_affichee": "1823-1827"
     }
   }
 }

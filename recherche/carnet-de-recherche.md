@@ -117,6 +117,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Marguerite Arthaud | vers 1763 | 26 avril 1849 | prouvé | [1849](https://archives.ladrome.fr/ark:/24626/pm7w2r451s6f/e5f48b24-b12f-406f-9a73-39cd4022189d) |
 
+### Thomas Perrier et Marie Brenat
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Louis Perrier | vers 1764, Ourches | 9 janvier 1803, Ourches | prouvé | [1803](https://archives.ladrome.fr/ark:/24626/v1thscmfk3np/13c0cfb7-085b-4105-ba2e-8c40a4e99be0) |
+
 ### Jean Pierre Bastier et Constance [Mezent]
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -176,12 +182,36 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Jean Jacques Chauvet | 26 octobre 1790, îles de La Voulte, côté Dauphiné |  | prouvé | [1790](https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/222) |
 
+### Étienne Jullien et Magdelaine Dusel
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Jullien | 6 novembre 1790, Romans-sur-Isère | avant le 26 avril 1871 | prouvé | [1815](https://archives.ladrome.fr/ark:/24626/16w0rv5jtcf9/e6b9b5a5-21c1-4beb-9319-156f32699b81) |
+
+### Jean François Jourdan et Marianne Maisonneuve
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Thérèse Jourdan | vers 1790, Saint-Péray | 7 mars 1835, Le Colombier, Beaumont-lès-Valence | prouvé | [1835](https://archives.ladrome.fr/ark:/24626/3hkvr0xzdwc4/b05c1033-5bef-455a-bf3b-de164624058a) |
+
+### François Bertrand et Catherine Delaye
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Joseph Bertrand | 19 mars 1795, Beaumont-lès-Valence | après le 25 avril 1871 | prouvé | [1795](https://archives.ladrome.fr/ark:/24626/dc8vtrlfhxqn/b5a2c5e4-cf65-4349-bc7f-3db0f3ff3195), [1815](https://archives.ladrome.fr/ark:/24626/16w0rv5jtcf9/e6b9b5a5-21c1-4beb-9319-156f32699b81) |
+
 ### Jean Bretouze et Marguerite Reboul
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Jean Bretouze | vers 1796-1797 |  | probable | [1823](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc) |
 | Marie Magdeleine Bretouze | 31 janvier 1800, Livron-sur-Drôme, domaine de Pommeau |  | prouvé | [1820](https://archives.ladrome.fr/ark:/24626/g5znxw92v310/1db81874-e83f-495d-8b15-fb3e3bc2675b) |
+
+### Jean Louis Perrier et Lucrèce Vincent
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Louis Perrier | 10 août 1796, Ourches | après le 24 janvier 1849 | prouvé | [1796](https://archives.ladrome.fr/ark:/24626/crhmbpqltvkx/1d65b073-19b0-4b26-9c92-99324ccd0157), [1824](https://archives.ladrome.fr/ark:/24626/m72xz6lbh94g/63b02fe9-b200-4863-a057-5d2c64031787) |
 
 ### Joseph Valentin et Marie Bouillanne
 
@@ -194,6 +224,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Pierre Arthaud | 1 janvier 1800 | 13 février 1880 | prouvé | [1831](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/6a82be4f-ecda-4c43-8d61-24653fd6faec), [1816](https://archives.ladrome.fr/ark:/24626/9rgf6js2bqt1/f4cde833-8b54-4b5c-81ff-10d494214d0c) |
+
+### Louise Peyrol, autre parent non nommé
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Louise Peyrol | 6 août 1802, Crest | avant le 26 septembre 1915 | prouvé | [1824](https://archives.ladrome.fr/ark:/24626/m72xz6lbh94g/63b02fe9-b200-4863-a057-5d2c64031787) |
 
 ### Jean Pierre Bretouze et Louise Bastier
 
@@ -251,6 +287,25 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Joseph Courbier | 30 juillet 1814, Mirmande |  | prouvé | [1814](https://archives.ladrome.fr/ark:/24626/h5mcv7pqsbwg/fddc7ebc-ac39-408d-89fa-65643a98320a), [1834](https://archives.ladrome.fr/ark:/24626/l5k8tfpr7jvq/85d25c77-b75e-451c-a549-dd2f5e02272d) |
 
+### Joseph Bertrand et Marie Jullien
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Joseph Bertrand | 10 août 1815, Beaumont-lès-Valence | 25 avril 1871, Les Granges, Beaumont-lès-Valence | prouvé | [1815](https://archives.ladrome.fr/ark:/24626/16w0rv5jtcf9/dba60c81-a686-4ca4-b014-10ee0ffea2eb), [1843](https://archives.ladrome.fr/ark:/24626/jgchf2t169bv/28dc6c0e-58f0-4821-84ff-73bd82f020e5), [1871](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/bf3e2003-6c22-4be3-a1b0-4d6b0213c4d0) |
+
+### Jean Pierre Bonnet et Thérèse Jourdan
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Victoire Bonnet | 13 juin 1823, Toulaud | 26 juin 1883, Beaumont-lès-Valence | prouvé | [1843](https://archives.ladrome.fr/ark:/24626/jgchf2t169bv/28dc6c0e-58f0-4821-84ff-73bd82f020e5) |
+| Louis Bonnet | 15 février 1829, Toulaud | après le 20 septembre 1883 | prouvé | [1855](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/616b0c6a-ed5f-44c9-89dd-13e31d174c96) |
+
+### Pierre Mas et Catherine Vallat
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Thérèse Mas | 26 mai 1823, Mially, Étoile-sur-Rhône | 19 avril 1871, Plaine de Clairac, Beaumont-lès-Valence | prouvé | [1823](https://archives.ladrome.fr/ark:/24626/f1pqgn7834j6/6ad2f8e3-0af4-4bc1-9d61-cf91f0538f05), [1855](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/616b0c6a-ed5f-44c9-89dd-13e31d174c96), [1871](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/bf3e2003-6c22-4be3-a1b0-4d6b0213c4d0) |
+
 ### Jean Bretouze et Rosalie Brunet
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -306,6 +361,18 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Louis Isidore Bretouze | 25 juillet 1844, Livron-sur-Drôme |  | prouvé | [1844](https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/e51d8546-5a5d-43a6-9cb0-350e227f5401), [1866](https://archives.ladrome.fr/ark:/24626/86gw5xdvjrzn/f3b33964-9360-4f99-a821-abb49a844e44) |
 
+### Jean Reynaud et Marguerite Mazeirac
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Victoire Adye Reynaud | 21 août 1844, Alboussière | 21 juillet 1913, Les Pouyets, Ourches | prouvé | [1913](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/c6824b2c-12c3-4a4b-a925-5e7d8bf92de0) |
+
+### Jean Louis Perrier et Louise Peyrol
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Amédée Perrier | 23 janvier 1849, Les Pouyets, Ourches | 26 septembre 1915, Les Pouyets, Ourches | prouvé | [1849](https://archives.ladrome.fr/ark:/24626/gs0jx9pm17nq/1c4c2880-fa16-49d9-9326-88dbf340fedd), [1915](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/d60e384e-fbf3-483f-887e-1e4bfea74420) |
+
 ### Joseph Courbier et Marie Moulin
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -329,6 +396,18 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Marie Adélaïde Bret | 21 septembre 1854, Rousset, Montoison | 5 novembre 1897 | prouvé | [1873](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0), [1854](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/e6e49c31-e547-4fe9-80d7-b9cdda282446) |
+
+### Louis Bonnet et Marie Thérèse Mas
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Louise Bonnet | 16 janvier 1859, Plaine de Clairac, Beaumont-lès-Valence | après le 15 avril 1916 | prouvé | [1883](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/e2bde126-4587-434e-9b1b-2b6d54cebffd), [1859](https://archives.ladrome.fr/ark:/24626/nd8vwcm267kl/95e1ceb5-7d4f-402a-9492-50a747f37953) |
+
+### Joseph Bertrand et Victoire Bonnet
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Fernand Bertrand | 18 novembre 1860, Les Granges, Beaumont-lès-Valence | avant le 15 avril 1916 | prouvé | [1883](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/e2bde126-4587-434e-9b1b-2b6d54cebffd), [1860](https://archives.ladrome.fr/ark:/24626/nd8vwcm267kl/f9774ec8-5cb5-4709-b244-a2e590860a79) |
 
 ### Élie Charras et Émilie Coupier
 
@@ -361,6 +440,18 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Joseph Élie Arthaud | 28 novembre 1882 |  | prouvé | [1913](https://archives.ladrome.fr/ark:/24626/nlfq58sp4mcr/26aa6ad4-9c7a-4e2f-88e7-6df8c560f726), [1882](https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/4e9fa662-9c01-4078-a2a7-82d289dcdb1e), [1917](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/d84338ee-92f2-4a76-b71d-940dc315b33d) |
+
+### Amédée Perrier et Victoire Adye Reynaud
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Denise Perrier | 10 septembre 1887, Ourches |  | prouvé | [1887](https://archives.ladrome.fr/ark:/24626/gs0jx9pm17nq/cba6b4f6-8862-4c93-ac84-8cfae08f0dc8), [1916](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/89d90784-10ea-4f47-b4ef-c714944e2301) |
+
+### Fernand Bertrand et Louise Bonnet
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Louis Aimé Bertrand | 30 juin 1888, Plaine de Clairac, Beaumont-lès-Valence |  | prouvé | [1888](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/5623355f-1cc9-4831-8fc5-81ba7223db47), [1916](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/89d90784-10ea-4f47-b4ef-c714944e2301) |
 
 ### Joseph Mazard et Marie Adélaïde Bret
 
@@ -662,7 +753,6 @@ Prouvé jusqu'à Élie Charras et Émilie Coupier ; Joseph Lombard et Jeanne Mar
 À faire :
 
 - Mariage d'Élie Charras et d'Émilie Coupier, avant 1872 : tables de Chabeuil, Barcelonne, Upie, Peyrus et Châteaudouble.
-- Beaumont-lès-Valence, mariage de Louis Aimé Bertrand et de Marie Denise Perrier, avant 1917. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/37sgdl4qtv06)
 - Plan-de-Baix : mariage de Joseph Lombard et de Jeanne Marie Martin, avant 1797. Registres de l'an II à l'an X, puis pasteurs. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2kxtb4m7pv38)
 - Mirabel : naissance de Joseph Valentin, vers 1745.
 - La Baume-Cornillane, an V : décès de Marguerite Cheyssière, 9 pluviôse. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp)
@@ -949,6 +1039,27 @@ Pas prouvé pour un ancêtre direct. Des Arthaud de Gigors l'étaient : une veuv
 - Eygluy, registre du pasteur Reboul, 1767-1790 : familles Blache et Bonnet. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2p351mnh6q0l)
 - Mirmande, registre protestant de 1614 à 1684 : chercher des Courbier. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/j714txv25snm)
 - Ardèche : Saint-Julien-Boutières, familles Bertrand et Plagnas, registres protestants à repérer.
+
+### Jusqu'où remontent les Bertrand de Beaumont et les Perrier d'Ourches ? Y a-t-il un ancêtre noble ?
+
+Ouverte. Priorité moyenne.
+
+Prouvé jusqu'à François Bertrand et Catherine Delaye (1795), Étienne Jullien et Magdelaine [Dusel], Jean Pierre Bonnet et Thérèse Jourdan, Pierre Mas et Catherine Vallat, Thomas Perrier et Marie Brenat, Jean Reynaud et Marguerite Mazeirac. Aucun ancêtre noble trouvé.
+
+- Pour : Beaumont a des registres protestants depuis 1609 : la lignée Bertrand pourrait y remonter, si elle est protestante. La religion de la famille n'est pas établie.
+- Contre : Le mariage de François Bertrand et de Catherine Delaye n'est pas dans la table de Beaumont de 1792 à 1802.
+- Contre : Celui d'Amédée Perrier et de Lydie Reynaud n'est pas dans les tables d'Ourches de 1863 à 1882.
+- Contre : Bertrand est un nom très courant à Beaumont : ne rien relier sans acte.
+
+À faire :
+
+- Beaumont, mariage de François Bertrand et de Catherine Delaye, avant 1792 : registre catholique 1779-1790. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/jtp4zl30g59m)
+- Même recherche au registre protestant de 1790-1792. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/zd5871nlchq2)
+- Crest, naissance de Louise Peyrol, 18 thermidor an X. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/6bq03xmwsnpv)
+- Ourches, baptême de Jean Louis Perrier, vers 1764, et mariage de Thomas Perrier et de Marie Brenat.
+- Livron, décès de Catherine Vallat, 8 août 1854. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3v5x1h8zgk6t)
+- Ardèche (par le navigateur du responsable) : Alboussière, naissance de Victoire Adye Reynaud, 21 août 1844 ; Toulaud, naissances de Victoire (13 juin 1823) et de Louis Bonnet (15 février 1829) ; Saint-Péray, Thérèse Jourdan, vers 1790.
+- Ourches en décembre 1851 : deux habitants enfermés à la Tour de Crest après le coup d'État. Leurs noms ne sont pas connus ; chercher si un Perrier en est. [Ouvrir le registre](https://fr.geneawiki.com/wiki/26224_-_Ourches)
 
 ### Quand Martial Bretouze a-t-il été maire de Montmeyran ?
 
@@ -2146,6 +2257,33 @@ Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vu
 
 Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 107, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/107) et avancer jusqu'à la vue 107.
 
+### 29 ventôse an III (19 mars 1795) : Naissance de Joseph Bertrand
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> Cejourd'huy trente ventose l'an trois de la republique française une et indivisible, pardevant Moy Daniel Gensel oficier public de la Commune de Beaumont District de valence Sont Comparu le Citoyen françois Bertrand Cardeur de Laine lequel assistée, des Citoyens antoine Bonnet et jaques Breynat Cultivateur habitants de Cette Commune, lequel ledit Bertrand a Declarée, que Catherine Delayé, s'est acouchée le jour de hier d'un fils qu'on m'a presentée qu'on luy a Donnée le prenom de joseph, d'aprés Cette Declaration j'ay dressée le present acte en vertu des pouvoir qui me sont Deleguée, dans la Maison Commune les jours et ans Susdits, que lesdits Bonnet et Breynat ont Signée avec Moy, nom ledit Bertrand, pour ne Scavoir de Ses Enquis, ansy qu'il l'a Declarée
+> Signé : Bonnet, Breynat Cadet, D Gensel oficier public
+
+François Bertrand, cardeur de laine, déclare que sa femme Catherine Delaye a accouché la veille d'un garçon, Joseph. Il ne sait pas signer.
+
+Pourquoi il compte : L'acte prouve ses parents et donne le métier du père.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 5 Mi 2/R13, vue 76, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/dc8vtrlfhxqn/b5a2c5e4-cf65-4349-bc7f-3db0f3ff3195) et avancer jusqu'à la vue 76.
+
+### 23 thermidor an IV (10 août 1796) : Naissance de Jean Louis Perrier
+
+Ourches. Lecture difficile.
+
+> Le vient quatrieme jour du mois de thermidor ant quatre a comparu a dix heurre du matin a la maison commune Jean Louis Perier qui mas dellare que Lucrese Vencint sont epouse le a coulhe hier a huit heurre du matin du legetime mariage du fils qui lea donne le prenon de Jean Louis que d'apres sette dellaration de Jean Lombard agee de cenquante cinq ant de Baptiste Baumont age [de] quarante cinq an tous deux culltivateur a Ourche d'apres la represantation de l'anfand a mois presante j'ay redire le presan acte que j'ay signe non le perre de l'anfand et les temoins pour non savoirs fait a la maison commune le jour et ant que dessu
+> Signé : Moulin officier public
+> En marge : Jean Louis Perier. [D'une autre main, sur un papillon :] Perrier Jn Louis de Lucrece 3 Thermidor an 4. 21 Juillet 1796
+
+Jean Louis Perrier déclare que sa femme Lucrèce Vincent a accouché hier, à huit heures du matin, d'un garçon qu'il nomme Jean Louis.
+
+Pourquoi il compte : L'acte prouve ses parents. Un premier essai, rayé au-dessus, donnait l'enfant à Charles Perier et à Marie Nicon.
+
+Source : Archives départementales de la Drôme, Ourches, 5 Mi 211/R3, vue 25, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/crhmbpqltvkx/1d65b073-19b0-4b26-9c92-99324ccd0157) et avancer jusqu'à la vue 25.
+
 ### 28 novembre 1799 (7 frimaire an VIII) : Décès de Pierre de Boulliane, frère de Marie
 
 La Baume-Cornillane. Lecture bonne.
@@ -2191,6 +2329,20 @@ Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vu
 Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 991, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/991) et avancer jusqu'à la vue 991.
 
 Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 992, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/992) et avancer jusqu'à la vue 992.
+
+### 19 nivôse an XI (9 janvier 1803) : Décès de Jean Louis Perrier
+
+Ourches. Lecture bonne.
+
+> Du vingtieme jour du mois de nivose de l'an onze de la Republeque françoise acte de deces de Jean Louis Perier decede le dexneuf a quatre heurre du matin cultivateur agee de trante huit ant ne a Ourche departement de la Drome mariès fils de Thomas et de Marie Brenat sur la declaration qui m'as etee faite par le citoyen Perrie son fraire an presance du citoyen Jean Echevin agee de cinquante cen ant et du citoyen Jean Antoinne Griffand agee de soixante cinq ant tous deux cultivateur a Ourche que les deux temoin ont signe avecs mois et non le dit Perier pour nat savoir an qui et re qui constater par mois Joseph Moulin maire faisan les fontion d'officier public de l'etat civil
+> Signé : Echevin, Griffand, Moulin mair
+> En marge : Jean Louis Perier
+
+Jean Louis, cultivateur né à Ourches, meurt à quatre heures du matin, à 38 ans. Il est marié. Son frère déclare le décès et ne sait pas signer.
+
+Pourquoi il compte : L'acte prouve ses parents. Le maire écrit comme il parle.
+
+Source : Archives départementales de la Drôme, Ourches, 5 Mi 211/R4, vue 9, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v1thscmfk3np/13c0cfb7-085b-4105-ba2e-8c40a4e99be0) et avancer jusqu'à la vue 9.
 
 ### 15 novembre 1803 (23 brumaire an XII) : Pierre Chazalet épouse Madeleine Drogue
 
@@ -2465,6 +2617,35 @@ Source : Archives départementales de la Drôme, Mirmande, 5 Mi 67/R8, vue 77, p
 
 Suite : Archives départementales de la Drôme, Mirmande, 5 Mi 67/R8, vue 78, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h5mcv7pqsbwg/91c926d8-4dd3-48ce-a475-cc09b2741217) et avancer jusqu'à la vue 78.
 
+### 8 mars 1815 : Joseph Bertrand épouse Marie Jullien
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> L'an Mil huit cent quinze et le huit du mois de mars Pardevant nous Maire officier de l'état civil de la commune de Beaumont, Canton et arrondissement de Valence, Departement de la Drôme sont comparus Joseph Bertrand, agé de vingt ans Cultivateur, domicilié à Beaumont, fils mineur de feu françois, Cultivateur et assisté de Catherine Delaye sa mère, ménagère, qui l'autorise,
+> Et Marie Jullien agée de vingt quatre ans quatre mois deux jours née à Romans le six novembre mil sept cent quatre vingt dix, menagère domiciliée audit Beaumont depuis plusieurs années, fille majeure de feu Etienne Jullien, cultivateur, et de Magdelaine [Dusel], ménagère ci présente et consentante, lesquels nous ont Requis de procéder à la Célébration du Mariage projeté Entr'eux et dont les publications ont été faites devant la principale porte de notre Maison Commune savoir, la première le dimanche vingt six du mois de février dernier a dix heures du matin et la seconde le dimanche suivant cinq de ce présent mois de Mars aussi a dix heures du matin, aucune opposition audit mariage ne nous ayant été signifiée, faisant droit à leur Requisition après avoir donné lecture de toutes les pièces cidessus mentionnées et du Chapitre six du titre du Code français intitulé du mariage avons demandé au futur époux et a la future Epouse s'ils veulent se prendre pour mari et pour femme chacun d'eux ayant répondu séparément et affirmativement déclarons au nom de la loi que ledit Joseph Bertrand et ladite Marie Jullien sont unis par le Mariage de quoi avons dressé acte En présence de Louis Chenebier agé de quarante un ans premier témoin, de Jean françois Rochette agé de vingt deux ans deuxième témoin, de Louis Nicolas marcel agé de vingt sept ans troisième témoin et de fréderic Rossier agé de quarante ans, quatrième témoin, tous quatre habitants audit Beaumont lesquels après qu'il leur en a été aussi donné lecture l'ont signés avec nous, non les parties contractantes, ni les mères des futurs époux pour ne le savoir ainsi qu'elles l'ont déclarés de ce enquises et requises.
+> Signé : Rochette, Chenebier, Rossier cadet, L. Ne Marcel, En l'absence du maire Brodet adt.
+
+Joseph a 20 ans, Marie 24. Leurs pères sont morts, leurs mères consentent. Marie est née à Romans et vit à Beaumont depuis plusieurs années. Aucun des quatre ne sait signer.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux.
+
+Doutes : Le nom de la mère de Marie : [Dusel].
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 5 Mi 2/R15, vue 95, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/16w0rv5jtcf9/e6b9b5a5-21c1-4beb-9319-156f32699b81) et avancer jusqu'à la vue 95.
+
+### 10 août 1815 : Naissance de Joseph Bertrand
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> L'an Mil huit cent quinze et le dix d'aout pardevant nous Maire officier de l'état civil de la Commune de Beaumont Canton et arrondissement de Valence departement de la drôme Est comparu Joseph Bertrand agé de vingt ans, Cultivateur, domicilié a Beaumont lequel nous à présenté un Enfant du Sexe Masculin né cejourd'hui à quatre heures du matin de lui déclarant et de Marie Jullien son epouse, et auquel il a déclaré vouloir donner le prénome de Joseph. Lesdites déclaration et présentation faites en présence de Jean François Rochette agé de vingt deux ans, Cultivateur domicilié à Beaumont premier temoin, et de frédéric Rossier agé de quarante un ans, Instituteur, domicilié audit Beaumont second temoin, et ont les temoins signé avec nous le présent acte de naissance, non ledit Bertrand père de l'enfant pour ne le savoir de ce Enquis et Requis, après qu'il leur en a été fait Lecture.
+> Signé : Rochette, Rossier cadet, en l'absence du maire Brodet adj.
+
+Joseph naît à quatre heures du matin. Son père, qui porte le même prénom, a 20 ans et cultive la terre. Il ne sait pas signer.
+
+Pourquoi il compte : L'acte prouve ses parents, mariés cinq mois plus tôt.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 5 Mi 2/R15, vue 80, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/16w0rv5jtcf9/dba60c81-a686-4ca4-b014-10ee0ffea2eb) et avancer jusqu'à la vue 80.
+
 ### 5 janvier 1816 : Décès de Joseph Lombard
 
 Plan-de-Baix. Lecture sûre.
@@ -2613,6 +2794,22 @@ Pourquoi il compte : Il montre d'où viennent les Liotard : Plan-de-Baix.
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R6, vue 15, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3g796cz81f2t/c76b62ff-9ab0-4d47-8f66-a700d1f232e1) et avancer jusqu'à la vue 15.
 
+### 26 mai 1823 : Naissance de Marie Thérèse Mas
+
+Étoile-sur-Rhône. Lecture bonne.
+
+> L'an mil huit cent vingt trois et le vingt six mai à trois heures du soir Pardevant nous alexandre Paulin Garnier de LaBareyre maire et officier de l'état civil de la Commune d'Etoile, Canton de Valence département de La Drome, est Comparu Pierre Mas, Cultivateur âgé de quarante deux ans habitant au domaine de Mially Commune d'Etoile lequel nous a présenté un enfant du Sexe féminin né Cejourd'hui à une heure du matin de lui déclarant et de Catherine Vallat son épouse et auquel il a déclaré Vouloir donner les prénoms de Marie Thérèze. Lesdites présentation et déclaration faites en présence des Sieurs fabien Reymond Lauzée horloger âgé de vingt neuf ans et Louis alexandre Guimard Propriétaire âgé de Vingt trois ans tous les deux habitans audit Etoile. Et ont les père et témoins Signé avec nous le present acte après qu'il leur en a été fait Lecture
+> Signé : Mas, Guimard, R. Lauzée, Garnier de labareyre maire
+> En marge : N° 28. Mas marie thérèze
+
+Marie Thérèse naît à une heure du matin. Son père Pierre, 42 ans, est cultivateur au domaine de Mially, à Étoile. Il signe.
+
+Pourquoi il compte : L'acte prouve ses parents.
+
+Doutes : Le nom du domaine, lu Mially. Il n'a pas été retrouvé sur les cartes.
+
+Source : Archives départementales de la Drôme, Étoile-sur-Rhône, 5 Mi 5/R18, vue 13, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/f1pqgn7834j6/6ad2f8e3-0af4-4bc1-9d61-cf91f0538f05) et avancer jusqu'à la vue 13.
+
 ### 13 août 1823 : Mort de Jean Bretouze, à Pommeau
 
 Livron-sur-Drôme. Lecture bonne.
@@ -2626,6 +2823,20 @@ Pourquoi il compte : Il dit l'âge et la femme de Jean Bretouze, le granger de P
 Doutes : 47 ans en 1823 le fait naître vers 1776, comme Jean Pierre né à La Voulte en décembre 1775 (fils de Pierre et de Magdelaine Nas). Non prouvé.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 43, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/88ee4ffb-becd-4320-9c25-bc448b906efc) et avancer jusqu'à la vue 43.
+
+### 30 août 1824 : Jean Louis Perrier épouse Louise Peyrol
+
+Ourches. Lecture bonne.
+
+> L'an mil huit cent vingt quatre et le trente aout a dix heures du matin pardevant nous maire officier de l'état civil de la commune d'Ourches canton de Crest nord, departement de la Drome, sont comparus Jean Louis Perrier proprietaire habitant à Ourches fils majeur et legitime à feu Jean Louis Perrier et à vivante Lucresse Vincent d'une part, et Louise Peyrol fille naturelle à Louise Peyrol de Cobonne sans profession demeurante en cette commune d'Ourches d'autre part, ledit Jean Louis Perrier ayant la presence et consentement de Lucresse Vincent sa mere, agé de vingt neuf ans pour etre né à Ourches le vingt quatre thermidor an quatre, Jean Louis Perrier pere decedé le quatre thermidor an onze, ladite Louise Peyrol agée de vingt deux ans née à Crest le dix huit thermidor an dix, lesquels futurs epoux nous ont requis de proceder à la celebration du mariage entre eux projeté, dont les publications ont eu lieu en la commune de Cobonne les dimanches quinze et vingt deux du courant a l'heure de midi appert du certificat en bonne forme, et en cette commune les memes jours et heure qu'a Cobonne appert de nos registres sans qu'il y ait d'oposition ni empechement de part ni d'autre, faisant droit a leur requisition, après avoir donné lecture de toutes les pieces cidessus mentionnées et du chapitre six du titre du Code civil intitulé du Mariage, avons demandé au futur et a la future epouse s'il veulent se prendre pour mari et pour femme chacun d'eux ayant repondu separement et affirmativement, ensuite de leur reponce nous officier public declarons au nom de la Loi que lesdits Jean Louis Perrier et Louise Peyrol sont unis par le mariage de tout quoy acte fait en presence de Jean Joseph Bellon demeurant a Cobonne consentant au present mariage en qualité de mari de Louise Peyrol mere de l'epouse, des sieurs Jean et Jean Antoine Colombier pere et fils et Jacques Antoine Greffand tous proprietaires demeurant à Ourches temoins requis et signés avec nous après leur avoir donné lecture du present, non la mere de l'epoux ni l'epouse ainsi que Greffand pour ne le savoir faire ainsi qu'ils ont declaré.
+> Signé : Jean Joseph Bellon, Perrier Jean Louis, Colombier, Colombier fils, Perrier maire
+> En marge : Perrier Jean Louis et Louise Peyrol
+
+Jean Louis, propriétaire, a perdu son père ; sa mère consent. Louise, 22 ans, est la fille naturelle d'une autre Louise Peyrol, de Cobonne. Le mari de sa mère, Jean Joseph Bellon, vient consentir au mariage.
+
+Pourquoi il compte : L'acte prouve les parents du marié et la mère de la mariée. Le maire s'appelle aussi Perrier ; l'acte ne dit aucune parenté.
+
+Source : Archives départementales de la Drôme, Ourches, 5 Mi 211/R6, vue 19, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/m72xz6lbh94g/63b02fe9-b200-4863-a057-5d2c64031787) et avancer jusqu'à la vue 19.
 
 ### 25 juillet 1825 : Décès de Joseph Valentin
 
@@ -2793,6 +3004,20 @@ Pourquoi il compte : Le mariage de son fils Jean, en 1838, donne la même date.
 
 Source : Archives départementales de la Drôme, Plan-de-Baix, 5 Mi 212/R14, vue 30, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/80fgzmh3lpnc/f415c599-71ad-40a8-a959-fcdafc52c123) et avancer jusqu'à la vue 30.
 
+### 7 mars 1835 : Décès de Thérèse Jourdan
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> L'an mille huit cent trente cinq et le sept du mois de mars a quatre heures de l'après midi, pardevant nous Jaques françois Gensel maire officier de l'état civil de la commune de Beaumont canton de valence département de la Drôme, ont comparu sieur Bonnet Jeanpierre Epoux de la défunte agé de cinquante un ans cultivateur au domaine du colombier en cette commune et sieur Bonnet Jaques Beaufrère a la défunte agé de quarante huit ans cultivateur dans la commune de Charme (ardèche) lesquels nous ont déclaré que thérèse Jourdant née a St peray (ardèche) agée de quarante cinq ans fille de Jeanfrançois Jourdant cultivateur a St peray (ardèche) et de défunte mariane maisonneuve, est décédée ce Jourd'hui à deux heures du matin dans sa maison d'abitation, nous, avons signé le présent acte de décès et non les déclarant qui ont déclaré ne le Savoir faire de ce interpelés après lecture faite.
+> Signé : Gensel
+> En marge : N° 10. Jourdant thérèse
+
+Thérèse, 45 ans, meurt à deux heures du matin. Née à Saint-Péray, elle vit au domaine du Colombier, où son mari est cultivateur.
+
+Pourquoi il compte : L'acte prouve ses parents.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 5 Mi 2/R17, vue 88, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3hkvr0xzdwc4/b05c1033-5bef-455a-bf3b-de164624058a) et avancer jusqu'à la vue 88.
+
 ### 15 février 1836 : Naissance de Jean François Bretouze, à Pommeau
 
 Livron-sur-Drôme. Lecture difficile.
@@ -2887,6 +3112,20 @@ Pourquoi il compte : L'acte confirme ses parents et sa date de naissance.
 
 Source : Archives départementales de la Drôme, Montmeyran, undefined, vue 246, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j/c0e691f1-6c08-4b28-a906-31697a19834e) et avancer jusqu'à la vue 246.
 
+### 30 août 1839 : Décès de Jean Pierre Bonnet
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> L'an mil huit cent trente neuf et le trente un du mois d'août à huit heures du matin, pardevant nous Antoine Piberet, adjoint remplissant en l'absence du maire les fonctions d'officier de l'état civil de la commune de Beaumont canton et arrondissement de Valence, département de la Drôme, en la mairie, sont comparus Sieur Pierre Bonnet fils du défunt, âgé de vingt sept ans, cultivateur domicilié en la commune de Valence, et Sieur Jacques Bonnet, frère du défunt, âgé de cinquante trois ans, propriétaire Cultivateur, domicilié en la Commune de Charmes canton de la Voulte département de l'Ardèche ; Lesquels nous ont déclaré que Jean Pierre Bonnet, né en la commune de Saint Didier département de l'Ardèche, âgé de cinquante sept ans cultivateur veuf de Thérèze Jourdan, est décédé le jour d'hier à quatre heures de l'après midi, dans le domaine appelé le Colombier, situé sur le territoire de cette commune de Beaumont, où il habitait, et après qu'il a été donné lecture aux déclarans du présent acte de décès, nous l'avons signé, non les déclarans pour ne le savoir faire ainsi qu'ils l'ont déclaré de ce interpelés.
+> Signé : Piberet adj.
+> En marge : Bonnet, Jean Pierre. N° 29
+
+Jean Pierre, veuf, meurt à quatre heures de l'après-midi au domaine du Colombier. Il a 57 ans et il est né à Saint-Didier, en Ardèche. Son fils Pierre et son frère Jacques déclarent le décès.
+
+Pourquoi il compte : L'acte donne son origine, mais ne nomme pas ses parents.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 5 Mi 2/R17, vue 215, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3hkvr0xzdwc4/ee9663f4-f839-4bbf-9161-b38a6f79bde9) et avancer jusqu'à la vue 215.
+
 ### 22 août 1841 : Naissance de Jean Pierre Arthaud
 
 Gigors-et-Lozeron. Lecture bonne.
@@ -2935,6 +3174,20 @@ Pourquoi il compte : Il confirme la date et les parents donnés par le mariage d
 Doutes : Nom de la mère : « planiat », comme en 1873. L'acte de décès d'Eugénie dit « Plagnas ». Noms des deux témoins : lecture probable.
 
 Source : Archives départementales de l'Ardèche, Saint-Julien-Boutières, NC 17036, vue 8, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta2a90582bd5bce387/daogrp/0/8) et avancer jusqu'à la vue 8.
+
+### 14 janvier 1843 : Joseph Bertrand épouse Victoire Bonnet
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> L'an Mil huit cent quarante trois et le quatorze du mois de Janvier à quatre heures de l'après midi Pardevant nous Jacques François Gensel Maire officier de l'Etat civil de la commune de Beaumont canton de Valence Département de la Drôme. Sont comparus sieur Joseph Bertrand Cultivateur Domicilié en cette commune de Beaumont agé de vingt sept ans Révolus né en cette commune de Beaumont le dix août ainsi qu'il Résulte de son acte de Naissance Majeur fils Légitime de sieur Joseph Bertrand Cultivateur et de dame Marie Jullien Mariés Domiciliés aussi en cette commune de Beaumont Tous les deux ici présents et consentants d'une part. Et Demoiselle Victoire Bonnet Couturière domiciliée en cette commune de Beaumont agée de dix neuf ans Révolus Née en la commune de Toulaud ardèche le Treize Juin Mil huit cent vingt Trois ainsi qu'il Résulte d'un Extrait de son acte de Naissance Délivré par Monsieur le maire de ladite commune de Toulaud, Mineure, fille Légitime de défunt pierre Bonnet et de Défunte Thérèse Jourdan L'un et L'autre décédés en cette Commune de Beaumont ou ils habitaient savoir le premier le Trente du mois d'août Mil huit cent Trente neuf et la Dernière le sept du Mois de Mars Mil huit cent Trente cinq. ainsi que le constatent leurs actes de Décès, Ladite Victoire Bonnet Mineure assistée du sieur pierre Bonnet son frère cultivateur Domicilié audit Beaumont son Tuteur spécial ici présent et consentant en vertu du pouvoir qu'il lui a été conféré par le conseil de famille de ladite mineure suivant sa Délibération prise et présidée par Monsieur le Juge de paix du canton de Valence le cinq du Courant enregistrée à valence le sept. D'autre part. Lesquels Justifiant de leur qualité de leur position Civile et de L'accomplissement des formalités voulues par la Loi, par la production 1° De L'Extrait de l'acte de Naissance de la future délivré par Monsieur le Maire de la Commune de Toulaud Duement légalisé par Monsieur le president du Tribunal de Tournon. 2° De L'Extrait de la Délibération susdaté par laquelle les membres du Conseil de famille de la future Epouse ont nommé ledit sieur pierre Bonnet pour les Représenter au présent ; nous ont Requis de procéder à la célébration du mariage projeté entr'eux dont les publications ont été faites devant la principale porte d'entrée de notre Maison Commune savoir la première le Dimanche premier Courant et la deuxième le Dimanche suivant toutes les deux à l'heure de Midi. aucune opposition à ce mariage ne nous ayant été signifiée faisant droit à la Réquisition des futurs Epoux, après avoir donné lecture des actes de Naissance de Toutes les autres pièces ci dessus Relatées dont les extraits demeureront annexés au Régistre à déposer au greffe du Tribunal Civil, et du Chapitre six intitulé des droits et des devoirs Respectifs des époux. avons demandé à l'un et à l'autre s'ils Veulent se prendre pour mari et pour femme Chacun d'eux ayant Répondu séparément et affirmativement déclarons au nom de la Loi que ledit Joseph Bertrand et ladite demoiselle Victoire Bonnet sont unis en mariage. de tout quoi nous avons dressé acte en présence des sieurs Charles Berger agé de Trente neuf ans propriétaire Belon françois propriétaire Sain Réné agé de Trente Trois ans propriétaire et Jean Louis Mathieu Veyranne agé de Trente deux ans Tous les quatre Domiciliés en cette Commune de Beaumont Tous Témoins choisis par les parties Lesquels ont signé avec nous l'Epoux. L'épouse ne le Tuteur de l'Epouse Ni les père et mère de l'époux N'ont signé pour ne le savoir après que lecture leur en a été faite, [renvois :] agé de quarante Trois ans, aussi propriétaire (ces deux Renvois sont approuvés ainsi que la Rature de quatre Mots Rayés nuls.
+> Signé : Bertrand fils, F. Bellon, Berger, Sayn, Veyranne, Gensel
+> En marge : Bertrand Joseph et Victoire Bonnet. N° 4
+
+Joseph a 27 ans, Victoire 19. Elle est couturière et orpheline. Son frère Pierre consent pour elle, au nom du conseil de famille réuni le 5 janvier par le juge de paix. De la famille, seul Joseph sait signer.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux et donne les dates de décès de ceux de Victoire.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 5 Mi 2/R18, vue 18, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/jgchf2t169bv/28dc6c0e-58f0-4821-84ff-73bd82f020e5) et avancer jusqu'à la vue 18.
 
 ### 16 janvier 1843 : Décès de Madeleine Drogue
 
@@ -3029,6 +3282,22 @@ Pourquoi il compte : Le premier acte lu qui nomme le propriétaire de Giton. Les
 Doutes : Le nom du propriétaire, [Dupin]. Les âges des parents sont trop bas.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R15, vue 227, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/c518b11b-ef9a-43a0-afb3-76711c7ca19f) et avancer jusqu'à la vue 227.
+
+### 23 janvier 1849 : Naissance d'Amédée Perrier
+
+Ourches. Lecture bonne.
+
+> L'an mil huit cent quarante neuf, le vingt quatre du mois de janvier, à midi, pardevant nous, Perrier Jean, adjoint, remplissant, en l'absence de M. le maire les fonctions d'officier de l'Etat-civil de la commune d'Ourches, canton de Crest-nord, département de la Drome, est comparu, en la mairie, le sieur Perrier Jean Louis, âgé de cinquante deux ans, propriétaire, domicilié en cette commune, lequel nous a présenté un enfant du sexe masculin, qu'il a déclaré être né hier, à deux heures du matin, de lui, déclarant, en sa maison, au quartier des Pouyets, et de son épouse Peyrol Louise, âgée de quarante six ans, et auquel il donne les prénoms d'Amédée. Lesdites présentation et déclaration faites en présence du sieur Grégoire Louis, âgé de quarante trois ans, instituteur, domicilié en cette commune, et du sieur Moulin Joseph, âgé de vingt un ans, cultivateur, domicilié en cette commune ; et après qu'il a été fait lecture au déclarant et aux témoins du présent acte de naissance, ils l'ont tous signé avec nous.
+> Signé : Perrier Jean Louis, Grégoire, J. Moulin, Jean Perrier adj., [de Lambert]
+> En marge : Perrier Amédée. N° 1
+
+Amédée naît à deux heures du matin au quartier des Pouyets. Son père Jean Louis a 52 ans, il est propriétaire. Sa mère Louise Peyrol a 46 ans. L'instituteur est témoin.
+
+Pourquoi il compte : L'acte prouve ses parents et donne le hameau.
+
+Doutes : La dernière signature : [de Lambert].
+
+Source : Archives départementales de la Drôme, Ourches, 2 Mi 937/R1, vue 111, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gs0jx9pm17nq/1c4c2880-fa16-49d9-9326-88dbf340fedd) et avancer jusqu'à la vue 111.
 
 ### 26 avril 1849 : Décès de Marguerite Arthaud
 
@@ -3164,6 +3433,34 @@ Pourquoi il compte : Elle explique les prénoms « Milie » ou « Mélie » des 
 
 Source : Archives départementales de la Drôme, Eygluy-Escoulin, 2 Mi 889/R1, vue 233, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/01e68577-454b-4c57-bc05-418faa90f302) et avancer jusqu'à la vue 233.
 
+### 19 janvier 1855 : Louis Bonnet épouse Marie Thérèse Mas
+
+Étoile-sur-Rhône. Lecture sûre.
+
+> L'an mil huit cent cinquante-cinq le dix neuf janvier à six heures du soir pardevant nous Joseph Avignon, adjoint remplissant par délégation de Monsieur le Maire les fonctions d'officier de l'état civil de la commune d'Etoile, canton de Valence département de la Drôme, ont comparu à la mairie Bonnet Louis, cultivateur domestique domicilié à Basseaux commune d'Etoile, né à Toulaud, Ardèche, le quinze février mil huit cent vingt-neuf, fils majeur et légitime de Bonnet Jean pierre, décédé à Beaumont le trente août mil huit cent trente-neuf, et de Thérèze Jourdans décédée au même endroit le sept mars mil huit cent trente cinq, d'une part ; et Marie Thérèze Mas, sans profession, domiciliée à Blache-Ronde, commune d'Etoile, née en cette commune le vingt-six mai mil huit cent vingt-trois, fille majeure et légitime de Mas, pierre, décédé à Etoile le dix-huit Juin mil huit cent quarante-neuf, et de Catherine Vallat, décédée à Livron le huit août mil huit cent cinquante quatre, d'autre part. Les comparants nous ont requis de procéder à la célébration de leur mariage dont les publications ont été faites à Etoile les dimanches sept et quatorze janvier, présente année, sans qu'aucune opposition nous ait été signifiée. Le futur époux nous a remis son acte de naissance, les actes de décès de son père et de sa mère, la future l'acte de décès de sa mère, nous avons donné lecture de toutes ces pièces qui resteront annexées au registre à déposer au greffe, ainsi que de l'acte de naissance de la future, de l'acte de décès de son père, actes inscrits sur nos registres. Après avoir également donné lecture du chapitre six du titre du mariage au code Napoléon, nous avons demandé aux futurs époux s'ils veulent se prendre pour mari et pour femme. Chacun d'eux ayant répondu séparement et affirmativement nous avons déclaré, au nom de la loi, que Bonnet, Louis, et Marie Thérèze Mas, sont unis par le mariage. Interpellés par nous s'il a été dressé un contrat de mariage, les nouveaux époux nous ont répondu qu'il en a été dressé un par Me Avignon, notaire, résidant à Etoile le neuf janvier courant et ils nous ont remis un certificat qui le constate et qui restera aussi annexé au registre à déposer au greffe. Nous avons immédiatement dressé cet acte en présence de Pierre Mas, âgé de trente quatre ans, frère de l'épouse, cultivateur, Auguste Mathieu, âgé de trente cinq ans, propriétaire, Jean Joseph Roux, âgé de cinquante cinq ans, propriétaire, Argence Remy, âgé de vingt-neuf ans, tailleur d'habits, tous quatre domiciliés en cette commune. Tous ces témoins ont signé avec nous le présent acte, ainsi que l'épouse, non l'époux qui a déclaré ne pas savoir le faire, après lecture faite.
+> Signé : Thérèse Mas, Pierre Mas, Argence Remy, Mathieu, Jean Roux, Avignon adjt
+> En marge : N° 1. Bonnet Louis et Marie Thérèze Mas
+
+Louis, 25 ans, est domestique aux Basseaux. Marie Thérèse, 31 ans, vit à Blache-Ronde. Leurs quatre parents sont morts. Elle signe, lui non. Un contrat a été passé à Étoile le 9 janvier.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux. Ceux de Louis sont aussi ceux de Victoire Bonnet : mêmes noms, mêmes dates de décès qu'à son mariage de 1843.
+
+Source : Archives départementales de la Drôme, Étoile-sur-Rhône, 2 Mi 852/R1, vue 430, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/616b0c6a-ed5f-44c9-89dd-13e31d174c96) et avancer jusqu'à la vue 430.
+
+### 16 janvier 1859 : Naissance de Louise Bonnet
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> L'an mil-huit cent cinquante-neuf, le seize du mois de janvier, à deux heures du soir, pardevant nous Félicien Massonnet, Maire et officier de l'Etat-civil de la commune de Beaumont, canton de Valence, département de la Drome, a comparu Louis Bonnet, âgé de trente ans, cultivateur, domicilié en cette commune ; lequel nous a déclaré que ce jourd'hui à trois heures du matin, Thérèse Mat, son épouse, âgée de trente-deux ans, ménagère, domiciliée au même lieu, est accouchée, dans son domicile situé au quartier de la Plaine de Clairac, d'un enfant du sexe féminin qu'il nous présente et auquel il déclare vouloir donner le prénom de Louise. Cette déclaration et cette présentation ont été faites en présence de François Raillon, âgé de quarante-huit ans, propriétaire cultivateur et de François Régis Barnier, âgé de cinquante-six ans, charron, tous les deux domiciliés en cette commune ; et nous avons dréssé le présent acte, que nous avons signé avec les témoins, non le déclarant qui a dit ne le savoir faire après que lecture leur en a été faite.
+> Signé : Barnier, Raillon, Massonnet f. mre
+> En marge : N° 2. Bonnet Louise née le 16 Janvier 1859
+
+Louise naît à trois heures du matin à la Plaine de Clairac. Son père Louis, 30 ans, cultive la terre et ne sait pas signer.
+
+Pourquoi il compte : L'acte prouve ses parents. Sa mère y est appelée « Mat » au lieu de Mas.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 2 Mi 708/R1, vue 428, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/nd8vwcm267kl/95e1ceb5-7d4f-402a-9492-50a747f37953) et avancer jusqu'à la vue 428.
+
 ### 16 mars 1859 : Marie Bretouze, épouse Métifiot, meurt à l'Évangile
 
 Livron-sur-Drôme. Lecture bonne.
@@ -3195,6 +3492,20 @@ Pourquoi il compte : Les Bretouze passent à Étoile, au nord de Livron. Pierre 
 Doutes : Le nom du domaine, [Vinouille], celui du hameau du voisin, [Beauches], et le mot [salet] sont de lecture incertaine. L'acte dit 43 ans ; né en janvier 1816, il en a 44.
 
 Source : Archives départementales de la Drôme, Étoile-sur-Rhône, 2 Mi 852/R1, vue 729, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/a054063e-a32b-44ec-bb55-3d81da1453c2) et avancer jusqu'à la vue 729.
+
+### 18 novembre 1860 : Naissance de Fernand Bertrand
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> L'an mil-huit cent soixante, le dix-neuf, novembre, à deux heures du soir, pardevant nous Antoine Piberet, Maire et officier de l'Etat-civil de la commune de Beaumont, canton de Valence, département de la Drome, a comparu Joseph Bertrand, âgé de quarante-cinq ans, marchand épicier, domicilié en cette commune, lequel nous a déclaré que le jour d'hier à onze heures du soir, son épouse, Victoire Bonnet, couturière, âgée de trente-sept ans, domiciliée au même lieu, est accouchée dans la maison qu'elle habite située au quartier des Granges, d'un enfant du sexe masculin qu'il nous présente et auquel il déclare vouloir donner les prénom de Fernand. Cette déclaration et cette présentation ont été faites en présence de François Régis Barnier, charron, âgé de cinquante-huit ans, et de Victor François Gaude, instituteur âgé de trente-sept ans, tous deux domiciliés en cette commune, et nous avons dressé le présent acte que le déclarant et les témoins ont signé avec nous après que lecture leur en a été faite.
+> Signé : Barnier, Bertrand, Gaude, Piberet
+> En marge : N° 35. Bertrand Fernand né le 18 9bre 1860
+
+Fernand naît à onze heures du soir au quartier des Granges. Son père, 45 ans, est marchand épicier. Sa mère, 37 ans, est couturière. L'instituteur et le charron sont témoins.
+
+Pourquoi il compte : L'acte prouve ses parents.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 2 Mi 708/R1, vue 472, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/nd8vwcm267kl/f9774ec8-5cb5-4709-b244-a2e590860a79) et avancer jusqu'à la vue 472.
 
 ### 13 septembre 1862 : Jean Pierre Lombard épouse Justine Valentin
 
@@ -3291,6 +3602,34 @@ Pourquoi il compte : Les Bretouze ont vécu à Grane vers 1850. Le prénom Nési
 Doutes : « Theolier » : lecture incertaine, « Thiolier » en 1869. Marie Bretouze, qui signe, n'est pas identifiée.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 358, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/866c260c-dda5-4fbb-88d0-aef9dd298a19) et avancer jusqu'à la vue 358.
+
+### 19 avril 1871 : Décès de Marie Thérèse Mas
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> L'an mil huit cent soixante et onze et le vingt avril, à huit heures du matin, pardevant nous Jean Louis Janoyer, Maire et officier de l'Etat-civil de la commune de Beaumont, canton de Valence, département de la Drome, sont comparus en la mairie Louis Bonnet, âgé de quarante-deux ans, et Jean Pierre Merland, âgé de trente-neuf ans, tous deux cultivateurs, domiciliés en cette commune ; le premier époux et le second voisin de la défunte ci-dessous désignée ; lesquels nous ont déclaré que ce jourd'hui à cinq heures du soir Thérèse Marc, ménagère âgée de quarante-six ans, domiciliée en cette commune, et née à Etoile, épouse du premier déclarant et fille de défunt Pierre Marc et de défunte Catherine Vallat, cultivateurs, est décédée en sa maison d'habitation située au quartier de la plaine de Clairac, et après nous être assuré du décès, nous avons dressé le présent acte que le second déclarant a signé avec nous, non le premier pour ne le savoir faire, après que lecture leur en a été faite.
+> Signé : Merland, Janoyer
+> En marge : N° 21. Marc Thérèse décédée le 19 avril 1871
+
+Thérèse, 46 ans d'après l'acte, meurt à cinq heures du soir à la Plaine de Clairac. Son mari Louis et un voisin déclarent le décès.
+
+Pourquoi il compte : L'acte confirme ses parents. Il écrit « Marc » ce qu'elle signait « Mas ». Elle avait 47 ans.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 2 Mi 708/R2, vue 255, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/bf3e2003-6c22-4be3-a1b0-4d6b0213c4d0) et avancer jusqu'à la vue 255.
+
+### 25 avril 1871 : Décès de Joseph Bertrand
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> L'an mil huit cent soixante et onze et le vingt-six avril à sept heures du matin, pardevant nous Jean Louis Montoison (1) Maire et officier de l'Etat-civil de la Commune de Beaumont, canton de Valence, département de la Drome, sont comparus en la mairie Antoine Simon Pacaud, cultivateur, âgé de quarante-six ans et Marius Michel Collonge maréchal ferrand, âgé de trente un ans, tous deux domiciliés en cette commune ; le premier beau frère et le second voisin du défunt ci-dessous désigné ; lesquels nous ont déclaré que le jour d'hier à neuf heures du soir, Joseph Bertrand, marchand épicier, âgé de cinquante-cinq ans, né et domicilié en cette commune, époux de Victoire Bonnet et fils de Joseph Bertrand cultivateur et de défunte Marie Jullien, ménagère, est décédé en sa maison d'habitation située au quartier des Granges, et après nous être assuré du décès, nous avons dressé le présent acte que les déclarants ont signé avec nous, après que lecture leur en a été faite. (1) premier conseiller municipal, remplissant par intérim les fonctions de. Ce renvoi est approuvé.
+> Signé : Mus Collonge, Pacaud Antoine, Ls Montoison
+> En marge : N° 22. Bertrand Joseph décédé le 25 avril 1871
+
+Joseph, marchand épicier de 55 ans, meurt à neuf heures du soir dans sa maison des Granges. Son beau-frère Antoine Pacaud et un voisin déclarent le décès.
+
+Pourquoi il compte : L'acte confirme ses parents. Sa mère est morte ; son père n'est pas dit défunt.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 2 Mi 708/R2, vue 255, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/bf3e2003-6c22-4be3-a1b0-4d6b0213c4d0) et avancer jusqu'à la vue 255.
 
 ### 27 juillet 1872 : Naissance d'Élie Auguste Charras
 
@@ -3548,6 +3887,38 @@ Pourquoi il compte : Il prouve ses parents.
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 2 Mi 1115/R1, vue 331, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/2b9dc0mhx37n/4e9fa662-9c01-4078-a2a7-82d289dcdb1e) et avancer jusqu'à la vue 331.
 
+### 20 septembre 1883 : Fernand Bertrand épouse Louise Bonnet
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> L'an mil huit cent quatre-vingt-trois, le vingt septembre, à huit heures du soir, pardevant nous Alcide Chanas, adjoint au Maire de la commune de Beaumont, canton de Valence département de la Drôme, remplissant les fonctions d'officier de l'Etat-civil en remplacement du Maire démissionnaire, sont comparus publiquement dans la maison commune Fernand Bertrand, cultivateur, âgé de vingt-deux ans, domicilié et né en cette commune le dix-huit novembre mil huit cent soixante, fils majeur de Joseph Bertrand, négociant, décédé à Beaumont le vingt-cinq avril mil huit cent soixante onze et de Victoire Bonnet, ménagère, décédée au même lieu le vingt-six juin dernier d'une part. Et Louise Bonnet sans profession, âgée de vingt-quatre ans, domiciliée et née en cette commune le seize janvier mil huit cent cinquante neuf fille majeure de Louis Bonnet, charron, domicilié au même lieu, ici présent et consentant et de Thérèse Mar[c], ménagère, décédée audit Beaumont le dix-neuf avril mil huit cent soixante onze, d'autre part. Les comparants nous ont requis de procéder à la célébration de leur mariage dont les publications ont été faites en notre commune les dimanches neuf et seize septembre courant, à l'heure de midi, sans qu'aucune opposition nous ait été signifiée. Après avoir fait lecture des actes de naissance des futurs époux, des actes de décès constatant que le futur n'a plus ni père, ni mère, ni aïeul, ni aïeule, de l'acte de décès de la mère de la future et du chapitre six du code civil intitulé du mariage, nous avons demandé au futur époux et à la future épouse s'ils veulent se prendre pour mari et pour femme ; chacun d'eux ayant répondu séparément et affirmativement, nous avons déclaré au nom de la loi que Fernand Bertrand et Louise Bonnet, sont unis par le mariage. Les nouveaux époux nous ont ensuite déclaré, sur notre interpellation, qu'ils n'ont pas passé de contrat de mariage devant notaire, et nous avons immédiatement dressé le présent acte en présence d'Adrien Bertrand, négociant, âgé de trente-huit ans, frère du nouvel époux, d'Isaac Bertrand, menuisier, âgé de vingt-six ans, autre frère de l'époux, de François Victor Gaude, instituteur en retraite âgé de soixante ans et de Ferdinand Sausse garde champêtre, âgé de trente-huit ans, ces deux derniers non parents des époux, tous quatre domiciliés en cette commune, témoins choisis par les parties, lesquels ont signé avec nous et les nouveaux époux le présent acte de mariage, non le père de l'épouse pour ne le savoir faire, après que lecture leur en a été faite.
+> Signé : Bertrand Fernand, Louise Bonnet, Bertrand Adrien, Bertrand Isaac, Sausse, Gaude, Alcide Chanas
+> En marge : N° 7. Bertrand Fernand et Bonnet Louise
+
+Fernand a 22 ans et n'a plus ni parents ni grands-parents. Louise a 24 ans ; son père, charron, est là mais ne sait pas signer. Le mariage a lieu à huit heures du soir. Deux frères du marié sont témoins : Adrien, négociant, et Isaac, menuisier.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux. Ils sont cousins germains, ce que l'acte ne dit pas.
+
+Doutes : Le nom de la mère de la mariée : Mar[c]. Elle signait Mas.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 2 Mi 708/R2, vue 591, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/e2bde126-4587-434e-9b1b-2b6d54cebffd) et avancer jusqu'à la vue 591.
+
+### 10 septembre 1887 : Naissance de Marie Denise Perrier
+
+Ourches. Lecture sûre.
+
+> L'an mil huit cent quatre vingt sept, le onze septembre à midi, pardevant nous Jourdan Jean, maire, officier de l'état civil de la Commune d'Ourches, Canton de Crest-Nord (Drôme) a comparu à la mairie Perrier Amédée âgé de trente huit ans, cultivateur domicilié en cette Commune, lequel nous a présenté un enfant du sexe féminin né le jourd'hier à six heures du soir en sa maison d'habitation, de lui déclarant et de son épouse Lydie Reynaud, âgée de quarante trois ans ménagère domiciliée avec son mari ; auquel enfant il donne les prénoms de Marie Dénise. Lesdites présentation et déclaration faites en présence de Clément Jean Pierre âgé de trente six ans et Allier Baptiste âgé de quarante cinq ans tous les deux cultivateurs domiciliés en cette Commune. Et ont les déclarant et témoins signé avec nous le présent acte après lecture.
+> Signé : Perrier Amédée, Allier, Jourdan Jean, Clément
+> En marge : N° 4. Perrier Marie Denise. 10 7bre. [Mariée à] Ourches le 15 avril 1916 avec Bertrand Louis Aimé
+
+Marie Denise naît à six heures du soir dans la maison de ses parents. Son père Amédée a 38 ans, sa mère Lydie Reynaud 43. Le timbre en marge annonce son mariage de 1916.
+
+Pourquoi il compte : L'acte prouve ses parents. Il ne dit pas le hameau.
+
+Doutes : Le début de la mention marginale, sous un timbre.
+
+Source : Archives départementales de la Drôme, Ourches, 2 Mi 937/R1, vue 489, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gs0jx9pm17nq/cba6b4f6-8862-4c93-ac84-8cfae08f0dc8) et avancer jusqu'à la vue 489.
+
 ### 25 novembre 1887 : Jean Bretouze meurt aux Petits Robins
 
 Livron-sur-Drôme. Lecture bonne.
@@ -3563,6 +3934,20 @@ Pourquoi il compte : L'oncle Jean des mariages de 1867 et de 1870. Trois actes l
 Doutes : Aucune naissance de Jean après janvier 1816 dans la table 1813-1822 de Livron : voir contradictions.md.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 676, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/4427fc0d-8ccd-44bd-87db-1dedd2634fa6) et avancer jusqu'à la vue 676.
+
+### 30 juin 1888 : Naissance de Louis Aimé Bertrand
+
+Beaumont-lès-Valence. Lecture sûre.
+
+> L'an mil huit cent quatre-vingt-huit, le trente Juin à quatre heures du soir pardevant nous Alcide Chanas, Maire et officier de l'Etat-civil de la commune de Beaumont, canton de Valence, département de la Drôme est comparu en la mairie Fernand Bertrand, cultivateur, âgé de vingt-sept ans, domicilié en cette commune, lequel nous a déclaré que ce jourd'hui, à une heure du matin, son épouse, Louise Bonnet, ménagère, âgée de vingt-neuf ans, domiciliée au même lieu, est accouchée dans sa maison d'habitation située à la Plaine de Clairac commune de Beaumont, d'un enfant du sexe masculin, qu'il nous présente et auquel il donne les prénoms de Louis Aimé. Cette déclaration et cette présentation ont été faites en présence de François Victor Gaude, instituteur en retraite, âgé de soixante-quatre ans et de Ferdinand Sausse, garde champêtre, âgé de quarante-deux ans, tous deux domiciliés en cette commune, et nous avons dressé le présent acte que le déclarant et les témoins ont signé avec nous, après que lecture leur en a été faite.
+> Signé : Bertrand Fernand, Alcide Chanas, F. Sausse, Gaude
+> En marge : N° 11. Bertrand Louis Aimé né le 30 Juin 1888. Marié à Ourches (Drôme), le 15 avril 1916, avec Mlle Perrier Marie Denise, née à Ourches le 10 7bre 1887. Valence, le 22 Juin 1916. Le Commis greffier
+
+Louis Aimé naît à une heure du matin à la Plaine de Clairac. Son père Fernand a 27 ans et cultive la terre. Sa mère, Louise Bonnet, a 29 ans. La marge donne son mariage à Ourches en 1916.
+
+Pourquoi il compte : L'acte prouve ses parents et donne le lieu-dit.
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, 2 Mi 708/R2, vue 703, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lvw5g7tsjbdx/5623355f-1cc9-4831-8fc5-81ba7223db47) et avancer jusqu'à la vue 703.
 
 ### 29 octobre 1889 : Décès d'Eugénie Bertrand
 
@@ -3817,6 +4202,20 @@ Pourquoi il compte : L'acte confirme ses parents et sa date de naissance, déjà
 
 Source : Archives départementales de la Drôme, La Baume-Cornillane, 4 E 5241, vue 69, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lstzxpkcfgn0/7bba1daa-16c2-43b6-b17d-5bc5fb2c9e49) et avancer jusqu'à la vue 69.
 
+### 21 juillet 1913 : Décès de Victoire Adye Reynaud
+
+Ourches. Lecture sûre.
+
+> Le vingt-un Juillet mil neuf cent treize, sept heures du matin Victoire Adye Reynaud, née à Alboussières, Ardèche, le vingt-un Août mil huit cent quarante quatre, sans profession, fille de Jean Reynaud et de Marguerite Mazeirac, décédés, épouse de Amédée Perrier, est décédée en son domicile quartier des Pouyets. Dressé le vingt un Juillet mil neuf cent treize, sept heures du matin sur la déclaration de Adrien Perrier, trente sept ans, receveur buraliste domicilié à Cairanne, Vaucluse, fils de la défunte et de Ferdinand Blanc, cinquante six ans, instituteur public domicilié en cette commune, qui lecture faite, ont signé avec nous, Edouard Jean, maire d'Ourches.
+> Signé : F. Blanc, Perrier. Le Maire, Jean Edouard
+> En marge : N° 2. Décès de Reynaud Victoire Adye. 21 Juillet 1913.
+
+Victoire Adye, 68 ans, meurt à sept heures du matin aux Pouyets. Elle est née à Alboussière, en Ardèche. Son fils Adrien, receveur buraliste à Cairanne, déclare le décès.
+
+Pourquoi il compte : L'acte prouve ses parents. C'est elle que l'on appelle Lydie en 1887 et en 1916.
+
+Source : Archives départementales de la Drôme, Ourches, 4 E 5612, vue 70, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/c6824b2c-12c3-4a4b-a925-5e7d8bf92de0) et avancer jusqu'à la vue 70.
+
 ### 25 novembre 1913 : Mariage de Joseph Élie Arthaud et Maria Rosalie Mazard
 
 Upie. Lecture sûre.
@@ -3860,6 +4259,34 @@ René naît à midi au quartier Perrot. Ses parents, Élie Auguste Charras et Ly
 Pourquoi il compte : L'acte prouve les parents de René. Il est le premier né de l'année 1914 dans la commune.
 
 Source : Archives départementales de la Drôme, La Baume-Cornillane, 4 E 5241, vue 73, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lstzxpkcfgn0/0573c0f5-973a-4013-8f97-9bac29ce4090) et avancer jusqu'à la vue 73.
+
+### 26 septembre 1915 : Décès d'Amédée Perrier
+
+Ourches. Lecture sûre.
+
+> Le vingt six septembre mil neuf cent quinze deux heures Amédée Perrier, né à Ourches le vingt-trois Janvier mil huit cent quarante neuf, garde champêtre, fils de Jean Louis Perrier et de Louise Peyrol, décédés, veuf de Victoire Adye Reynaud, est décédé en son domicile lieu dit : les Pouyets. Dressé le vingt-six septembre mil neuf cent quinze dix heures, sur la déclaration de Jean Nouvenne, cinquante ans cultivateur et Ferdinand Blanc instituteur public, cinquante neuf ans, domiciliés à Ourches qui lecture faite ont signé avec nous Edouard Jean, maire d'Ourches.
+> Signé : F. Blanc, Nouvenne Jean. Le Maire, E. Jean
+> En marge : N° 5. Décès de Perrier Amédée le 26 Septembre 1915.
+
+Amédée, garde champêtre, meurt à deux heures du matin aux Pouyets. Il a 66 ans. Il est veuf de Victoire Adye Reynaud.
+
+Pourquoi il compte : L'acte confirme ses parents et sa naissance.
+
+Source : Archives départementales de la Drôme, Ourches, 4 E 5612, vue 83, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/d60e384e-fbf3-483f-887e-1e4bfea74420) et avancer jusqu'à la vue 83.
+
+### 15 avril 1916 : Louis Aimé Bertrand épouse Marie Denise Perrier
+
+Ourches. Lecture sûre.
+
+> Le quinze Avril mil neuf cent seize onze heures du matin, devant nous Edouard Jean, maire d'Ourches ont comparu publiquement en la maison commune Louis Aimé Bertrand, agriculteur, né à Beaumont les Valence, Drôme, le trente Juin mil huit cent quatre vingt huit, y domicilié, fils majeur de Fernand Bertrand, décédé et de Louise Bonnet, cultivatrice, domiciliée à Beaumont les Valence, Drôme, ici présente et consentante, d'une part ; Et Marie Denise Perrier, couturière, née à Ourches le dix septembre mil huit cent quatre vingt sept, y domiciliée, fille majeure de Amédée Perrier et de Lydie Reynaud décédés, d'autre part. Les futurs époux déclarent qu'il a été fait un contrat de mariage reçu par Maître Debonis, notaire à Montmeyran, Drôme le premier Avril mil neuf cent seize. Aucune opposition n'ayant été faite les contractants ont déclaré l'un après l'autre vouloir se prendre pour époux et nous avons prononcé au nom de la loi que Louis Aimé Bertrand et Marie Denise Perrier sont unis par le mariage. Dont acte, en présence de Eugène Reynaud, agriculteur, soixante et treize ans, domicilié à Beaumont les Valence, cousin de l'épouse, Hugues Reynaud, quarante six ans, agriculteur, domicilié à Ourches, cousin de l'épouse, Augustin Pelurson quarante cinq ans, marchand de bestiaux, domicilié à Montéléger, Drôme ; Louis Bouix, quarante cinq ans agriculteur domicilié à Ourches. Lecture faite, les époux, les témoins et la mère de l'époux ont signé avec nous.
+> Signé : L Bertrand, Reynaud, Denise Perrier, Veuve Bertrand, Reynaud Hugues, Pelurson Augustin, Bouix Louis. Le Maire, E. Jean
+> En marge : N° 1. Mariage de Bertrand Louis Aimé avec Perrier Marie Denise. 15 Avril 1916
+
+Louis Aimé, agriculteur, a 27 ans. Marie Denise, couturière, en a 28. Il a perdu son père, elle ses deux parents. Un contrat a été passé à Montmeyran le 1er avril. Deux cousins de la mariée, Eugène et Hugues Reynaud, sont témoins.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux. C'est le premier mariage de l'année à Ourches.
+
+Source : Archives départementales de la Drôme, Ourches, 4 E 5612, vue 88, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/gx7r312npms4/89d90784-10ea-4f47-b4ef-c714944e2301) et avancer jusqu'à la vue 88.
 
 ### 8 mai 1916 : Naissance de Marie Marcelle Arthaud
 
@@ -4075,3 +4502,16 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Plan-de-Baix, 5 Mi 212/R11 | 126-165 (une sur trois) | 1810 (naissances de 1810) |
 | Plan-de-Baix, 5 Mi 212/R12 | 60-90 (une sur quatre), 71, 73 | 1816 (décès de 1816) |
 | Plan-de-Baix, 5 Mi 212/R14 | 24-40 | 1834 (décès de 1834) |
+| Beaumont-lès-Valence, 2 Mi 708/R2 | 255, 591-592, 703 | 1871, 1883, 1888 (actes Bertrand et Bonnet) |
+| Beaumont-lès-Valence, 2 Mi 708/R1 | 428, 472 | 1859, 1860 (naissances de Louise Bonnet et de Fernand Bertrand) |
+| Beaumont-lès-Valence, 5 Mi 2/R18 | 18 | 1843 (mariage Bertrand × Bonnet) |
+| Beaumont-lès-Valence, 5 Mi 2/R17 | 88, 215 | 1835, 1839 (décès de Thérèse Jourdan et de Jean Pierre Bonnet) |
+| Beaumont-lès-Valence, 5 Mi 2/R15 | 80, 95 | 1815 (mariage Bertrand × Jullien, naissance de Joseph) |
+| Beaumont-lès-Valence, 5 Mi 2/R13 | 76-78 | an III (naissance de Joseph Bertrand) |
+| Ourches, 4 E 5612 | 70, 83, 88 | 1913-1916 (décès de Lydie et d’Amédée, mariage de 1916) |
+| Ourches, 2 Mi 937/R1 | 111-112, 489 | 1849, 1887 (naissances d’Amédée et de Marie Denise) |
+| Ourches, 5 Mi 211/R6 | 19-20 | 1824 (mariage Perrier × Peyrol) |
+| Ourches, 5 Mi 211/R4 | 9 | an XI (décès de Jean Louis Perrier) |
+| Ourches, 5 Mi 211/R3 | 25 | an IV (naissance de Jean Louis Perrier) |
+| Étoile-sur-Rhône, 2 Mi 852/R1 | 430 | 1855 (mariage Bonnet × Mas) |
+| Étoile-sur-Rhône, 5 Mi 5/R18 | 13 | 1823 (naissance de Marie Thérèse Mas) |
