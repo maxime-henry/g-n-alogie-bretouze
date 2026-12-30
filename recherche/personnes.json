@@ -1131,8 +1131,14 @@
       "deces": "10 juillet 1816",
       "lieux": ["La Rivière, Gigors-et-Lozeron"],
       "variantes": [],
-      "note": "Cultivateur à la Rivière, mort en 1816 à environ 63 ans. Son frère Antoine, 75 ans, déclare le décès.",
-      "actes": ["deces-1816-andre-arthaud", "mariage-1831-arthaud-liotard", "deces-1849-marguerite-arthaud"]
+      "note": "Cultivateur à la Rivière, mort en 1816 à environ 63 ans. Son frère Antoine, 75 ans, déclare le décès. Mariés à l'église de Gigors le 6 février 1787.",
+      "actes": [
+        "mariage-1787-arthaud-arthaud",
+        "bapteme-1787-antoine-arthaud",
+        "deces-1816-andre-arthaud",
+        "mariage-1831-arthaud-liotard",
+        "deces-1849-marguerite-arthaud"
+      ]
     },
     {
       "id": "marguerite-arthaud-1763",
@@ -1143,8 +1149,13 @@
       "deces": "26 avril 1849",
       "lieux": ["Gigors-et-Lozeron", "La Rivière, Gigors-et-Lozeron"],
       "variantes": [],
-      "note": "Née à Gigors, fille d'Antoine Arthaud et de Marguerite Gautier. Veuve d'André, elle meurt à 86 ans chez son gendre, à la Rivière.",
-      "actes": ["mariage-1831-arthaud-liotard", "deces-1849-marguerite-arthaud"]
+      "note": "Née à Gigors, fille d'Antoine Arthaud et de Marguerite Gautier. Veuve d'André, elle meurt à 86 ans chez son gendre, à la Rivière. Mariés à l'église de Gigors le 6 février 1787.",
+      "actes": [
+        "mariage-1787-arthaud-arthaud",
+        "bapteme-1787-antoine-arthaud",
+        "mariage-1831-arthaud-liotard",
+        "deces-1849-marguerite-arthaud"
+      ]
     },
     {
       "id": "jean-liotard-1778",
@@ -1983,6 +1994,42 @@
       "variantes": ["Baselle Cesar (1808)"],
       "note": "Fils de Jean Marie et de Marguerite Boissier.",
       "actes": ["naissance-1808-basile-cesar-bretouze"]
+    },
+    {
+      "id": "brestouse-antoine-d1748",
+      "prenom": "Antoine",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1732",
+      "deces": "7 juin 1748, La Voulte-sur-Rhône",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": ["Brestouse (1748)"],
+      "note": "Fils de Pierre et de Françon [Cremiere].",
+      "actes": ["sepulture-1748-antoine-brestouse"]
+    },
+    {
+      "id": "brestouse-pierre",
+      "prenom": "Pierre",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "inconnue",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": ["Brestouse (1748)"],
+      "note": "Père d'Antoine. Lien avec Jean Bretouze, de Saint-Michel, inconnu.",
+      "actes": ["sepulture-1748-antoine-brestouse"]
+    },
+    {
+      "id": "cremiere-francon",
+      "prenom": "Françon",
+      "nom": "[Cremiere]",
+      "sexe": "F",
+      "naissance": "inconnue",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "Mère d'Antoine Brestouse.",
+      "actes": ["sepulture-1748-antoine-brestouse"]
     }
   ]
 }

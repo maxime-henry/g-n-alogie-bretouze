@@ -573,6 +573,36 @@
       "images": "200, 215, 240-279",
       "periode": "août 1742, janvier 1743, octobre 1743 à août 1745",
       "note": "marges lues de 240 à 279. Un seul Bretouze : Jean Annet (vue 268). Curiosité : Jean Baptiste Duserre et Catherine Dachard, marraine de Jean Marie en 1772, se marient le 30 mars 1745 (vue 271). Restent 1735-1742 et 1745-1748 : baptêmes de Pierre et de Catherine"
+    },
+    {
+      "registre": "la-voulte-bms-1747-1760",
+      "images": "17-117, 119-130",
+      "periode": "1748 à juillet 1753",
+      "note": "marges et débuts d'actes lus, pour le baptême de François Bretouze : rien. Seul Bretouze vu : Antoine, enterré le 8 juin 1748 (vues 29 et 30). Beaucoup d'actes de 1751 et de 1753 n'ont pas de nom en marge et l'encre traverse : un acte a pu échapper. La vue 118 n'est pas lue"
+    },
+    {
+      "registre": "la-voulte-tables-deces-1802-1812",
+      "images": "1, 2",
+      "periode": "1802-1812",
+      "note": "lettre B relue : aucun Bretouze"
+    },
+    {
+      "registre": "la-voulte-tables-deces-1813-1822",
+      "images": "1, 2",
+      "periode": "1813-1822",
+      "note": "lettre B : aucun Bretouze"
+    },
+    {
+      "registre": "gigors-bms-1693-1792",
+      "images": "207 à 209, 242 à 246, marges de 313 à 360",
+      "periode": "1752-1753, 1762-1764, 1784-1792",
+      "note": "Arthaud : mariage de 1787, baptême de 1787, sépultures de 1784 et 1790. Bien d'autres Arthaud, non relevés."
+    },
+    {
+      "registre": "gigors-protestants-1788-1789",
+      "images": "1 à 22 (marges), 11 et 15 en entier",
+      "periode": "1788-1789",
+      "note": "Déclarations de mariage. Pas d'acte pour André et Marguerite."
     }
   ],
   "mentions": []
