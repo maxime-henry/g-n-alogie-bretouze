@@ -399,8 +399,8 @@
   "jean-berthouze": {
     "preuve": "lien-a-prouver",
     "vivant": false,
-    "texte": "Père probable de [[personne:jean-bretouze|Jean Bretouze]]. Le [[document:mariage-1701-berthouze-chareyre|mariage de 1701]] dit qu'il vivait à [Augières], paroisse Saint-André, et qu'il est déjà mort.",
-    "aChercher": "Le lieu [Augières], et un acte qui prouve le lien avec Jean."
+    "texte": "Père probable de [[personne:jean-bretouze|Jean Bretouze]]. Le [[document:mariage-1701-berthouze-chareyre|mariage de 1701]] dit qu'il vivait à [Faugières], paroisse Saint-André, et qu'il est déjà mort. Ce lieu est sans doute [[lieu:fougere|Faugères]], sur le plateau, où [[recit:bretouze/faugeres|des Bertouze protestants]] vivent dès 1667.",
+    "aChercher": "Son mariage avec Jeanne Faure, et un acte qui prouve le lien avec Jean."
   },
   "jeanne-faure": {
     "preuve": "lien-a-prouver",

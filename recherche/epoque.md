@@ -83,7 +83,7 @@ Lus dans le registre BMS 1688-1710. Points d'après la Géoplateforme et l'API G
 | Royas, paroisse voisine | Royas, 44.8185, 4.7392, dans la commune de Saint-Laurent-du-Pape | 1706, 1769 |
 | Priouron, paroisse de Royas | Prieuron, Saint-Laurent-du-Pape, 44.8043, 4.7444 | 1703 |
 | Hauteville, demeure des Rioufol, maires de la terre de Pierregourde | Domaine d'Hauteville, 44.8241, 4.7425 | 1700 à 1707 |
-| [Augières], paroisse Saint-André | **Pas situé** | 1701 |
+| [faugieres], paroisse Saint-André ; faugeres, faugeyres, fougeres dans le registre de Saint-André des Effangeas. Première lecture : [Augières], pas situé | Sans doute Fougère, à Saint-André-en-Vivarais, 45.0945, 4.4074 | 1667 à 1701 |
 
 **Les troubles de 1704.** Le curé Bones baptise des enfants d'autres paroisses parce que leurs curés ont fui (vues 278 et 279). Il écrit, en février 1704 : « Ces troubles arriuez dans Le Viuarez et icy passez ayant obligé Mr Le Curé de [Gruzac] de s'absenter son Egl. par[lle] ayant été brulée, et Luy ne pouuant resider ny [faire] ses fonctions ». Correction après relecture en grand : le mot lu [Gruzac] est « brusac », la paroisse de Bruzac. Les quatre actes sont transcrits en entier dans `actes.json` : `bapteme-1704-pierre-chabal`, `bapteme-1704-simon-pierre-mayre`, `bapteme-1704-antoine-vernet`, `bapteme-1704-antoine-peyret`. Le registre ne nomme pas les camisards, mais les historiens racontent les mêmes faits :
 
