@@ -254,6 +254,11 @@ img { display: block; filter: var(--image); }
 #hachures path { stroke: var(--hachure); stroke-width: 2.2; }
 @media (hover: hover) { .case:hover .contour { stroke: var(--encre); stroke-opacity: .35; } }
 .scene .double { fill: none; stroke: var(--encre); stroke-width: 2; stroke-linecap: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+.reperes { pointer-events: none; }
+.reperes g { transition: opacity .3s; }
+.reperes circle { fill: var(--fond); stroke: var(--encre); stroke-width: 1.2; }
+.reperes text { fill: var(--encre); font: 700 8.5px var(--sans, sans-serif); text-anchor: middle; }
+.choix .reperes g:not(.sur-chemin) { opacity: .26; }
 .cercles circle { fill: none; stroke: var(--filet); stroke-opacity: .55; }
 .vides path { fill: var(--case-vide); }
 .vides use { fill: var(--signe-vide); color: var(--signe-vide); }
@@ -299,8 +304,12 @@ img { display: block; filter: var(--image); }
   .cles-arbre::-webkit-scrollbar { display: none; }
   .cles-arbre > * { flex: none; }
 }
+/* À côté du cercle, la légende tient en colonne dans le coin : elle ne cache pas le bas de la rosace. */
+@media (min-width: 960px) { .cles-arbre.colonne { flex-direction: column; align-items: stretch; } .cles-arbre.colonne > * { min-height: 28px; } .cles-arbre.colonne span { margin-left: auto; padding-left: 8px; } }
 .cles-arbre i { width: 12px; height: 12px; border-radius: 50%; background: var(--c); }
 .cles-arbre .raye { background: repeating-linear-gradient(135deg, var(--encre-2) 0 2px, transparent 2px 4px); }
+.cles-arbre .anneau { width: 7px; height: 7px; margin: 0 3px; background: var(--encre-2); outline: 1.5px solid var(--encre-2); outline-offset: 2px; }
+.cles-arbre .lettre { display: grid; place-items: center; width: 16px; height: 16px; border: 1.2px solid var(--encre); background: var(--fond); font: 700 10px/1 var(--sans, sans-serif); }
 .cles-arbre span { color: var(--encre-2); font-variant-numeric: tabular-nums; }
 
 /* ------------------------------------------------------------------ pas à pas */

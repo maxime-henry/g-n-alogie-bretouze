@@ -1,12 +1,12 @@
 /* L'arbre en points : une personne, un point ; un lien, un trait. Deux dispositions pour les mêmes points :
    « points », tout autour du centre, et « arbre », du bas vers le haut. De l'une à l'autre, chaque point glisse à sa place.
-   Qui a plusieurs cases, parce qu'on descend de lui par plusieurs chemins, garde un point par case dans « points ».
-   Dans « arbre », ses points se rejoignent en un seul, d'où part un trait vers chacun de ses enfants.
+   Qui a plusieurs cases dans le cercle, parce qu'on descend de lui par plusieurs chemins, n'a ici qu'un seul point, entouré d'un anneau :
+   un trait part de ce point vers chacun de ses enfants.
    La couleur dit la branche : une par arrière-grand-parent, comme sur la page « Branches ». */
 import { $, calme, etat, grand, largeur, placeLibre } from './outils.js';
 import { ecrit } from './texte.js';
 import { geste } from './geste.js';
-import { arc, couleurs as nuancier, tension } from './passage.js';
+import { couleurs as nuancier, tension } from './passage.js';
 
 const LIVRE = '"Garamond du livre", Garamond, Georgia, serif', POLICE = `600 100px ${LIVRE}`;
 const RESERVE = ['canard', 'rose', 'orange', 'olive', 'violet', 'brun', 'ardoise'];
@@ -39,7 +39,7 @@ const racine = n => n >> Math.max(0, etage(n) - rang());
 
 function place() {
   const large = grand.matches ? 1240 : 620, bouts = new Map(), tiges = new Map();
-  /* De toutes les cases d'une personne, la plus haute la porte dans l'arbre : chacun reste au-dessus de tous ses enfants. */
+  /* De toutes les cases d'une personne, la plus haute porte son point : chacun reste au-dessus de tous ses enfants. */
   for (const [n, p] of famille.cases) { const t = tiges.get(p.id); if (!t || etage(n) > etage(t) || (etage(n) === etage(t) && n < t)) tiges.set(p.id, n); }
   const tige = n => tiges.get(famille.cases.get(n)?.id) ?? n;
   const parentsDe = n => [2 * n, 2 * n + 1].filter(k => connu(k) && tige(k) === k);
@@ -59,12 +59,18 @@ function place() {
     return x;
   };
   pose(1, 0, 1);
+  /* Tout autour du centre, le point se place entre toutes les cases de la personne. */
+  const axeCommun = n => {
+    const axes = (famille.cases.has(n) ? famille.casesDe(famille.cases.get(n).id) : [n]).map(axeDe);
+    const x = axes.reduce((s, a) => s + Math.sin(a), 0), y = axes.reduce((s, a) => s + Math.cos(a), 0);
+    return axes.length > 1 && Math.hypot(x, y) > 0.2 ? Math.atan2(x, y) : axeDe(tige(n));
+  };
   const ajoute = n => {
     /* Tout autour du centre, chacun est dans l'axe de sa case du cercle : de l'un à l'autre, il ne fait que glisser le long de son rayon. */
-    const g = etage(n), angle = axeDe(n), r = somme(CERCLES, g);
+    const g = etage(n), angle = axeCommun(n), r = somme(CERCLES, etage(tige(n)));
     hauteur = Math.max(hauteur, g);
     noeuds.set(n, {
-      n, g, p: famille.cases.get(n), double: tige(n) !== n, copie: tige(n >> 1) !== n >> 1, tige: tige(n), incertain: famille.incertaine(n), ecart: Infinity,
+      n, g, p: famille.cases.get(n), double: tige(n) !== n, plusieurs: doubles(n).length > 1, copie: tige(n >> 1) !== n >> 1, tige: tige(n), incertain: famille.incertaine(n), ecart: Infinity,
       /* x, y, puis la direction dans laquelle partent les parents */
       points: [r * Math.sin(angle), -r * Math.cos(angle), Math.sin(angle), -Math.cos(angle)],
       arbre: hautes.get(tige(n)),
@@ -106,11 +112,10 @@ function ici(k, t) {
   return a.map((v, i) => v + (b[i] - v) * e);
 }
 
-/** De 0, chaque case a son point, à 1, les points d'une même personne n'en font plus qu'un. */
-const reunion = (k, t) => disposition === 'arbre' ? (avant === 'points' ? elan(k, t) : 1) : avant === 'arbre' ? 1 - elan(k, t) : 0;
-const cache = k => k.double && disposition === 'arbre';
-/** Ce qui ressort. Dans l'arbre, une personne ressort avec le point qui la porte. */
-const choisit = cases => { elus = cases && new Set(disposition === 'arbre' ? [...cases].flatMap(n => [n, noeuds.get(n)?.tige ?? n]) : cases); };
+/** Dans l'arbre, le trait qui rejoint un point depuis une autre branche se couche entre deux générations. */
+const couche = (k, t) => !k.double ? 0 : disposition === 'arbre' ? (avant === 'points' ? elan(k, t) : 1) : avant === 'arbre' ? 1 - elan(k, t) : 0;
+/** Ce qui ressort. Une personne ressort avec le point qui la porte. */
+const choisit = cases => { elus = cases && new Set([...cases].flatMap(n => [n, noeuds.get(n)?.tige ?? n])); };
 
 /* ------------------------------------------------------------------ dessin */
 
@@ -187,16 +192,16 @@ function peint({ x: ox, y: oy, s }) {
   c.clearRect(0, 0, W, H);
 
   const t = avance(), grossi = grossissement(s), sy = enHauteur(s), places = new Map();
-  for (const k of noeuds.values()) { const [x, y, dx, dy] = ici(k, t); places.set(k.n, { k, x: x * s + ox, y: y * sy + oy, dx, dy, r: rayon(k, grossi), uni: reunion(k, t) }); }
+  for (const k of noeuds.values()) { const [x, y, dx, dy] = ici(k, t); places.set(k.n, { k, x: x * s + ox, y: y * sy + oy, dx, dy, r: rayon(k, grossi) }); }
   const pale = n => elus && !elus.has(n);
 
   c.lineWidth = Math.min(1.6, 0.9 * grossi);
-  for (const { k, x, y, dx, dy, uni } of places.values()) {
+  for (const { k, x, y, dx, dy } of places.values()) {
     const enfant = places.get(k.n >> 1);
     /* Au-dessus de deux points réunis, les traits de l'un couvrent ceux de l'autre : un seul suffit. */
-    if (!enfant || (k.copie && uni >= 1)) continue;
-    const d = tension(x - enfant.x, y - enfant.y, k.double ? uni : 0);
-    c.globalAlpha = (pale(k.n) || pale(k.n >> 1) ? 0.1 : elus ? 0.85 : 0.5) * (k.copie ? 1 - uni : 1);
+    if (!enfant || k.copie) continue;
+    const d = tension(x - enfant.x, y - enfant.y, couche(k, t));
+    c.globalAlpha = (pale(k.n) || pale(k.n >> 1) ? 0.1 : elus ? 0.85 : 0.5);
     c.strokeStyle = teinte(k.n);
     c.setLineDash(k.incertain ? [2, 3.5] : []);
     c.beginPath();
@@ -205,32 +210,22 @@ function peint({ x: ox, y: oy, s }) {
     c.stroke();
   }
   c.setLineDash([]);
-  /* Tout autour du centre, un arc relie les points d'une même personne. */
-  const memes = disposition === 'points' && t >= 1 ? vises.length ? vises : doubles(survol) : [];
-  memes.slice(1).forEach((n, i) => {
-    const a = places.get(memes[i]), b = places.get(n);
-    c.globalAlpha = 0.9;
-    c.lineWidth = 1.8;
-    c.strokeStyle = couleurs.encre;
-    c.beginPath();
-    c.moveTo(a.x, a.y);
-    c.quadraticCurveTo(...arc([a.x, a.y], [b.x, b.y], [ox, oy]), b.x, b.y);
-    c.stroke();
-  });
-  for (const { k, x, y, r, uni } of places.values()) {
-    if (k.double && uni >= 1) continue;
+  for (const { k, x, y, r } of places.values()) {
+    if (k.double) continue;
     if (x < -20 || y < -20 || x > W + 20 || y > H + 20) continue;
-    c.globalAlpha = (pale(k.n) ? 0.16 : k.incertain ? 0.6 : 1) * (k.double ? 1 - uni : 1);
+    c.globalAlpha = (pale(k.n) ? 0.16 : k.incertain ? 0.6 : 1);
     c.fillStyle = teinte(k.n);
     c.beginPath();
     c.arc(x, y, r, 0, 2 * Math.PI);
     c.fill();
-    if (vises.includes(k.n) || memes.includes(k.n)) { c.globalAlpha = 1; c.lineWidth = 2; c.strokeStyle = couleurs.encre; c.beginPath(); c.arc(x, y, r + 4, 0, 2 * Math.PI); c.stroke(); }
+    /* Un anneau : on descend de cette personne par plusieurs chemins. */
+    if (k.plusieurs) { c.lineWidth = 1.3; c.strokeStyle = teinte(k.n); c.beginPath(); c.arc(x, y, r + 2.6, 0, 2 * Math.PI); c.stroke(); }
+    if (vises.includes(k.n)) { c.globalAlpha = 1; c.lineWidth = 2; c.strokeStyle = couleurs.encre; c.beginPath(); c.arc(x, y, r + (k.plusieurs ? 5.5 : 4), 0, 2 * Math.PI); c.stroke(); }
   }
 
   /* Un nom ne s'écrit que s'il ne couvre ni un autre nom, ni un autre point. En chemin, seuls les plus proches gardent le leur. */
   boites = [];
-  const visibles = [...places.values()].filter(({ k, x, y }) => !cache(k) && x > -80 && y > -40 && x < W + 80 && y < H + 40);
+  const visibles = [...places.values()].filter(({ k, x, y }) => !k.double && x > -80 && y > -40 && x < W + 80 && y < H + 40);
   const ordre = visibles.filter(({ k }) => !pale(k.n) && (k.g < 3 || (t >= 1 && (k.g < 4 || elus || s >= DE_PRES)))).sort((a, b) => vises.includes(b.k.n) - vises.includes(a.k.n) || a.k.g - b.k.g || a.x - b.x);
   for (const { k, x, y, r } of ordre) {
     const libre = b => boites.every(o => b.x1 + 5 < o.x0 || b.x0 - 5 > o.x1 || b.y1 + 2 < o.y0 || b.y0 - 2 > o.y1)
@@ -252,7 +247,7 @@ function peint({ x: ox, y: oy, s }) {
 function vise({ x, y }, portee) {
   const { x: ox, y: oy, s } = main.vue, sy = enHauteur(s);
   let n = 0, mieux = portee;
-  for (const k of noeuds.values()) { if (cache(k)) continue; const [a, b] = k[disposition], d = Math.hypot(a * s + ox - x, b * sy + oy - y); if (d < mieux) { mieux = d; n = k.n; } }
+  for (const k of noeuds.values()) { if (k.double) continue; const [a, b] = k[disposition], d = Math.hypot(a * s + ox - x, b * sy + oy - y); if (d < mieux) { mieux = d; n = k.n; } }
   return n || (boites.find(b => x > b.x0 - 4 && x < b.x1 + 4 && y > b.y0 - 4 && y < b.y1 + 4)?.k.n ?? 0);
 }
 
@@ -314,31 +309,30 @@ export const points = {
     const { x, y, s } = main.vue, sy = enHauteur(s), t = avance(), grossi = grossissement(s), lit = nuancier();
     return new Map([...noeuds.values()].map(k => {
       const [a, b, dx, dy] = ici(k, t), teinte = k.g < 2 ? 'encre' : teintes.get(racine(k.n)) ?? teintes.get(2 * k.n) ?? 'encre-2';
-      return [k.n, { x: a * s + x, y: b * sy + y, r: rayon(k, grossi), couleur: lit(teinte), voile: cache(k) ? 0 : k.incertain ? 0.6 : 1, dx, dy, plat: k.double ? reunion(k, t) : 0, tirets: k.incertain }];
+      return [k.n, { x: a * s + x, y: b * sy + y, r: rayon(k, grossi), couleur: lit(teinte), voile: k.double ? 0 : k.incertain ? 0.6 : 1, dx, dy, plat: couche(k, t), tirets: k.incertain }];
     }));
   },
-  /** La légende : une couleur par branche. */
+  /** La légende : une couleur par branche, et l'anneau des ancêtres que plusieurs chemins rejoignent. */
   cles: () => racines().map(n => {
     const b = famille.branche(n), gens = new Set([...noeuds.values()].filter(k => k.p && racine(k.n) === n).map(k => k.p.id));
     return `<button data-racine="${n}" aria-pressed="false"><i style="--c:var(--${teintes.get(n)})"></i>${ecrit(b.nom)}<span>${gens.size}</span></button>`;
-  }).join(''),
+  }).join('') + (n => n ? `<p><i class="anneau"></i>Plusieurs chemins<span>${n}</span></p>` : '')(new Set([...noeuds.values()].filter(k => k.plusieurs).map(k => k.tige)).size),
   /** Fait ressortir la branche d'une clé de la légende, ou plus rien. */
   allume(n) { vises = []; choisit(n ? [...noeuds.keys()].filter(k => racine(k) === n) : null); main.peint(); },
   /** Une personne, et le chemin qui la relie au centre. */
   fiche(p) {
     const cases = p ? famille.casesDe(p.id).filter(n => noeuds.has(n)) : [];
-    vises = cases;
+    vises = cases.filter(n => !noeuds.get(n).double);
     choisit(cases.length ? cases.flatMap(n => Array.from({ length: etage(n) + 1 }, (_, i) => n >> i)) : null);
     if (!cases.length) return main.peint();
-    /* Dans l'arbre, un seul point : on montre les chemins qui descendent de lui jusqu'au centre. */
-    if (cases.length > 1 && disposition === 'arbre') return main.cadre(mesure(k => elus.has(k.n)), degage(), 40, true, 2);
-    if (cases.length > 1) return main.cadre(mesure(k => cases.includes(k.n)), degage(), 40, true, 2);
+    /* Un seul point, plusieurs chemins : on les montre jusqu'au centre. */
+    if (cases.length > 1) return main.cadre(mesure(k => elus.has(k.n)), degage(), 40, true, 2);
     const [x, y] = noeuds.get(cases[0])[disposition], l = degage();
     main.va(x, y, Math.max(2.2, main.vue.s), (l.gauche + l.droite) / 2, (l.haut + l.bas) / 2);
   },
   branche(b) {
     vises = [];
-    const siens = [...noeuds.keys()].filter(n => famille.cases.has(n) && famille.branche(n) === b), poses = siens.filter(n => !cache(noeuds.get(n)));
+    const siens = [...noeuds.keys()].filter(n => famille.cases.has(n) && famille.branche(n) === b), poses = siens.filter(n => !noeuds.get(n).double);
     choisit(siens);
     main.cadre(mesure(k => (poses.length ? poses : siens).includes(k.n)), degage(), 50, true, 3);
   },
