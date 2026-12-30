@@ -464,6 +464,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Marie Adélaïde Bret | 21 septembre 1854, Rousset, Montoison | 5 novembre 1897 | prouvé | [1873](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0), [1854](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/e6e49c31-e547-4fe9-80d7-b9cdda282446) |
 
+### Jean Bretouze et Jeanne Chafoi
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jeanne Marie Bretouze | 22 juin 1855, Livron-sur-Drôme, les Robins |  | prouvé | [1855](https://archives.ladrome.fr/ark:/24626/3v5x1h8zgk6t/09aa64d1-659d-4b1c-9c29-1f1f134e003b), [1873](https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/dba0b06e-bbd8-4014-a1b3-c5c0b975f128) |
+
 ### Louis Bonnet et Marie Thérèse Mas
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -1003,6 +1009,7 @@ On ne sait pas. Trois actes le font naître vers 1816, mais les registres disent
 - Pour : Il a 51 ans en novembre 1867, 54 en avril 1870 et 71 en novembre 1887.
 - Pour : Le mariage de 1843 donne à Pierre la date exacte de naissance des jumeaux.
 - Pour : Pierre et Jean ont le même âge en 1843 : 27 ans.
+- Pour : Il a 38 ans le 23 juin 1855 : né entre juin 1816 et juin 1817, si l'âge est exact, donc un peu après les jumeaux.
 - Contre : L'acte du 17 janvier 1816 dit Jean mort à un jour.
 - Contre : Deux actes séparés, à une heure d'écart et avec deux témoins différents, disent morts Jean puis Pierre.
 - Contre : En 1836, un fils Pierre se dit âgé de 25 ans, et non de 20.
@@ -1205,13 +1212,12 @@ Seule la liste de 1906 est lue, hors du bourg. Louis Joseph et Marie Émilie viv
 
 ### Qui sont les parents de Marie Bretouze, née à Livron vers 1855, épouse de Régis Rousset ?
 
-Ouverte. Priorité basse.
+Résolue. Priorité basse.
 
-Inconnus. Elle n'est lue qu'au recensement de 1906. Rien ne la relie encore à l'arbre.
+Jean Bretouze (mort en 1887) et Jeanne Chafoix. Née le 22 juin 1855 aux Robins, mariée le 24 février 1873. Jean est fils de Pierre et de Louise Bastier : elle est la cousine germaine de Louis Joseph.
 
 À faire :
 
-- Chercher son mariage avec Régis Rousset (avant 1890) dans les tables de Livron, puis sa naissance vers 1855.
 
 ## Les actes
 
@@ -3721,6 +3727,20 @@ Doutes : Le bord de la page est coupé : la fin de chaque ligne est restituée e
 
 Source : Archives départementales de la Drôme, Eygluy-Escoulin, 2 Mi 889/R1, vue 251, page de droite, puis vue 252, page gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/phft59v2snw6/fad9adb8-ce70-40f2-bb65-5d3c55a00ea9) et avancer jusqu'à la vue 251.
 
+### 22 juin 1855 : Naissance de Jeanne Marie Bretouze, aux Robins
+
+Livron-sur-Drôme. Lecture sûre.
+
+> L'An Mil huit cent cinquante cinq et le vingt trois Juin à neuf heures du matin, Pardevant nous Paul Joseph Gabriel Bernard Chevalier de la légion d'honneur, adjoint au Maire de la Commune de Livron, Canton de Loriol (Drôme) Délégué aux fonctions d'officier de l'Etat Civil à Comparu, Sieur Bretouze Jean, cultivateur âgé de trente huit ans Domicilié aux Robins, lequel nous a présenté, un Enfant du Sexe féminin, né hier à onze heures du soir, dans son Domicile susdit, de lui Déclarant et de Chafoix Jeanne, son Epouse ménagère âgée de trente Deux ans auquel Il a Déclaré donner les Prénoms de Jeanne Marie, les Dites présentation et Déclaration, faites en présence des Sieurs Ennemond Beilier âgé de quarante un ans Sécrétaire de la Mairie et Eloi Jérémie Chaix âgé de vingt un ans, Commis Négociant, demeurant tous les Deux à Livron, lesquels ont signé avec nous ainsi que le comparant, après lecture faite.
+> Signé : E. Chaix, Bretouz, Beilier aîné, G. Bernard
+> En marge : N° 48. Bretouze Jeanne Marie fille à Jean et à Chafoix Jeanne. 22 Juin
+
+Jean Bretouze, 38 ans, cultivateur aux Robins, présente à la mairie sa fille Jeanne Marie, née la veille à onze heures du soir. Il signe.
+
+Pourquoi il compte : La mère s'appelle ici Chafoix, avec un x, comme au mariage de 1873. « Les Robins » : sans doute les Petits Robins, où Jean meurt en 1887.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R1, vue 174, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/3v5x1h8zgk6t/09aa64d1-659d-4b1c-9c29-1f1f134e003b) et avancer jusqu'à la vue 174.
+
 ### 16 janvier 1859 : Naissance de Louise Bonnet
 
 Beaumont-lès-Valence. Lecture sûre.
@@ -3920,6 +3940,22 @@ Pourquoi il compte : L'acte prouve ses parents. La marge se trompe sur la naissa
 Doutes : Le jour du greffe en 1948 : 25 novembre.
 
 Source : Archives départementales de la Drôme, Combovin, 2 Mi 827/R1, vue 542, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/5k2j9mc3vf7p/e0b75976-a1ab-4524-9e61-5b3cb4ac0df2) et avancer jusqu'à la vue 542.
+
+### 24 février 1873 : Jeanne Marie Bretouze épouse Régis Rousset
+
+Livron-sur-Drôme. Lecture sûre.
+
+> L'an mil huit cent soixante treize et le vingt quatre fevrier, à quatre heures du soir. Devant nous Ferdinand Lamotte conseiller municipal remplissant les fonctions d'officier de l'état civil de la commune de Livron, canton de Loriol (Drôme), le Maire, les adjoints, et les conseillers inscrits avant nous sur le tableau étant absents ou empêchés. Ont comparu Jean françois Regis Rousset, propriétaire cultivateur agé de de trente trois ans, né a Livron le Dix huit fevrier mil huit cent quarante fils légitime et majeur de Rousset Victor propriétaire cultivateur et de Marguerite [Beroule] ménagère avec lesquels il demeure sur la commune de Livron, d'une part. Et demoiselle Jeanne Marie Bretouze, sans profession agée de Dix sept ans révolus née a Livron le Vingt deux Juin mil huit cent cinquante cinq, fille mineure et légitime de Jean Bretouze propriétaire cultivateur et de Jeanne Chafoix avec lesquels elle demeure sur la commune de Livron d'autre part. Lesquels agissant, savoir : le premier comparant avec l'autorisation de ses père & mère, et la demoiselle Bretouze, également avec l'autorisation de ses père & mère qui sont tous les quatre ici présents et qui consentent au mariage dont il va être parlé, justifiant de leurs qualités de leur position civile, et de l'accomplissement des formalités voulues par la loi. Nous ont requis de procéder à la célébration du mariage projeté entre eux dont les publications ont été faites devant la principale porte de notre hotel-de-ville les dimanches Neuf et seize février courant. Aucune opposition à ce mariage ne nous ayant été notifiée, faisant droit à la requisition des futurs époux, après avoir donné lecture de leurs actes de naissance inscrits sur nos registres, ensemble du chapitre Six du titre cinq du code civil intitulé (des droits et des devoirs respectifs des époux) avons demandé à l'un et a l'autre des dits futurs, s'ils veulent se prendre pour mari et pour femme ; chacun d'eux nous ayant répondu séparément par l'affirmative, déclarons au nom de la loi, que Rousset Jean françois Régis, et Bretouze Jeanne Marie, sont unis par le mariage, Sur notre interpellation, les nouveaux époux, nous ont déclaré avoir passé un contrat relativement aux conditions civiles de leur mariage devant Me Gustave Eymard représentant Me de Bonval, en l'étude de défunt Me Fournier à Livron le vingt quatre février mil huit cent soixante treize, ce jourd'hui et nous ont remis un certificat qui leur a été délivré en conséquence conformément a l'article 1394 du code civil, et sans désemparer, nous avons dressé le présent acte du dit mariage qui a été célébré publiquement a l'hotel de ville de Livron, en présence de Messieurs Fallot françois tailleur d'habits agé de cinquante trois ans, Bouvat casimir cultivateur, agé de vingt sept ans, Tabardel Joseph cordonnier agé de cinquante quatre ans, & Sayn henri cultivateur agé de vingt six ans, tous les quatre domiciliés à Livron, témoins choisis par les nouveaux époux, lesquels après lecture du présent acte l'ont signé avec les père du marié et de la mariée et nous, non les mère du marié et de la mariée pour ne le savoir ainsi qu'ils nous l'ont déclaré
+> Signé : Tabardel, Jeanne Marie Bretouze, Rousset R, fallot, Rousset, Bretouze, Bouvat, H Sayn, Lamotte
+> En marge : 8. Rousset Jean François Régis et Bretouze Jeanne Marie
+
+Jeanne Marie, 17 ans, épouse Régis Rousset, 33 ans, propriétaire cultivateur. Ses parents, Jean Bretouze et Jeanne Chafoix, sont là et consentent. Le contrat est signé le jour même. La mariée et les deux pères signent, les deux mères non.
+
+Pourquoi il compte : L'acte de décès de Jean, en 1887, le dit époux de Jeanne Chafoi et fils de Pierre et de Louise Bastier : la mariée est donc la cousine germaine de Louis Joseph.
+
+Doutes : [Beroule] : nom de la mère du marié.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 551, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/dba0b06e-bbd8-4014-a1b3-c5c0b975f128) et avancer jusqu'à la vue 551.
 
 ### 4 juin 1873 : Mariage de Louis Imbert et de Rose Virginie Bertrand
 
@@ -4436,7 +4472,7 @@ Doutes : Prénoms différents de ceux des actes.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, vue 112. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/f4d1f8fa-3356-4bd2-b247-3e6aa104db9d) et avancer jusqu'à la vue 112.
 
-### 1906 : Marie Bretouze, épouse Rousset, au recensement de 1906
+### 1906 : Jeanne Marie Bretouze, épouse Rousset, au recensement de 1906
 
 Livron-sur-Drôme. Lecture sûre.
 
@@ -4446,11 +4482,9 @@ Livron-sur-Drôme. Lecture sûre.
 > 238. Rousset Madeleine, 1890, Livron, française, fils [sic], sans profession
 > 239. Rousset Maurice, 1892, Livron, française, fils, sans profession
 
-Dans la même section qu'Émile, une Marie Bretouze, née à Livron en 1855, vit avec son mari Régis Rousset et deux enfants.
+Dans la même section qu'Émile, Jeanne Marie, dite ici Marie, vit avec son mari Régis Rousset et deux enfants.
 
-Pourquoi il compte : Son lien avec la famille n'est pas connu. Seul son mariage ou sa naissance le dirait.
-
-Doutes : Parents de Marie inconnus : aucune filiation proposée.
+Pourquoi il compte : Jeanne Marie, fille de Jean Bretouze et de Jeanne Chafoix, est la cousine germaine de Louis Joseph. Ses actes de 1855 et de 1873 le prouvent.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, vue 97. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/134ef887-864e-435b-b330-6abdcb92b19e) et avancer jusqu'à la vue 97.
 
@@ -4878,7 +4912,7 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Livron-sur-Drôme, table décennale | 2-5, 14-30 | 1823-1832 (Lettre B. Naissances : Lucie (1828) et Rosalie (1830). Décès : Jean (1823), Rosalie (1832), Bastier Jean (1832). Aucun Bretouze à la lettre B des mariés. Aucun décès de Louise Bastier ni de Pierre.) |
 | Livron-sur-Drôme, table décennale | 3, 4, 26, 27, 32-35 | 1833-1842 (lettre B) (Naissances lues en partie. Bretouze : Jean François (15 février 1836), Jeanne Marie Louise (11 août 1838) ; mariage Bretouze-Favet (8 décembre 1836) ; décès de Marie (14 mars 1834) et de Pierre (21 avril 1836). Mariage de Pierre Bastier et Jeanne Cros (22 septembre 1836), non lu.) |
 | Livron-sur-Drôme, table décennale | 3, 4, 25-27, 32-35 | 1843-1852 (lettre B) (Naissances lues jusqu’au début de 1848. Bretouze : Jeanne Victorine (10 février 1843), Louis Isidore (15 juillet 1844), Louis Joseph (7 décembre 1846). Ni mariage, ni décès. Les parents de Louis Isidore ne sont pas vérifiés.) |
-| Livron-sur-Drôme, table décennale | 3-6, 24, 25, 33-36 | 1853-1862 (lettre B) (Bretouze : naissance de [Jeanne] Marie (23 janvier 1855, acte non lu), décès de Marie (16 mars 1859). Bastier : décès de Louise (24 juin 1853), mariage de Jean Pierre Bastier et Rosalie Jacquot (décembre 1858).) |
+| Livron-sur-Drôme, table décennale | 3-6, 24, 25, 33-36 | 1853-1862 (lettre B) (Bretouze : naissance de [Jeanne] Marie, d'abord lue « 23 janvier 1855 » ; l'acte, lu depuis, est du 23 juin 1855 (née le 22), décès de Marie (16 mars 1859). Bastier : décès de Louise (24 juin 1853), mariage de Jean Pierre Bastier et Rosalie Jacquot (décembre 1858).) |
 | Livron-sur-Drôme, table décennale | 2-5, 24, 25, 33-35 | 1863-1872 (Ni naissance ni décès Bretouze. Mariages : Dumond (1866), Bretouze-Métifiot (1869), Cliot (1870) ; Parpaillon (1867).) |
 | Livron-sur-Drôme, table décennale | 3-5, 24, 25, 33-35 | 1873-1882 (Naissances Bretouze : Marie Louise (12 août 1876), Clara Anna (8 mars 1877, morte le 29 octobre 1877), Nathalie (29 avril 1877), Émile Joseph (28 mars 1878), Lina Marguerite (1er avril 1880). Mariages : Batarre (1875), Casimir (1876). Décès : Jean Pierre et Marie (1879). Parents non vérifiés, sauf Émile.) |
 | Livron-sur-Drôme, table décennale | 3, 4, 20, 21, 33-36 | 1883-1892 (Naissances : Albert Hippolyte (19 décembre 1887), Zélie Ida Albertine (avril 1890). Décès : Albert (19 juillet 1885), Jean (25 novembre 1887), Nathalie (23 décembre 1889). Actes non lus, sauf Jean.) |
@@ -5004,3 +5038,7 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Beaumont-lès-Valence, 4 E 4868 | 65 | 1923 (décès de Louise Bonnet) |
 | Livron-sur-Drôme, 1 Num 995 | 1-12, 60-142 | 1906 (noms parcourus, bourg (vues 13 à 59) non lu : Bretouze aux vues 87, 95, 97 et 112) |
 | La Baume-Cornillane, 5 Mi 380/R1 (4 E 391) | 1-32, 65, 67-73, 75-95 (impaires), 97-99 | 1753-1763 (pasteur Ranc : tables 1753-1756 et noms en marge. Baptême de Thérèse de Bouillanne (vue 72). Pas de Marie vue en marge, pas de mariage Boulliane x Reynier dans les tables) |
+| Livron-sur-Drôme, table décennale | 28-31 | 1883-1892 (mariages, lettre R : pas de Rousset avec une Bretouze) |
+| Livron-sur-Drôme, table décennale | 30-32 | 1873-1882 (mariages, lettre R : Rousset Jean François Régis et Bretouze Jeanne Marie, février 1873) |
+| Livron-sur-Drôme, 2 Mi 878/R1 | 80, 130, 148-176 (une sur quatre), 173-175 | 1854-1855 (naissance de Jeanne Marie. Curiosité : au 13 septembre 1854, le registre en est déjà au 236e décès de l'année) |
+| Livron-sur-Drôme, 2 Mi 878/R2 | 525, 540, 550-552, 555 | 1873 (mariage de Jeanne Marie (vue 551)) |
