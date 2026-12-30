@@ -47,6 +47,8 @@ Un fichier GEDCOM ordinaire, 5.5, 5.5.1 ou 7, en UTF-8. La page y lit :
 
 Un ancêtre dont on descend par plusieurs de ses enfants n'a qu'une fiche dans le fichier. « Points » et « Arbre » n'en font qu'un seul point, entouré d'un anneau, d'où part un trait vers chacun de ces enfants. « Cercle » le montre à chacune de ses places, marquées de la même lettre : le toucher allume les autres, reliées par un arc. Sa fiche dit par qui l'on descend de lui.
 
+Le jumeau d'un ancêtre se dessine tout seul dans « Points » et « Arbre », en point creux à côté de lui : il suffit que sa fiche ait les mêmes parents et exactement la même date de naissance. Comme toute fiche, elle demande un décès établi.
+
 Les dates suivent le GEDCOM : `ABT` et `CAL` donnent « vers », `EST` donne « peut-être », `BEF` « avant », `AFT` « après », `BET … AND …` « entre ». Le calendrier républicain est converti.
 
 **Importer un GEDCOM.** Voir le [README](README.md). Ce dépôt est public : retirer d'abord toute personne vivante, les notes, les adresses et les courriels. Si des identifiants changent après coup, `verifie.mjs` signale chaque fiche qui ne retrouve plus sa personne ; on les relie avec `alias` dans `personnes.json` : `"jean-martin-1721": { "alias": ["jean-martain-1721"] }`.

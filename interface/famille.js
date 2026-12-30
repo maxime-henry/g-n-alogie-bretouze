@@ -113,6 +113,14 @@ export class Famille {
   /** Toutes les cases d'une personne. Elle en a plusieurs quand on descend d'elle par plusieurs de ses enfants. */
   casesDe(id) { return [...this.cases].filter(([, p]) => p.id === id).map(([n]) => n).sort((a, b) => a - b); }
 
+  /** Les jumeaux d'une personne : mêmes parents, même jour de naissance. */
+  jumeauxDe(p) {
+    const ne = p?.naissance;
+    if (!ne?.jour || ne.precision !== 'exacte' || !p.pere || !p.mere) return [];
+    return [...this.donnees.personnes.values()].filter(x => x !== p && x.pere === p.pere && x.mere === p.mere
+      && ['precision', 'jour', 'mois', 'annee'].every(c => x.naissance?.[c] === ne[c]));
+  }
+
   trouve(id) { return this.casesDe(id).length > 0; }
 
   /** Deux arbres côte à côte. Chacun garde ses cases, un cran plus loin : son enfant, le 1, devient une des deux personnes du milieu. */
@@ -205,7 +213,11 @@ export class Famille {
   lien(p) {
     if (this.parties.length) return this.partieDe(p.id)?.lien(p) ?? '';
     const n = this.sosa(p.id), femme = p.sexe === 'F';
-    if (n === undefined || n === 2) return '';
+    if (n === undefined) {
+      const autre = this.jumeauxDe(p).find(x => this.sosas.has(x.id));
+      return autre ? `${femme ? 'Sœur jumelle' : 'Frère jumeau'} ${de(autre.court)}` : '';
+    }
+    if (n === 2) return '';
     if (n === 3) return `${femme ? 'Épouse' : 'Époux'} ${de(this.cases.get(2).court)}`;
     const g = generation(n), probable = this.probable(p) ? ' probable' : '', depart = de(this.cases.get(n >> g).court);
     return g <= 4 ? `${majuscule(degre(g, femme))}${probable} ${depart}` : `Ancêtre${probable} ${depart}, ${g} générations plus haut`;

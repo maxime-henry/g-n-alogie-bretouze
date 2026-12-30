@@ -2,6 +2,7 @@
    « points », tout autour du centre, et « arbre », du bas vers le haut. De l'une à l'autre, chaque point glisse à sa place.
    Qui a plusieurs cases dans le cercle, parce qu'on descend de lui par plusieurs chemins, n'a ici qu'un seul point, entouré d'un anneau :
    un trait part de ce point vers chacun de ses enfants.
+   Le jumeau d'un ancêtre se montre à côté de lui : un point creux, relié à lui et à leurs parents.
    La couleur dit la branche : une par arrière-grand-parent, comme sur la page « Branches ». */
 import { $, calme, etat, grand, largeur, placeLibre } from './outils.js';
 import { ecrit } from './texte.js';
@@ -18,6 +19,8 @@ const HAUTEUR_MAX = 8;
 const CERCLE_MAX = 24;
 /* La largeur qu'un nom peut toujours prendre avant de passer à la ligne. */
 const ETROIT = 70;
+/* L'écart entre un ancêtre et son jumeau. */
+const COTE = 26;
 const DUREE = 1500, DECALAGE = 0.4;
 /* La hauteur de chaque génération au-dessus de la précédente, et la distance entre deux cercles : les plus proches ont la place d'écrire leur nom. */
 const MARCHES = [0, 78, 92, 96, 62, 50, 42, 36], CERCLES = [0, 44, 58, 62, 46, 40];
@@ -26,7 +29,7 @@ const etage = n => 31 - Math.clz32(n);
 const doux = x => x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
 const borne = x => Math.max(0, Math.min(1, x));
 
-let famille, axeDe, noeuds, hauteur, scene, toile, main, disposition = 'points', avant = null, debut = 0, trame = 0, elus = null, vises = [], survol = 0, boites = [], teintes = new Map(), arbreMax = 14;
+let famille, axeDe, noeuds, jumeaux = [], hauteur, scene, toile, main, disposition = 'points', avant = null, debut = 0, trame = 0, elus = null, vises = [], vise1 = null, survol = 0, boites = [], teintes = new Map(), arbreMax = 14;
 
 /* ------------------------------------------------------------------ les places */
 
@@ -80,6 +83,11 @@ function place() {
   };
   ajoute(1);
   ecarte();
+  /* Un jumeau n'a pas de case : il se place à droite de son frère ou de sa sœur dans l'arbre ; dans le cercle, un peu plus loin sur le même tour, du côté libre. */
+  jumeaux = [...noeuds.values()].filter(k => k.p && !k.double && k.n > 1).flatMap(k => famille.jumeauxDe(k.p).filter(p => !famille.trouve(p.id)).map((p, i) => {
+    const pas = Math.min(COTE, k.ecart * 0.4) * (i + 1), [x, y, dx, dy] = k.points, sens = x < 0 ? -1 : 1, r = Math.hypot(x, y), a = Math.atan2(dx, -dy) + (dy < 0 ? -1 : 1) * sens * COTE * (i + 1) / r;
+    return { n: k.n, g: k.g, p, frere: k, jumeau: true, points: [r * Math.sin(a), -r * Math.cos(a), Math.sin(a), -Math.cos(a)], arbre: [k.arbre[0] + pas, k.arbre[1], 0, -1], graine: k.graine };
+  }));
 
   /* Chaque branche garde sa couleur, sauf si une autre l'a déjà : deux branches ne se confondent jamais. */
   teintes = new Map();
@@ -99,7 +107,7 @@ function ecarte() {
 
 /** Le rectangle des points choisis, avec de quoi écrire les noms du bord. */
 function mesure(garde = () => true) {
-  const l = [...noeuds.values()].filter(garde).map(k => k[disposition]), xs = l.map(k => k[0]), ys = l.map(k => k[1]), bas = disposition === 'arbre' ? 44 : 10;
+  const l = [...noeuds.values(), ...jumeaux].filter(garde).map(k => k[disposition]), xs = l.map(k => k[0]), ys = l.map(k => k[1]), bas = disposition === 'arbre' ? 44 : 10;
   return [Math.min(...xs) - 10, Math.min(...ys) - 10, Math.max(...xs) + 10, Math.max(...ys) + bas];
 }
 
@@ -133,23 +141,24 @@ function lignesDe(texte, corps, max) {
 }
 
 /** Les lignes d'un nom et de ses dates, et la place qu'elles prennent. */
-function cadreDuNom(k, max) {
+function cadreDuNom(k, max, sansDates = false) {
   const texte = k.p?.nomComplet ?? (k.n === 1 && disposition === 'arbre' ? 'Notre famille' : '');
   if (!texte) return null;
   const corps = k.n === 1 ? 24 : k.g === 2 ? 18 : k.g === 3 ? 15.5 : 14, petit = Math.max(12.5, corps * 0.8);
-  const lignes = lignesDe(texte, corps, max), quand = k.p ? dates(k.p) : '';
+  const lignes = lignesDe(texte, corps, max), quand = k.p && !sansDates ? dates(k.p) : '';
   const w = Math.max(...lignes.map(l => largeur(l, POLICE) * corps), quand ? largeur(quand, POLICE) * petit : 0), h = lignes.length * corps * 1.1 + (quand ? petit * 1.2 : 0);
   return { k, lignes, quand, corps, petit, w, h };
 }
 
 /** Les places possibles d'un nom, la meilleure d'abord : sous le point dans l'arbre ; dans le cercle, à côté du point, sinon dessous, dessus ou de l'autre côté. */
 function etiquettes(k, x, y, r, s) {
-  const pose = (max, cote, dessus = false) => {
-    const b = cadreDuNom(k, max);
+  const pose = (max, cote, dessus = false, sansDates = false) => {
+    const b = cadreDuNom(k, max, sansDates);
     if (!b) return [];
-    const x0 = cote ? x + cote * (r + 6) - (cote < 0 ? b.w : 0) : x - b.w / 2, y0 = cote ? y - b.h / 2 : dessus ? y - r - 5 - b.h : y + r + 5;
+    const x0 = cote ? x + cote * (r + 6) - (cote < 0 ? b.w : 0) : x - b.w / 2, y0 = cote ? (k.jumeau && disposition === 'arbre' ? y - b.h + 5 : y - b.h / 2) : dessus ? y - r - 5 - b.h : y + r + 5;
     return [{ ...b, cote, x0, y0, x1: x0 + b.w, y1: y0 + b.h }];
   };
+  if (k.jumeau) { const cote = Math.sign(k[disposition][0] - k.frere[disposition][0]) || 1; return [...pose(130, cote), ...pose(ETROIT, cote), ...pose(400, cote, false, true), ...pose(130, -cote)]; }
   if (k.n === 1) return pose(400, 0);
   if (disposition === 'arbre') return pose(Math.max(ETROIT, k.ecart * s - 10), 0);
   const cote = k.points[0] < -1 ? -1 : 1;
@@ -223,20 +232,51 @@ function peint({ x: ox, y: oy, s }) {
     if (vises.includes(k.n)) { c.globalAlpha = 1; c.lineWidth = 2; c.strokeStyle = couleurs.encre; c.beginPath(); c.arc(x, y, r + (k.plusieurs ? 5.5 : 4), 0, 2 * Math.PI); c.stroke(); }
   }
 
+  /* Un jumeau : un point creux, deux traits pâles vers les parents, un trait double vers son frère ou sa sœur. */
+  const cotes = jumeaux.map(k => { const [x, y, dx, dy] = ici(k, t); return { k, x: x * s + ox, y: y * sy + oy, dx, dy, r: rayon(k, grossi) }; });
+  for (const { k, x, y, dx, dy, r } of cotes) {
+    const frere = places.get(k.n), eteint = pale(k.n), l = Math.hypot(x - frere.x, y - frere.y) || 1, u = [(x - frere.x) / l, (y - frere.y) / l];
+    c.strokeStyle = teinte(k.n);
+    c.globalAlpha = eteint ? 0.1 : 0.3;
+    c.lineWidth = Math.min(1.6, 0.9 * grossi);
+    for (const parent of [2 * k.n, 2 * k.n + 1].map(n => places.get(n)).filter(Boolean)) {
+      const d = tension(parent.x - x, parent.y - y);
+      c.beginPath();
+      c.moveTo(x, y);
+      c.bezierCurveTo(x + dx * d, y + dy * d, parent.x - parent.dx * d, parent.y - parent.dy * d, parent.x, parent.y);
+      c.stroke();
+    }
+    c.globalAlpha = eteint ? 0.16 : 1;
+    c.lineWidth = 1.3;
+    for (const e of [-1.8, 1.8]) {
+      c.beginPath();
+      c.moveTo(frere.x + u[0] * (frere.r + 1) - u[1] * e, frere.y + u[1] * (frere.r + 1) + u[0] * e);
+      c.lineTo(x - u[0] * r - u[1] * e, y - u[1] * r + u[0] * e);
+      c.stroke();
+    }
+    c.fillStyle = couleurs.fond;
+    c.lineWidth = 1.8;
+    c.beginPath();
+    c.arc(x, y, r - 0.4, 0, 2 * Math.PI);
+    c.fill();
+    c.stroke();
+    if (vise1 === k) { c.lineWidth = 2; c.strokeStyle = couleurs.encre; c.beginPath(); c.arc(x, y, r + 4, 0, 2 * Math.PI); c.stroke(); }
+  }
+
   /* Un nom ne s'écrit que s'il ne couvre ni un autre nom, ni un autre point. En chemin, seuls les plus proches gardent le leur. */
   boites = [];
-  const visibles = [...places.values()].filter(({ k, x, y }) => !k.double && x > -80 && y > -40 && x < W + 80 && y < H + 40);
-  const ordre = visibles.filter(({ k }) => !pale(k.n) && (k.g < 3 || (t >= 1 && (k.g < 4 || elus || s >= DE_PRES)))).sort((a, b) => vises.includes(b.k.n) - vises.includes(a.k.n) || a.k.g - b.k.g || a.x - b.x);
+  const visibles = [...places.values(), ...cotes].filter(({ k, x, y }) => !k.double && x > -80 && y > -40 && x < W + 80 && y < H + 40);
+  const ordre = visibles.filter(({ k }) => !pale(k.n) && (!k.jumeau || t >= 1) && (k.g < 3 || (t >= 1 && (k.g < 4 || elus || s >= DE_PRES)))).sort((a, b) => (b.k === vise1) - (a.k === vise1) || vises.includes(b.k.n) - vises.includes(a.k.n) || a.k.g - b.k.g || Boolean(a.k.jumeau) - Boolean(b.k.jumeau) || a.x - b.x);
   for (const { k, x, y, r } of ordre) {
     const libre = b => boites.every(o => b.x1 + 5 < o.x0 || b.x0 - 5 > o.x1 || b.y1 + 2 < o.y0 || b.y0 - 2 > o.y1)
-      && (k.g < 3 || vises.includes(k.n) || visibles.every(o => o.k === k || o.x + o.r < b.x0 || o.x - o.r > b.x1 || o.y + o.r < b.y0 || o.y - o.r > b.y1));
+      && ((k.g < 3 && !k.jumeau) || vises.includes(k.n) || visibles.every(o => o.k === k || o.x + o.r < b.x0 || o.x - o.r > b.x1 || o.y + o.r < b.y0 || o.y - o.r > b.y1));
     const b = etiquettes(k, x, y, r, s).find(libre);
     if (b && (vises.includes(k.n) || (b.x0 > 2 && b.x1 < W - 2))) boites.push(b);
   }
   c.globalAlpha = 1;
   for (const b of boites) ecris(c, b, couleurs);
-  const vu = t >= 1 && places.get(survol);
-  if (vu && !boites.some(b => b.k.n === survol)) { const [b] = etiquettes(vu.k, vu.x, vu.y, vu.r, s); if (b) ecris(c, b, couleurs); }
+  const vu = t >= 1 && (cotes.find(o => o.k === survol) ?? places.get(survol));
+  if (vu && !boites.some(b => b.k === vu.k)) { const [b] = etiquettes(vu.k, vu.x, vu.y, vu.r, s); if (b) ecris(c, b, couleurs); }
 
   if (t < 1) { cancelAnimationFrame(trame); trame = requestAnimationFrame(() => peint(main.vue)); } else avant = null;
 }
@@ -246,9 +286,13 @@ function peint({ x: ox, y: oy, s }) {
 /** Le point le plus près du doigt, ou la personne dont on touche le nom. */
 function vise({ x, y }, portee) {
   const { x: ox, y: oy, s } = main.vue, sy = enHauteur(s);
+  const jumeau = jumeaux.find(k => Math.hypot(k[disposition][0] * s + ox - x, k[disposition][1] * sy + oy - y) < portee * 0.6);
+  if (jumeau) return jumeau;
   let n = 0, mieux = portee;
   for (const k of noeuds.values()) { if (k.double) continue; const [a, b] = k[disposition], d = Math.hypot(a * s + ox - x, b * sy + oy - y); if (d < mieux) { mieux = d; n = k.n; } }
-  return n || (boites.find(b => x > b.x0 - 4 && x < b.x1 + 4 && y > b.y0 - 4 && y < b.y1 + 4)?.k.n ?? 0);
+  if (n) return n;
+  const nom = boites.find(b => x > b.x0 - 4 && x < b.x1 + 4 && y > b.y0 - 4 && y < b.y1 + 4);
+  return nom?.k.jumeau ? nom.k : nom?.k.n ?? 0;
 }
 
 /** La place que laissent la fiche et les réglages, en haut et en bas. */
@@ -270,13 +314,14 @@ export const points = {
     toile = $('canvas', scene);
     elus = null;
     vises = [];
+    vise1 = null;
     survol = 0;
     place();
     main = geste(scene, {
       monde: mesure, hauteur: enHauteur, get max() { return disposition === 'arbre' ? arbreMax : CERCLE_MAX; }, peint,
       min: () => { const [x0, y0, x1, y1] = mesure(); return Math.min(scene.clientWidth / (x1 - x0), scene.clientHeight / (y1 - y0)) * 0.6; },
       touche(_, point) {
-        const n = vise(point, 20), p = famille.cases.get(n);
+        const n = vise(point, 20), p = n.p ?? famille.cases.get(n);
         if (!n) return false;
         location.hash = p ? `p-${p.id}` : 'branches';
         return true;
@@ -302,6 +347,7 @@ export const points = {
     debut = performance.now();
     elus = null;
     vises = [];
+    vise1 = null;
     tout(avant && avant !== 'graine');
   },
   /** Où est chaque point à l'écran, pour passer à une autre forme. */
@@ -316,11 +362,21 @@ export const points = {
   cles: () => racines().map(n => {
     const b = famille.branche(n), gens = new Set([...noeuds.values()].filter(k => k.p && racine(k.n) === n).map(k => k.p.id));
     return `<button data-racine="${n}" aria-pressed="false"><i style="--c:var(--${teintes.get(n)})"></i>${ecrit(b.nom)}<span>${gens.size}</span></button>`;
-  }).join('') + (n => n ? `<p><i class="anneau"></i>Plusieurs chemins<span>${n}</span></p>` : '')(new Set([...noeuds.values()].filter(k => k.plusieurs).map(k => k.tige)).size),
+  }).join('') + (n => n ? `<p><i class="anneau"></i>Plusieurs chemins<span>${n}</span></p>` : '')(new Set([...noeuds.values()].filter(k => k.plusieurs).map(k => k.tige)).size)
+    + (jumeaux.length ? `<p><i class="creux"></i>${jumeaux.length > 1 ? 'Jumeaux' : 'Jumeau'}<span>${jumeaux.length}</span></p>` : ''),
   /** Fait ressortir la branche d'une clé de la légende, ou plus rien. */
-  allume(n) { vises = []; choisit(n ? [...noeuds.keys()].filter(k => racine(k) === n) : null); main.peint(); },
+  allume(n) { vises = []; vise1 = null; choisit(n ? [...noeuds.keys()].filter(k => racine(k) === n) : null); main.peint(); },
   /** Une personne, et le chemin qui la relie au centre. */
   fiche(p) {
+    /* Un jumeau : on montre le chemin de son frère ou de sa sœur. */
+    vise1 = jumeaux.find(k => k.p === p) ?? null;
+    if (vise1) {
+      const n = vise1.n;
+      vises = [];
+      choisit(Array.from({ length: etage(n) + 1 }, (_, i) => n >> i));
+      const [x, y] = vise1[disposition], l = degage();
+      return main.va(x, y, Math.max(2.2, main.vue.s), (l.gauche + l.droite) / 2, (l.haut + l.bas) / 2);
+    }
     const cases = p ? famille.casesDe(p.id).filter(n => noeuds.has(n)) : [];
     vises = cases.filter(n => !noeuds.get(n).double);
     choisit(cases.length ? cases.flatMap(n => Array.from({ length: etage(n) + 1 }, (_, i) => n >> i)) : null);
@@ -332,6 +388,7 @@ export const points = {
   },
   branche(b) {
     vises = [];
+    vise1 = null;
     const siens = [...noeuds.keys()].filter(n => famille.cases.has(n) && famille.branche(n) === b), poses = siens.filter(n => !noeuds.get(n).double);
     choisit(siens);
     main.cadre(mesure(k => (poses.length ? poses : siens).includes(k.n)), degage(), 50, true, 3);

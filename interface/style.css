@@ -309,6 +309,7 @@ img { display: block; filter: var(--image); }
 .cles-arbre i { width: 12px; height: 12px; border-radius: 50%; background: var(--c); }
 .cles-arbre .raye { background: repeating-linear-gradient(135deg, var(--encre-2) 0 2px, transparent 2px 4px); }
 .cles-arbre .anneau { width: 7px; height: 7px; margin: 0 3px; background: var(--encre-2); outline: 1.5px solid var(--encre-2); outline-offset: 2px; }
+.cles-arbre .creux { width: 11px; height: 11px; border: 2px solid var(--encre-2); background: none; }
 .cles-arbre .lettre { display: grid; place-items: center; width: 16px; height: 16px; border: 1.2px solid var(--encre); background: var(--fond); font: 700 10px/1 var(--sans, sans-serif); }
 .cles-arbre span { color: var(--encre-2); font-variant-numeric: tabular-nums; }
 
@@ -832,6 +833,7 @@ img { display: block; filter: var(--image); }
   .haut-de-vue { justify-content: flex-start; top: calc(var(--tete) + 18px); padding: 0 22px; }
   .bas-de-vue { justify-content: flex-start; left: 22px; right: 22px; bottom: 22px; }
   .bas-de-vue .zoom { position: absolute; right: 0; bottom: 0; }
+  .pied-arbre { max-width: calc(100% - 56px); }
   .zoom { flex-direction: column; }
   .astuce { left: max(50%, 640px); top: calc(var(--tete) + 20px); }
   .credit { right: 78px; bottom: 22px; }
