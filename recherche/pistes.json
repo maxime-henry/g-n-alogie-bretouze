@@ -399,7 +399,7 @@
       "question": "Qui sont les parents d'André Arthaud et d'Antoine Arthaud, père de Marguerite ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793. Ajout du 30 décembre 2026 : André et Marguerite se marient à l'église de Gigors le 6 février 1787. Les parents d'André sont peut-être Jean Pierre Arthaud et Catherine Gautier : hypothèse à confirmer par le responsable, absente de l'arbre. Décision du responsable, le 30 décembre 2026 : attendre une preuve. Résultat du même jour : le baptême d'André reste introuvable, et le registre catholique n'a rien entre février 1749 et février 1752. L'hypothèse est plus solide, mais toujours pas prouvée.",
+      "reponse_actuelle": "André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793. Ajout du 30 décembre 2026 : André et Marguerite se marient à l'église de Gigors le 6 février 1787. Les parents d'André sont peut-être Jean Pierre Arthaud et Catherine Gautier : hypothèse à confirmer par le responsable, absente de l'arbre. Décision du responsable, le 30 décembre 2026 : attendre une preuve. Résultat du même jour : le baptême d'André reste introuvable, et le registre catholique n'a rien entre février 1749 et février 1752. L'hypothèse est plus solide, mais toujours pas prouvée. Le contrat de mariage de 1787, cherché le même jour à la demande du responsable, n'est dans aucun des trois registres de notaires en ligne qui couvrent la région à cette date.",
       "candidats": [],
       "indices_pour": [
         "Antoine Arthaud, de la Rivière, environ 49 ans en février 1789, est leur fils. Le frère d'André, Antoine, a 75 ans en juillet 1816 : même année de naissance, à un an près, et même hameau.",
@@ -425,7 +425,8 @@
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Trouver un acte qui nomme les parents d'André : contrat de mariage de 1787 chez un notaire de Crest ou de la région (celui d'Antoine, en 1789, est passé chez maître Bouvet, à Crest), ou succession de Jean Pierre Arthaud."
+          "texte": "Contrat de mariage d'André et de Marguerite, vers janvier 1787 (rien ne prouve qu'il existe). Registres sans images en ligne, à consulter à Valence ou à demander en copie, dans cet ordre : Bovet, à Crest, 2 E 11305 (27 août 1786 - 17 avril 1787) ; Lantheaume, à Beaufort-sur-Gervanne, 2 E 19247 et 19248 (avril 1785 - avril 1788) ; Pourtier, pour Gigors, 2 E 6919 (à partir du 26 janvier 1787). Déjà vus en ligne, sans résultat : Pourtier 2 E 6918, Raspail 2 E 7118, Royané 2 E 8112. Autre acte utile : le contrat d'Antoine Arthaud et de Marie Teste, avant le 9 février 1789, sans doute chez Bovet (« bouvet nre de crest »), 2 E 11308, qui pourrait citer son frère.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/t92qb38gfhwc"
         },
         {
           "texte": "Registre du pasteur Ranc, tables à partir de 1753 : un baptême d'André Arthaud. Le registre du pasteur Descours est lu de mars 1749 à octobre 1753, sans Arthaud.",
