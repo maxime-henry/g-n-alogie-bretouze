@@ -29,6 +29,15 @@ Enquête du 30 décembre 2026, faite sur les actes déjà transcrits et quelques
 - Même source : l'évêque de Valence était seigneur de Livron et avait vendu une partie de la seigneurie aux Cartier de la Sablière avant la Révolution.
 - Le château de La Voulte est lié aux Lévis-Ventadour ([Cirkwi](https://www.cirkwi.com/fr/point-interet/3140141-chateau-de-la-voulte-sur-rhone)). Le seigneur du temps de Mathieu et le propriétaire de Saint-Michel n'ont pas été trouvés.
 
+## Les Bouillane de La Baume-Cornillane
+
+La meilleure piste noble à ce jour, **non prouvée**. Marie Bouillanne (vers 1760 - 1852) est la fille de Jean Pierre « de Boulliane » et d'Anne Reynier. La particule est dans deux actes (`mariage-1779-boulliane-berard`, `deces-1799-pierre-de-boulliane`) et le père signe « De Bollane ».
+
+- Les Bouillane et les Richaud sont deux familles nobles de la vallée de Quint. Légende : deux bûcherons sauvent d'un ours le futur Louis XI. Hommages dès 1345, arrêt de 1554 confirmant leur noblesse, condamnation en 1745, mémoire de Barnave en 1787 ([Histoire et patrimoine aoustois](https://histoire-patrimoine-aoustois.fr/?p=8375), [association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/histoire.php)).
+- Une ferme ou un quartier « Bouillanne » figure au cadastre de Chamaloc en 1823 (3 P 3320/7).
+- 22 novembre 1800, La Baume-Cornillane (1 Mi 1241/R1, [vue 152](https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp/67068c69-1806-416b-ac93-58268646122a)) : mort de « pierre boulhiane », 80 ans, déclarée par sa belle-fille Jeanne Mounier. Sans doute le père de Marie, non prouvé.
+- Suite : piste `bouillanne-de-quint`.
+
 ## Ce qui n'est pas retenu
 
 - « Sieur » ou « Sr. » devant un nom : c'est une politesse, pas un titre.

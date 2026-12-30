@@ -753,7 +753,57 @@
       "images": "295-297, 388-390",
       "periode": "1850, 1852",
       "note": "naissances de Nésida et de Casimir"
-    }
+    },
+    {
+      "registre": "la-baume-cornillane-1793-an10",
+      "images": "48-70, 92-99, 114-122, 149-157",
+      "periode": "1794, an VI-an X",
+      "note": "naissances de l'an VIII, divorce de l'an VI, décès"
+    },
+    {
+      "registre": "la-baume-cornillane-an11-1812",
+      "images": "15-33, 55, 56, 138, 139, 147-154",
+      "periode": "an XII-1812",
+      "note": "mariage de l'an XII, décès de l'an XIII, naissances de 1811 et 1812"
+    },
+    {
+      "registre": "la-baume-cornillane-1823-1832",
+      "images": "28-43",
+      "periode": "1825",
+      "note": "décès de 1825"
+    },
+    { "registre": "la-baume-cornillane-1833-1842", "images": "8", "periode": "1833", "note": "mariages de 1833" },
+    {
+      "registre": "la-baume-cornillane-1841-1896",
+      "images": "14-39, 68-73, 144, 145",
+      "periode": "1842-1852",
+      "note": "naissance et décès de 1843, décès de 1852"
+    },
+    {
+      "registre": "la-baume-cornillane-desert-1778-1783",
+      "images": "1-8, 33-40",
+      "periode": "1778-1779",
+      "note": "registre du pasteur Marcel, juin et juillet 1779"
+    },
+    {
+      "registre": "montmeyran-1833-1842",
+      "images": "218-229, 245-247",
+      "periode": "1838-1839",
+      "note": "mariage n° 17 de 1838, naissance n° 11 de 1839"
+    },
+    {
+      "registre": "plan-de-baix-an11-1812",
+      "images": "126-165 (une sur trois)",
+      "periode": "1810",
+      "note": "naissances de 1810"
+    },
+    {
+      "registre": "plan-de-baix-1813-1822",
+      "images": "60-90 (une sur quatre), 71, 73",
+      "periode": "1816",
+      "note": "décès de 1816"
+    },
+    { "registre": "plan-de-baix-1833-1842", "images": "24-40", "periode": "1834", "note": "décès de 1834" }
   ],
   "mentions": []
 }

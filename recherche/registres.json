@@ -770,6 +770,68 @@
       "cote": "5 Mi 221/R15",
       "lien": "https://archives.ladrome.fr/ark:/24626/05bfqzvnt68x",
       "periode_affichee": "1843-1852"
+    },
+    "la-baume-cornillane-1793-an10": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "1 Mi 1241/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp",
+      "periode_affichee": "1793-an X"
+    },
+    "la-baume-cornillane-an11-1812": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "5 Mi 25/R12",
+      "lien": "https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67",
+      "periode_affichee": "an XI-1812"
+    },
+    "la-baume-cornillane-1823-1832": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "5 Mi 25/R14",
+      "lien": "https://archives.ladrome.fr/ark:/24626/l4zs291qdjgk",
+      "periode_affichee": "1823-1832"
+    },
+    "la-baume-cornillane-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "5 Mi 25/R15",
+      "lien": "https://archives.ladrome.fr/ark:/24626/r31q26vjxs70",
+      "periode_affichee": "1833-1842"
+    },
+    "la-baume-cornillane-desert-1778-1783": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "5 Mi 25/R8",
+      "lien": "https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv",
+      "periode_affichee": "1778-1783"
+    },
+    "montmeyran-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Montmeyran",
+      "lien": "https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j",
+      "periode_affichee": "1833-1842"
+    },
+    "plan-de-baix-an11-1812": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Plan-de-Baix",
+      "cote": "5 Mi 212/R11",
+      "lien": "https://archives.ladrome.fr/ark:/24626/21gfpwqdxn4t",
+      "periode_affichee": "an XI-1812"
+    },
+    "plan-de-baix-1813-1822": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Plan-de-Baix",
+      "cote": "5 Mi 212/R12",
+      "lien": "https://archives.ladrome.fr/ark:/24626/9vxzfmcs85d2",
+      "periode_affichee": "1813-1822"
+    },
+    "plan-de-baix-1833-1842": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Plan-de-Baix",
+      "cote": "5 Mi 212/R14",
+      "lien": "https://archives.ladrome.fr/ark:/24626/80fgzmh3lpnc",
+      "periode_affichee": "1833-1842"
     }
   }
 }

@@ -63,6 +63,11 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Prénom de Jeanne Victoire | Victoire (`mariage-1867-parpaillon-bretouze`). Victorine (`naissance-1843-jeanne-victorine`) | Victoire pour la fiche, déjà en usage ; même jour de naissance et mêmes parents |
 | Lieu de naissance de Jean Pierre (1808) | Giton (texte du site avant le 30 décembre 2026). « Livron », sans quartier (`naissance-1808-jean-pierre`) | Livron ; Giton seulement probable, son père y vit en 1805 |
 | Quartier de Théolier | « [Thiolier] » (`mariage-1869-bretouze-metifiot`). « [Theolier] » (`mariage-1870-cliot-bretouze`). Théolier (cadastre) | Théolier : lieu-dit du cadastre, contre Pommier |
+| Justine Chazalet sait-elle signer ? | Oui : elle signe en 1833 (`mariage-1833-valentin-chazalet`). Non : `mariage-1862-lombard-valentin` | Elle savait au moins signer : la signature de 1833 est là |
+| Naissance de Justine Chazalet | 16 mars 1812 (`naissance-1812-justine-chazalet`). « Sizieme » mars, sixième ou seizième (`mariage-1833-valentin-chazalet`) | 16 mars : acte de naissance |
+| Naissance de Jean Lombard | 29 novembre 1810 (`naissance-1810-jean-lombard`). 30 novembre (`mariage-1838-lombard-giraud`) | 29 novembre : le 30 est le jour de la déclaration |
+| Prénom et âge de Jean Drogue | Jean David (`mariage-1803-chazalet-drogue`). Jean dans les autres actes. 58 ans en février 1794 (`deces-1794-lucrece-serpeille`), 60 ans en décembre 1804 (`deces-1804-jean-drogue`) | Jean David pour la fiche ; âge non retenu, né vers 1736 ou vers 1744 |
+| Pierre Chazalet sait-il signer ? | Non (`mariage-1803-chazalet-drogue`, `naissance-1812-justine-chazalet`). Oui : il signe en 1804 et en 1843 (`deces-1804-jean-drogue`, `deces-1843-madeleine-drogue`) | Il savait au moins signer |
 
 ## Actes encore incomplets
 

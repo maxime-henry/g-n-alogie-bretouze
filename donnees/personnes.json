@@ -500,33 +500,117 @@
   "jean-pierre-lombard-1839": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Montmeyran, il est domestique au quartier Perrot, à La Baume-Cornillane, quand il y épouse [[personne:justine-valentin-1843|Justine Valentin]] en [[document:mariage-1862-lombard-valentin|1862]]. Quinze ans plus tard, il y est propriétaire. Il y meurt le [[document:deces-1898-jean-pierre-lombard|21 septembre 1898]], à 59 ans, quatre mois après le mariage de sa fille [[personne:justine-marie-lydie-lombard-1877|Lydie]]."
+    "texte": "Né à Montmeyran, au quartier des [[lieu:mourayes|Mourayes]], le [[document:naissance-1839-jean-pierre-lombard|15 février 1839]], il est domestique au quartier Perrot, à La Baume-Cornillane, quand il y épouse [[personne:justine-valentin-1843|Justine Valentin]] en [[document:mariage-1862-lombard-valentin|1862]]. Quinze ans plus tard, il y est propriétaire. Il y meurt le [[document:deces-1898-jean-pierre-lombard|21 septembre 1898]], à 59 ans, quatre mois après le mariage de sa fille [[personne:justine-marie-lydie-lombard-1877|Lydie]]."
   },
   "justine-valentin-1843": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à La Baume-Cornillane, elle se marie à 19 ans, en [[document:mariage-1862-lombard-valentin|1862]]. Elle signe, alors que ses parents ne savent pas écrire. Elle meurt chez son gendre, au quartier des Granges, le [[document:deces-1913-justine-valentin|14 mars 1913]], deux jours avant ses 70 ans."
+    "texte": "Née à La Baume-Cornillane le [[document:naissance-1843-justine-valentin|16 mars 1843]], dans la maison de son père, elle se marie à 19 ans, en [[document:mariage-1862-lombard-valentin|1862]]. Elle signe, alors que l'acte dit ses parents illettrés. Elle meurt chez son gendre, au quartier des Granges, le [[document:deces-1913-justine-valentin|14 mars 1913]], deux jours avant ses 70 ans."
   },
   "jean-lombard": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Montmeyran, présent au [[document:mariage-1862-lombard-valentin|mariage de son fils]] en 1862, il ne sait pas signer. Il meurt à Montmeyran avant 1898.",
-    "aChercher": "Son mariage avec Henriette Giraud, avant 1839."
+    "texte": "Il naît à [[lieu:plan-de-baix|Plan-de-Baix]] le [[document:naissance-1810-jean-lombard|29 novembre 1810]]. Il perd son père à cinq ans. Tisseur de toile à Upie, il épouse [[personne:henriette-giraud|Henriette Giraud]] à Montmeyran en [[document:mariage-1838-lombard-giraud|1838]]. Ils vivent au quartier des [[lieu:mourayes|Mourayes]], où il devient cultivateur. Présent au [[document:mariage-1862-lombard-valentin|mariage de son fils]] en 1862, il ne sait pas signer. Il meurt à Montmeyran avant 1898.",
+    "aChercher": "Son décès à Montmeyran, entre 1862 et 1898."
   },
   "henriette-giraud": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle vit à Montmeyran et assiste au [[document:mariage-1862-lombard-valentin|mariage de son fils]] en 1862. Elle ne sait pas signer. Elle meurt à Montmeyran avant 1898."
+    "texte": "Née à La Baume-Cornillane le [[document:naissance-1811-henriette-giraud|22 mars 1811]], elle vit avec ses parents aux [[lieu:mourayes|Mourayes]], à Montmeyran, quand elle épouse [[personne:jean-lombard|Jean Lombard]] en [[document:mariage-1838-lombard-giraud|1838]]. Elle ne sait pas signer. Elle meurt à Montmeyran avant 1898."
   },
   "louis-valentin": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à La Baume-Cornillane, il assiste au [[document:mariage-1862-lombard-valentin|mariage de Justine]] en 1862. Il ne sait pas signer.",
-    "aChercher": "Son mariage avec Justine Chazalet, avant 1843."
+    "texte": "Né à La Baume-Cornillane le [[document:naissance-1799-louis-valentin|29 décembre 1799]], il est maçon. Il épouse [[personne:justine-chazalet|Justine Chazalet]] en [[document:mariage-1833-valentin-chazalet|1833]]. Ils habitent la maison n° 111, section A, qui lui appartient. Sa mère, [[personne:marie-bouillanne-1760|Marie Bouillanne]], vit avec lui aux [[lieu:garis|Garis]] jusqu'à ses 92 ans. Il ne sait pas signer.",
+    "aChercher": "Son décès, après 1862."
   },
   "justine-chazalet": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle vit à La Baume-Cornillane et assiste au [[document:mariage-1862-lombard-valentin|mariage de sa fille]] en 1862. Elle ne sait pas signer."
+    "texte": "Née à La Baume-Cornillane le [[document:naissance-1812-justine-chazalet|16 mars 1812]], elle signe à son mariage, en [[document:mariage-1833-valentin-chazalet|1833]], alors que son mari ne sait pas écrire. Au [[document:mariage-1862-lombard-valentin|mariage de sa fille]], en 1862, l'acte dit pourtant qu'elle ne sait pas signer."
+  },
+  "joseph-valentin-1745": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à Mirabel vers 1745, il travaille la terre à La Baume-Cornillane. Il a environ 54 ans à la [[document:naissance-1799-louis-valentin|naissance de Louis]]. Il meurt à 80 ans, le [[document:deces-1825-joseph-valentin|25 juillet 1825]], dans la maison n° 111, section A. Sa petite-fille [[personne:justine-valentin-1843|Justine]] y naîtra en 1843.",
+    "aChercher": "Sa naissance à Mirabel, sans doute Mirabel-et-Blacons, et son mariage avec Marie Bouillanne."
+  },
+  "marie-bouillanne-1760": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à La Baume-Cornillane vers 1760, elle a environ 39 ans à la [[document:naissance-1799-louis-valentin|naissance de Louis]]. Elle meurt au quartier des [[lieu:garis|Garis]] le [[document:deces-1852-marie-bouillanne|6 avril 1852]], à 92 ans. Son père et son frère s'appellent « [[document:mariage-1779-boulliane-berard|de Boulliane]] ». C'est le nom d'une famille noble du Vercors, mais aucun acte ne prouve encore un lien."
+  },
+  "antoine-valentin": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il n'est connu que par l'[[document:deces-1825-joseph-valentin|acte de décès de son fils Joseph]], qui est né à Mirabel vers 1745."
+  },
+  "elisabeth-sale": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle n'est connue que par l'[[document:deces-1825-joseph-valentin|acte de décès de son fils Joseph]]."
+  },
+  "jean-pierre-de-boulliane": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il vit à La Baume-Cornillane. En [[document:mariage-1779-boulliane-berard|1779]], il signe au mariage protestant de son fils Pierre. L'acte écrit son nom avec une particule. Il semble encore en vie à la [[document:deces-1799-pierre-de-boulliane|mort de Pierre]], en 1799.",
+    "aChercher": "D'où il vient, et s'il descend des Bouillane nobles de la vallée de Quint."
+  },
+  "anne-reynier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle vit à La Baume-Cornillane en [[document:mariage-1779-boulliane-berard|1779]]. Elle meurt avant son fils Pierre, donc avant [[document:deces-1799-pierre-de-boulliane|novembre 1799]]."
+  },
+  "pierre-chazalet-1778": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à La Baume-Cornillane le 8 avril 1778, il y est cultivateur. Il épouse [[personne:marie-madeleine-drogue-1779|Madeleine Drogue]] en [[document:mariage-1803-chazalet-drogue|1803]] ; un pasteur est témoin. Il a perdu ses deux parents. Il est encore en vie à la [[document:deces-1843-madeleine-drogue|mort de sa femme]], en 1843."
+  },
+  "marie-madeleine-drogue-1779": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle naît le [[document:bapteme-1779-madeleine-drogue|21 juillet 1779]] et reçoit le même jour un baptême protestant, encore interdit. Fille de maçon, elle épouse [[personne:pierre-chazalet-1778|Pierre Chazalet]] en [[document:mariage-1803-chazalet-drogue|1803]]. Elle meurt au village le [[document:deces-1843-madeleine-drogue|16 janvier 1843]], à 63 ans."
+  },
+  "jean-chazalet": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il est mort avant le [[document:mariage-1803-chazalet-drogue|mariage de son fils Pierre]], en 1803."
+  },
+  "marguerite-cheyssiere": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle est morte, comme son mari, avant le [[document:mariage-1803-chazalet-drogue|mariage de leur fils Pierre]], en 1803. Le nom s'écrit aussi « Chessière »."
+  },
+  "jean-david-drogue": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Maçon à La Baume-Cornillane, il ne sait pas signer. Il fait [[document:bapteme-1779-madeleine-drogue|baptiser Madeleine]] par un pasteur en 1779. Veuf en [[document:deces-1794-lucrece-serpeille|1794]], il meurt le [[document:deces-1804-jean-drogue|28 décembre 1804]]. Les actes l'appellent Jean, sauf le [[document:mariage-1803-chazalet-drogue|mariage de sa fille]], qui dit Jean David."
+  },
+  "lucrece-serpeille": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Femme du maçon [[personne:jean-david-drogue|Jean Drogue]], elle meurt chez elle à 53 ans, le [[document:deces-1794-lucrece-serpeille|26 février 1794]]. Son nom s'écrit de cinq façons, jusqu'à « Cherpaillie »."
+  },
+  "joseph-lombard-1762": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à [[lieu:plan-de-baix|Plan-de-Baix]], il sait signer. Il a environ 48 ans à la [[document:naissance-1810-jean-lombard|naissance de Jean]]. Il meurt le [[document:deces-1816-joseph-lombard|5 janvier 1816]], à 54 ans.",
+    "aChercher": "Son mariage avec Jeanne Marie Martin, avant 1797."
+  },
+  "jeanne-marie-martin-1774": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle vit au hameau de [[lieu:la-blache|la Blache]], à Plan-de-Baix. Veuve en 1816, elle y meurt le [[document:deces-1834-jeanne-marie-martin|10 décembre 1834]], à 60 ans."
+  },
+  "etienne-giraud": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à La Baume-Cornillane à la [[document:naissance-1811-henriette-giraud|naissance d'Henriette]], en 1811. En [[document:mariage-1838-lombard-giraud|1838]], il est propriétaire aux [[lieu:mourayes|Mourayes]], à Montmeyran. Il ne sait pas signer.",
+    "aChercher": "Son mariage avec Joséphine Escoffier, avant 1811."
+  },
+  "josephine-escoffier": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle vit à La Baume-Cornillane en [[document:naissance-1811-henriette-giraud|1811]], puis aux [[lieu:mourayes|Mourayes]], à Montmeyran. Elle assiste au [[document:mariage-1838-lombard-giraud|mariage d'Henriette]] en 1838."
   }
 }
