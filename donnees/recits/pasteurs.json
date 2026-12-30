@@ -137,7 +137,7 @@
         },
         {
           "type": "texte",
-          "texte": "Plus haut : [[personne:pierre-de-bouilliane|Pierre]] est baptisé le 15 juillet 1691, fils d'Ysue et d'Eue. Il a au moins trois frères : [[personne:imbert-bouillane|Imbert]] (1693), un Jean mort à une semaine (1695) et un autre Jean (1698). Aucun de ces baptêmes ne dit le père « noble ». Les prénoms (Eve, une marraine Sara, un parrain Abraam) font **penser** à une famille protestante : rien ne le prouve encore."
+          "texte": "Plus haut : [[personne:pierre-de-bouilliane|Pierre]] est baptisé le 15 juillet 1691, fils d'Yves et d'Ève. Il a au moins trois frères : [[personne:imbert-bouillane|Imbert]] (1693), un Jean mort à une semaine (1695) et un autre Jean (1698). Aucun de ces baptêmes ne dit le père « noble ». Les prénoms (Eve, une marraine Sara, un parrain Abraam) font **penser** à une famille protestante : rien ne le prouve encore."
         },
         {
           "type": "piece",
@@ -145,7 +145,7 @@
           "date": "15 juillet 1691",
           "nature": "epoque",
           "textes": [
-            "L'an 1691 et le 15 Jour du mois de Juillet a esté baptisé par moy soubsigné pierre Bouillane fils naturel et legitime dysue et de Eue Louon son parrin a esté andré Eynard et sa marraine marguerite Rosan le tout en presance de Joseph faron lequel a signé avec moy non lesdits parrins et marraine pour ne sçavoir.",
+            "L'an 1691 et le 15 Jour du mois de Juillet a esté baptisé par moy soubsigné pierre Bouillane fils naturel et legitime dyues et de Eue Louon son parrin a esté andré Eynard et sa marraine marguerite Rosan le tout en presance de Joseph faron lequel a signé avec moy non lesdits parrins et marraine pour ne sçavoir.",
             "Signé : Faron, Rodet curé."
           ],
           "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 11, page de gauche",
@@ -157,7 +157,7 @@
           "date": "21 février 1693",
           "nature": "epoque",
           "textes": [
-            "Le vingt unieme febvrier 1693 a esté baptisé Imbert fils naturel et legitime de ysue bouillane et de eue louon habitants de la baulme le parrein a esté Jean Beranger la marreine claudine robert de vallance en presence des soubsignés.",
+            "Le vingt unieme febvrier 1693 a esté baptisé Imbert fils naturel et legitime de yues bouillane et de eue louon habitants de la baulme le parrein a esté Jean Beranger la marreine claudine robert de vallance en presence des soubsignés.",
             "Signé : Berenger, Claudine robert, Sayn curé."
           ],
           "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 14, page de droite",
@@ -169,7 +169,7 @@
           "date": "11 décembre 1695",
           "nature": "epoque",
           "textes": [
-            "Le 11me Xbre 1695 a esté baptisé Jean fils naturel et legitime de [hynes] bouillanne et de Eue alouon né le 9me dud. le parrain a esté abraam pise de montmeyran la marreine sara alouon.",
+            "Le 11me Xbre 1695 a esté baptisé Jean fils naturel et legitime de hyues bouillanne et de Eue alouon né le 9me dud. le parrain a esté abraam pise de montmeyran la marreine sara alouon.",
             "Signé : Sayn curé."
           ],
           "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 22, page de gauche",
@@ -181,7 +181,7 @@
           "date": "16 décembre 1695",
           "nature": "epoque",
           "textes": [
-            "Le 16me dud. mois de Xbre a esté enterré Jean bouillanne fils de [hynes] et de eue alouon agé denviron 7 jours.",
+            "Le 16me dud. mois de Xbre a esté enterré Jean bouillanne fils de hyues et de eue alouon agé denviron 7 jours.",
             "Signé : Sayn curé."
           ],
           "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 22, page de gauche",
@@ -193,7 +193,7 @@
           "date": "3 août 1698",
           "nature": "epoque",
           "textes": [
-            "Le 3e aoust 1698 a esté baptisé Jean fils naturel et legitime de [hynes] bouillane et de eue alouon habitants de la baume le parrain a esté pierre chenebier la marreine marie pise touts dud. lieu.",
+            "Le 3e aoust 1698 a esté baptisé Jean fils naturel et legitime de hyues bouillane et de eue alouon habitants de la baume le parrain a esté pierre chenebier la marreine marie pise touts dud. lieu.",
             "Signé : Sayn curé."
           ],
           "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 25, page de gauche",

@@ -1018,6 +1018,41 @@
       "commune": "La Baume-Cornillane",
       "lien": "https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf",
       "periode_affichee": "1717-1746"
+    },
+    "upie-rey-1690-1695": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Upie",
+      "cote": "2 E 3149",
+      "lien": "https://archives.ladrome.fr/ark:/24626/fc3ht7lzxpb1",
+      "periode_affichee": "1690-1695"
+    },
+    "upie-rey-repertoire": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Upie",
+      "cote": "2 E 3155",
+      "lien": "https://archives.ladrome.fr/ark:/24626/js2n0x83zl7k",
+      "periode_affichee": "1678-1714"
+    },
+    "upie-cornier-repertoire": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Upie",
+      "cote": "2 E 3161",
+      "lien": "https://archives.ladrome.fr/ark:/24626/0542dqk37jxz",
+      "periode_affichee": "1678-1746"
+    },
+    "montmeyran-nery-1687-1690": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Montmeyran",
+      "cote": "2 E 3191",
+      "lien": "https://archives.ladrome.fr/ark:/24626/d0rlsf3jwb6z",
+      "periode_affichee": "1687-1690"
+    },
+    "montmeyran-nery-1690-1692": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Montmeyran",
+      "cote": "2 E 3192",
+      "lien": "https://archives.ladrome.fr/ark:/24626/f51kqjvs3whb",
+      "periode_affichee": "1690-1692"
     }
   }
 }

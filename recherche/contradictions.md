@@ -100,3 +100,8 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 - Naissance de Marie Émilie Courbier : 1849 au recensement, 4 mai 1850 d'après son acte. **Retenu : l'acte.**
 - Mère de Jeanne Marie : « Chafoix » en 1855 et en 1873, « [Chafoi] » en 1887. **Retenu : Chafoix**, deux actes sur trois.
 - Naissance de Jeanne Marie : la table avait été lue « 23 janvier 1855 » ; l'acte, dressé le 23 juin, dit « hier ». **Retenu : 22 juin 1855**, d'accord avec le mariage.
+
+## Ajouts du 31 décembre 2026, Yves de Bouilliane
+
+- Prénom du père de Pierre : lu d'abord [Josué] ou Isaac au mariage de 1713 (« [ysüe] »), puis « ysue » et « hynes » aux baptêmes. **Retenu : Yves**. Les baptêmes de 1691 à 1698 écrivent « yues » et « hyues », et le notaire d'Upie « hiués » en 1691.
+- Rang d'Yves : « honnête » travailleur de terre en 1691 (si c'est le même homme), « Noble » au mariage de son fils en 1713. Les deux sont gardés ; aucun acte n'explique le changement.
