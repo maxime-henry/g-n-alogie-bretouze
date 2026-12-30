@@ -41,6 +41,10 @@ export class Famille {
     this.titre ??= `Les ${this.simples.length > 2 ? enumere(this.simples.map(f => f.nom)) : noms.join(' et les ')}`;
     this.teinte ??= this.simples[0].teinte;
 
+    /* Une famille dont le couple de départ est déjà dans cet arbre en fait partie : ce qui la touche se montre aussi ici. */
+    this.contient = donnees.familles.filter(f => f.id !== this.id && f.racine?.every(id => this.sosas.has(id))).map(f => f.id);
+    ids.push(...this.contient.filter(id => !ids.includes(id)));
+
     const deLaFamille = liste => liste?.some(id => ids.includes(id)) ?? false;
     const lieuDeLaFamille = id => deLaFamille(donnees.lieux[id]?.familles);
     const touche = x => x.familles
@@ -128,6 +132,9 @@ export class Famille {
 
   sosa(id) { return this.sosas.get(id); }
 
+  /** Vrai quand l'arbre se lit en huit branches, une par arrière-grand-parent : deux familles réunies, ou un couple dont on connaît les huit. */
+  get huit() { return this.parties.length > 0 || Array.from({ length: 8 }, (_, i) => 8 + i).every(n => this.cases.has(n)); }
+
   /** Ce point tombe-t-il sur la carte de la famille ? */
   couvre({ lat, lon }) {
     const c = this.carte;
@@ -209,7 +216,8 @@ export class Famille {
    * On regarde toutes les familles du site, pas seulement celle qu'on explore.
    */
   plusieursFois(p) {
-    const lignes = this.donnees.familles.filter(f => !f.parties.length).map(f => ({ nom: f.nom, cases: f.casesDe(p.id).filter(n => n > 3), f })).filter(l => l.cases.length);
+    const dedans = new Set(this.donnees.familles.flatMap(f => f.contient));   /* une famille contenue dans une autre ne compte pas deux fois */
+    const lignes = this.donnees.familles.filter(f => !f.parties.length && !dedans.has(f.id)).map(f => ({ nom: f.nom, cases: f.casesDe(p.id).filter(n => n > 3), f })).filter(l => l.cases.length);
     const fois = lignes.reduce((s, l) => s + l.cases.length, 0), lui = p.sexe === 'F' ? 'd\'elle' : 'de lui';
     if (fois < 2) return '';
     /* Un chemin sûr passe avant un chemin probable, qui se dit : « par Charlotte et sans doute par Jean ». */

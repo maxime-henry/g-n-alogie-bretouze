@@ -133,6 +133,8 @@ export class Presence {
   traces(id) {
     if (this.vues.has(id)) return this.vues.get(id);
     const p = this.personne(id), fortes = new Map(), faibles = new Map();
+    /* D'une fiche anonyme, on ne suppose rien : ni lieu, ni époque. */
+    if (p.anonyme) return { fortes: [], faibles: [] };
     /* La même année, une maison est plus précise qu'une commune. */
     const note = (ou, annee, point) => { if (!ou.has(annee) || (point.maison && !ou.get(annee).maison)) ou.set(annee, point); };
     for (const f of p.faits) note(fortes, f.annee, this.point(f));
@@ -158,6 +160,7 @@ export class Presence {
   vie(id) {
     if (this.vies.has(id)) return this.vies.get(id);
     const p = this.personne(id), { fortes, faibles } = this.traces(id);
+    if (p.anonyme) return null;
     const enfants = p.enfants.map(e => this.personne(e)?.naissance?.annee).filter(Boolean), unions = p.unions.map(u => u.annee).filter(Boolean);
     const vues = [p.naissance?.annee, ...unions, ...enfants, ...[...fortes, ...faibles].map(t => t.annee), p.deces?.annee].filter(Boolean);
     const estime = [...enfants.map(a => a - 28), ...unions.map(a => a - 25), ...(vues.length ? [Math.min(...vues)] : [])];

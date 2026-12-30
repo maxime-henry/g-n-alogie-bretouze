@@ -4,7 +4,7 @@
     "titre": "Les Bretouze",
     "nom": "Bretouze",
     "teinte": "bleu",
-    "racine": ["martial-joseph-bretouze-1912", "marie-arthaud"],
+    "racine": ["gilbert-bretouze", "epouse-de-gilbert"],
     "regions": ["France", "Drôme", "Ardèche"],
     "carte": "rhone",
     "designation": "la famille Bretouze",
@@ -55,6 +55,14 @@
         "annee": 1977,
         "texte": "Martial en devient maire en 1977, et le reste jusqu'en 1983."
       }
+    ],
+    "lignees": [
+      { "id": "arthaud", "nom": "Arthaud", "entree": "marie-arthaud", "teinte": "corail" },
+      { "id": "charras", "nom": "Charras", "entree": "epouse-de-gilbert", "teinte": "vert" },
+      { "id": "bertrand", "nom": "Bertrand", "entree": "therese-louise-lydie-bertrand-1917", "teinte": "violet" },
+      { "id": "mazard", "nom": "Mazard", "entree": "maria-rosalie-mazard-1893", "teinte": "grenat" },
+      { "id": "lombard", "nom": "Lombard", "entree": "justine-marie-lydie-lombard-1877", "teinte": "canard" },
+      { "id": "perrier", "nom": "Perrier", "entree": "marie-denise-perrier-1887", "teinte": "orange" }
     ]
   },
   {

@@ -1,6 +1,6 @@
 # Généalogie Bretouze
 
-Une page pour explorer l'arbre, les actes, les lieux et l'histoire de la famille Bretouze. Point de départ : le mariage de Martial Joseph Bretouze et de Marie Arthaud, le 20 mai 1936 à Montoison (Drôme).
+Une page pour explorer l'arbre, les actes, les lieux et l'histoire de la famille Bretouze. Point de départ : le mariage de Gilbert Bretouze, le 10 mars 1962 à La Baume-Cornillane (Drôme). Son épouse n'est pas nommée.
 
 > **Ce dépôt est public.** Tout ce qu'on y envoie est lisible par tous, et reste dans l'historique même après suppression. Voir « Les règles ».
 

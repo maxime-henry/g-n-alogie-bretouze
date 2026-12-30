@@ -81,7 +81,7 @@ Une famille est un arbre qui part d'un couple et remonte. Une personne peut êtr
 | `id`, `titre`, `nom` | `martin`, « Les Martin de Saint-Exemple », « Martin » |
 | `designation` | « la lignée de Saint-Exemple », pour les phrases sur les liens à prouver |
 | `teinte` | sa couleur : bleu, corail, grenat, vert, or, violet, canard, orange, rose, olive, indigo, brun, ardoise |
-| `racine` | `[personne de départ, son conjoint]`. L'arbre remonte des deux côtés. La première doit être décédée |
+| `racine` | `[personne de départ, son conjoint]`. L'arbre remonte des deux côtés. La première doit être décédée ; la seconde peut être une fiche anonyme. Une famille dont le couple de départ est déjà dans un autre arbre en fait partie : ses lieux et ses documents s'y montrent aussi |
 | `lignees` | les branches apportées par les épouses : `id`, `nom`, `entree` (la personne qui l'ouvre), `teinte`, et `titre` si besoin. Sans cette liste, la page choisit. Une branche de plus de trente personnes se partage toute seule, tant qu'il reste des couleurs |
 | `carte` | une zone de `cartes.json` |
 | `regions` | l'histoire à montrer sur la frise : `["France", "Drôme"]` |
