@@ -4135,7 +4135,79 @@
       "largeur": 2576,
       "hauteur": 1681,
       "cadre": [315, 100, 1050, 825]
-    }
+    },
+    "mots": [
+      {
+        "mot": "La date",
+        "passage": "vingte sept juin",
+        "actuel": "27 juin 1779",
+        "explication": "L'enfant a deux mois : il est né le 27 avril.",
+        "cadre": [348, 118, 302, 52]
+      },
+      {
+        "mot": "L'enfant",
+        "passage": "[pierre] gion",
+        "actuel": "[Pierre] Gion",
+        "explication": "Une tache d'encre couvre le prénom. « Pierre » est une lecture probable.",
+        "cadre": [800, 195, 270, 75]
+      },
+      {
+        "mot": "Un nom corrigé",
+        "passage": "domenique [mot rayé, « guion » écrit au-dessus]",
+        "actuel": "Dominique Guion",
+        "explication": "Le pasteur a rayé un premier mot et écrit « guion » au-dessus.",
+        "cadre": [380, 268, 372, 68]
+      },
+      {
+        "mot": "La mère",
+        "passage": "françoise jmbert",
+        "actuel": "Françoise Imbert",
+        "explication": "Elle porte le même nom que des ancêtres de Chanéac, mais rien ne les relie.",
+        "cadre": [842, 302, 352, 70]
+      },
+      {
+        "mot": "Le parrain",
+        "passage": "jacques Berard",
+        "actuel": "Jacques Berard",
+        "explication": "Un Berard, de Combovin.",
+        "cadre": [402, 362, 298, 78]
+      },
+      {
+        "mot": "La marraine",
+        "passage": "susanne",
+        "actuel": "Suzanne Barnier",
+        "explication": "Suzanne Barnier, la femme du parrain. Son nom de famille commence la ligne suivante.",
+        "cadre": [938, 428, 225, 55]
+      },
+      {
+        "mot": "Première signature",
+        "passage": "f Berard",
+        "actuel": "F. Berard",
+        "explication": "Sans doute François Simond Berard, l'un des deux témoins.",
+        "cadre": [335, 628, 298, 95]
+      },
+      {
+        "mot": "Deuxième signature",
+        "passage": "Berengier",
+        "actuel": "Berengier",
+        "explication": "Pierre Berangier, de La Baume-Cornillane. Il signe avec un « e ».",
+        "cadre": [855, 622, 258, 82]
+      },
+      {
+        "mot": "Signature du pasteur",
+        "passage": "Marcel ministre du saint evangile",
+        "actuel": "Marcel, ministre du Saint Évangile",
+        "explication": "Le pasteur Marcel.",
+        "cadre": [605, 672, 520, 108]
+      },
+      {
+        "mot": "Dans la marge",
+        "passage": "expédié",
+        "actuel": "expédié",
+        "explication": "« Expédié » : une copie de l'acte a été délivrée.",
+        "cadre": [253, 108, 115, 48]
+      }
+    ]
   },
   {
     "id": "mariage-1779-boulliane-berard",
@@ -4159,7 +4231,93 @@
       "lien": "https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/ca1ed2ea-ccd1-421a-b59e-b090b4fc3488"
     },
     "image": { "fichier": "actes/1779-page-pasteur-marcel.webp", "largeur": 2576, "hauteur": 1681 },
-    "vignette": "vignettes/mariage-1779-boulliane-berard.webp"
+    "vignette": "vignettes/mariage-1779-boulliane-berard.webp",
+    "mots": [
+      {
+        "mot": "La date",
+        "passage": "vingt septieme juin",
+        "actuel": "27 juin 1779",
+        "explication": "Le même jour, avec les mêmes témoins, le pasteur baptise le petit Guion, juste au-dessus.",
+        "cadre": [415, 960, 315, 55]
+      },
+      {
+        "mot": "Le marié",
+        "passage": "Jean pierre [Jean rayé] DeBoulliane",
+        "actuel": "Jean Pierre [Jean rayé] de Boulliane",
+        "explication": "Le premier mot, « Jean », est rayé. Le marié signe d'ailleurs « pierre ».",
+        "cadre": [880, 1015, 430, 75]
+      },
+      {
+        "mot": "Son père",
+        "passage": "autre Jean pierre DeBoulliane",
+        "actuel": "autre Jean Pierre de Boulliane",
+        "explication": "Le nom porte la particule. Rien ne prouve pour autant un lien avec les nobles de la vallée de Quint.",
+        "cadre": [665, 1062, 545, 68]
+      },
+      {
+        "mot": "Sa mère",
+        "passage": "anne Renier",
+        "actuel": "Anne Renier",
+        "explication": "Anne Reynier, mère aussi de Marie Bouillanne.",
+        "cadre": [455, 1098, 245, 58]
+      },
+      {
+        "mot": "La mariée",
+        "passage": "Marie Berard native de Montmeyrand",
+        "actuel": "Marie Berard",
+        "explication": "Marie Berard vient de Montmeyran.",
+        "cadre": [610, 1208, 708, 72]
+      },
+      {
+        "mot": "Une tache d'encre",
+        "passage": "francoise Cherfil",
+        "actuel": "Françoise Cherfil",
+        "explication": "Une tache couvre le prénom de la mère de Marie, et son nom reste de lecture incertaine.",
+        "cadre": [622, 1298, 340, 65]
+      },
+      {
+        "mot": "L'oncle",
+        "passage": "oncle a lad. mariée",
+        "actuel": "oncle de la mariée",
+        "explication": "Le père de Marie est mort : son oncle est là, comme témoin.",
+        "cadre": [862, 1352, 380, 50]
+      },
+      {
+        "mot": "La mariée ne signe pas",
+        "passage": "non Lepouse",
+        "actuel": "pas l'épouse",
+        "explication": "L'acte continue en haut de la page de droite. Le marié signe, la mariée ne sait pas.",
+        "cadre": [2045, 185, 285, 62]
+      },
+      {
+        "mot": "Signature du marié",
+        "passage": "pierre de Boulhane",
+        "actuel": "Pierre de Boulhane",
+        "explication": "Il écrit son nom à sa façon, au bout de la dernière ligne.",
+        "cadre": [2075, 228, 372, 65]
+      },
+      {
+        "mot": "Signature de l'oncle",
+        "passage": "f Berard",
+        "actuel": "F. Berard",
+        "explication": "Sans doute Jean François Berard, l'oncle de Marie.",
+        "cadre": [1470, 300, 335, 140]
+      },
+      {
+        "mot": "Signature du père",
+        "passage": "De Bollane",
+        "actuel": "de Bollane",
+        "explication": "Le père du marié signe « De Bollane » : encore une autre façon d'écrire le nom.",
+        "cadre": [2180, 362, 262, 75]
+      },
+      {
+        "mot": "Signature du pasteur",
+        "passage": "Marcel ministre du saint evangile",
+        "actuel": "Marcel, ministre du saint Évangile",
+        "explication": "Le pasteur Marcel. « Ministre du saint Évangile » veut dire pasteur protestant.",
+        "cadre": [1750, 478, 695, 100]
+      }
+    ]
   },
   {
     "id": "deces-1794-lucrece-serpeille",
@@ -5978,7 +6136,58 @@
       "hauteur": 1822,
       "cadre": [180, 665, 1130, 165]
     },
-    "vignette": "vignettes/bapteme-1757-therese-de-bouillanne.webp"
+    "vignette": "vignettes/bapteme-1757-therese-de-bouillanne.webp",
+    "mots": [
+      {
+        "mot": "« Id. »",
+        "passage": "Id.",
+        "actuel": "Le même jour",
+        "explication": "« Id. » veut dire « de même » : le jour est celui des actes précédents.",
+        "cadre": [268, 32, 65, 38]
+      },
+      {
+        "mot": "L'enfant",
+        "passage": "Therese de Bouillanne",
+        "actuel": "Thérèse de Bouillanne",
+        "explication": "Thérèse, une sœur de Marie Bouillanne.",
+        "cadre": [508, 34, 292, 36]
+      },
+      {
+        "mot": "Née le jour même",
+        "passage": "né le même jour",
+        "actuel": "née le jour même",
+        "explication": "Thérèse est baptisée le jour de sa naissance.",
+        "cadre": [395, 74, 218, 36]
+      },
+      {
+        "mot": "Les parents",
+        "passage": "jean pierre et à anne Reinier",
+        "actuel": "Jean Pierre et d'Anne Reinier",
+        "explication": "Jean Pierre de Bouillanne et Anne Reynier.",
+        "cadre": [728, 72, 372, 38]
+      },
+      {
+        "mot": "Le parrain",
+        "passage": "pierre faux",
+        "actuel": "Pierre Faux",
+        "explication": "On ne sait rien d'autre de lui.",
+        "cadre": [395, 112, 170, 45]
+      },
+      {
+        "mot": "La marraine",
+        "passage": "maraine Therese de Bouillanne",
+        "actuel": "marraine Thérèse de Bouillanne",
+        "explication": "Elle porte exactement le même nom que l'enfant.",
+        "cadre": [600, 110, 445, 38]
+      },
+      {
+        "mot": "Dans la marge",
+        "passage": "B. de Therese de Bouillanne",
+        "actuel": "Baptême de Thérèse de Bouillanne",
+        "explication": "« B. » pour baptême. Le titre en marge aide à retrouver l'acte.",
+        "cadre": [18, 30, 240, 65]
+      }
+    ]
   },
   {
     "id": "naissance-1855-jeanne-marie",
@@ -6040,18 +6249,114 @@
       "marguerite-chessiere"
     ],
     "lieu": "la-baume-cornillane",
-    "texte": "Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouon] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.\nSigné : Berengier, Jaquet curé.",
-    "aujourdhui": "Le 23 février 1713, Noble Pierre de Bouilliane, habitant du mandement de La Baume, fils légitime de Noble [Ysüe] de Bouilliene et de feue Eue [Allouoy], d'une part, et honnête Marie Marquet, fille légitime du sieur Pierre et de Marguerite Chessiere, du même lieu, ont reçu la bénédiction nuptiale. Leur mariage avait été annoncé trois fois aux messes de la paroisse de La Baume, sans empêchement selon les règles de l'Église. Tout s'est fait en présence du sieur Pierre Penel, maître de la jeunesse (instituteur) de ce lieu, et de Jean Berengier, qui ont signé avec moi, mais pas les mariés, illettrés.\nSigné : Berengier, Jaquet, curé.",
+    "texte": "Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feu Eue [allouon] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence des Srs pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.\nSigné : Berengier, Jaquet curé.",
+    "aujourdhui": "Le 23 février 1713, Noble Pierre de Bouilliane, habitant du mandement de La Baume, fils légitime de Noble [Ysüe] de Bouilliene et de feue Eue [Allouon], d'une part, et honnête Marie Marquet, fille légitime du sieur Pierre et de Marguerite Chessiere, du même lieu, ont reçu la bénédiction nuptiale. Leur mariage avait été annoncé trois fois aux messes de la paroisse de La Baume, sans empêchement selon les règles de l'Église. Tout s'est fait en présence des sieurs Pierre Penel, maître de la jeunesse (instituteur) de ce lieu, et Jean Berengier, qui ont signé avec moi, mais pas les mariés, illettrés.\nSigné : Berengier, Jaquet, curé.",
     "resume": "Pierre, dit noble, fils de Noble [ysüe] de Bouilliane, épouse Marie Marquet à l'église de La Baume.",
     "note": "Le curé donne le titre de « Noble » au père et au fils.",
     "lecture": "bonne",
     "source": {
-      "texte": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 60, page de droite",
+      "texte": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 60, page de gauche",
       "depot": "Archives départementales de la Drôme",
       "vue": 60,
-      "page": "droite",
+      "page": "gauche",
       "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa"
-    }
+    },
+    "image": { "fichier": "actes/1713-mariage-bouilliane-marquet.webp", "largeur": 1060, "hauteur": 695 },
+    "page": { "fichier": "actes/1713-page-la-baume.webp", "largeur": 2576, "hauteur": 1807, "cadre": [290, 225, 1060, 695] },
+    "vignette": "vignettes/mariage-1713-bouilliane-marquet.webp",
+    "mots": [
+      {
+        "mot": "La date",
+        "passage": "Lan 1713 et le 23e feb.",
+        "actuel": "Le 23 février 1713",
+        "explication": "Le curé abrège « février » en « feb. ».",
+        "cadre": [45, 10, 480, 75]
+      },
+      {
+        "mot": "« Noble » Pierre de Bouilliane",
+        "passage": "Noble pierre de Bouilliane",
+        "actuel": "Noble Pierre de Bouilliane",
+        "explication": "Le titre de « Noble » est écrit devant le nom du marié. C'est ce mot qui rend l'acte précieux.",
+        "cadre": [530, 10, 528, 72]
+      },
+      {
+        "mot": "Le mandement de La Baume",
+        "passage": "Mandement de Labaume",
+        "actuel": "mandement de La Baume",
+        "explication": "Un mandement est le territoire qui dépend d'un château. Aujourd'hui, c'est La Baume-Cornillane.",
+        "cadre": [325, 73, 485, 60]
+      },
+      {
+        "mot": "Le père, « Noble » lui aussi",
+        "passage": "Noble [ysüe] de bouilliene",
+        "actuel": "Noble [Ysüe] de Bouilliene",
+        "explication": "Le prénom est difficile à lire : [ysüe], peut-être Josué ou Isaac. Le nom de famille est écrit autrement qu'à la ligne du dessus.",
+        "cadre": [120, 120, 545, 62]
+      },
+      {
+        "mot": "La mère",
+        "passage": "feu Eue [allouon]",
+        "actuel": "feue Eue [Allouon]",
+        "explication": "« Feu » veut dire qu'elle est déjà morte. Elle s'appelle Ève, et son nom, au bord de la page, se lit sans doute « allouon ».",
+        "cadre": [765, 125, 290, 70]
+      },
+      {
+        "mot": "Un oubli réparé",
+        "passage": "D'une part",
+        "actuel": "d'une part",
+        "explication": "Le curé avait oublié ces mots : il les a ajoutés dans la marge.",
+        "cadre": [13, 160, 170, 62]
+      },
+      {
+        "mot": "Marie Marquet",
+        "passage": "honneste Marie Marquet",
+        "actuel": "honnête Marie Marquet",
+        "explication": "« Honneste » est une formule de politesse pour les gens respectables, sans titre de noblesse.",
+        "cadre": [115, 173, 545, 65]
+      },
+      {
+        "mot": "Les parents de Marie",
+        "passage": "pierre et de Marguerite chessiere",
+        "actuel": "Pierre et de Marguerite Chessiere",
+        "explication": "Pierre Marquet et Marguerite Chessiere. Des Chessière sont encore témoins à La Baume en 1779.",
+        "cadre": [105, 227, 650, 70]
+      },
+      {
+        "mot": "Trois annonces",
+        "passage": "publiés trois fois",
+        "actuel": "annoncé trois fois",
+        "explication": "Le mariage est annoncé à la messe trois fois, pour que chacun puisse signaler un empêchement.",
+        "cadre": [60, 330, 355, 62]
+      },
+      {
+        "mot": "Le maître d'école",
+        "passage": "pierre penel Me de la Jeunesse",
+        "actuel": "Pierre Penel, maître de la jeunesse",
+        "explication": "« Me de la Jeunesse » : le maître de la jeunesse, c'est-à-dire l'instituteur.",
+        "cadre": [350, 415, 610, 60]
+      },
+      {
+        "mot": "Les mariés ne signent pas",
+        "passage": "non les parties Illiterés",
+        "actuel": "pas les mariés, illettrés",
+        "explication": "Même dit noble, le marié ne sait pas écrire.",
+        "cadre": [65, 513, 390, 65]
+      },
+      {
+        "mot": "Signature du témoin",
+        "passage": "Signé : Berengier",
+        "actuel": "Signé : Berengier",
+        "explication": "Jean Berengier, l'un des deux témoins, signe d'une grande écriture droite.",
+        "cadre": [48, 570, 362, 118]
+      },
+      {
+        "mot": "Signature du curé",
+        "passage": "Jaquet curé",
+        "actuel": "Jaquet, curé",
+        "explication": "Jaquet est le curé de La Baume. Sa signature se retrouve sur toute la page.",
+        "cadre": [400, 513, 470, 145]
+      }
+    ]
   },
   {
     "id": "bapteme-1723-jean-pierre-bouilliane",

@@ -96,15 +96,20 @@
           "texte": "En 1713, le curé de La Baume marie « Noble » [[personne:pierre-de-bouilliane|Pierre de Bouilliane]] et [[personne:marie-marquet|Marie Marquet]]. En 1723, ils font baptiser un fils, Jean Pierre. C'est **probablement** le [[personne:jean-pierre-de-boulliane|Jean Pierre]] père de Marie : même village, même nom. **Aucun acte ne le prouve encore.**"
         },
         {
+          "type": "image",
+          "document": "mariage-1713-bouilliane-marquet",
+          "legende": "Le mariage du 23 février 1713 : « Noble » est écrit devant le nom de Pierre et de son père. Touchez l'image pour l'explorer mot à mot. Archives départementales de la Drôme."
+        },
+        {
           "type": "piece",
           "titre": "Mariage de Noble Pierre de Bouilliane et de Marie Marquet",
           "date": "23 février 1713",
           "nature": "epoque",
           "textes": [
-            "Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouon] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.",
+            "Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feu Eue [allouon] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence des Srs pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.",
             "Signé : Berengier, Jaquet curé."
           ],
-          "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 60, page de droite",
+          "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 60, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa"
         },
         {

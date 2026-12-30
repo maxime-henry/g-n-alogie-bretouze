@@ -133,7 +133,7 @@ Sans `texte`, la fiche raconte la vie en quelques phrases, d'après les dates de
 | `page` | la page entière du registre, avec le `cadre` de l'acte |
 | `texte`, `aujourdhui` | le texte d'époque et sa version en français d'aujourd'hui, toujours ensemble, **tous les deux en entier** : la version actuelle reprend tout l'acte, sans le résumer |
 | `resume` | l'acte en deux ou trois phrases, affiché « En bref » au-dessus de la version actuelle. Facultatif |
-| `mots` | les mots à toucher : `cadre`, `mot`, `explication`. `motDepart` choisit celui qu'on voit d'abord |
+| `mots` | les passages à toucher, dans l'ordre du texte : `mot` (le titre de la légende), `explication`, `cadre` sur l'image, `passage` (les mots exacts dans `texte`) et `actuel` (les mots exacts dans `aujourdhui`). Un passage touché dans le texte fait zoomer l'image. Sans `passage`, les mots s'affichent en liste. `motDepart` choisit celui qu'on voit d'abord |
 | `note` | ce qu'il faut savoir de ce document |
 | `comparaison` | deux écritures côte à côte |
 | `lien` | `a-prouver` si l'acte est lu mais que le lien avec la famille ne l'est pas |
