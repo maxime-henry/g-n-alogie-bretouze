@@ -123,6 +123,12 @@
 1 BIRT
 2 DATE 23 APR 1808
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 15 FEB 1879
+2 PLAC Basses Domazanes, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7734
+4 LONG E4.8087
 1 OCCU Cultivateur
 1 FAMC @F7@
 1 FAMS @F5@
@@ -176,6 +182,11 @@
 2 SURN Bastier
 1 SEX F
 1 REFN louise-bastier
+1 BIRT
+2 DATE CAL 1778
+1 DEAT
+2 DATE 24 JUN 1853
+2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 OCCU Ménagère
 1 FAMC @F10@
 1 FAMS @F7@

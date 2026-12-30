@@ -139,5 +139,15 @@
     "lat": 44.8135,
     "lon": 5.1651,
     "familles": ["bretouze", "arthaud"]
+  },
+  "giton": {
+    "nom": "Giton",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.8057,
+    "lon": 4.8113,
+    "texte": "Les Bretouze y vivent de 1789 à 1836 au moins. [[personne:mathieu-bretouze|Mathieu]] y meurt en 1803, [[personne:pierre-bretouze-1785|Pierre]] en 1836. Le plan cadastral du 25 août 1809 dessine la « maison Giton » au bord du Rhône, contre le vieux chemin de halage. D'après sa place sur ce plan, c'est sans doute le lieu-dit actuel de Jeton.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
   }
 }

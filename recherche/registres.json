@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-29",
+  "mis_a_jour": "2026-12-30",
   "mode_d_emploi": "LISEZMOI.md",
   "registres": {
     "livron-1833-1842": {
@@ -274,6 +274,27 @@
       "cote": "5 Mi 66/R13",
       "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd",
       "periode_affichee": "1823-1832"
+    },
+    "livron-1853-1864": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "2 Mi 878/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3v5x1h8zgk6t",
+      "periode_affichee": "1853-1864"
+    },
+    "livron-1865-1876": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "2 Mi 878/R2",
+      "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43",
+      "periode_affichee": "1865-1876"
+    },
+    "livron-cadastre-1809-A": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "3 P 3417 (section A, les Îles)",
+      "lien": "https://archives.ladrome.fr/ark:/24626/wvd6zjktsm75",
+      "periode_affichee": "25 août 1809 (cadastre napoléonien)"
     }
   }
 }

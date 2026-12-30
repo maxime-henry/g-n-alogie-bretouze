@@ -20,6 +20,12 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Naissance de Jean Broussard (voisin) | 30 août 1794, acte oublié (jugement de 1817). Un « Broussard Jean » figure pourtant à la table au 27 ventôse an II, 17 mars 1794 (table 1792-an X, vue 3) | Ouvert : rien ne dit si c'est la même personne |
 | Mariage de Joseph Vey et Marie [Plot] (voisins) | « 30 février 1821 » (table décennale, ligne ajoutée d'une autre écriture). Aucun acte à leur nom en février 1821 (5 Mi 66/R12, vues 285 à 288) | Ouvert : acte à trouver |
 | Nom du maire de Livron, 1808-1815 | Jean Jacques de Sinard (actes de 1811 à 1813). Jean-Jacques de Chevallier, « Comte de Sinard » (liste des maires, Geneawiki) | Les deux : sans doute le nom et le titre du même homme. Dans les transcriptions, on garde celui de l'acte |
+| Naissance de Louise Bastier | 28 novembre 1768 (baptême de Marie Louise, première idée). Vers 1778 (`deces-1853-louise-bastier`, 75 ans) | Vers 1778, d'après son décès. Son baptême reste à trouver |
+| Marie Bretouze, épouse Métifiot | Née à La Voulte, 15 juillet 1786 (`bapteme-1786-marie`, `mariage-1811-metifiot-bretouze`). Née à Livron, 76 ans en 1859 (`deces-1859-marie-metifiot`) | La Voulte, 1786 : ses fils disent ignorer jusqu'au nom de ses parents |
+| Premier mari de Jeanne Marie Louise | Jean Antoine Dumont (`mariage-1866-dumont-bretouze`). Jacques Dumond (`mariage-1875-batarre-bretouze`) | Jean Antoine : acte de son propre mariage. Son décès, 15 octobre 1874, reste à lire |
+| Jean Bretouze, mort en 1887 | Mort à un jour, le 17 janvier 1816 (`deces-1816-jumeaux`). Vivant, né vers 1816 (`mariage-1867-parpaillon-bretouze`, `mariage-1870-cliot-bretouze`, `deces-1887-jean`) | Ouvert : sans doute un autre Jean, né un peu après |
+| Nom du fils aîné de Jean Pierre | Jean Pierre Auguste (`mariage-1869-bretouze-metifiot`). Augustin (`deces-1879-jean-pierre`) | Jean Pierre Auguste : même âge, 37 ans |
+| Domaine habité en 1869-1870 | [Thiolier] (1869). [Theolier] (1870) | Ouvert : pas trouvé sur la carte de l'IGN |
 
 ## Actes encore incomplets
 

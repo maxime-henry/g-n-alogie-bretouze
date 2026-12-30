@@ -48,7 +48,13 @@
       "lieux": ["Livron-sur-Drôme"],
       "variantes": ["Joseph (1878, 1902)"],
       "note": "Cultivateur.",
-      "actes": ["mariage-1876-bretouze-courbier", "naissance-1878-emile", "mariage-1902-bretouze-imbert"]
+      "actes": [
+        "mariage-1876-bretouze-durand",
+        "mariage-1876-bretouze-courbier",
+        "naissance-1878-emile",
+        "deces-1879-marie",
+        "mariage-1902-bretouze-imbert"
+      ]
     },
     {
       "id": "courbier-emilie-1850",
@@ -116,11 +122,22 @@
       "nom": "Bretouze",
       "sexe": "M",
       "naissance": "23 avril 1808, Livron-sur-Drôme",
-      "deces": null,
+      "deces": "15 février 1879, Livron-sur-Drôme, Basses Domazanes",
       "lieux": ["Livron-sur-Drôme, domaine de Giton"],
       "variantes": [],
       "note": "Cultivateur en 1836, propriétaire en 1876. Il ne sait pas signer.",
-      "actes": ["naissance-1808-jean-pierre", "mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
+      "actes": [
+        "naissance-1808-jean-pierre",
+        "mariage-1836-bretouze-favet",
+        "mariage-1866-dumont-bretouze",
+        "mariage-1867-parpaillon-bretouze",
+        "mariage-1869-bretouze-metifiot",
+        "mariage-1870-cliot-bretouze",
+        "mariage-1875-batarre-bretouze",
+        "mariage-1876-bretouze-durand",
+        "mariage-1876-bretouze-courbier",
+        "deces-1879-jean-pierre"
+      ]
     },
     {
       "id": "favet-jeanne-1812",
@@ -132,7 +149,19 @@
       "lieux": ["Livron-sur-Drôme"],
       "variantes": ["née le 12 mars 1812 (mariage de 1836)"],
       "note": "Elle ne sait pas signer.",
-      "actes": ["naissance-1812-jeanne-favet", "mariage-1836-bretouze-favet", "mariage-1876-bretouze-courbier"]
+      "actes": [
+        "naissance-1812-jeanne-favet",
+        "mariage-1836-bretouze-favet",
+        "mariage-1866-dumont-bretouze",
+        "mariage-1867-parpaillon-bretouze",
+        "mariage-1869-bretouze-metifiot",
+        "mariage-1870-cliot-bretouze",
+        "mariage-1875-batarre-bretouze",
+        "mariage-1876-bretouze-durand",
+        "mariage-1876-bretouze-courbier",
+        "deces-1879-jean-pierre",
+        "deces-1879-marie"
+      ]
     },
     {
       "id": "bretouze-pierre-d1836",
@@ -154,8 +183,10 @@
         "naissance-1816-jumeaux",
         "deces-1816-jumeaux",
         "naissance-1828-lucie",
+        "deces-1834-marie",
         "deces-1836-bretouze",
-        "mariage-1836-bretouze-favet"
+        "mariage-1836-bretouze-favet",
+        "deces-1887-jean"
       ]
     },
     {
@@ -163,8 +194,8 @@
       "prenom": "Louise",
       "nom": "Bastier",
       "sexe": "F",
-      "naissance": null,
-      "deces": null,
+      "naissance": "vers 1778 (75 ans en juin 1853)",
+      "deces": "24 juin 1853, Livron-sur-Drôme, Petits Robins",
       "lieux": ["Livron-sur-Drôme, domaine de Giton"],
       "variantes": [],
       "note": "Majeure en 1805. Ménagère, vivante en décembre 1836.",
@@ -176,8 +207,11 @@
         "naissance-1813-marie",
         "naissance-1816-jumeaux",
         "deces-1816-jumeaux",
+        "deces-1834-marie",
         "deces-1836-bretouze",
-        "mariage-1836-bretouze-favet"
+        "mariage-1836-bretouze-favet",
+        "deces-1853-louise-bastier",
+        "deces-1887-jean"
       ]
     },
     {
@@ -625,11 +659,11 @@
       "nom": "Bretouze",
       "sexe": "F",
       "naissance": "15 juillet 1786, Saint-Michel, La Voulte-sur-Rhône",
-      "deces": null,
+      "deces": "16 mars 1859, Livron-sur-Drôme, quartier de l'Évangile",
       "lieux": ["Saint-Michel, La Voulte-sur-Rhône", "La Voulte-sur-Rhône", "Livron-sur-Drôme"],
       "variantes": [],
       "note": "Mariée à Livron en 1811 à Jean François Metiffiot.",
-      "actes": ["bapteme-1786-marie", "mariage-1811-metifiot-bretouze"]
+      "actes": ["bapteme-1786-marie", "mariage-1811-metifiot-bretouze", "deces-1859-marie-metifiot"]
     },
     {
       "id": "bretouze-marianne-1789",
@@ -665,7 +699,7 @@
       "lieux": ["Loriol", "Livron-sur-Drôme"],
       "variantes": [],
       "note": "Cultivateur.",
-      "actes": ["mariage-1811-metifiot-bretouze", "naissance-1830-rosalie"]
+      "actes": ["mariage-1811-metifiot-bretouze", "naissance-1830-rosalie", "deces-1859-marie-metifiot"]
     },
     {
       "id": "bretouze-louise-1811",
@@ -685,11 +719,11 @@
       "nom": "Bretouze",
       "sexe": "F",
       "naissance": "2 décembre 1813, Livron-sur-Drôme",
-      "deces": null,
+      "deces": "14 mars 1834, Livron-sur-Drôme, quartier de Giton",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": null,
-      "actes": ["naissance-1813-marie"]
+      "actes": ["naissance-1813-marie", "deces-1834-marie"]
     },
     {
       "id": "bretouze-pierre-1816",
@@ -1100,7 +1134,13 @@
       "lieux": ["Livron-sur-Drôme, domaine de Pommeau"],
       "variantes": [],
       "note": "Fils de Jean. Sait signer.",
-      "actes": ["deces-1823-jean-pommeau", "naissance-1828-lucie", "naissance-1830-rosalie", "deces-1832-rosalie"]
+      "actes": [
+        "deces-1823-jean-pommeau",
+        "naissance-1828-lucie",
+        "naissance-1830-rosalie",
+        "deces-1832-rosalie",
+        "naissance-1836-jean-francois"
+      ]
     },
     {
       "id": "brunet-rosalie",
@@ -1112,7 +1152,12 @@
       "lieux": ["Livron-sur-Drôme, domaine de Pommeau"],
       "variantes": [],
       "note": "Épouse de Jean Bretouze de Pommeau.",
-      "actes": ["naissance-1828-lucie", "naissance-1830-rosalie", "deces-1832-rosalie"]
+      "actes": [
+        "naissance-1828-lucie",
+        "naissance-1830-rosalie",
+        "deces-1832-rosalie",
+        "naissance-1836-jean-francois"
+      ]
     },
     {
       "id": "bretouze-lucie-1828",
@@ -1149,6 +1194,222 @@
       "variantes": [],
       "note": "26 ans en 1832, cousin de Rosalie. Ne sait pas signer.",
       "actes": ["deces-1832-rosalie"]
+    },
+    {
+      "id": "bretouze-jean-francois-1836",
+      "prenom": "Jean François",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "15 février 1836, Livron-sur-Drôme, domaine de Pommeau",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1836-jean-francois"]
+    },
+    {
+      "id": "bretouze-louis-1817",
+      "prenom": "Louis",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1817 (36 ans en juin 1853)",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Fils de Pierre et de Louise Bastier. Cultivateur à Grane en 1853. Il sait signer. Naissance absente de la table 1813-1822 de Livron.",
+      "actes": ["deces-1853-louise-bastier"]
+    },
+    {
+      "id": "bretouze-jean-d1887",
+      "prenom": "Jean",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1816 (51 ans en 1867, 54 en 1870, 71 en 1887)",
+      "deces": "25 novembre 1887, Livron-sur-Drôme, Petits Robins",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Fils de Pierre et de Louise Bastier, époux de Jeanne Chafoi. Il sait signer. Peut-être un jumeau de 1816 : voir contradictions.md.",
+      "actes": ["mariage-1867-parpaillon-bretouze", "mariage-1870-cliot-bretouze", "deces-1887-jean"]
+    },
+    {
+      "id": "broutet-joseph",
+      "prenom": "Joseph",
+      "nom": "Broutet",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Gendre de Louise Bastier, aux Petits Robins en 1853. Sans doute mari de Louise (1811) : pas prouvé.",
+      "actes": ["deces-1853-louise-bastier"]
+    },
+    {
+      "id": "metifiot-pierre-1817",
+      "prenom": "Pierre",
+      "nom": "Métifiot",
+      "sexe": "M",
+      "naissance": "vers 1817",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Fils de Marie Bretouze, cultivateur à l'Évangile en 1859.",
+      "actes": ["deces-1859-marie-metifiot"]
+    },
+    {
+      "id": "metifiot-francois-1820",
+      "prenom": "François",
+      "nom": "Métifiot",
+      "sexe": "M",
+      "naissance": "vers 1820",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Fils de Marie Bretouze, cultivateur à la Lauze en 1859.",
+      "actes": ["deces-1859-marie-metifiot"]
+    },
+    {
+      "id": "bretouze-jeanne-marie-louise-1838",
+      "prenom": "Jeanne Marie Louise",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "11 août 1838, Livron-sur-Drôme",
+      "deces": "23 décembre 1879, Livron-sur-Drôme, Basses Domazanes",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Dite Marie. Mariée en 1866 à Jean Antoine Dumont, en 1875 à Antoine Batarre.",
+      "actes": ["mariage-1866-dumont-bretouze", "mariage-1875-batarre-bretouze", "deces-1879-marie"]
+    },
+    {
+      "id": "dumont-jean-antoine-1824",
+      "prenom": "Jean Antoine",
+      "nom": "Dumont",
+      "sexe": "M",
+      "naissance": "2 janvier 1824, Loriol",
+      "deces": "15 octobre 1874, Livron-sur-Drôme (sous le nom de Jacques Dumond, d'après l'acte de 1875)",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1866-dumont-bretouze"]
+    },
+    {
+      "id": "batarre-antoine-1841",
+      "prenom": "Antoine",
+      "nom": "Batarre",
+      "sexe": "M",
+      "naissance": "23 juin 1841, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1875-batarre-bretouze", "deces-1879-marie"]
+    },
+    {
+      "id": "bretouze-jean-pierre-auguste-1841",
+      "prenom": "Jean Pierre Auguste",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "7 décembre 1841, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Dit Augustin en 1879. Ne sait pas signer. Libéré du service militaire en 1869.",
+      "actes": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre"]
+    },
+    {
+      "id": "metifiot-adelaide-1848",
+      "prenom": "Adélaïde",
+      "nom": "Métifiot",
+      "sexe": "F",
+      "naissance": "28 mars 1848, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Fille de Claude Auguste Métifiot et de Philippine Boiron. Elle sait signer.",
+      "actes": ["mariage-1869-bretouze-metifiot"]
+    },
+    {
+      "id": "bretouze-jeanne-victoire-1843",
+      "prenom": "Jeanne Victoire",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "10 février 1843, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "« Jeanne Victorine » dans la table décennale.",
+      "actes": ["mariage-1867-parpaillon-bretouze"]
+    },
+    {
+      "id": "parpaillon-louis-1843",
+      "prenom": "Louis",
+      "nom": "Parpaillon",
+      "sexe": "M",
+      "naissance": "24 juillet 1843, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "De Pommier. Classe 1863, libéré par son numéro.",
+      "actes": ["mariage-1867-parpaillon-bretouze"]
+    },
+    {
+      "id": "bretouze-nesida-1850",
+      "prenom": "Nésida",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "6 mars 1850, Grane",
+      "deces": "17 mai 1895, Livron-sur-Drôme (table décennale, acte non lu)",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1870-cliot-bretouze"]
+    },
+    {
+      "id": "cliot-jean-1842",
+      "prenom": "Jean",
+      "nom": "Cliot",
+      "sexe": "M",
+      "naissance": "14 octobre 1842, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "De Pommier.",
+      "actes": ["mariage-1870-cliot-bretouze"]
+    },
+    {
+      "id": "bretouze-casimir-1852",
+      "prenom": "Casimir",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "20 août 1852, Grane",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Il sait signer. Dispensé du service militaire : un frère sous les drapeaux.",
+      "actes": ["mariage-1876-bretouze-durand"]
+    },
+    {
+      "id": "durand-marie-louise-henriette-1851",
+      "prenom": "Marie Louise Henriette",
+      "nom": "Durand",
+      "sexe": "F",
+      "naissance": "18 octobre 1851, Saint-Laurent-du-Pape (Ardèche)",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Elle sait signer.",
+      "actes": ["mariage-1876-bretouze-durand"]
+    },
+    {
+      "id": "chafoi-jeanne",
+      "prenom": "Jeanne",
+      "nom": "Chafoi",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Épouse de Jean Bretouze (mort en 1887). Nom de lecture incertaine.",
+      "actes": ["deces-1887-jean"]
     }
   ]
 }

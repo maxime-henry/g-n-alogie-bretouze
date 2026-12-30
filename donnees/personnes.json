@@ -9,13 +9,22 @@
     "texte": "Il naît à Livron le 28 mars 1878, à dix heures du soir, et meurt à Montmeyran le 22 juillet 1948."
   },
   "marie-victoire-flavie-imbert-1875": { "preuve": "acte", "vivant": false },
-  "louis-joseph-bretouze-1846": { "preuve": "acte", "vivant": false },
+  "louis-joseph-bretouze-1846": {
+    "preuve": "acte",
+    "vivant": false,
+    "fratrie": "Il a deux sœurs et un frère aînés, [[document:mariage-1866-dumont-bretouze|Jeanne Marie Louise]], [[document:mariage-1869-bretouze-metifiot|Jean Pierre Auguste]] et [[document:mariage-1867-parpaillon-bretouze|Jeanne Victoire]], puis une sœur et un frère cadets, [[document:mariage-1870-cliot-bretouze|Nésida]] et [[document:mariage-1876-bretouze-durand|Casimir]]. On l'appelle Joseph au [[document:deces-1879-marie|décès de sa sœur]], en 1879."
+  },
   "marie-emilie-courbier-1850": { "preuve": "acte", "vivant": false },
   "louis-imbert": { "preuve": "acte", "vivant": false },
   "eugenie-bertrand-d1899": { "preuve": "acte", "vivant": false },
   "joseph-courbier": { "preuve": "acte", "vivant": false },
   "marie-moulin": { "preuve": "acte", "vivant": false },
-  "jean-pierre-bretouze-1808": { "preuve": "acte", "vivant": false },
+  "jean-pierre-bretouze-1808": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à Giton, cultivateur, il ne sait pas signer. Il épouse Jeanne Favet en 1836. Vers 1850, la famille vit à Grane. En 1866, elle est propriétaire à [[lieu:pommier|Pommier]]. Il meurt le [[document:deces-1879-jean-pierre|15 février 1879]] au quartier des Basses Domazanes, à 70 ans.",
+    "enfantsConnus": "Jeanne Marie Louise, dite Marie (1838-1879) ; Jean Pierre Auguste, né en 1841 ; Jeanne Victoire, née en 1843 ; Louis Joseph, né en 1846 ; Nésida, née en 1850 ; Casimir, né en 1852. Les tables de Livron nomment aussi Louis Isidore (1844) et une Marie (1855), dont les parents restent à vérifier."
+  },
   "jeanne-favet-1812": {
     "preuve": "acte",
     "vivant": false,
@@ -25,13 +34,13 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Fils de Mathieu Bretouze et de Marianne Desenfants, né à « St Michel (Ardèche) » : le domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Un Jean Pierre, fils du même couple, y naît le 12 février 1783. C'est sans doute lui, mais ce n'est pas encore confirmé. Il épouse Louise Bastier à Livron en février 1805 et meurt au quartier de Giton le 21 avril 1836, à 51 ans d'après l'acte. Les autres actes le font naître entre 1780 et 1785 environ.",
-    "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés et morts en janvier 1816. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808)."
+    "enfantsConnus": "Jean Pierre, né en 1805 et mort en 1807 ; Jean Pierre, né en 1808 ; Louise, née en 1811 ; Marie, née en 1813 ; les jumeaux Pierre et Jean, nés et morts en janvier 1816. Au décès de Pierre, en 1836, un fils dit « Pierre, 25 ans » : peut-être Jean Pierre (1808). Deux autres fils apparaissent plus tard : Louis, 36 ans en [[document:deces-1853-louise-bastier|1853]], et Jean, mort en [[document:deces-1887-jean|1887]] à 71 ans. Marie est morte à Giton en [[document:deces-1834-marie|1834]]."
   },
   "louise-bastier": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Fille de Jean Pierre Bastier et de Constance Mezen, qui vivent aux îles de La Voulte. Majeure à son mariage, en 1805.",
-    "aChercher": "Son baptême. Une Marie Louise, fille des mêmes parents, naît en 1768 : elle paraît trop âgée, car Louise a des enfants jusqu'en 1816."
+    "texte": "Fille de Jean Pierre Bastier et de Constance Mezen, qui vivent aux îles de La Voulte. Majeure à son mariage, en 1805. Veuve en 1836, elle meurt le 24 juin 1853 aux [[lieu:petits-robins|Petits Robins]], chez son gendre Joseph Broutet, à 75 ans d'après [[document:deces-1853-louise-bastier|l'acte]]. Son père était mort dans le même hameau, soixante-six ans plus tôt.",
+    "aChercher": "Son baptême, vers 1778. Une Marie Louise, fille des mêmes parents, naît en 1768 : elle aurait eu 84 ans en 1853, et non 75."
   },
   "francois-favet": { "preuve": "acte", "vivant": false },
   "marie-liou": {
