@@ -11,6 +11,8 @@ import path from 'node:path';
 import { chemin, imagesUtiles, joli, lance, textes } from './commun.mjs';
 import { affiche, verifie } from './verifie.mjs';
 import { litGedcom, noeudsGedcom } from '../interface/gedcom.js';
+import { assemble } from '../interface/donnees.js';
+import { vivants } from '../interface/vivants.js';
 import { brut, nu } from '../interface/texte.js';
 
 /* ------------------------------------------------------------------ l'arbre, sans les vivants */
@@ -46,7 +48,8 @@ function arbrePublic(gedcom, gens, caches, titre) {
 function donneesPubliques({ d, recits, caches }) {
   const montrable = x => !x.personnes?.some(id => caches.has(id));
   const documents = d.documents.filter(montrable), restent = new Set(documents.map(x => x.id));
-  const fiches = Object.entries(d.personnes).filter(([id]) => !caches.has(id)).map(([id, { alias, vivant, ...p }]) => [id, p]);
+  /* `vivant: false` reste : la page refait le tri, et cacherait sans lui un défunt récent dont la date de décès manque. */
+  const fiches = Object.entries(d.personnes).filter(([id]) => !caches.has(id)).map(([id, { alias, ...p }]) => [id, p]);
   const lieux = Object.entries(d.lieux).map(([cle, { id, ...l }]) => [cle, l]);
   const fichiers = {
     'site.json': { ...d.site, arbre: d.site.arbre.replace(/\.ged$/i, '.txt') },
@@ -108,6 +111,10 @@ lance(import.meta.url, ([dossier]) => {
   /* Dernier contrôle : on relit l'arbre écrit, et on compte. */
   const relu = litGedcom(arbre);
   if (relu.size !== v.gens.size - v.caches.size || [...relu.keys()].some(id => v.caches.has(id) || !v.gens.has(id))) throw new Error('\nRien n\'est publié : l\'arbre écrit ne correspond pas à l\'arbre lu.');
+
+  /* La page en ligne fait son propre tri : elle ne doit cacher personne de plus. */
+  const perdus = vivants(assemble(arbre, fichiers['personnes.json']));
+  if (perdus.length) throw new Error(`\nRien n'est publié : la page en ligne cacherait ${perdus.join(', ')}.`);
 
   const sortie = path.resolve(dossier ?? chemin('publication', maintenant()));
   if (fs.existsSync(sortie) && fs.readdirSync(sortie).length) throw new Error(`\nRien n'est publié : ${sortie} n'est pas vide.`);
