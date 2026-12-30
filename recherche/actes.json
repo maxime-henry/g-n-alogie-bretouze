@@ -377,6 +377,35 @@
       "filiations": ["bretouze-mathieu"]
     },
     {
+      "id": "bapteme-1740-jean-antoine-arthaud",
+      "type": "baptême",
+      "date": "1740-05-21",
+      "date_affichee": "21 mai 1740",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Baptême de Jean Antoine Arthaud",
+      "personnes": [],
+      "transcription": "le vintunieme mai mil sept cent quarente a etté baptisé Jean antoine arteaud fils de Jean pierre et de Catherine gautier, son parrain a etté Jean gaillard de [suse] et sa marraine marie oulier de suze aux presences des soubsignés non les parraint et marraine de ce enquis et requis\nSigné : J Claude [obeus], [C Joberth], Melquiond curé",
+      "francais": "Jean Pierre Arthaud et Catherine Gautier font baptiser un fils, Jean Antoine.",
+      "interet": "Sans doute l'Antoine marié en 1789 à « environ quarante neuf ans ». Le frère d'André, Antoine, a 75 ans en juillet 1816 : né en 1740 ou 1741. L'acte ne dit rien d'André.",
+      "doutes": [
+        "Le mot « Marraine » est écrit une seconde fois, puis barré.",
+        "Les deux premières signatures sont difficiles à lire."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "gigors-bms-1693-1792",
+          "image": 155,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/7289fdd9-c642-44b4-8145-6949f536a98c"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
       "id": "bapteme-1745-jean-annet-bretouze",
       "type": "baptême",
       "date": "1745-02-24",
@@ -440,6 +469,58 @@
           "page": "seule",
           "rang": 1,
           "lien": "https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/30"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1748-jeanne-arthaud",
+      "type": "baptême",
+      "date": "1748-10",
+      "date_affichee": "octobre 1748",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Baptême de Jeanne Arthaud",
+      "personnes": [],
+      "transcription": "[Le ...]me 8bre 1748 a eté baptisé par moy soubsigné jeanne [art]aud fille naturelle et legitime de jean pierre et de Catherine [gau]tier née 17me du courant, son parrain a eté jean claude [ga]chet et sa marraine isabeau arthaud present sr Laurens [gac]het et anthoine reinier non le parrain pour ne savoir de ce enquis\nSigné : [L] gachet, A Reynier, Guieu curé",
+      "francais": "Jean Pierre Arthaud et Catherine Gautier font baptiser une fille, Jeanne, née le 17 octobre 1748.",
+      "interet": "Le couple a encore des enfants en 1748, cinq ans avant la naissance supposée d'André.",
+      "doutes": ["Le bord gauche de la page est perdu : jour du baptême et débuts de lignes entre crochets."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "gigors-bms-1693-1792",
+          "image": 203,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/021534d0-6476-4651-a60c-4d6fd29acf84"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1754-antoinette-arthaud",
+      "type": "baptême",
+      "date": "1754-08-18",
+      "date_affichee": "18 août 1754",
+      "lieu": "Gigors-et-Lozeron",
+      "titre": "Baptême d'Antoinette Arthaud",
+      "personnes": [],
+      "transcription": "Le 18me aout 1754 a eté baptisée dans l'eglise parrossiale de Gigors antoinette artaud fille naturelle et legitime d'antoine et de marguerite gautier, née aujourd'huj, son parrain a eté françois artaud et sa marraine jeanne terrail qui n'ont pas signé pour ne savoir de ce enquis et requis\nSigné : Guieu curé",
+      "francais": "Antoine Arthaud et Marguerite Gautier font baptiser une fille, Antoinette.",
+      "interet": "Les parents portent les mêmes noms que ceux de Marguerite Arthaud, l'épouse d'André, née vers 1763. Sœur probable, non prouvée.",
+      "doutes": ["Plusieurs Antoine Arthaud vivent alors à Gigors."],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "gigors-bms-1693-1792",
+          "image": 214,
+          "page": "droite",
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/f6684cc8-7721-4100-be8c-78cbbef7f77b"
         }
       ],
       "scans": [],
