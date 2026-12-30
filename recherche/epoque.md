@@ -125,3 +125,21 @@ Lieux-dits des actes, retrouvés dans la base de l'IGN (Géoplateforme) :
 
 - L'église de Beaumont est partagée depuis 1806 : le chœur aux catholiques, la nef aux protestants ([Musée protestant](https://museeprotestant.org/en/notice/beaumont-les-valence-drome/)).
 - Ourches, réponse du curé Montagnat au préfet en 1860 : l'église serait, « par tradition », la chapelle d'une maison de Templiers ; dix-huit squelettes trouvés côte à côte en 1844 ([Geneawiki](https://fr.geneawiki.com/wiki/26224_-_Ourches)). L'original n'a pas été lu.
+
+## L'histoire autour de chacun (ajout du 30 décembre 2026)
+
+Sources du champ `autour` de `donnees/personnes.json`, en plus de celles du haut de cette page et des actes. Le contexte n'est jamais un fait prouvé sur la personne.
+
+| Fait | Source |
+|---|---|
+| Grand Hiver de 1709 : vagues de froid dès le 6 janvier, blés détruits, environ 600 000 morts jusqu'en 1710 | [Météo-France](https://meteofrance.com/magazine/meteo-histoire/meteo-fait-histoire/le-grand-hiver-1709), d'après Marcel Lachiver |
+| Protestants exclus des cimetières après 1685, enterrés dans les champs, souvent sur la terre de la famille | [Musée protestant](https://museeprotestant.org/en/notice/les-lieux-denterrement-des-protestants-3/) |
+| Hauts fourneaux de La Voulte, 1827 à 1896 | [Guide touristique](https://www.guide-tourisme-france.com/VISITER/fonderies-voulte-rhone--voulte-rhone-36478.htm), source fragile, dates à recouper |
+| Décembre 1851 : une colonne de Grane arrive à Crest le 4 décembre ; combats les 5 et 7 | [Geneawiki](https://fr.geneawiki.com/wiki/Les_insurgés_de_1851) |
+| Usine de soie Armandy, à Taulignan : ouvrières dès 13 ans, dortoir, souvent plus de 14 heures par jour avant 1900 | [Notice sans auteur](https://bonjourwesh.github.io/DANS_LES_BRUMES/biblio/img/43.pdf), à recouper |
+| Garde champêtre : récoltes, procès-verbaux, annonces au tambour | [Geneawiki](https://fr.geneawiki.com/wiki/Garde_champêtre) |
+| Grippe espagnole : troisième vague en 1919, jeunes adultes très touchés | [Vie publique](https://www.vie-publique.fr/parole-dexpert/273617-cetait-en-1918-lepidemie-de-grippe-espagnole) |
+| Combovin : 686 habitants en 1872, 527 en 1896, 323 en 1936 | [Geneawiki](https://fr.geneawiki.com/wiki/26100_-_Combovin) |
+| La Baume-Cornillane : quinze morts en 1914-1918 ; un jeune homme abattu le 6 mars 1944, un cultivateur mortellement blessé à l'été 1944 | [Geneawiki](https://fr.geneawiki.com/wiki/26032_-_La_Baume-Cornillane_-_Morts_aux_guerres) |
+
+**Pas encore recoupés**, écrits de mémoire comme faits d'histoire générale : grande comète de 1811, Austerlitz, consulat à vie de 1802, loi de 1802 sur les cultes, retour de Napoléon (1er mars 1815, Grenoble le 7), divorce supprimé en 1816 et rétabli en 1884, délai de dix mois pour les veuves, âge de 15 ans et recherche de paternité dans le Code civil, bataille de Verdun, traité de Versailles, vote des femmes (ordonnance d'avril 1944, premier vote en avril 1945), occupation totale en novembre 1942, accords d'Évian.

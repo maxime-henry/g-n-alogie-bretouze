@@ -72,6 +72,12 @@ function deSonVivant(p) {
   return vus.length ? `<ul class="vivant">${vus.map(h => `<li><time>${h.annee - naissance.annee} ans</time><a href="#en-${h.annee}">${ecrit(h.titre)}<small>${h.annee}</small></a></li>`).join('')}</ul>` : '';
 }
 
+/** L'époque, écrite à la main (« autour »), puis les grandes dates à l'âge qu'avait cette personne. */
+function autour(p) {
+  const dates = deSonVivant(p);
+  return `${p.autour ? `<p>${enrichi(p.autour)}</p>` : ''}${dates && p.autour ? '<h4>Ce qui se passe de son vivant</h4>' : ''}${dates}`;
+}
+
 /** Le lieu de sa naissance, hier et aujourd'hui, avec un lien vers sa fiche. */
 function paysNatal(p) {
   const l = etat.donnees.presence.berceau(p);
@@ -100,7 +106,7 @@ function fichePersonne(p) {
     ${section(p.sexe === 'F' ? 'Là où elle est née' : 'Là où il est né', paysNatal(p))}
     ${section('Sa vie en dates', dates(vie))}
     ${section(p.emplois.length > 1 ? 'Ses métiers' : 'Son métier', metiers(p))}
-    ${section('Ce qui se passe de son vivant', deSonVivant(p))}
+    ${section(p.sexe === 'F' ? 'L\'histoire autour d\'elle' : 'L\'histoire autour de lui', autour(p))}
     ${section('Sa famille', groupe(p.parentsIncertains ? 'Ses parents probables' : 'Ses parents', parents.map(x => rangPersonne(x)))
       + groupe(conjoints.length > 1 ? 'Ses unions' : p.sexe === 'F' ? 'Son époux' : 'Son épouse', conjoints.map(x => rangPersonne(x)))
       + groupe(dansLArbre.length > 1 ? 'Ses enfants dans la lignée' : dansLArbre[0]?.parentsIncertains ? 'Son enfant probable dans la lignée' : 'Son enfant dans la lignée', dansLArbre.map(x => rangPersonne(x)))

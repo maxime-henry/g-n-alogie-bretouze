@@ -13,7 +13,7 @@ import { PRUDENCE, retire, sansNom } from '../interface/vivants.js';
 const CHAMPS = {
   site: 'titre description arbre familleDepart sousTitre focus branches prenoms recits motifs',
   familles: 'id titre nom designation teinte racine reunit lignees recit carte regions frise etapes chemin presences',
-  personnes: 'preuve nomAffiche court datesAffichees ecriture texte enfantsConnus fratrie aChercher alias vivant anonyme',
+  personnes: 'preuve nomAffiche court datesAffichees ecriture texte autour enfantsConnus fratrie aChercher alias vivant anonyme',
   documents: 'id genre annee date titre lieu personnes familles image images page fond vignette texte aujourdhui resume note mots motDepart comparaison epoques legende lien lecture source',
   lieux: 'nom commune genre precision lat lon texte maison familles',
   evenements: 'annee date titre texte personnes familles lieu demeure document extrait preuve',

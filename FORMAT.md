@@ -111,7 +111,8 @@ Ce que le GEDCOM ne dit pas, rangé par identifiant. Tout est facultatif.
 | Champ | Contenu |
 |---|---|
 | `preuve` | `acte`, `lien-a-prouver` ou `arbre-en-ligne`. Sans lui, la page choisit : `acte` si un acte de `documents.json` nomme la personne, sauf quand le lien de cet acte est `a-prouver`, et `arbre-en-ligne` pour les autres |
-| `texte` | sa vie en quelques phrases |
+| `texte` | sa vie en quelques phrases : ce que les actes disent d'elle |
+| `autour` | l'histoire autour d'elle : l'époque, le village, les lois, en une à quatre phrases. Affiché à part, sous « L'histoire autour de lui » ou « d'elle », pour ne pas mêler le contexte et ce qui est prouvé. Si l'on ignore ce que la personne a fait pendant l'événement, le dire. Les sources vont dans `recherche/epoque.md` |
 | `ecriture` | son nom dans un acte : `document`, `cadre`, `legende` |
 | `fratrie`, `enfantsConnus`, `aChercher` | des textes, chacun sous son titre |
 | `nomAffiche`, `court`, `datesAffichees` | pour remplacer ce que la page calcule |
@@ -119,7 +120,7 @@ Ce que le GEDCOM ne dit pas, rangé par identifiant. Tout est facultatif.
 | `vivant` | `true` cache la personne quoi qu'il arrive, `false` la montre |
 | `anonyme` | `true` garde une place dans l'arbre pour une personne vivante, à la demande du responsable. Dans `arbre.ged`, elle s'appelle `/Nom caché/`, sans date ni lieu. Son vrai nom ne s'écrit nulle part dans ce dépôt |
 
-Sans `texte`, la fiche raconte la vie en quelques phrases, d'après les dates de l'arbre. « Ce qui se passe de son vivant » vient d'`histoire.json`.
+Sans `texte`, la fiche raconte la vie en quelques phrases, d'après les dates de l'arbre. « Ce qui se passe de son vivant », juste sous `autour`, vient d'`histoire.json`.
 
 ## `documents.json`
 
