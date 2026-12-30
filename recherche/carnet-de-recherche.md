@@ -27,6 +27,15 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Jean Berthouze | vers 1674 (environ 2[7] ans en 1701) |  | prouvé | [1701](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/244) |
 
+### [Josué] de Bouilliane et Eve Allouon
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Imbert de Bouilliane |  |  | prouvé | [1693](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/e67e9fe4-8540-48f3-a271-2ce3aadb4f15) |
+| Jean de Bouilliane |  |  | prouvé | [1695](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/4b4ae529-88aa-47fb-9000-c9ed6d8208cf) |
+| Jean de Bouilliane |  |  | prouvé | [1698](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/29665747-09c7-43cd-b4ff-a5f2cd945418) |
+| Pierre de Bouilliane |  |  | prouvé | [1713](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa), [1691](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/2f376252-53d7-4500-abc8-e73153973d2c) |
+
 ### Jean Berthouze et Marie Chareyre
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -55,12 +64,6 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Marie Bertouze | 3 juin 1714 |  | prouvé | [1714](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/104) |
 | Françoise Bertouze | 21 février 1716 | fin mars 1716 | prouvé | [1716](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/125) |
 | Jacques Bertouze | 6 mars 1717 |  | prouvé | [1717](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/138) |
-
-### [Josué] de Bouilliane et Eve Allouon
-
-| Enfant | Naissance | Décès | Lien | Actes |
-|---|---|---|---|---|
-| Pierre de Bouilliane |  |  | prouvé | [1713](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) |
 
 ### Pierre Marquet et Marguerite Chessière
 
@@ -1305,6 +1308,22 @@ Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais (Sain
 
 Suite : Archives départementales de l'Ardèche, Saint-André-en-Vivarais (Saint-André des Effangeas), BMS 1636-1698, vue 240, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/240) et avancer jusqu'à la vue 240.
 
+### 15 juillet 1691 : Baptême de Pierre Bouillane
+
+La Baume-Cornillane. Lecture bonne.
+
+> L'an 1691 et le 15 Jour du mois de Juillet a esté baptisé par moy soubsigné pierre Bouillane fils naturel et legitime dysue et de Eue Louon son parrin a esté andré Eynard et sa marraine marguerite Rosan le tout en presance de Joseph faron lequel a signé avec moy non lesdits parrins et marraine pour ne sçavoir.
+> Signé : Faron, Rodet curé.
+
+Le 15 juillet 1691, j'ai baptisé Pierre Bouillane, fils naturel et légitime d'Ysue et d'Eue Louon. Son parrain est André Eynard et sa marraine Marguerite Rosan. Joseph Faron était présent et a signé avec moi, mais pas le parrain ni la marraine, qui ne savent pas écrire.
+Signé : Faron, Rodet, curé.
+
+Pourquoi il compte : Pierre, fils d'Ysue Bouillane et d'Eue Louon, est baptisé à La Baume.
+
+Doutes : Prénom du père : lu « ysue » ou [hynes] ; l'arbre le note [Josué].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 11, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/2f376252-53d7-4500-abc8-e73153973d2c) et avancer jusqu'à la vue 11.
+
 ### 20 janvier 1692 : Baptême des jumeaux Jean et Louis Bertouze, de Faugères
 
 Saint-André-en-Vivarais. Lecture difficile.
@@ -1319,6 +1338,22 @@ Pourquoi il compte : André et Jeanne Bertouze vivent aussi à Faugères.
 Doutes : Les derniers mots : [de la] meme [heure].
 
 Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais (Saint-André des Effangeas), BMS 1636-1698, vue 244, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/244) et avancer jusqu'à la vue 244.
+
+### 21 février 1693 : Baptême d'Imbert Bouillane
+
+La Baume-Cornillane. Lecture bonne.
+
+> Le vingt unieme febvrier 1693 a esté baptisé Imbert fils naturel et legitime de ysue bouillane et de eue louon habitants de la baulme le parrein a esté Jean Beranger la marreine claudine robert de vallance en presence des soubsignés.
+> Signé : Berenger, Claudine robert, Sayn curé.
+
+Le 21 février 1693, a été baptisé Imbert, fils naturel et légitime d'Ysue Bouillane et d'Eue Louon, habitants de La Baume. Le parrain est Jean Béranger, la marraine Claudine Robert, de Valence, en présence des soussignés.
+Signé : Berenger, Claudine Robert, Sayn, curé.
+
+Pourquoi il compte : Imbert, frère de Pierre, est baptisé à La Baume.
+
+Doutes : Prénom du père : lu « ysue » ou [hynes] ; l'arbre le note [Josué].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 14, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/e67e9fe4-8540-48f3-a271-2ce3aadb4f15) et avancer jusqu'à la vue 14.
 
 ### 6 janvier 1694 : Baptême de Marie Bertouze, de Faugères
 
@@ -1335,6 +1370,38 @@ Doutes : L'encre a traversé le papier : la ligne des parents se lit mal.
 
 Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais (Saint-André des Effangeas), BMS 1636-1698, vue 270, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/270) et avancer jusqu'à la vue 270.
 
+### 11 décembre 1695 : Baptême de Jean Bouillane (1695)
+
+La Baume-Cornillane. Lecture bonne.
+
+> Le 11me Xbre 1695 a esté baptisé Jean fils naturel et legitime de [hynes] bouillanne et de Eue alouon né le 9me dud. le parrain a esté abraam pise de montmeyran la marreine sara alouon.
+> Signé : Sayn curé.
+
+Le 11 décembre 1695, a été baptisé Jean, fils naturel et légitime d'[Ysue] Bouillanne et d'Eue Alouon, né le 9 du même mois. Le parrain est Abraam Pise, de Montmeyran, la marraine Sara Alouon.
+Signé : Sayn, curé.
+
+Pourquoi il compte : Jean, né le 9 décembre 1695, est baptisé à La Baume.
+
+Doutes : Prénom du père : lu « ysue » ou [hynes] ; l'arbre le note [Josué].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 22, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/4b4ae529-88aa-47fb-9000-c9ed6d8208cf) et avancer jusqu'à la vue 22.
+
+### 16 décembre 1695 : Sépulture de Jean Bouillane (1695)
+
+La Baume-Cornillane. Lecture bonne.
+
+> Le 16me dud. mois de Xbre a esté enterré Jean bouillanne fils de [hynes] et de eue alouon agé denviron 7 jours.
+> Signé : Sayn curé.
+
+Le 16 du même mois de décembre, a été enterré Jean Bouillanne, fils d'[Ysue] et d'Eue Alouon, âgé d'environ 7 jours.
+Signé : Sayn, curé.
+
+Pourquoi il compte : L'enfant Jean meurt à une semaine.
+
+Doutes : Prénom du père : lu « ysue » ou [hynes] ; l'arbre le note [Josué].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 22, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/4b4ae529-88aa-47fb-9000-c9ed6d8208cf) et avancer jusqu'à la vue 22.
+
 ### 17 mars 1696 : Baptême d'Isabeau Bertouze, de Faugères
 
 Saint-André-en-Vivarais. Lecture difficile.
@@ -1349,6 +1416,22 @@ Pourquoi il compte : Le nouveau curé écrit « fougeres », comme la carte d'au
 Doutes : Le nom du parrain.
 
 Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais (Saint-André des Effangeas), BMS 1636-1698, vue 287, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/287) et avancer jusqu'à la vue 287.
+
+### 3 août 1698 : Baptême de Jean Bouillane (1698)
+
+La Baume-Cornillane. Lecture bonne.
+
+> Le 3e aoust 1698 a esté baptisé Jean fils naturel et legitime de [hynes] bouillane et de eue alouon habitants de la baume le parrain a esté pierre chenebier la marreine marie pise touts dud. lieu.
+> Signé : Sayn curé.
+
+Le 3 août 1698, a été baptisé Jean, fils naturel et légitime d'[Ysue] Bouillane et d'Eue Alouon, habitants de La Baume. Le parrain est Pierre Chenebier, la marraine Marie Pise, tous de ce lieu.
+Signé : Sayn, curé.
+
+Pourquoi il compte : Un autre Jean, frère de Pierre, est baptisé à La Baume.
+
+Doutes : Prénom du père : lu « ysue » ou [hynes] ; l'arbre le note [Josué].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 25, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/29665747-09c7-43cd-b4ff-a5f2cd945418) et avancer jusqu'à la vue 25.
 
 ### 7 février 1701 : Mariage de Jean Berthouze et de Marie Chareyre
 
@@ -5127,3 +5210,4 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Livron-sur-Drôme, 2 Mi 878/R2 | 525, 540, 550-552, 555 | 1873 (mariage de Jeanne Marie (vue 551)) |
 | La Baume-Cornillane, undefined | 55, 57-68 | 1712-1717 (mariage de Pierre de Bouilliane et Marie Marquet, leurs premiers enfants) |
 | La Baume-Cornillane, undefined | 7-24, 30-44 | 1718-1727, et déclarations tardives (baptême de Jean Pierre Bouilliane (vue 35)) |
+| La Baume-Cornillane, undefined | 1-54 | 1686-1712 (Bouillane : baptêmes de 1691, 1693, 1695, 1698 (enfants d'Ysue et Eve) ; ni mariage des parents ni sépulture d'Eve repérés ; pages parcourues en petit, à relire si besoin) |
