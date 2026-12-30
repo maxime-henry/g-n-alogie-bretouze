@@ -946,17 +946,30 @@
         "Mêmes parents : Jacques Bertrand et Victoire, « planiat » en 1873, « Plagnas » en 1889.",
         "Même commune de naissance, Saint-Julien-Boutières.",
         "Aucune Eugénie Bertrand dans les naissances de Saint-Julien-Boutières de 1843 à 1852.",
-        "Aucun autre mariage Imbert et Bertrand à Chanéac ni à Saint-Julien-Boutières de 1863 à 1882."
+        "Aucun autre mariage Imbert et Bertrand à Chanéac ni à Saint-Julien-Boutières de 1863 à 1882.",
+        "Rose Virginie naît bien le 31 mai 1842, de Jacques Bertrand et de Victoire Planiat.",
+        "Aucune Bertrand, et aucune Rose Virginie Imbert, dans la table des décès de Chanéac de 1873 à 1879 : rien n'indique une première femme morte."
       ],
       "contre": [
         "Les prénoms sont tout à fait différents.",
         "L'âge ne colle pas : née en 1842, elle aurait 33 ans en 1875 et non 26, 47 ans en 1889 et non 45.",
-        "Louis a pu se marier deux fois, avec deux sœurs, dans une commune pas encore cherchée."
+        "Louis a pu se marier deux fois, avec deux sœurs, dans une commune pas encore cherchée.",
+        "Aucun acte ne porte les deux prénoms ensemble. Rose Virginie a pu mourir ailleurs qu'à Chanéac."
       ],
-      "actes": ["mariage-1873-imbert-bertrand", "naissance-1875-flavie-imbert", "deces-1889-eugenie-bertrand"],
-      "documents_de_la_page": ["mariage-1873-imbert-bertrand", "naissance-1875-flavie-imbert", "deces-1889-eugenie-bertrand"],
+      "actes": [
+        "mariage-1873-imbert-bertrand",
+        "naissance-1875-flavie-imbert",
+        "deces-1889-eugenie-bertrand",
+        "naissance-1842-rose-virginie-bertrand"
+      ],
+      "documents_de_la_page": [
+        "mariage-1873-imbert-bertrand",
+        "naissance-1875-flavie-imbert",
+        "deces-1889-eugenie-bertrand",
+        "naissance-1842-rose-virginie-bertrand"
+      ],
       "confirme": false,
-      "consequence": "Si oui, Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin. Les parents d'Eugénie, eux, sont prouvés par son décès. En attente de la confirmation du responsable."
+      "consequence": "Si oui, Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin. Les parents d'Eugénie, eux, sont prouvés par son décès. En attente de la confirmation du responsable. Le responsable a demandé une preuve de plus le 30 décembre 2026 : deux recherches faites, toutes deux favorables."
     }
   ]
 }

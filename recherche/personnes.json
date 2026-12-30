@@ -118,6 +118,7 @@
       "variantes": ["Rose Virginie (1873), probablement"],
       "note": "Ménagère. L'identifiant garde l'ancienne date, 1899.",
       "actes": [
+        "naissance-1842-rose-virginie-bertrand",
         "mariage-1873-imbert-bertrand",
         "naissance-1875-flavie-imbert",
         "deces-1889-eugenie-bertrand",
@@ -1765,24 +1766,32 @@
       "prenom": "Jacques",
       "nom": "Bertrand",
       "sexe": "M",
-      "naissance": null,
+      "naissance": "vers 1805 (37 ans en 1842)",
       "deces": null,
-      "lieux": ["Saint-Julien-Boutières"],
+      "lieux": ["Saint-Julien-Boutières, à Chambonnet haut"],
       "variantes": [],
       "note": "Cultivateur, mort avant juin 1873.",
-      "actes": ["mariage-1873-imbert-bertrand", "deces-1889-eugenie-bertrand"]
+      "actes": [
+        "naissance-1842-rose-virginie-bertrand",
+        "mariage-1873-imbert-bertrand",
+        "deces-1889-eugenie-bertrand"
+      ]
     },
     {
       "id": "plagnas-victoire",
       "prenom": "Victoire",
       "nom": "Plagnas",
       "sexe": "F",
-      "naissance": null,
+      "naissance": "vers 1810 (32 ans en 1842)",
       "deces": null,
-      "lieux": ["Saint-Julien-Boutières"],
-      "variantes": ["planiat (1873)"],
+      "lieux": ["Saint-Julien-Boutières, à Chambonnet haut"],
+      "variantes": ["planiat (1842, 1873)"],
       "note": "Vivante en 1873, morte avant octobre 1889. Ne sait pas signer.",
-      "actes": ["mariage-1873-imbert-bertrand", "deces-1889-eugenie-bertrand"]
+      "actes": [
+        "naissance-1842-rose-virginie-bertrand",
+        "mariage-1873-imbert-bertrand",
+        "deces-1889-eugenie-bertrand"
+      ]
     }
   ]
 }

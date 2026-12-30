@@ -338,10 +338,13 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Pour : Même commune de naissance, Saint-Julien-Boutières.
 - Pour : Aucune Eugénie Bertrand dans les naissances de Saint-Julien-Boutières de 1843 à 1852.
 - Pour : Aucun autre mariage Imbert et Bertrand à Chanéac ni à Saint-Julien-Boutières de 1863 à 1882.
+- Pour : Rose Virginie naît bien le 31 mai 1842, de Jacques Bertrand et de Victoire Planiat.
+- Pour : Aucune Bertrand, et aucune Rose Virginie Imbert, dans la table des décès de Chanéac de 1873 à 1879 : rien n'indique une première femme morte.
 - Contre : Les prénoms sont tout à fait différents.
 - Contre : L'âge ne colle pas : née en 1842, elle aurait 33 ans en 1875 et non 26, 47 ans en 1889 et non 45.
 - Contre : Louis a pu se marier deux fois, avec deux sœurs, dans une commune pas encore cherchée.
-- Si oui, Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin. Les parents d'Eugénie, eux, sont prouvés par son décès. En attente de la confirmation du responsable.
+- Contre : Aucun acte ne porte les deux prénoms ensemble. Rose Virginie a pu mourir ailleurs qu'à Chanéac.
+- Si oui, Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin. Les parents d'Eugénie, eux, sont prouvés par son décès. En attente de la confirmation du responsable. Le responsable a demandé une preuve de plus le 30 décembre 2026 : deux recherches faites, toutes deux favorables.
 
 **Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?** (piste)
 
@@ -640,13 +643,14 @@ Eugénie Bertrand est la fille de Jacques Bertrand et de Victoire Plagnas, de Sa
 
 - Pour : Le mariage de 1873 et le décès de 1889 donnent à l'épouse de Louis Imbert les mêmes parents et la même commune.
 - Pour : Rosalie Imbert, 60 ans, femme de Pierre Chanal, fille de feu Jean Antoine Imbert et de feue Marguerite Dupin, meurt à Limis le 16 novembre 1899 (Chanéac, décès 1899, n° 30, vue 16) : sans doute une sœur de Louis.
+- Pour : Naissance de Rose Virginie lue (1842), et aucun décès à son nom à Chanéac de 1873 à 1879.
 - Contre : Prénoms et âges différents entre 1873 et 1889.
 - Contre : Aucun Imbert dans les naissances de Chanéac de 1843 à 1852, et aucun Louis de 1833 à 1842.
 
 À faire :
 
-- Saint-Julien-Boutières, naissances 1842 : Rose Virginie Bertrand, 31 mai. Voir si ses parents ont aussi une Eugénie. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta2a90582bd5bce387/daogrp/0/1)
-- Chanéac, décès de 1873 à 1875 : une Rose Virginie Bertrand ? Si elle meurt là, Louis s'est marié deux fois.
+- Saint-Julien-Boutières, naissances 1833-1842 : Jacques Bertrand et Victoire Planiat ont-ils une autre fille, prénommée Eugénie ? [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta697e8891b64da7f9/daogrp/0/1)
+- Saint-Julien-Boutières, table des décès 1873-1882 : Rose Virginie Bertrand y meurt-elle avant septembre 1875 ?
 - Lachapelle-sous-Chanéac, naissances 1843 : Louis Imbert, 4 décembre. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta548213b05ddb045a/daogrp/0/1)
 - Chanéac, table des mariages 1823-1832 : Jean Antoine Imbert et Marguerite Dupin. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtaac87a4d2391c71df/daogrp/0/1)
 - Saint-Julien-Boutières, table des mariages 1833-1842 : Jacques Bertrand et Victoire Plagnas. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta5eb2ac88ae53f427/daogrp/0/1)
@@ -1618,6 +1622,23 @@ Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R7, 
 
 Suite : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 12/R7, vue 141, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/5t9gfxc10rq3/03bfb64c-0639-4457-a869-a8c8d70ed39b) et avancer jusqu'à la vue 141.
 
+### 1er juin 1842 : Naissance de Rose Virginie Bertrand
+
+Saint-Julien-Boutières. Lecture bonne.
+
+> L'an mil huit cent quarante deux, le premier jour du mois de juin, à onze heure du matin Par-devant nous Jacques antoine pouzet maire Officier de l'état civil de la commune de St Julien Boutières canton de St martin de Valamas département de l'Ardèche, est comparu : Jacques Bertrand âgé de trente Sept ans, profession de Cultivateur demeurant à Chambonnet haut le quel nous a présenté un enfant du sexe féminin née le trente un mai à dix heure du matin à Chambonnet haut commune de St Julien boutières enfant Légitime de lui déclarant et de Victoire planiat menagère son épouse agée de trente deux ans demeurant avec son mari auquel enfant le dit comparant a déclaré donner les prénoms de rose Virginie
+> Lesdites déclaration et présentation faites en présence de Jacques [pealapra] âgé de cinquante ans, profession de Cultivateur demeurant à Chambonnet haut Voisin du déclarant et de Jean pierre [flassayer] âgé de quarante ans, profession de Cultivateur demeurant à Chambonnet haut voisin du déclarant Et ont, les témoins ainsi que le déclarant déclaré ne savoir signer de le interpellés l'acte ci-dessus, après qu'il leur en a été fait lecture
+> Signé : pouzet
+> En marge : N° 13 Bertrand rose Virginie
+
+Rose Virginie naît le 31 mai 1842, à dix heures du matin, au hameau de Chambonnet haut. Son père, cultivateur, a 37 ans ; sa mère, 32. Ni le père ni les voisins ne savent signer.
+
+Pourquoi il compte : Il confirme la date et les parents donnés par le mariage de 1873. Il ne dit pas si Rose Virginie s'appelait aussi Eugénie.
+
+Doutes : Nom de la mère : « planiat », comme en 1873. L'acte de décès d'Eugénie dit « Plagnas ». Noms des deux témoins : lecture probable.
+
+Source : Archives départementales de l'Ardèche, Saint-Julien-Boutières, NC 17036, vue 8, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta2a90582bd5bce387/daogrp/0/8) et avancer jusqu'à la vue 8.
+
 ### 26 avril 1849 : Décès de Marguerite Arthaud
 
 Gigors-et-Lozeron. Lecture sûre.
@@ -2285,3 +2306,5 @@ Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vu
 | Saint-Julien-Boutières, NC 17095 | 3-4 | 1873-1882 (Louis Imbert et Rose Virginie Bertrand, 4 juin 1873.) |
 | Saint-Julien-Boutières, NC 17050 | 1-2 | 1843-1852 (Bertrand : Félicité Philomène (1844), Jean François Régis (1847), Victoire Nancy, Marie Philomène et Victoire (1849). Aucune Eugénie.) |
 | Saint-Julien-Boutières, NC 17095 | 4-5 | 1873 (Mariage Imbert et Bertrand, n° 3.) |
+| Saint-Julien-Boutières, NC 17036 | 8-10, 21 | 1842 (Naissance de Rose Virginie Bertrand, n° 13.) |
+| Chanéac, NC 17095 | 1, 4 | 1873-1882 (Aucun Bertrand de 1873 à 1879 (la fin de la lettre B n'est pas lue). Imbert : Marguerite (4 mars 1873), Magdeleine (8 juillet 1874), Félix Eugène Julien (14 mai 1875), Marie Victoire (30 novembre 1876), Régis (8 janvier 1882). Parentés inconnues.) |

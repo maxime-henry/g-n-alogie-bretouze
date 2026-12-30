@@ -505,6 +505,20 @@
       "cote": "NC 17050",
       "lien": "https://archives.ardeche.fr/ark:/39673/vtaea9b846168dc22e9/daogrp/0/1",
       "periode_affichee": "1843-1852 (table décennale des naissances)"
+    },
+    "saint-julien-boutieres-naissances-1842": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-Julien-Boutières",
+      "cote": "NC 17036",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta2a90582bd5bce387/daogrp/0/1",
+      "periode_affichee": "1842 (naissances)"
+    },
+    "chaneac-tables-deces-1873-1882": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17095",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta2454ee9f858e6d76/daogrp/0/1",
+      "periode_affichee": "1873-1882 (table décennale des décès)"
     }
   }
 }

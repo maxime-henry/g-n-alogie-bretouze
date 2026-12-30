@@ -1852,6 +1852,39 @@
       "filiations": ["jean-pierre-arthaud-1841"]
     },
     {
+      "id": "naissance-1842-rose-virginie-bertrand",
+      "type": "naissance",
+      "date": "1842-06-01",
+      "date_affichee": "1er juin 1842",
+      "lieu": "Saint-Julien-Boutières",
+      "titre": "Naissance de Rose Virginie Bertrand",
+      "personnes": [
+        { "role": "enfant (probablement Eugénie)", "personne": "bertrand-eugenie-d1899" },
+        { "role": "père", "personne": "bertrand-jacques" },
+        { "role": "mère", "personne": "plagnas-victoire" }
+      ],
+      "transcription": "L'an mil huit cent quarante deux, le premier jour du mois de juin, à onze heure du matin Par-devant nous Jacques antoine pouzet maire Officier de l'état civil de la commune de St Julien Boutières canton de St martin de Valamas département de l'Ardèche, est comparu : Jacques Bertrand âgé de trente Sept ans, profession de Cultivateur demeurant à Chambonnet haut le quel nous a présenté un enfant du sexe féminin née le trente un mai à dix heure du matin à Chambonnet haut commune de St Julien boutières enfant Légitime de lui déclarant et de Victoire planiat menagère son épouse agée de trente deux ans demeurant avec son mari auquel enfant le dit comparant a déclaré donner les prénoms de rose Virginie\nLesdites déclaration et présentation faites en présence de Jacques [pealapra] âgé de cinquante ans, profession de Cultivateur demeurant à Chambonnet haut Voisin du déclarant et de Jean pierre [flassayer] âgé de quarante ans, profession de Cultivateur demeurant à Chambonnet haut voisin du déclarant Et ont, les témoins ainsi que le déclarant déclaré ne savoir signer de le interpellés l'acte ci-dessus, après qu'il leur en a été fait lecture\nSigné : pouzet\nEn marge : N° 13 Bertrand rose Virginie",
+      "francais": "Rose Virginie naît le 31 mai 1842, à dix heures du matin, au hameau de Chambonnet haut. Son père, cultivateur, a 37 ans ; sa mère, 32. Ni le père ni les voisins ne savent signer.",
+      "interet": "Il confirme la date et les parents donnés par le mariage de 1873. Il ne dit pas si Rose Virginie s'appelait aussi Eugénie.",
+      "doutes": [
+        "Nom de la mère : « planiat », comme en 1873. L'acte de décès d'Eugénie dit « Plagnas ».",
+        "Noms des deux témoins : lecture probable."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "saint-julien-boutieres-naissances-1842",
+          "image": 8,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ardeche.fr/ark:/39673/vta2a90582bd5bce387/daogrp/0/8"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1842-rose-virginie-bertrand",
+      "filiations": []
+    },
+    {
       "id": "deces-1849-marguerite-arthaud",
       "type": "décès",
       "date": "1849-04-26",
