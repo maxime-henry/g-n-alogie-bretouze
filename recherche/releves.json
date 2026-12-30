@@ -973,7 +973,37 @@
       "registre": "la-baume-cornillane-1686-1717",
       "images": "1-54",
       "periode": "1686-1712",
-      "note": "Bouillane : baptêmes de 1691, 1693, 1695, 1698 (enfants d'Ysue et Eve) ; ni mariage des parents ni sépulture d'Eve repérés ; pages parcourues en petit, à relire si besoin"
+      "note": "Bouillane : baptêmes de 1691, 1693, 1695, 1698 (enfants d'Yves et Ève) ; ni mariage des parents ni sépulture d'Eve repérés ; pages parcourues en petit, à relire si besoin"
+    },
+    {
+      "registre": "upie-rey-repertoire",
+      "images": "1-30, 64-75",
+      "periode": "1678-1714",
+      "note": "index : « Hives Boulhane », une obligation, pas de contrat de mariage"
+    },
+    {
+      "registre": "upie-rey-1690-1695",
+      "images": "72-80",
+      "periode": "février-mars 1691",
+      "note": "obligation du 1er mars 1691"
+    },
+    {
+      "registre": "upie-cornier-repertoire",
+      "images": "1-9",
+      "periode": "1678-1746",
+      "note": "index : pas de Bouillane de La Baume repéré"
+    },
+    {
+      "registre": "montmeyran-nery-1687-1690",
+      "images": "6-198",
+      "periode": "octobre 1687-mai 1690",
+      "note": "seuls les titres « mariage » ont été cherchés, en petit : aucun Bouillane"
+    },
+    {
+      "registre": "montmeyran-nery-1690-1692",
+      "images": "2-73",
+      "periode": "juin 1690-avril 1691",
+      "note": "mêmes titres « mariage » : aucun Bouillane"
     }
   ],
   "mentions": []

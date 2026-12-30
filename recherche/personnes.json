@@ -3794,14 +3794,15 @@
       "actes": ["mariage-1713-bouilliane-marquet", "bapteme-1723-jean-pierre-bouilliane", "deces-1752-marie-marquet"]
     },
     {
-      "id": "bouilliane-josue",
-      "prenom": "[Josué]",
+      "id": "bouilliane-yves",
+      "prenom": "Yves",
       "nom": "de Bouilliane",
       "sexe": "M",
       "lieux": ["La Baume-Cornillane"],
-      "variantes": [],
-      "note": "Prénom de lecture incertaine.",
+      "variantes": ["Boulhane", "Bouillane"],
+      "note": "Prénom relu : Yves.",
       "actes": [
+        "obligation-1691-yves-bouillane",
         "bapteme-1691-pierre-bouilliane",
         "bapteme-1693-imbert-bouillane",
         "bapteme-1695-jean-bouillane",
@@ -3876,6 +3877,16 @@
       "variantes": ["Bouillane", "Bouillanne"],
       "note": "Baptisé en 1698. Suite inconnue.",
       "actes": ["bapteme-1698-jean-bouillane"]
+    },
+    {
+      "id": "bouilliane-mathieu",
+      "prenom": "Mathieu",
+      "nom": "Boulhane",
+      "sexe": "M",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Bouillane"],
+      "note": "Soldat au régiment de Bretagne en 1691, frère d'Yves. Hors de l'arbre.",
+      "actes": ["obligation-1691-yves-bouillane"]
     }
   ]
 }

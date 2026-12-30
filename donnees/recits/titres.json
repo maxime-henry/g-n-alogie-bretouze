@@ -95,7 +95,7 @@
     {
       "id": "notre-famille",
       "titre": "Et notre famille ?",
-      "date": "1713 à 1852",
+      "date": "1691 à 1852",
       "blocs": [
         {
           "type": "texte",
@@ -105,6 +105,22 @@
           "type": "image",
           "document": "mariage-1713-bouilliane-marquet",
           "legende": "Le mariage du 23 février 1713 : « Noble » est écrit devant le nom de Pierre et de son père. Touchez l'image pour l'explorer mot à mot. Archives départementales de la Drôme."
+        },
+        {
+          "type": "texte",
+          "texte": "**Noble, vraiment ?** Le 1er mars 1691, chez le notaire d'Upie, un [[personne:yves-de-bouilliane|Yves]] Boulhane de La Baume, **probablement** le père de Pierre, emprunte 56 livres 12 sols à son frère Mathieu, soldat au régiment de Bretagne. Il est dit « honnête » et **travailleur de terre**, et ne sait pas signer. Vingt-deux ans plus tard, le curé l'appelle « Noble »."
+        },
+        {
+          "type": "piece",
+          "titre": "Yves Bouillane emprunte à son frère, soldat",
+          "date": "1er mars 1691",
+          "nature": "epoque",
+          "textes": [
+            "Lan mil six Cens nonante un Et Le premier Jour du Mois de mars avant Midy pardevant moy nore royal Du lieu duppie soubné Et presant Les Tesmoings bas Nommes Estably en sa personne honnest hiués Boulhane Travailheur de terre Du lieu de La Beaume Lequel De son bon gré Et volonté a Confessé Et Confesse debvoir a sieur Mathieu Boulhane son frere aussy dud. La beaume soldat au regimant De Bretaine Dans La Compagnie Du sieur [deborgere] presant aceptant La somme de Cinquante six livres Douze sol Et ce pour argeant presantemt Et reallemant presté en Louis Dor Dargeant Et aultre Bonne monnoye ayant Cours prinse Lad. somme Contée Retirée Et Embourcée par led. Debteur au veu de Moyd. nore Et Tesmoins Comptant de La reception en quitte Et renonce a toutte Exeption Contraire Laquelle susd. somme led. Debteur a promis Et Juré de payer Et randre aud. [Crediteur] son frere a son retour de [Larmée] avec Intz des Ce Jour quy auront Cours a La Cotte Dixhuitiesme a peyne de tous Despans Et pour ce faire a soubzmis Et oblige tous Et ungs Chescungs ses biens presants Et advenir a touttes Cours royalles ordres des parties par une [dicelles] seulle avec deube renonon a tous droitz au Contred. fait Et recitté aud. Uppie Dans la maison de moyd. nore En presance De honnest phelibert Colombier me Cordonnier Et de Claude Colombier son filz praticien dud. Uppie tesmoins requis Et signés non lesd. parties pour ne scavoir de ce Enquis Et requis.",
+            "Signé : Ph Colombier, C Colombier, Et moyd. nore requis Rey nore."
+          ],
+          "source": "Archives départementales de la Drôme, notaire Jean Pierre Rey, Upie, 2 E 3149, folio 75, vues 79 et 80",
+          "lien": "https://archives.ladrome.fr/ark:/24626/fc3ht7lzxpb1/53b8bd9b-d49d-4d17-bd40-41798618b6ec"
         },
         {
           "type": "texte",

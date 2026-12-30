@@ -3150,11 +3150,11 @@
 1 FAMS @F413@
 1 FAMC @F415@
 0 @I428@ INDI
-1 NAME [Josué] /de Bouilliane/
-2 GIVN [Josué]
+1 NAME Yves /de Bouilliane/
+2 GIVN Yves
 2 SURN de Bouilliane
 1 SEX M
-1 REFN josue-de-bouilliane
+1 REFN yves-de-bouilliane
 1 DEAT
 1 FAMS @F414@
 0 @I429@ INDI
