@@ -633,16 +633,20 @@ Non lu. Les tables décennales de Livron de 1823 à 1902 sont repérées. Ajout 
 
 Ouverte. Priorité moyenne.
 
-André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793. Ajout du 30 décembre 2026 : André et Marguerite se marient à l'église de Gigors le 6 février 1787. Les parents d'André sont peut-être Jean Pierre Arthaud et Catherine Gautier : hypothèse à confirmer par le responsable, absente de l'arbre.
+André est né vers 1753, son frère Antoine vers 1741. Pas encore cherché avant 1793. Ajout du 30 décembre 2026 : André et Marguerite se marient à l'église de Gigors le 6 février 1787. Les parents d'André sont peut-être Jean Pierre Arthaud et Catherine Gautier : hypothèse à confirmer par le responsable, absente de l'arbre. Décision du responsable, le 30 décembre 2026 : attendre une preuve. Résultat du même jour : le baptême d'André reste introuvable, et le registre catholique n'a rien entre février 1749 et février 1752. L'hypothèse est plus solide, mais toujours pas prouvée.
 
 - Pour : Antoine Arthaud, de la Rivière, environ 49 ans en février 1789, est leur fils. Le frère d'André, Antoine, a 75 ans en juillet 1816 : même année de naissance, à un an près, et même hameau.
 - Pour : En novembre 1787, le fils d'André a pour parrain un Antoine Arthaud et pour marraine Catherine Gautier.
+- Pour : Jean Pierre Arthaud et Catherine Gautier font baptiser un Jean Antoine le 21 mai 1740, puis une Jeanne en octobre 1748 : ils ont des enfants aux bonnes dates.
 - Contre : Aucun acte lu ne nomme les parents d'André. Plusieurs Antoine Arthaud vivent à Gigors à la même époque.
 - Contre : Catherine Gautier est dite défunte en février 1789, mais enterrée en avril 1790.
+- Contre : Aucun baptême d'André à l'église de Gigors de février 1752 à février 1755, alors qu'il serait né vers 1753 d'après son âge au décès (« environ soixante trois ans »).
 
 À faire :
 
-- Gigors, registre catholique : baptême d'André vers 1753 et d'Antoine vers 1740, mariage de Jean Pierre Arthaud et de Catherine Gautier avant 1740. Déjà lu en partie sans les trouver : vues 207 à 209 (décembre 1752 à août 1753) et 242 à 246 (juillet 1762 à avril 1764), haut de certaines pages non vu. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t)
+- Trouver un acte qui nomme les parents d'André : contrat de mariage de 1787 chez un notaire de Crest ou de la région (celui d'Antoine, en 1789, est passé chez maître Bouvet, à Crest), ou succession de Jean Pierre Arthaud.
+- Registre du pasteur Ranc, tables à partir de 1753 : un baptême d'André Arthaud. Le registre du pasteur Descours est lu de mars 1749 à octobre 1753, sans Arthaud. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/zm720tfrcd9w)
+- Gigors, registre catholique : mariage de Jean Pierre Arthaud et de Catherine Gautier avant 1740. Pour le baptême d'André, ne pas relire février 1752 à février 1755 ; restent 1755 et 1756 (vues 217 à 234). [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t)
 - Gigors, 9 ventôse an 2 : décès d'une Marguerite Gautier (table décennale), peut-être la mère de Marguerite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v3nzlhtpmf09)
 
 ### Que font les Bretouze à Grane vers 1850 ?
@@ -1007,6 +1011,21 @@ Doutes : Le nom de la marraine : [crouaises], ou [crouvieres] d'après une secon
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 244, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/244) et avancer jusqu'à la vue 244.
 
+### 21 mai 1740 : Baptême de Jean Antoine Arthaud
+
+Gigors-et-Lozeron. Lecture bonne.
+
+> le vintunieme mai mil sept cent quarente a etté baptisé Jean antoine arteaud fils de Jean pierre et de Catherine gautier, son parrain a etté Jean gaillard de [suse] et sa marraine marie oulier de suze aux presences des soubsignés non les parraint et marraine de ce enquis et requis
+> Signé : J Claude [obeus], [C Joberth], Melquiond curé
+
+Jean Pierre Arthaud et Catherine Gautier font baptiser un fils, Jean Antoine.
+
+Pourquoi il compte : Sans doute l'Antoine marié en 1789 à « environ quarante neuf ans ». Le frère d'André, Antoine, a 75 ans en juillet 1816 : né en 1740 ou 1741. L'acte ne dit rien d'André.
+
+Doutes : Le mot « Marraine » est écrit une seconde fois, puis barré. Les deux premières signatures sont difficiles à lire.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 155, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/7289fdd9-c642-44b4-8145-6949f536a98c) et avancer jusqu'à la vue 155.
+
 ### 24 février 1745 : Baptême de Jean Annet Bretouze
 
 La Voulte-sur-Rhône. Lecture bonne.
@@ -1036,6 +1055,36 @@ Doutes : Le nom de la mère, [cremiere], et celui du premier témoin sont à rel
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1747-1760, vue 29, page de seule, 9e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/29) et avancer jusqu'à la vue 29.
 
 Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1747-1760, vue 30, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/a1be861fa2097636147e3dcfb6228bac/daogrp/0/30) et avancer jusqu'à la vue 30.
+
+### Octobre 1748 : Baptême de Jeanne Arthaud
+
+Gigors-et-Lozeron. Lecture difficile.
+
+> [Le ...]me 8bre 1748 a eté baptisé par moy soubsigné jeanne [art]aud fille naturelle et legitime de jean pierre et de Catherine [gau]tier née 17me du courant, son parrain a eté jean claude [ga]chet et sa marraine isabeau arthaud present sr Laurens [gac]het et anthoine reinier non le parrain pour ne savoir de ce enquis
+> Signé : [L] gachet, A Reynier, Guieu curé
+
+Jean Pierre Arthaud et Catherine Gautier font baptiser une fille, Jeanne, née le 17 octobre 1748.
+
+Pourquoi il compte : Le couple a encore des enfants en 1748, cinq ans avant la naissance supposée d'André.
+
+Doutes : Le bord gauche de la page est perdu : jour du baptême et débuts de lignes entre crochets.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 203, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/021534d0-6476-4651-a60c-4d6fd29acf84) et avancer jusqu'à la vue 203.
+
+### 18 août 1754 : Baptême d'Antoinette Arthaud
+
+Gigors-et-Lozeron. Lecture sûre.
+
+> Le 18me aout 1754 a eté baptisée dans l'eglise parrossiale de Gigors antoinette artaud fille naturelle et legitime d'antoine et de marguerite gautier, née aujourd'huj, son parrain a eté françois artaud et sa marraine jeanne terrail qui n'ont pas signé pour ne savoir de ce enquis et requis
+> Signé : Guieu curé
+
+Antoine Arthaud et Marguerite Gautier font baptiser une fille, Antoinette.
+
+Pourquoi il compte : Les parents portent les mêmes noms que ceux de Marguerite Arthaud, l'épouse d'André, née vers 1763. Sœur probable, non prouvée.
+
+Doutes : Plusieurs Antoine Arthaud vivent alors à Gigors.
+
+Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 214, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/f6684cc8-7721-4100-be8c-78cbbef7f77b) et avancer jusqu'à la vue 214.
 
 ### 29 novembre 1768 : Baptême de Marie Louise Bastier
 
@@ -2815,3 +2864,5 @@ Source : Archives départementales de la Drôme, Allex, 4 E 4806, vue 105, page 
 | La Voulte-sur-Rhône, NC 2230 | 1, 2 | 1813-1822 (lettre B : aucun Bretouze) |
 | Gigors-et-Lozeron, 5 Mi 206/R1 | 207 à 209, 242 à 246, marges de 313 à 360 | 1752-1753, 1762-1764, 1784-1792 (Arthaud : mariage de 1787, baptême de 1787, sépultures de 1784 et 1790. Bien d'autres Arthaud, non relevés.) |
 | Gigors-et-Lozeron, 6 E 18 | 1 à 22 (marges), 11 et 15 en entier | 1788-1789 (Déclarations de mariage. Pas d'acte pour André et Marguerite.) |
+| Gigors-et-Lozeron, 5 Mi 206/R1 | 155 à 163, 202 à 206, 210 à 216 | mai 1740 - avril 1741, novembre 1747 - février 1749, février 1752 - février 1755 (Recherche du baptême d'André Arthaud : absent de février 1752 à février 1755. Le registre n'a aucune page entre février 1749 et le 7 février 1752 (vue 204). Autres enfants Arthaud vus : Justine, fille de Jean Claude et de Marguerite Arthaud (avril 1748) ; Élisabeth, fille de Pierre et de Marie Allemand (février 1754).) |
+| Gigors-et-Lozeron, 5 Mi 380/R19 (film marqué R17) | 4 à 10 | mars 1749 - octobre 1753 (Baptêmes du pasteur Descours, lus sur images réduites : aucun Arthaud vu. Trois ou quatre enfants de Lozeron, paroisse de Gigors. Les vues suivantes mêlent surtout des mariages ; quelques vues seulement regardées.) |
