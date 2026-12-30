@@ -37,22 +37,22 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Jean Bretouze | vers le 7 juillet 1706, baptisé le 11 à Saint-Laurent-du-Pape (l'âge au décès donnait vers 1708) | 23 février 1779, Saint-Michel, La Voulte-sur-Rhône | prouvé | [1728](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106), [1706](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/297) |
-
-### Jean Bretouze et Marianne Malaval
-
-| Enfant | Naissance | Décès | Lien | Actes |
-|---|---|---|---|---|
-| Mathieu Bretouze | vers 1727 (76 ans en décembre 1803) | 29 décembre 1803 (7 nivôse an XII), Livron-sur-Drôme | prouvé | [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/179), [1779](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) |
-| François Bretouze | vers septembre 1730 | août [1731], La Voulte-sur-Rhône | probable | [1731](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/221), [1728](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106) |
-| Catherine Bretouze |  |  | prouvé | [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180) |
-| Pierre Bretouse |  |  | prouvé | [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180) |
+| Jean Bretouze | vers le 7 juillet 1706, baptisé le 11 à Saint-Laurent-du-Pape (l'âge au décès donnait vers 1708) | 23 février 1779, Saint-Michel, La Voulte-sur-Rhône | prouvé | [1728](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106), [1706](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/297), [1703](https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/63) |
 
 ### Jean Malaval et Anne Balain
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Marianne Malaval |  | avant le 24 janvier 1769 | prouvé | [1728](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106) |
+
+### Jean Bretouze et Marianne Malaval
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| François Bretouze | vers septembre 1730 | août [1731], La Voulte-sur-Rhône | probable | [1731](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/221), [1728](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106) |
+| Mathieu Bretouze | 21 mai 1732, La Voulte-sur-Rhône (76 ans d'après l'acte de décès de 1803, ce qui donnait vers 1727) | 29 décembre 1803 (7 nivôse an XII), Livron-sur-Drôme | prouvé | [1732](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/244), [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/179), [1779](https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/172) |
+| Catherine Bretouze |  |  | prouvé | [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180) |
+| Pierre Bretouse |  |  | prouvé | [1769](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/180) |
 
 ### Jacques Desenfants et Marianne Payot
 
@@ -325,10 +325,12 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 **Jean Berthouze, marié en 1701, est-il le mari de Gabrielle Crespin ?** (probable)
 
 - Pour : Même prénom, même nom rare, même paroisse, même métier de travailleur de terre.
-- Pour : Il est veuf en septembre 1702 ; Jean, fils de Gabrielle Crespin, naît en juillet 1706.
+- Pour : Il est veuf le 15 septembre 1702 ; Jean et Gabrielle se marient le 9 octobre 1703, un an plus tard.
 - Pour : Le parrain de 1706 est du bourg du Bousquet, où vivait Jean Berthouze en 1702.
-- Contre : Aucun acte ne dit le mari de Gabrielle veuf de Marie Chareyre.
-- Contre : Leur mariage, entre 1702 et 1706, n'est pas trouvé.
+- Pour : Un témoin du mariage de 1703 s'appelle Jean Pierre Faure ; la mère de Jean Berthouze s'appelle Jeanne Faure.
+- Contre : Aucun acte ne dit le mari de Gabrielle veuf de Marie Chareyre : le mariage de 1703 ne le précise pas.
+- Contre : Le mariage de 1703 ne nomme pas les parents des époux.
+- Contre : Faure peut être un nom courant dans le pays : à vérifier.
 - Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable.
 
 **Jean Annet Bretouze, mort en 1772, est-il un fils de Jean Bretouze et de Marianne Malaval ?** (probable)
@@ -374,7 +376,7 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Pour : En mars 1789, le couple vit à la grange de Giton, « à la part du Dauphiné ». Mathieu de Livron meurt à Giton en 1803.
 - Pour : Même prénom, même métier.
 - Pour : Aucun Mathieu Bretouze dans les tables des décès de La Voulte de 1792 à 1812.
-- Contre : Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.
+- Contre : Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803. Le baptême du 22 mai 1732, trouvé depuis, donne raison au premier.
 - Contre : L'acte de 1794 ne nomme pas l'épouse de Mathieu.
 - Mathieu est le fils de Jean Bretouze et de Marianne Malaval. Preuve par les actes, pas encore relue par le responsable.
 
@@ -427,7 +429,7 @@ Oui. L'acte de 1878 dit Joseph, 31 ans, l'âge exact de Louis Joseph, époux d'�
 
 Ouverte. Priorité haute.
 
-De Saint-Laurent-du-Pape, puis de La Voulte. Jean Bretouze y est baptisé le 11 juillet 1706 et se marie à La Voulte le 13 janvier 1728. Ses parents sont Jean Bretouze et Gabrielle Crespin. « St Michel » est le domaine de Saint-Michel, à La Voulte : Mathieu y vit de 1769 à 1786 au moins, et son père Jean y meurt en 1779. La famille passe le Rhône vers 1787-1789, pour la grange de Giton.
+De Saint-Laurent-du-Pape, puis de La Voulte. Jean Bretouze y est baptisé le 11 juillet 1706 et se marie à La Voulte le 13 janvier 1728. Ses parents sont Jean Bretouze et Gabrielle Crespin. « St Michel » est le domaine de Saint-Michel, à La Voulte : Mathieu y vit de 1769 à 1786 au moins, et son père Jean y meurt en 1779. La famille passe le Rhône vers 1787-1789, pour la grange de Giton. Mathieu est né à La Voulte le 21 mai 1732.
 
 - Pour : L'acte de décès de 1836 dit « St Michel (Ardèche) ».
 - Pour : Une famille Bretouse vit à La Voulte : Pierre et Magdelaine Nas ont une fille en novembre 1771, mariée en 1794 à Jean Charles Bastier. Un Mathieu Bretouse, 62 ans, est l'oncle de la mariée (acte lu).
@@ -436,11 +438,11 @@ De Saint-Laurent-du-Pape, puis de La Voulte. Jean Bretouze y est baptisé le 11 
 - Pour : Mariage de Mathieu et de Marianne Desenfants, La Voulte, 8 juin 1779.
 - Pour : Saint-Michel et les Gonnettes, où vivent les deux frères, sont encore des lieux de La Voulte (IGN).
 - Pour : Le mariage du 10 ventôse an VIII est lu : l'époux est Jean Marie, tailleur d'habits, fils de Jean Annet et petit-fils d'un Jean Bretouze. Voir le rapprochement « jean-annet-jean-1779 ».
-- Contre : Le lieu de naissance de Mathieu n'est toujours dit par aucun acte.
+- Contre : Réglé : le lieu de naissance de Mathieu manquait ; son baptême de 1732 dit La Voulte.
 
 À faire :
 
-- La Voulte, 1725-1734, vues 224 à 309, puis 1735-1748 : baptêmes de Mathieu, Pierre et Catherine. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/224)
+- La Voulte, 1725-1734, vues 224 à 309 non encore lues, puis 1735-1748 : baptêmes de Pierre et de Catherine. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/224)
 - Chercher les Malaval : un « Sr. Jean Jacques Malaval » de La Voulte est parrain en 1789.
 - La Voulte, 1735-1748 : baptême de Jean Annet, vers 1745, qui nommerait ses parents. François Bretouze, tailleur, né vers 1752, peut-être de la même maison.
 
@@ -472,18 +474,20 @@ Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très
 
 Ouverte. Priorité haute.
 
-Peut-être Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. Il faut d'abord trouver le mariage de Jean et de Gabrielle, entre septembre 1702 et juillet 1706.
+Peut-être Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. Le mariage de Jean et de Gabrielle est trouvé, à Royas, le 9 octobre 1703, mais il ne nomme pas leurs parents.
 
 - Pour : Un Jean Berthouze, brassier au bourg du Bousquet, est veuf de Marie Chareyre en septembre 1702.
-- Pour : La marraine de 1706 vient de Royas, et des Crespin vivent à Royas : le mariage a pu s'y faire.
-- Pour : L'arbre saintland (Geneanet) date le mariage de Jean et de Gabrielle Crespin du 9 octobre 1703, à Saint-Laurent-du-Pape. Acte à lire.
-- Contre : Le mariage n'a pas été vu à Saint-Laurent, dans un survol rapide.
+- Pour : La marraine de 1706 vient de Royas. Le mariage de 1703 s'y est fait, et Gabrielle est du lieu de Priouron.
+- Pour : L'arbre saintland (Geneanet) datait bien le mariage du 9 octobre 1703, mais à Saint-Laurent-du-Pape : l'acte est au registre de Royas.
+- Pour : Jean Pierre Faure, du lieu du Pape, est témoin en 1703 : même nom que Jeanne Faure.
+- Contre : Le mariage de 1703 ne dit pas Jean veuf et ne nomme pas ses parents.
 
 À faire :
 
-- Royas, 1676-1793, années 1702 à 1706 : mariage de Jean Bretouze (Berthouze) et de Gabrielle Crespin. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/1)
+- Notaires de La Voulte, dont Me Brun, vers octobre 1703 : le contrat de mariage de Jean et de Gabrielle nommerait leurs parents et dirait si Jean est veuf.
 - Saint-Laurent-du-Pape, 1711-1759 : décès de Jean Bretouze, avant 1728, et autres enfants. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/a2dd4b65655509c1308299fb2f7c8c7f/daogrp/0/1)
 - Identifier [Augières], paroisse Saint-André.
+- Royas, 1676-1693 : baptême de Gabrielle Crespin, de Priouron. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/1)
 
 ### Que disent les arbres en ligne sur les Bretouze ?
 
@@ -495,8 +499,8 @@ Cinq arbres Geneanet lus le 30 décembre 2026 : michelemarieg, saintland, olliou
 - Pour : Un Eugène Jean Antoine Bretouze est nommé dans un arbre sur la catastrophe ferroviaire d'Ollioules-Bandol, en 1871 : lien inconnu.
 - Pour : Victoire Bretouze, née en 1857, épouse Jean Louis Milot ou Millot en 1890 : lien inconnu.
 - Pour : Alfred Gabriel Bretouze (1913-1998), né et mort en Ardèche, époux de Léonie Perrine Magnin en 1938 (arbre veronikita07) : lien inconnu.
-- Pour : Mathieu serait né à La Voulte le 21 mai 1732, sous le prénom de Mathieu Augustin (arbre saintland). Cela irait avec ses 62 ans de 1794. Baptême à lire.
-- Pour : Jean Bretouze et Gabrielle Crespin se seraient mariés à Saint-Laurent-du-Pape le 9 octobre 1703 (arbre saintland).
+- Pour : Mathieu serait né à La Voulte le 21 mai 1732, sous le prénom de Mathieu Augustin (arbre saintland). Cela irait avec ses 62 ans de 1794. Confirmé par l'acte : `bapteme-1732-mathieu`.
+- Pour : Jean Bretouze et Gabrielle Crespin se seraient mariés à Saint-Laurent-du-Pape le 9 octobre 1703 (arbre saintland). La date est juste, mais la paroisse est Royas : `mariage-1703-bretouze-crespin`.
 - Pour : Eugène Jean Antoine, né à La Voulte le 25 octobre 1843, soldat au 89e de ligne, meurt le 5 février 1871 dans la catastrophe ferroviaire de Bandol (arbre ollioules1871, qui cite les actes). Les arbres le font descendre de Jean Annet, frère de Mathieu, par Jean Marie (1772) et Jean Baptiste (1805-1851), époux de Louise Bravais. Actes non lus.
 - Pour : Autres enfants de Pierre et de Marie Baux (arbre bridget2607) : Jean Pierre Aimé, né en 1848, marié en 1877 à Célestine Fournier. Louis Isidore aurait une fille, Philomène Louise (1869), mariée en 1887 à Louis Adrien Gasquet. Actes non lus.
 - Pour : Casimir et Louise Durand auraient un fils, Adrien Casimir, né à La Voulte en 1878, mort au Teil en 1966 (index Geneanet). Acte non lu.
@@ -504,7 +508,6 @@ Cinq arbres Geneanet lus le 30 décembre 2026 : michelemarieg, saintland, olliou
 
 À faire :
 
-- La Voulte, 1732 : baptême de Mathieu Augustin, le 21 mai. [Ouvrir le registre](https://gw.geneanet.org/saintland?lang=fr&n=bretouze&p=mathieu+augustin)
 - Étoile, 1848-1880 : les autres enfants de Pierre et de Marie Baux, et ceux de Louis Isidore.
 - La Voulte, 1843, et Toulon, 1871 : naissance et décès d'Eugène Jean Antoine. [Ouvrir le registre](https://gw.geneanet.org/ollioules1871?lang=fr&n=bretouze&p=eugene+jean+antoine)
 - Le Mérite agricole d'Émile Bretouze : retrouver le dossier et situer « Brunen ».
@@ -826,6 +829,83 @@ Source : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 168
 
 Suite : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 267, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/267) et avancer jusqu'à la vue 267.
 
+### 9 octobre 1703 : Mariage de Jean Bretouze et de Gabrielle Crespin, écrits « bertouse » et « Crispin »
+
+Royas. Lecture bonne.
+
+> Ce neufuiesme 8bre 1703 a Esté beny le mariage de Jean bertouse & de gabrielle Crispin du lieu de priouron parr. de Royas les ordres de l'eglise obserués & duemt. con[tro]llé a la Voutte le 9e du Courant pnts. Jean Coste pratitien [mot rayé] gyraud mouyon de la parr. de Royas soubsés. & Jean pierre faure du lieu du pape parr. St laurans dautussac Illittere anquis.
+> Signé : Coste pnt, Mouyon
+
+Jean Bretouze et Gabrielle Crespin se marient à Royas. Gabrielle est de Priouron, aujourd'hui Prieuron. Les témoins sont Jean Coste, praticien, Giraud Mouyon, de Royas, et Jean Pierre Faure, du lieu du Pape, qui ne sait pas signer.
+
+Pourquoi il compte : Le mariage des parents de Jean, trois ans avant son baptême. L'acte ne nomme pas les parents des époux et ne dit pas si Jean est veuf.
+
+Doutes : « du lieu de priouron » peut viser Gabrielle seule ou les deux époux. Un mot est rayé avant « gyraud mouyon ». Le témoin Jean Pierre Faure porte le nom de Jeanne Faure, mère du Jean Berthouze marié en 1701 : un indice, pas une preuve.
+
+Source : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape (Royas), BMS 1676-1793, vue 63, page de seule, 2e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/63) et avancer jusqu'à la vue 63.
+
+### 24 février 1704 : Baptême de Pierre Chabal, de Saint-Fortunat, pendant les troubles
+
+Saint-Laurent-du-Pape. Lecture difficile.
+
+> Dans La Conioncture pnte. des troubles du pays du bas Viuarez Mr Le curé de St fortunat absent. Ce 24e feber 1704 dans L'egl. parlle St Laurens par Moy soussné. Curé a eté baptisé pierre Chabal Né Le 20e dud. fils Nat. Legit. de Jean icy pnt. trauaille. de terre et Claudine Lodie Mariez hants. [à la page suivante, mots raturés] dud. St fortunat, parr. pierre Chabal dud. St fortunat oncle dud. Jean pere, Marr. Alix boursarie dud. St fortunat, pnt. pierre boursarie soussné. de la parsse. St George, tous Les aues. intpellez de signer ont dit Ne scauoir.
+> Signé : Boursarie, Bones Curé
+
+Le curé de Saint-Fortunat est absent à cause des troubles. Pierre Chabal, né le 20 février, est porté à Saint-Laurent pour y être baptisé.
+
+Pourquoi il compte : L'enfant est né le jour même où, d'après les historiens, les camisards sont à Saint-Fortunat.
+
+Doutes : Plusieurs mots raturés en haut de la vue 279.
+
+Source : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 278, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/278) et avancer jusqu'à la vue 278.
+
+Suite : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 279, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279) et avancer jusqu'à la vue 279.
+
+### 26 [février] 1704 : Baptême de Simon Pierre Mayre : le curé de Bruzac a fui, son église est brûlée
+
+Saint-Laurent-du-Pape. Lecture difficile.
+
+> Ces troubles arriuez dans Le Viuarez et icy passez ayant obligé Mr Le Curé de brusac de s'absenter, son Egl. par[lle] ayant eté brulée, et Luy ne pouuant resider ny [faire] ses fonctions. Ce 26e [feurier, raturé] 1704 dans L'egl. par[lle St] Laurens par moy soussné. Curé dud. St Laurens et beauchastel a eté baptisé simon pi[erre] Né Le 19e dud. fils Nat. Legit. de pierre Mayre icy pnt. trauaille. hant. a [Girbaud] de [Silhac], et de Marie [Auzias] mariez, parr. Jean Vincent soussné. [fils de] simon pier. hants. Vernoux, Marr. Marie Mayre tante paternelle dud. baptisé, Laqlle. et Led. Mayre pere ont dit ne scau. signer Intpellez.
+> Signé : J. Vincent, Bones Curé
+
+Le curé de Bruzac s'est enfui et son église a brûlé. Simon Pierre Mayre, né le 19 février, est baptisé à Saint-Laurent.
+
+Pourquoi il compte : Confirme de la main d'un contemporain l'incendie de l'église de Bruzac.
+
+Doutes : « brusac » avait d'abord été lu [Gruzac] : la paroisse de Bruzac est citée ailleurs dans le registre. [Girbaud] de [Silhac], [Auzias] : lectures probables. La marge de droite est coupée.
+
+Source : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 279, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279) et avancer jusqu'à la vue 279.
+
+### 2 mars 1704 : Baptême d'Antoine Vernet : l'église de Saint-Fortunat est profanée
+
+Saint-Laurent-du-Pape. Lecture difficile.
+
+> Mr. Le Curé de St fortunat absent et L'egl. dud. Lieu profanée. Ce 2e Mars 1704 dans L'egl. par[lle] St Laurens par Moy soussné. Curé a eté baptisé Anthoine Né hier matin fils de [Je.] Vern[et] icy pnt. Vigneron et Judits peyron Mariez. parr. Sr. Antoine [Reynier] soussné. Marr. Cather. [mot non lu] tous dud. St fortunat, Led. pere et Marraine ont dit Ne scauoir signer Intpellez.
+> Signé : [Reynier], Bones Curé
+
+L'église de Saint-Fortunat a été profanée et son curé est parti. Antoine, fils d'un vigneron, est baptisé à Saint-Laurent le lendemain de sa naissance.
+
+Pourquoi il compte : Confirme la profanation de l'église de Saint-Fortunat.
+
+Doutes : Le nom de la marraine et le prénom du père. La marge de droite est coupée.
+
+Source : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 279, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279) et avancer jusqu'à la vue 279.
+
+### 2 mars 1704 : Baptême d'Antoine Peyret, de Saint-Fortunat
+
+Saint-Laurent-du-Pape. Lecture difficile.
+
+> par La Raison de L'absence de Mr Le Curé de St fortunat et de la profanaon. de son Eglise. Ce 2e de Mars 1704 a eté baptisé dans L'egl. parlle. St Laurens par Moy soussné. Curé Antoine Né il y a 7 Jors. fils Nat. Et legit. de Jean pier. peyret Vigneron, et Jeane Reynier, parr. Sr. Ante. Verne[t] soussné. Marr. Catherine [Estache] tous de la parsse. dud. St fortunat Lesd. pere et Marr. ont dit [Ne] scau. signer Intpellez.
+> Signé : Vernes, Bones Curé
+
+Second baptême du même jour pour la même raison. L'enfant a déjà sept jours.
+
+Pourquoi il compte : Le curé de Saint-Fortunat n'est toujours pas revenu au début de mars.
+
+Doutes : [Estache] : lecture probable.
+
+Source : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 279, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279) et avancer jusqu'à la vue 279.
+
 ### 11 juillet 1706 : Baptême de Jean Bretouze, écrit « bertouse »
 
 Saint-Laurent-du-Pape. Lecture difficile.
@@ -873,6 +953,22 @@ Pourquoi il compte : Un enfant de Jean et de Marianne jusqu'ici inconnu, né ver
 Doutes : L'année : « trente [et un] », comme les actes voisins. L'écriture est mauvaise à cet endroit. La mère n'est pas nommée. Aucun autre Jean Bretouze marié n'est connu à La Voulte à cette date.
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 221, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/221) et avancer jusqu'à la vue 221.
+
+### 22 mai 1732 : Baptême de Mathieu Augustin Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Lan mil sept cent trente deux et Le vingt deuxieme du mois de may [mot rayé] a esté baptisé dans cette eglise paroissiale de St vincent de la voutte mathieu augustin bretouze né Le 21 a sept heures du matin fils naturel et legitime a Jean bretouze travailleur de terre de la voutte et a marie anne malaval mariés son parrain a esté mathieu nas travailleur de terre sa marraine anne [crouaises] ainsy L'atteste moy qui l'ay baptisé en presence des temoins signés avec moy.
+> Signé : [Dhurly], [Bouzan…], f. Merlin pr. des aug. vicaire
+> En marge : Bapteme de mathieu augustin bretouze
+
+Mathieu Augustin est né la veille, le 21 mai 1732, à sept heures du matin. Il est le fils de Jean Bretouze, travailleur de terre à La Voulte, et de Marianne Malaval. Son parrain est Mathieu Nas, travailleur de terre. Le vicaire est un religieux augustin.
+
+Pourquoi il compte : Tranche l'âge de Mathieu : né en 1732, il avait 71 ans à sa mort, et non 76.
+
+Doutes : Le nom de la marraine : [crouaises], ou [crouvieres] d'après une seconde lecture. Le premier signataire : [Dhurly] ou [Thurlyé].
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 244, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/244) et avancer jusqu'à la vue 244.
 
 ### 29 novembre 1768 : Baptême de Marie Louise Bastier
 
@@ -2543,6 +2639,9 @@ Source : Archives départementales de la Drôme, Allex, 4 E 4806, vue 105, page 
 | Étoile-sur-Rhône, 2 Mi 852/R2 | 270-336 (une sur six) | 1866 (mariage de Louis Isidore) |
 | Étoile-sur-Rhône, 2 Mi 852/R1 | 706-734 (une sur quatre), 728, 729 | 1860 (décès de Pierre) |
 | Ambonil, 2 Mi 682/R1 | 45-111 (une sur six), 55, 56 | 1841-1851 (mariage de Pierre ; en 1843, la table ne donne que deux mariages) |
+| La Voulte-sur-Rhône, BMS 1725-1734 | 238, 244-246, 254 | 1732 (Marges, plus le baptême de Mathieu à la vue 244. Vues 224 à 237, 239 à 243, 247 à 253 et 255 à 309 encore à lire pour les frères et sœurs.) |
+| Saint-Laurent-du-Pape (Royas), BMS 1676-1793 | 62-64, 66, 70, 90, 110 | 1703-1712 (Seule la vue 63 est lue en entier. Repères : 1703 aux vues 63 et 64, 1704 à la vue 66, 1705 à la vue 70, 1711 et 1712 à la vue 90. Une page par vue. À lire : les Crespin de Priouron, avant 1703.) |
+| Saint-Laurent-du-Pape, BMS 1688-1710 | 278-279 | février-mars 1704 (Les quatre baptêmes liés aux troubles sont lus en entier. La marge de droite est coupée à la vue 279.) |
 | La Voulte-sur-Rhône, NC 3 | 980, 990-1003 | an VIII (mariages de nivôse à germinal ; mariage Bretouze et Boissier aux vues 990 à 992) |
 | La Voulte-sur-Rhône, NC 11 | 1 | 1802-1812 (lettre B : aucun Bretouze, donc pas de mariage d'Antoine) |
 | La Voulte-sur-Rhône, NC 9 | 1-3 | 1802-1812 (lettre B : Baptiste Jean, 20 vendémiaire an XIV, et Basile César, 8 juillet 1808 ; aucun enfant d'Antoine) |

@@ -16,7 +16,7 @@ const BLOCS = {
   liste: b => `<ul class="points">${b.points.map(p => `<li><h3>${ecrit(p.titre)}</h3><p>${enrichi(p.texte)}</p>${p.comparaison ? comparaison({ morceaux: p.comparaison }) : ''}</li>`).join('')}</ul>`,
   encadre: b => `<div class="encadre"><h3>${ecrit(b.titre)}</h3>${b.textes.map(t => `<p>${enrichi(t)}</p>`).join('')}</div>`,
   renvoi: b => `<p class="renvoi"><a class="bouton" href="#recit-${b.recit}">${ecrit(b.texte)}</a></p>`,
-  source: b => `<p class="source">${enrichi(b.texte)}</p>`,
+  source: b => `<p class="source">${enrichi(b.texte)}${b.lien ? dehors(b.lien, 'Ouvrir la source') : ''}</p>`,
 };
 
 /* Les pièces d'un dossier : le texte d'origine, ce qu'il vaut et d'où il vient. */

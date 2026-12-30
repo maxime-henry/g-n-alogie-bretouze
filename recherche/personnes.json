@@ -300,12 +300,13 @@
       "prenom": "Mathieu",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "vers 1727 (76 ans en décembre 1803)",
+      "naissance": "21 mai 1732, La Voulte-sur-Rhône (76 ans d'après l'acte de décès de 1803, ce qui donnait vers 1727)",
       "deces": "29 décembre 1803 (7 nivôse an XII), Livron-sur-Drôme",
       "lieux": ["Saint-Michel, La Voulte-sur-Rhône (1769-1786)", "Livron-sur-Drôme, Giton (dès 1789)"],
-      "variantes": ["Mathieu Augustin (mariage de 1769)"],
-      "note": "Laboureur, puis cultivateur. Marié deux fois. Lieu de naissance inconnu. Né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.",
+      "variantes": ["Mathieu Augustin (baptême de 1732, mariage de 1769)"],
+      "note": "Laboureur, puis cultivateur. Marié deux fois. L'âge de 1794 (62 ans) est juste, celui de 1803 (76 ans) est faux : il avait 71 ans.",
       "actes": [
+        "bapteme-1732-mathieu",
         "mariage-1769-bretouze-usson",
         "sepulture-1778-marguerite-usson",
         "mariage-1779-bretouze-desenfants",
@@ -514,6 +515,7 @@
         "bapteme-1706-jean-bretouze",
         "mariage-1728-bretouze-malaval",
         "sepulture-1731-francois-bretouze",
+        "bapteme-1732-mathieu",
         "mariage-1769-bretouze-usson",
         "mariages-1769-catherine-pierre",
         "bapteme-1771-anne-marie-bretouze",
@@ -533,6 +535,7 @@
       "note": "",
       "actes": [
         "mariage-1728-bretouze-malaval",
+        "bapteme-1732-mathieu",
         "mariage-1769-bretouze-usson",
         "mariages-1769-catherine-pierre",
         "mariage-1779-bretouze-desenfants"
@@ -1594,10 +1597,10 @@
       "sexe": "M",
       "naissance": null,
       "deces": "avant le 13 janvier 1728",
-      "lieux": ["Saint-Laurent-du-Pape"],
-      "variantes": ["bertouse (1706)"],
+      "lieux": ["Saint-Laurent-du-Pape", "Royas (mariage)"],
+      "variantes": ["bertouse (1703, 1706)"],
       "note": "Travailleur de terre. Peut-être le Jean Berthouze marié en 1701 : voir les rapprochements.",
-      "actes": ["bapteme-1706-jean-bretouze", "mariage-1728-bretouze-malaval"]
+      "actes": ["mariage-1703-bretouze-crespin", "bapteme-1706-jean-bretouze", "mariage-1728-bretouze-malaval"]
     },
     {
       "id": "crespin-gabrielle",
@@ -1606,10 +1609,10 @@
       "sexe": "F",
       "naissance": null,
       "deces": null,
-      "lieux": ["Saint-Laurent-du-Pape"],
-      "variantes": ["crespine (1728)"],
-      "note": "La marraine de son fils vient de Royas, où vivent des Crespin.",
-      "actes": ["bapteme-1706-jean-bretouze", "mariage-1728-bretouze-malaval"]
+      "lieux": ["Priouron, paroisse de Royas", "Saint-Laurent-du-Pape"],
+      "variantes": ["Crispin (1703)", "crespine (1728)"],
+      "note": "Du lieu de Priouron, paroisse de Royas, d'après son mariage de 1703. La marraine de son fils vient aussi de Royas.",
+      "actes": ["mariage-1703-bretouze-crespin", "bapteme-1706-jean-bretouze", "mariage-1728-bretouze-malaval"]
     },
     {
       "id": "malaval-jean",

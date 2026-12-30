@@ -37,7 +37,7 @@
       "question": "D'où viennent les Bretouze, en Ardèche ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "De Saint-Laurent-du-Pape, puis de La Voulte. Jean Bretouze y est baptisé le 11 juillet 1706 et se marie à La Voulte le 13 janvier 1728. Ses parents sont Jean Bretouze et Gabrielle Crespin. « St Michel » est le domaine de Saint-Michel, à La Voulte : Mathieu y vit de 1769 à 1786 au moins, et son père Jean y meurt en 1779. La famille passe le Rhône vers 1787-1789, pour la grange de Giton.",
+      "reponse_actuelle": "De Saint-Laurent-du-Pape, puis de La Voulte. Jean Bretouze y est baptisé le 11 juillet 1706 et se marie à La Voulte le 13 janvier 1728. Ses parents sont Jean Bretouze et Gabrielle Crespin. « St Michel » est le domaine de Saint-Michel, à La Voulte : Mathieu y vit de 1769 à 1786 au moins, et son père Jean y meurt en 1779. La famille passe le Rhône vers 1787-1789, pour la grange de Giton. Mathieu est né à La Voulte le 21 mai 1732.",
       "candidats": [],
       "indices_pour": [
         "L'acte de décès de 1836 dit « St Michel (Ardèche) ».",
@@ -48,7 +48,7 @@
         "Saint-Michel et les Gonnettes, où vivent les deux frères, sont encore des lieux de La Voulte (IGN).",
         "Le mariage du 10 ventôse an VIII est lu : l'époux est Jean Marie, tailleur d'habits, fils de Jean Annet et petit-fils d'un Jean Bretouze. Voir le rapprochement « jean-annet-jean-1779 »."
       ],
-      "indices_contre": ["Le lieu de naissance de Mathieu n'est toujours dit par aucun acte."],
+      "indices_contre": ["Réglé : le lieu de naissance de Mathieu manquait ; son baptême de 1732 dit La Voulte."],
       "actes_lus": [
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet",
@@ -70,6 +70,8 @@
         "mariage-1728-bretouze-malaval",
         "bapteme-1706-jean-bretouze",
         "sepulture-1731-francois-bretouze",
+        "mariage-1703-bretouze-crespin",
+        "bapteme-1732-mathieu",
         "bapteme-1772-jean-marie-bretouze",
         "sepulture-1772-jean-annet-bretouze",
         "mariage-1800-bretouze-boissier",
@@ -79,7 +81,7 @@
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "La Voulte, 1725-1734, vues 224 à 309, puis 1735-1748 : baptêmes de Mathieu, Pierre et Catherine.",
+          "texte": "La Voulte, 1725-1734, vues 224 à 309 non encore lues, puis 1735-1748 : baptêmes de Pierre et de Catherine.",
           "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/224"
         },
         { "texte": "Chercher les Malaval : un « Sr. Jean Jacques Malaval » de La Voulte est parrain en 1789." },
@@ -629,31 +631,36 @@
       "question": "Qui sont les parents de Jean Bretouze, mari de Gabrielle Crespin ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Peut-être Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. Il faut d'abord trouver le mariage de Jean et de Gabrielle, entre septembre 1702 et juillet 1706.",
+      "reponse_actuelle": "Peut-être Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. Le mariage de Jean et de Gabrielle est trouvé, à Royas, le 9 octobre 1703, mais il ne nomme pas leurs parents.",
       "candidats": [],
       "indices_pour": [
         "Un Jean Berthouze, brassier au bourg du Bousquet, est veuf de Marie Chareyre en septembre 1702.",
-        "La marraine de 1706 vient de Royas, et des Crespin vivent à Royas : le mariage a pu s'y faire.",
-        "L'arbre saintland (Geneanet) date le mariage de Jean et de Gabrielle Crespin du 9 octobre 1703, à Saint-Laurent-du-Pape. Acte à lire."
+        "La marraine de 1706 vient de Royas. Le mariage de 1703 s'y est fait, et Gabrielle est du lieu de Priouron.",
+        "L'arbre saintland (Geneanet) datait bien le mariage du 9 octobre 1703, mais à Saint-Laurent-du-Pape : l'acte est au registre de Royas.",
+        "Jean Pierre Faure, du lieu du Pape, est témoin en 1703 : même nom que Jeanne Faure."
       ],
-      "indices_contre": ["Le mariage n'a pas été vu à Saint-Laurent, dans un survol rapide."],
+      "indices_contre": ["Le mariage de 1703 ne dit pas Jean veuf et ne nomme pas ses parents."],
       "actes_lus": [
         "bapteme-1706-jean-bretouze",
         "mariage-1701-berthouze-chareyre",
         "bapteme-1702-mariane-berthouze",
-        "sepulture-1702-marie-chareyre"
+        "sepulture-1702-marie-chareyre",
+        "mariage-1703-bretouze-crespin"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Royas, 1676-1793, années 1702 à 1706 : mariage de Jean Bretouze (Berthouze) et de Gabrielle Crespin.",
-          "lien": "https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/1"
+          "texte": "Notaires de La Voulte, dont Me Brun, vers octobre 1703 : le contrat de mariage de Jean et de Gabrielle nommerait leurs parents et dirait si Jean est veuf."
         },
         {
           "texte": "Saint-Laurent-du-Pape, 1711-1759 : décès de Jean Bretouze, avant 1728, et autres enfants.",
           "lien": "https://archives.ardeche.fr/ark:/39673/a2dd4b65655509c1308299fb2f7c8c7f/daogrp/0/1"
         },
-        { "texte": "Identifier [Augières], paroisse Saint-André." }
+        { "texte": "Identifier [Augières], paroisse Saint-André." },
+        {
+          "texte": "Royas, 1676-1693 : baptême de Gabrielle Crespin, de Priouron.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/1"
+        }
       ]
     },
     {
@@ -685,8 +692,8 @@
         "Un Eugène Jean Antoine Bretouze est nommé dans un arbre sur la catastrophe ferroviaire d'Ollioules-Bandol, en 1871 : lien inconnu.",
         "Victoire Bretouze, née en 1857, épouse Jean Louis Milot ou Millot en 1890 : lien inconnu.",
         "Alfred Gabriel Bretouze (1913-1998), né et mort en Ardèche, époux de Léonie Perrine Magnin en 1938 (arbre veronikita07) : lien inconnu.",
-        "Mathieu serait né à La Voulte le 21 mai 1732, sous le prénom de Mathieu Augustin (arbre saintland). Cela irait avec ses 62 ans de 1794. Baptême à lire.",
-        "Jean Bretouze et Gabrielle Crespin se seraient mariés à Saint-Laurent-du-Pape le 9 octobre 1703 (arbre saintland).",
+        "Mathieu serait né à La Voulte le 21 mai 1732, sous le prénom de Mathieu Augustin (arbre saintland). Cela irait avec ses 62 ans de 1794. Confirmé par l'acte : `bapteme-1732-mathieu`.",
+        "Jean Bretouze et Gabrielle Crespin se seraient mariés à Saint-Laurent-du-Pape le 9 octobre 1703 (arbre saintland). La date est juste, mais la paroisse est Royas : `mariage-1703-bretouze-crespin`.",
         "Eugène Jean Antoine, né à La Voulte le 25 octobre 1843, soldat au 89e de ligne, meurt le 5 février 1871 dans la catastrophe ferroviaire de Bandol (arbre ollioules1871, qui cite les actes). Les arbres le font descendre de Jean Annet, frère de Mathieu, par Jean Marie (1772) et Jean Baptiste (1805-1851), époux de Louise Bravais. Actes non lus.",
         "Autres enfants de Pierre et de Marie Baux (arbre bridget2607) : Jean Pierre Aimé, né en 1848, marié en 1877 à Célestine Fournier. Louis Isidore aurait une fille, Philomène Louise (1869), mariée en 1887 à Louis Adrien Gasquet. Actes non lus.",
         "Casimir et Louise Durand auraient un fils, Adrien Casimir, né à La Voulte en 1878, mort au Teil en 1966 (index Geneanet). Acte non lu.",
@@ -707,7 +714,9 @@
         "naissance-1890-zelie",
         "mariage-1910-blache-bretouze",
         "deces-1913-louis-joseph",
-        "deces-1919-marie-emilie-courbier"
+        "deces-1919-marie-emilie-courbier",
+        "bapteme-1732-mathieu",
+        "mariage-1703-bretouze-crespin"
       ],
       "documents_de_la_page": [
         "naissance-1904-albert-joseph",
@@ -726,10 +735,6 @@
         "deces-1919-marie-emilie-courbier"
       ],
       "prochaines_etapes": [
-        {
-          "texte": "La Voulte, 1732 : baptême de Mathieu Augustin, le 21 mai.",
-          "lien": "https://gw.geneanet.org/saintland?lang=fr&n=bretouze&p=mathieu+augustin"
-        },
         {
           "texte": "Étoile, 1848-1880 : les autres enfants de Pierre et de Marie Baux, et ceux de Louis Isidore."
         },

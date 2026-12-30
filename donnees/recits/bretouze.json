@@ -560,7 +560,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "[[personne:mathieu-bretouze|Mathieu Bretouze]] meurt à Livron le 29 décembre 1803, à 76 ans. Il demeure à Giton. Son fils [[personne:pierre-bretouze-1785|Pierre]] et un voisin, Étienne Chambon, déclarent le décès. Le plan cadastral de 1809 montre la [[lieu:giton|maison Giton]] au bord du Rhône, contre le vieux chemin de halage."
+          "texte": "[[personne:mathieu-bretouze|Mathieu Bretouze]] meurt à Livron le 29 décembre 1803, à 76 ans d'après l'acte. Son [[document:bapteme-1732-mathieu|baptême]] lui en donne 71. Il demeure à Giton. Son fils [[personne:pierre-bretouze-1785|Pierre]] et un voisin, Étienne Chambon, déclarent le décès. Le plan cadastral de 1809 montre la [[lieu:giton|maison Giton]] au bord du Rhône, contre le vieux chemin de halage."
         },
         {
           "type": "piece",
@@ -707,7 +707,7 @@
     {
       "id": "saint-laurent",
       "titre": "Avant La Voulte, Saint-Laurent",
-      "date": "1706-1731",
+      "date": "1703-1732",
       "blocs": [
         {
           "type": "texte",
@@ -745,6 +745,39 @@
         },
         {
           "type": "texte",
+          "texte": "Le mariage des parents est au registre de la paroisse voisine, [[lieu:royas|Royas]]. Le 9 octobre 1703, Jean épouse Gabrielle, du lieu de [[lieu:prieuron|Priouron]]. Le curé ne nomme pas leurs parents."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Jean Bretouze et de Gabrielle Crespin, écrits « bertouse » et « Crispin »",
+          "date": "9 octobre 1703",
+          "nature": "epoque",
+          "textes": [
+            "Ce neufuiesme 8bre 1703 a Esté beny le mariage de Jean bertouse & de gabrielle Crispin du lieu de priouron parr. de Royas les ordres de l'eglise obserués & duemt. con[tro]llé a la Voutte le 9e du Courant pnts. Jean Coste pratitien [mot rayé] gyraud mouyon de la parr. de Royas soubsés. & Jean pierre faure du lieu du pape parr. St laurans dautussac Illittere anquis.",
+            "Signé : Coste pnt, Mouyon"
+          ],
+          "source": "Archives départementales de l'Ardèche, Royas, BMS 1676-1793, vue 63",
+          "lien": "https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/63"
+        },
+        {
+          "type": "texte",
+          "texte": "Jean et Marianne s'installent à La Voulte. [[personne:mathieu-bretouze|Mathieu]] y naît le 21 mai 1732, à sept heures du matin."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Mathieu Augustin Bretouze",
+          "date": "22 mai 1732",
+          "nature": "epoque",
+          "textes": [
+            "Lan mil sept cent trente deux et Le vingt deuxieme du mois de may [mot rayé] a esté baptisé dans cette eglise paroissiale de St vincent de la voutte mathieu augustin bretouze né Le 21 a sept heures du matin fils naturel et legitime a Jean bretouze travailleur de terre de la voutte et a marie anne malaval mariés son parrain a esté mathieu nas travailleur de terre sa marraine anne [crouaises] ainsy L'atteste moy qui l'ay baptisé en presence des temoins signés avec moy.",
+            "Signé : [Dhurly], [Bouzan…], f. Merlin pr. des aug. vicaire",
+            "En marge : Bapteme de mathieu augustin bretouze"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 244",
+          "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/244"
+        },
+        {
+          "type": "texte",
           "texte": "Jean et Marianne ont eu au moins Mathieu, Pierre et Catherine. Un François, fils de Jean Bretouze, meurt aussi à onze mois. C'est sans doute l'un des leurs, mais l'acte ne nomme pas la mère."
         },
         {
@@ -759,6 +792,95 @@
           ],
           "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 221",
           "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/221"
+        }
+      ]
+    },
+    {
+      "id": "camisards",
+      "titre": "Février 1704, les églises brûlent",
+      "date": "18 février - 2 mars 1704",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:jean-bretouze|Jean Bretouze]] et [[personne:gabrielle-crespin|Gabrielle Crespin]] sont mariés depuis quatre mois quand la guerre des camisards atteint leur vallée. Ces protestants des Cévennes se sont soulevés en 1702 contre le roi, qui interdit leur religion."
+        },
+        {
+          "type": "texte",
+          "texte": "Le 18 février 1704, une troupe tue le curé et le vicaire de Gluiras et brûle leur église. Le 20, elle est à Saint-Fortunat, sur l'Eyrieux. Elle y détruit les ornements de l'église et incendie la maison du notaire. La nuit suivante, l'église de Bruzac brûle. Vers le 23, le brigadier Julien surprend la troupe à Franchassis, près de Pranles. Une soixantaine de révoltés y meurent, et le hameau est incendié."
+        },
+        {
+          "type": "texte",
+          "texte": "À [[lieu:saint-laurent-du-pape|Saint-Laurent]], le curé Bones voit arriver les enfants des paroisses sans prêtre. Il les baptise et note pourquoi. Pierre Chabal est né à Saint-Fortunat le 20 février, le jour même de l'attaque."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Pierre Chabal, de Saint-Fortunat, pendant les troubles",
+          "date": "24 février 1704",
+          "nature": "epoque",
+          "textes": [
+            "Dans La Conioncture pnte. des troubles du pays du bas Viuarez Mr Le curé de St fortunat absent. Ce 24e feber 1704 dans L'egl. parlle St Laurens par Moy soussné. Curé a eté baptisé pierre Chabal Né Le 20e dud. fils Nat. Legit. de Jean icy pnt. trauaille. de terre et Claudine Lodie Mariez hants. [à la page suivante, mots raturés] dud. St fortunat, parr. pierre Chabal dud. St fortunat oncle dud. Jean pere, Marr. Alix boursarie dud. St fortunat, pnt. pierre boursarie soussné. de la parsse. St George, tous Les aues. intpellez de signer ont dit Ne scauoir.",
+            "Signé : Boursarie, Bones Curé"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vues 278 et 279",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/278"
+        },
+        {
+          "type": "texte",
+          "texte": "Deux jours plus tard, c'est un enfant de la paroisse de Bruzac. Le curé écrit que l'église a été brûlée."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Simon Pierre Mayre : le curé de Bruzac a fui, son église est brûlée",
+          "date": "26 [février] 1704",
+          "nature": "epoque",
+          "textes": [
+            "Ces troubles arriuez dans Le Viuarez et icy passez ayant obligé Mr Le Curé de brusac de s'absenter, son Egl. par[lle] ayant eté brulée, et Luy ne pouuant resider ny [faire] ses fonctions. Ce 26e [feurier, raturé] 1704 dans L'egl. par[lle St] Laurens par moy soussné. Curé dud. St Laurens et beauchastel a eté baptisé simon pi[erre] Né Le 19e dud. fils Nat. Legit. de pierre Mayre icy pnt. trauaille. hant. a [Girbaud] de [Silhac], et de Marie [Auzias] mariez, parr. Jean Vincent soussné. [fils de] simon pier. hants. Vernoux, Marr. Marie Mayre tante paternelle dud. baptisé, Laqlle. et Led. Mayre pere ont dit ne scau. signer Intpellez.",
+            "Signé : J. Vincent, Bones Curé"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 279",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279"
+        },
+        {
+          "type": "texte",
+          "texte": "Le 2 mars, deux petits Antoine viennent encore de Saint-Fortunat. L'église y est « profanée » et le curé n'est pas revenu."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'Antoine Vernet : l'église de Saint-Fortunat est profanée",
+          "date": "2 mars 1704",
+          "nature": "epoque",
+          "textes": [
+            "Mr. Le Curé de St fortunat absent et L'egl. dud. Lieu profanée. Ce 2e Mars 1704 dans L'egl. par[lle] St Laurens par Moy soussné. Curé a eté baptisé Anthoine Né hier matin fils de [Je.] Vern[et] icy pnt. Vigneron et Judits peyron Mariez. parr. Sr. Antoine [Reynier] soussné. Marr. Cather. [mot non lu] tous dud. St fortunat, Led. pere et Marraine ont dit Ne scauoir signer Intpellez.",
+            "Signé : [Reynier], Bones Curé"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 279",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'Antoine Peyret, de Saint-Fortunat",
+          "date": "2 mars 1704",
+          "nature": "epoque",
+          "textes": [
+            "par La Raison de L'absence de Mr Le Curé de St fortunat et de la profanaon. de son Eglise. Ce 2e de Mars 1704 a eté baptisé dans L'egl. parlle. St Laurens par Moy soussné. Curé Antoine Né il y a 7 Jors. fils Nat. Et legit. de Jean pier. peyret Vigneron, et Jeane Reynier, parr. Sr. Ante. Verne[t] soussné. Marr. Catherine [Estache] tous de la parsse. dud. St fortunat Lesd. pere et Marr. ont dit [Ne] scau. signer Intpellez.",
+            "Signé : Vernes, Bones Curé"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 279",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279"
+        },
+        {
+          "type": "texte",
+          "texte": "Le curé Bones n'écrit jamais le mot « camisards ». Mais ses dates et ses villages sont ceux du récit d'Albin Mazon, tiré de la lettre d'un témoin, et de la base HiSCoD de l'université de Caen. Aucun acte ne dit où étaient les Bretouze pendant ces journées, ni ce qu'ils en pensaient."
+        },
+        {
+          "type": "source",
+          "texte": "Albin Mazon (Docteur Francus), Voyage au pays des Boutières, chapitre IX.",
+          "lien": "https://docteur-francus.eu.org/boutieres/09.html"
+        },
+        {
+          "type": "source",
+          "texte": "Base HiSCoD, université de Caen : Saint-Fortunat, 20 février 1704.",
+          "lien": "https://www.unicaen.fr/hiscod/fr/france/conflits_sociaux65.xml/ead/HISCOD_02247fr.pdf"
         }
       ]
     },
@@ -1254,7 +1376,7 @@
     {
       "id": "contradictions",
       "titre": "Quand les actes se contredisent",
-      "date": "1727-1954",
+      "date": "1703-1954",
       "blocs": [
         {
           "type": "texte",
@@ -1289,7 +1411,11 @@
             },
             {
               "titre": "L'âge de Mathieu",
-              "texte": "62 ans en [[document:mariage-1794-bastier-bretouse|1794]], donc né vers 1732. 76 ans à sa [[document:deces-1803-mathieu|mort]], donc vers 1727. Rien ne tranche : son baptême reste à trouver."
+              "texte": "62 ans en [[document:mariage-1794-bastier-bretouse|1794]], donc né vers 1732. 76 ans à sa [[document:deces-1803-mathieu|mort]], donc vers 1727. Retenu : le 21 mai 1732, d'après son [[document:bapteme-1732-mathieu|baptême]]. Il avait donc 71 ans à sa mort."
+            },
+            {
+              "titre": "Le mariage de Jean et de Gabrielle",
+              "texte": "Un arbre en ligne le place à Saint-Laurent-du-Pape. L'[[document:mariage-1703-bretouze-crespin|acte]] est au registre de Royas, à la même date. Retenu : Royas."
             },
             {
               "titre": "Le nom de Marianne",

@@ -247,7 +247,11 @@
 1 SEX M
 1 REFN mathieu-bretouze
 1 BIRT
-2 DATE ABT 1727
+2 DATE 21 MAY 1732
+2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
+1 CHR
+2 DATE 22 MAY 1732
+2 PLAC La Voulte-sur-Rhône, Ardèche, Auvergne-Rhône-Alpes, France
 1 DEAT
 2 DATE 29 DEC 1803
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
@@ -1129,6 +1133,12 @@
 1 HUSB @I53@
 1 WIFE @I54@
 1 CHIL @I21@
+1 MARR
+2 DATE 9 OCT 1703
+2 PLAC Royas, Saint-Laurent-du-Pape, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8185
+4 LONG E4.7392
 0 @F28@ FAM
 1 HUSB @I55@
 1 WIFE @I56@

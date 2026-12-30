@@ -101,6 +101,149 @@
       "filiations": []
     },
     {
+      "id": "mariage-1703-bretouze-crespin",
+      "type": "mariage",
+      "date": "1703-10-09",
+      "date_affichee": "9 octobre 1703",
+      "lieu": "Royas",
+      "titre": "Mariage de Jean Bretouze et de Gabrielle Crespin, écrits « bertouse » et « Crispin »",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-jean-pere" },
+        { "role": "épouse", "personne": "crespin-gabrielle" }
+      ],
+      "transcription": "Ce neufuiesme 8bre 1703 a Esté beny le mariage de Jean bertouse & de gabrielle Crispin du lieu de priouron parr. de Royas les ordres de l'eglise obserués & duemt. con[tro]llé a la Voutte le 9e du Courant pnts. Jean Coste pratitien [mot rayé] gyraud mouyon de la parr. de Royas soubsés. & Jean pierre faure du lieu du pape parr. St laurans dautussac Illittere anquis.\nSigné : Coste pnt, Mouyon",
+      "francais": "Jean Bretouze et Gabrielle Crespin se marient à Royas. Gabrielle est de Priouron, aujourd'hui Prieuron. Les témoins sont Jean Coste, praticien, Giraud Mouyon, de Royas, et Jean Pierre Faure, du lieu du Pape, qui ne sait pas signer.",
+      "interet": "Le mariage des parents de Jean, trois ans avant son baptême. L'acte ne nomme pas les parents des époux et ne dit pas si Jean est veuf.",
+      "doutes": [
+        "« du lieu de priouron » peut viser Gabrielle seule ou les deux époux.",
+        "Un mot est rayé avant « gyraud mouyon ».",
+        "Le témoin Jean Pierre Faure porte le nom de Jeanne Faure, mère du Jean Berthouze marié en 1701 : un indice, pas une preuve."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "royas-bms-1676-1793",
+          "image": 63,
+          "page": "seule",
+          "rang": 2,
+          "lien": "https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/63"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1703-bretouze-crespin",
+      "filiations": ["bretouze-jean-d1779"]
+    },
+    {
+      "id": "bapteme-1704-pierre-chabal",
+      "type": "baptême",
+      "date": "1704-02-24",
+      "date_affichee": "24 février 1704",
+      "lieu": "Saint-Laurent-du-Pape",
+      "titre": "Baptême de Pierre Chabal, de Saint-Fortunat, pendant les troubles",
+      "personnes": [],
+      "transcription": "Dans La Conioncture pnte. des troubles du pays du bas Viuarez Mr Le curé de St fortunat absent. Ce 24e feber 1704 dans L'egl. parlle St Laurens par Moy soussné. Curé a eté baptisé pierre Chabal Né Le 20e dud. fils Nat. Legit. de Jean icy pnt. trauaille. de terre et Claudine Lodie Mariez hants. [à la page suivante, mots raturés] dud. St fortunat, parr. pierre Chabal dud. St fortunat oncle dud. Jean pere, Marr. Alix boursarie dud. St fortunat, pnt. pierre boursarie soussné. de la parsse. St George, tous Les aues. intpellez de signer ont dit Ne scauoir.\nSigné : Boursarie, Bones Curé",
+      "francais": "Le curé de Saint-Fortunat est absent à cause des troubles. Pierre Chabal, né le 20 février, est porté à Saint-Laurent pour y être baptisé.",
+      "interet": "L'enfant est né le jour même où, d'après les historiens, les camisards sont à Saint-Fortunat.",
+      "doutes": ["Plusieurs mots raturés en haut de la vue 279."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 278,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/278"
+        },
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 279,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1704-simon-pierre-mayre",
+      "type": "baptême",
+      "date": "1704-02-26",
+      "date_affichee": "26 [février] 1704",
+      "lieu": "Saint-Laurent-du-Pape",
+      "titre": "Baptême de Simon Pierre Mayre : le curé de Bruzac a fui, son église est brûlée",
+      "personnes": [],
+      "transcription": "Ces troubles arriuez dans Le Viuarez et icy passez ayant obligé Mr Le Curé de brusac de s'absenter, son Egl. par[lle] ayant eté brulée, et Luy ne pouuant resider ny [faire] ses fonctions. Ce 26e [feurier, raturé] 1704 dans L'egl. par[lle St] Laurens par moy soussné. Curé dud. St Laurens et beauchastel a eté baptisé simon pi[erre] Né Le 19e dud. fils Nat. Legit. de pierre Mayre icy pnt. trauaille. hant. a [Girbaud] de [Silhac], et de Marie [Auzias] mariez, parr. Jean Vincent soussné. [fils de] simon pier. hants. Vernoux, Marr. Marie Mayre tante paternelle dud. baptisé, Laqlle. et Led. Mayre pere ont dit ne scau. signer Intpellez.\nSigné : J. Vincent, Bones Curé",
+      "francais": "Le curé de Bruzac s'est enfui et son église a brûlé. Simon Pierre Mayre, né le 19 février, est baptisé à Saint-Laurent.",
+      "interet": "Confirme de la main d'un contemporain l'incendie de l'église de Bruzac.",
+      "doutes": [
+        "« brusac » avait d'abord été lu [Gruzac] : la paroisse de Bruzac est citée ailleurs dans le registre.",
+        "[Girbaud] de [Silhac], [Auzias] : lectures probables.",
+        "La marge de droite est coupée."
+      ],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 279,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1704-antoine-vernet",
+      "type": "baptême",
+      "date": "1704-03-02",
+      "date_affichee": "2 mars 1704",
+      "lieu": "Saint-Laurent-du-Pape",
+      "titre": "Baptême d'Antoine Vernet : l'église de Saint-Fortunat est profanée",
+      "personnes": [],
+      "transcription": "Mr. Le Curé de St fortunat absent et L'egl. dud. Lieu profanée. Ce 2e Mars 1704 dans L'egl. par[lle] St Laurens par Moy soussné. Curé a eté baptisé Anthoine Né hier matin fils de [Je.] Vern[et] icy pnt. Vigneron et Judits peyron Mariez. parr. Sr. Antoine [Reynier] soussné. Marr. Cather. [mot non lu] tous dud. St fortunat, Led. pere et Marraine ont dit Ne scauoir signer Intpellez.\nSigné : [Reynier], Bones Curé",
+      "francais": "L'église de Saint-Fortunat a été profanée et son curé est parti. Antoine, fils d'un vigneron, est baptisé à Saint-Laurent le lendemain de sa naissance.",
+      "interet": "Confirme la profanation de l'église de Saint-Fortunat.",
+      "doutes": ["Le nom de la marraine et le prénom du père.", "La marge de droite est coupée."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 279,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1704-antoine-peyret",
+      "type": "baptême",
+      "date": "1704-03-02",
+      "date_affichee": "2 mars 1704",
+      "lieu": "Saint-Laurent-du-Pape",
+      "titre": "Baptême d'Antoine Peyret, de Saint-Fortunat",
+      "personnes": [],
+      "transcription": "par La Raison de L'absence de Mr Le Curé de St fortunat et de la profanaon. de son Eglise. Ce 2e de Mars 1704 a eté baptisé dans L'egl. parlle. St Laurens par Moy soussné. Curé Antoine Né il y a 7 Jors. fils Nat. Et legit. de Jean pier. peyret Vigneron, et Jeane Reynier, parr. Sr. Ante. Verne[t] soussné. Marr. Catherine [Estache] tous de la parsse. dud. St fortunat Lesd. pere et Marr. ont dit [Ne] scau. signer Intpellez.\nSigné : Vernes, Bones Curé",
+      "francais": "Second baptême du même jour pour la même raison. L'enfant a déjà sept jours.",
+      "interet": "Le curé de Saint-Fortunat n'est toujours pas revenu au début de mars.",
+      "doutes": ["[Estache] : lecture probable."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 279,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/279"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
       "id": "bapteme-1706-jean-bretouze",
       "type": "baptême",
       "date": "1706-07-11",
@@ -200,6 +343,38 @@
       "scans": [],
       "document_de_la_page": "sepulture-1731-francois-bretouze",
       "filiations": ["bretouze-francois-1730"]
+    },
+    {
+      "id": "bapteme-1732-mathieu",
+      "type": "baptême",
+      "date": "1732-05-22",
+      "date_affichee": "22 mai 1732",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Baptême de Mathieu Augustin Bretouze",
+      "personnes": [
+        { "role": "baptisé", "personne": "bretouze-mathieu" },
+        { "role": "père", "personne": "bretouze-jean-d1779" },
+        { "role": "mère", "personne": "malaval-marianne" }
+      ],
+      "transcription": "Lan mil sept cent trente deux et Le vingt deuxieme du mois de may [mot rayé] a esté baptisé dans cette eglise paroissiale de St vincent de la voutte mathieu augustin bretouze né Le 21 a sept heures du matin fils naturel et legitime a Jean bretouze travailleur de terre de la voutte et a marie anne malaval mariés son parrain a esté mathieu nas travailleur de terre sa marraine anne [crouaises] ainsy L'atteste moy qui l'ay baptisé en presence des temoins signés avec moy.\nSigné : [Dhurly], [Bouzan…], f. Merlin pr. des aug. vicaire\nEn marge : Bapteme de mathieu augustin bretouze",
+      "francais": "Mathieu Augustin est né la veille, le 21 mai 1732, à sept heures du matin. Il est le fils de Jean Bretouze, travailleur de terre à La Voulte, et de Marianne Malaval. Son parrain est Mathieu Nas, travailleur de terre. Le vicaire est un religieux augustin.",
+      "interet": "Tranche l'âge de Mathieu : né en 1732, il avait 71 ans à sa mort, et non 76.",
+      "doutes": [
+        "Le nom de la marraine : [crouaises], ou [crouvieres] d'après une seconde lecture.",
+        "Le premier signataire : [Dhurly] ou [Thurlyé]."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-bms-1725-1734",
+          "image": 244,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/244"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "bapteme-1732-mathieu",
+      "filiations": ["bretouze-mathieu"]
     },
     {
       "id": "bapteme-1768-marie-louise-bastier",
