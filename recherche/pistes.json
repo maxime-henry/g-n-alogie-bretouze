@@ -501,24 +501,37 @@
     },
     {
       "id": "jumeau-jean-1816",
-      "question": "Jean Bretouze, mort en 1887 à 71 ans, est-il un jumeau de 1816 ?",
-      "priorite": "basse",
+      "question": "Les jumeaux de 1816, Pierre et Jean, sont-ils vraiment morts à un jour ?",
+      "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "On ne sait pas. Trois actes le font naître vers 1816, mais les registres disent les jumeaux Pierre et Jean morts le 17 janvier 1816. Un autre Jean a pu naître un peu plus tard, hors de Livron.",
+      "reponse_actuelle": "On ne sait pas. Trois actes le font naître vers 1816, mais les registres disent les jumeaux Pierre et Jean morts le 17 janvier 1816. Un autre Jean a pu naître un peu plus tard, hors de Livron. Fait nouveau : au mariage de Pierre, à Ambonil en 1843, l'acte le dit né à Livron le 16 janvier 1816, et son frère Jean, témoin, a 27 ans lui aussi. Deux explications : les décès de 1816 sont faux, ou d'autres jumeaux sont nés peu après hors de Livron, et l'acte de naissance des premiers a servi pour Pierre. Rien ne tranche encore.",
       "candidats": [],
-      "indices_pour": ["Il a 51 ans en novembre 1867, 54 en avril 1870 et 71 en novembre 1887."],
-      "indices_contre": ["L'acte du 17 janvier 1816 dit Jean mort à un jour."],
+      "indices_pour": [
+        "Il a 51 ans en novembre 1867, 54 en avril 1870 et 71 en novembre 1887.",
+        "Le mariage de 1843 donne à Pierre la date exacte de naissance des jumeaux.",
+        "Pierre et Jean ont le même âge en 1843 : 27 ans."
+      ],
+      "indices_contre": [
+        "L'acte du 17 janvier 1816 dit Jean mort à un jour.",
+        "Deux actes séparés, à une heure d'écart et avec deux témoins différents, disent morts Jean puis Pierre.",
+        "En 1836, un fils Pierre se dit âgé de 25 ans, et non de 20."
+      ],
       "actes_lus": [
         "naissance-1816-jumeaux",
         "deces-1816-jumeaux",
         "mariage-1867-parpaillon-bretouze",
         "mariage-1870-cliot-bretouze",
-        "deces-1887-jean"
+        "deces-1887-jean",
+        "mariage-1843-bretouze-baux",
+        "deces-1860-pierre-bretouze"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
           "texte": "Son mariage avec Jeanne Chafoi : aucun à Livron de 1833 à 1862, chercher à Grane et à Loriol."
+        },
+        {
+          "texte": "Tirage au sort de la classe 1816 (Loriol) : Pierre et Jean y seraient inscrits en 1836, avec leur date de naissance."
         }
       ]
     },
@@ -620,7 +633,8 @@
       "candidats": [],
       "indices_pour": [
         "Un Jean Berthouze, brassier au bourg du Bousquet, est veuf de Marie Chareyre en septembre 1702.",
-        "La marraine de 1706 vient de Royas, et des Crespin vivent à Royas : le mariage a pu s'y faire."
+        "La marraine de 1706 vient de Royas, et des Crespin vivent à Royas : le mariage a pu s'y faire.",
+        "L'arbre saintland (Geneanet) date le mariage de Jean et de Gabrielle Crespin du 9 octobre 1703, à Saint-Laurent-du-Pape. Acte à lire."
       ],
       "indices_contre": ["Le mariage n'a pas été vu à Saint-Laurent, dans un survol rapide."],
       "actes_lus": [
@@ -664,13 +678,19 @@
       "question": "Que disent les arbres en ligne sur les Bretouze ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Geneanet compte 232 Bretouze. Quatre arbres en nomment le plus : michelemarieg (31 personnes), saintland (25), ollioules1871 (22), bridget2607 (11). L'arbre pascaline4 suit la lignée de Louis Joseph. Ils n'ont pas encore été lus : Geneanet demande une connexion. Seuls les résumés publics ont été vus, et chaque fait contrôlé dans les registres. Vérifié : Albert Joseph et Alberta Germaine, frère et sœur de Martial. Corrigé : Albert Joseph est né en décembre 1904, pas en 1905. Pas trouvé : le décès de Louis Joseph en 1913, absent des tables de Livron.",
+      "reponse_actuelle": "Cinq arbres Geneanet lus le 30 décembre 2026 : michelemarieg, saintland, ollioules1871, bridget2607 et pascaline4. Ils ont donné trois pistes que les registres confirment. Louis Joseph et Marie Émilie sont morts à Allex, en 1913 et en 1919. Émile a une seconde sœur, Zélie (1890). Jean Pierre (1808) a un frère, Pierre, mort à Étoile en 1860, père de Louis Isidore. Rien d'autre n'entre dans l'arbre sans acte. Avant cette lecture : Albert Joseph et Alberta Germaine, vérifiés ; Albert Joseph est né en 1904, pas en 1905.",
       "candidats": [],
       "indices_pour": [
         "Une Catherine Bretouze mariée à un Crespin (arbre pcoste) : sans doute celle de La Voulte, mariée en 1769 à Jacques Crespin.",
         "Un Eugène Jean Antoine Bretouze est nommé dans un arbre sur la catastrophe ferroviaire d'Ollioules-Bandol, en 1871 : lien inconnu.",
         "Victoire Bretouze, née en 1857, épouse Jean Louis Milot ou Millot en 1890 : lien inconnu.",
-        "Alfred Gabriel Bretouze (1913-1998), né et mort en Ardèche, époux de Léonie Perrine Magnin en 1938 (arbre veronikita07) : lien inconnu."
+        "Alfred Gabriel Bretouze (1913-1998), né et mort en Ardèche, époux de Léonie Perrine Magnin en 1938 (arbre veronikita07) : lien inconnu.",
+        "Mathieu serait né à La Voulte le 21 mai 1732, sous le prénom de Mathieu Augustin (arbre saintland). Cela irait avec ses 62 ans de 1794. Baptême à lire.",
+        "Jean Bretouze et Gabrielle Crespin se seraient mariés à Saint-Laurent-du-Pape le 9 octobre 1703 (arbre saintland).",
+        "Eugène Jean Antoine, né à La Voulte le 25 octobre 1843, soldat au 89e de ligne, meurt le 5 février 1871 dans la catastrophe ferroviaire de Bandol (arbre ollioules1871, qui cite les actes). Les arbres le font descendre de Jean Annet, frère de Mathieu, par Jean Marie (1772) et Jean Baptiste (1805-1851), époux de Louise Bravais. Actes non lus.",
+        "Autres enfants de Pierre et de Marie Baux (arbre bridget2607) : Jean Pierre Aimé, né en 1848, marié en 1877 à Célestine Fournier. Louis Isidore aurait une fille, Philomène Louise (1869), mariée en 1887 à Louis Adrien Gasquet. Actes non lus.",
+        "Casimir et Louise Durand auraient un fils, Adrien Casimir, né à La Voulte en 1878, mort au Teil en 1966 (index Geneanet). Acte non lu.",
+        "Un Émile Bretouze, « bouvier à Brunen, né en 1878 à Livron », aurait reçu le Mérite agricole (index Geneanet) : peut-être Émile, le père de Martial."
       ],
       "indices_contre": [],
       "actes_lus": [
@@ -679,7 +699,15 @@
         "deces-1907-albert-joseph",
         "mariage-1907-dufour-bretouze",
         "deces-1910-adelaide-metifiot",
-        "deces-1912-jean-pierre-auguste"
+        "deces-1912-jean-pierre-auguste",
+        "mariage-1843-bretouze-baux",
+        "naissance-1844-louis-isidore",
+        "deces-1860-pierre-bretouze",
+        "mariage-1866-bretouze-rambaud",
+        "naissance-1890-zelie",
+        "mariage-1910-blache-bretouze",
+        "deces-1913-louis-joseph",
+        "deces-1919-marie-emilie-courbier"
       ],
       "documents_de_la_page": [
         "naissance-1904-albert-joseph",
@@ -687,18 +715,30 @@
         "deces-1907-albert-joseph",
         "mariage-1907-dufour-bretouze",
         "deces-1910-adelaide-metifiot",
-        "deces-1912-jean-pierre-auguste"
+        "deces-1912-jean-pierre-auguste",
+        "mariage-1843-bretouze-baux",
+        "naissance-1844-louis-isidore",
+        "deces-1860-pierre-bretouze",
+        "mariage-1866-bretouze-rambaud",
+        "naissance-1890-zelie",
+        "mariage-1910-blache-bretouze",
+        "deces-1913-louis-joseph",
+        "deces-1919-marie-emilie-courbier"
       ],
       "prochaines_etapes": [
         {
-          "texte": "Lire les listes Bretouze des quatre grands arbres, une fois connecté à Geneanet, et les comparer aux actes de La Voulte.",
-          "lien": "https://www.geneanet.org/nom-de-famille/BRETOUZE"
+          "texte": "La Voulte, 1732 : baptême de Mathieu Augustin, le 21 mai.",
+          "lien": "https://gw.geneanet.org/saintland?lang=fr&n=bretouze&p=mathieu+augustin"
         },
         {
-          "texte": "Chercher le décès de Louis Joseph vers 1913 hors de Livron : Montmeyran, Loriol, Étoile. Voir d'abord la commune donnée par l'arbre.",
-          "lien": "https://gw.geneanet.org/pascaline4"
+          "texte": "Étoile, 1848-1880 : les autres enfants de Pierre et de Marie Baux, et ceux de Louis Isidore."
         },
-        { "texte": "Situer les quartiers de [Dinetard] et de [Miraillet], à Livron." }
+        {
+          "texte": "La Voulte, 1843, et Toulon, 1871 : naissance et décès d'Eugène Jean Antoine.",
+          "lien": "https://gw.geneanet.org/ollioules1871?lang=fr&n=bretouze&p=eugene+jean+antoine"
+        },
+        { "texte": "Le Mérite agricole d'Émile Bretouze : retrouver le dossier et situer « Brunen »." },
+        { "texte": "Situer [Dinetard], [Miraillet] et [la Faure] à Livron, la [Vinouille] à Étoile." }
       ]
     }
   ]

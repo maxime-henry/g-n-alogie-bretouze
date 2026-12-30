@@ -2054,6 +2054,73 @@
       "filiations": []
     },
     {
+      "id": "mariage-1843-bretouze-baux",
+      "type": "mariage",
+      "date": "1843-09-21",
+      "date_affichee": "21 septembre 1843",
+      "lieu": "Ambonil",
+      "titre": "Pierre Bretouze épouse Marie Baux, à Ambonil",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-pierre-d1860" },
+        { "role": "épouse", "personne": "baux-marie" },
+        { "role": "père de l'époux", "personne": "bretouze-pierre-d1836" },
+        { "role": "mère de l'époux", "personne": "bastier-louise" },
+        { "role": "témoin", "personne": "bretouze-jean-d1887" },
+        { "role": "témoin", "personne": "bretouze-jean-pierre-1808" }
+      ],
+      "transcription": "L'an mil huit cent quarante trois et le vingt un du mois d[e] septembre à onze heures du matin, dans la maison Commune, pardev[ant] nous jean pierre Combe maire officier de l'etat civil de la Commun[e] d'ambonil, canton de loriol, département de la drome, Sont comparus le Sieur pierre Bretouze cultivateur dem[eurant] dans la commune de Livron, canton de loriol, agé de vingt-sept a[ns] né en la Commune de livron le seize janvier mil-huit cent seize, maj[eur] fils légitime de pierre Bretouze décédé audit livron le vingt un a[vril] mil-huit cent trente six, et de Louise Bastier ménagère demeurant aud[it] livron ici présente & consentante, et Marie Baux agée de vingt sept [ans] manouvrière domiciliée en la ditte Commune d'ambonil, née audit Am[bonil] le vingt deux septembre mil huit cent dix [sept], majeure, fille légiti[me] de Sieur antoine Baux décédé audit ambonil le quatre octobre mil [huit] cent vingt, et de marie Blachier, ménagère épouse en secondes no[ces] de pierre Bérouste, tous les deux ici présens & consentans ; lesquels nous ont requis de procéder à la célébration du mariage projetté entr'eux et dont les publications ont été faites devant la principale porte de notre maison Commune & de celle dud. Livron les mêmes jours de dimanche trois & dix du présent mois, aux heures accoutumées, aucune opposition audit mariage ne nous ayant été signifiée faisant droit à leur réquisition après avoir donné lecture de toutes les pièces ci dessus mentionnées & du chapitre six du titre du Code civil intitulé du mariage, avons demandé au futur époux & à la future épouse, s'ils veulent se prendre pour mari et pour femme, chacun d'eux ayant répondu séparément & affirmativement déclarons au nom de la loi, que pierre Bretouze et marie Baux sont unis par le mariage, de quoi avons dressé acte en présence des sieurs Jean Bretouze agé de vingt sept ans, cultivateur demeurant audit livron frère de l'époux, Josephe Broutet âgé de trente trois ans cultivateur demeurant audit livron, Jean pierre Bretouze agé de trente sept ans aussi Cultivateur, audit livron, frère de l'époux et pierre [Serpeille] agé de quarante six ans, aussi Cultivateur demeurant à ambonil. et ont lesdits pierre Bretouze époux, Jean Bretouze & Bérouste signé avec nous le présent acte après qu'il en a été donné lecture, non la mère de l'époux ni la mère de l'épouse, ni les sieurs Broutet, Jean pierre Bretouze et [Serpeille] qui se sont ainsi que l'épouse déclarés illétrés. approuvant les deux renvois.\nSigné : Pierre Bérouste, Jean Bretouzes, bretouze pierre, Combe maire\nEn marge : 2°. Bretouze pierre et Baux marie",
+      "francais": "Pierre, 27 ans, fils de Pierre Bretouze et de Louise Bastier, épouse Marie Baux, ouvrière à Ambonil. L'acte le dit né à Livron le 16 janvier 1816 : c'est le jour de naissance des jumeaux que les registres disent morts le lendemain. Ses deux frères sont témoins : Jean, 27 ans lui aussi, et Jean Pierre. Pierre et Jean signent ; Jean Pierre et leur mère ne savent pas écrire.",
+      "interet": "Deux frères du même âge, Pierre et Jean, portent les prénoms et l'âge des jumeaux de 1816.",
+      "doutes": [
+        "Le bord droit de la page de gauche est caché dans la reliure : les fins de mots sont entre crochets.",
+        "Marie est dite âgée de 27 ans, mais née en 1817 elle en aurait 25 ou 26.",
+        "Le nom du quatrième témoin, [Serpeille], est de lecture incertaine."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "ambonil-1836-1896",
+          "image": 56,
+          "page": "gauche",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/plq8x2t5f6jk/22dd18e7-1b10-4bf7-b874-c0d3e0cc1da2"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1843-bretouze-baux",
+      "filiations": ["bretouze-jean-d1887", "bretouze-pierre-d1860"]
+    },
+    {
+      "id": "naissance-1844-louis-isidore",
+      "type": "naissance",
+      "date": "1844-07-25",
+      "date_affichee": "25 juillet 1844",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Louis Isidore Bretouze, dans la plaine de Livron",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-louis-isidore-1844" },
+        { "role": "père", "personne": "bretouze-pierre-d1860" },
+        { "role": "mère", "personne": "baux-marie" }
+      ],
+      "transcription": "L'an mil huit cent quarante quatre et le vingt cinq du mois de Juillet à dix heures du matin, dans la maison Commune, pardevant nous jean antoine Agrel ainé, maire officier de l'etat civil de la Commune de livron canton de loriol département de la drome, est comparu le sieur pierre Bretouze âgé de vingt huit ans cultivateur domicilié en la plaine de livron quartier de [la faure], lequel nous a présenté un enfant du sexe masculin, né aujourd'hui, à une heure du matin, en sondit domicile, de lui déclarant et de Marie Beaux âgée aussi de vingt huit ans, son épouse, et auquel il a déclaré vouloir donner les prénoms de Louis Isidore, lesdites présentation et déclaration faites, en présence des sieurs Jean Louis Albert âgé de cinquante quatre ans, garde champêtre, et de joseph Girard âgé de vingt sept ans concierge de l'hôtel de ville, demeurans audit livron, lesquels ont signé avec le père & nous le présent acte de naissance après qu'il en a été donné lecture.\nSigné : Bretouze, Albert, Girard, Agrel ainé maire\nEn marge : 65. Brétouze Louis Isidore fils de pierre et de marie Beaux",
+      "francais": "Pierre, 28 ans, vient déclarer le jour même son premier fils connu, né à une heure du matin. Il signe.",
+      "interet": "Un neveu de Jean Pierre, donc un cousin germain de Louis Joseph.",
+      "doutes": ["Le quartier, [la Faure], est de lecture incertaine et reste à situer."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1843-1852",
+          "image": 84,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/e51d8546-5a5d-43a6-9cb0-350e227f5401"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1844-louis-isidore",
+      "filiations": ["bretouze-louis-isidore-1844"]
+    },
+    {
       "id": "deces-1849-marguerite-arthaud",
       "type": "décès",
       "date": "1849-04-26",
@@ -2213,6 +2280,73 @@
       "scans": [],
       "document_de_la_page": "deces-1859-marie-metifiot",
       "filiations": []
+    },
+    {
+      "id": "deces-1860-pierre-bretouze",
+      "type": "deces",
+      "date": "1860-08-19",
+      "date_affichee": "19 août 1860",
+      "lieu": "Étoile-sur-Rhône",
+      "titre": "Mort de Pierre Bretouze, granger à Étoile",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-pierre-d1860" },
+        { "role": "épouse", "personne": "baux-marie" },
+        { "role": "déclarant", "personne": "bretouze-louis-1817" }
+      ],
+      "transcription": "L'an mil huit cent soixante, le vingt août à sept heures du matin pardevant nous Victor Souchier, adjoint, remplissant par délégation de Mr le Maire les fonctions d'officier de l'état civil de la Commune d'Etoile, Canton de Valence département de la Drôme, ont comparu Bretouze Louis, âgé de âgé de quarante-trois ans, cultivateur, domicilié sur la Commune de Livron, frère du défunt, et Dezos Michel, âgé de quarante-huit ans voisin, domicilié à [Beauches], commune de Etoile, lesquels nous ont déclaré que hier à six heures du soir, Bretouze Pierre, âgé de quarante trois ans granger [salet] demeurant au domaine de la [Vinouille], en cette Commune, né à Livron, époux de Marie Beau, est décédé dans son habitation. Assuré du décès, nous avons dressé cet acte que l'un des déclarants a signé avec nous, non l'autre qui est illétré, après lecture faite.\nSigné : Bretouze, l'adjoint Vr Souchier\nEn marge : N° 45. Bretouze pierre époux de Marie Beau, 43 ans (19 août)",
+      "francais": "Pierre meurt à six heures du soir, à environ 44 ans, dans le domaine où il est granger, c'est-à-dire fermier. Son frère Louis, cultivateur à Livron, déclare le décès et signe.",
+      "interet": "Les Bretouze passent à Étoile, au nord de Livron. Pierre laisse Marie avec des enfants encore jeunes.",
+      "doutes": [
+        "Le nom du domaine, [Vinouille], celui du hameau du voisin, [Beauches], et le mot [salet] sont de lecture incertaine.",
+        "L'acte dit 43 ans ; né en janvier 1816, il en a 44."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "etoile-1849-1860",
+          "image": 729,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/a054063e-a32b-44ec-bb55-3d81da1453c2"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "deces-1860-pierre-bretouze",
+      "filiations": ["bretouze-louis-1817"]
+    },
+    {
+      "id": "mariage-1866-bretouze-rambaud",
+      "type": "mariage",
+      "date": "1866-01-29",
+      "date_affichee": "29 janvier 1866",
+      "lieu": "Étoile-sur-Rhône",
+      "titre": "Louis Isidore Bretouze épouse Louise Rambaud, à Étoile",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-louis-isidore-1844" },
+        { "role": "épouse", "personne": "rambaud-louise-1845" },
+        { "role": "père de l'époux", "personne": "bretouze-pierre-d1860" },
+        { "role": "mère de l'époux", "personne": "baux-marie" }
+      ],
+      "transcription": "L'an mil huit cent soixante-six, le vingt-neuf Janvier, à dix heures du matin, pardevant nous Jean pierre Martin, chevalier de la Légion d'honneur, adjoint et officier de l'état civil de la Commune d'Etoile, canton de Valence département de la Drôme, ont comparu publiquement à la mairie Bretouze Louis Isidore, âgé de vingt-un ans, cultivateur, domicilié, avec sa mère sur la Commune d'Etoile, né à Livron le vingt-cinq Juillet mil huit cent quarante-quatre, fils majeur et légitime de feu Pierre Bretouze, décédé à Etoile le neuf août mil huit cent soixante et de Marie Beaux, âgée de cinquante ans, ménagère, consentant au mariage projeté par procuration reçue Me Avignon notaire à Etoile le vingt-six Janvier courant, d'une part ; et Louise Rambaud, sans profession, âgée de vingt ans, domiciliée à Etoile, quartier des Iles, avec ses père et mère, où elle est née le vingt-deux septembre mil huit cent quarante-cinq, je dis quarante-cinq, fille mineure et légitime de Louis Rambaud, âgé de cinquante ans, et de Jeanne Bravais, âgée de quarante-huit ans, fermiers cultivateurs, ici présents et consentants, d'autre part ; lesquels nous ont requis de procéder à la célébration de leur mariage dont les publications ont été faites à Etoile les dimanches quatorze et vingt-un janvier courant sans qu'aucune opposition nous ait été signifiée. Le futur nous a remis son acte de naissance, la procuration mentionnée plus haut. Nous avons donné lecture de ces pièces qui resteront annexées au registre à déposer au greffe, ainsi que de l'acte de naissance de la future, de l'acte de décès du père du futur inscrits sur nos registres. Après avoir aussi donné lecture du chapitre six du titre du mariage au code Napoléon, nous avons demandé aux futurs époux s'ils veulent se prendre pour mari et pour femme. Chacun d'eux ayant répondu séparément et affirmativement, nous avons déclaré, au nom de la loi, que Louis Isidore Bretouze et Louise Rambaud, sont unis par le mariage. Nous avons demandé aux nouveaux époux s'il a été dressé un contrat de mariage ; Ils nous ont répondu qu'il en a été dressé un à la date du treize Janvier courant par Me Avignon notaire à Etoile et ils nous ont remis un certificat qui le constate et qui restera également annexé au registre à déposer au greffe. Nous avons immédiatement dressé cet acte en présence de Rodet Auguste, âgé de trente-huit ans, cordonnier, Rive Martin, âgé de quarante ans, Cordonnier, [Chainas] Paul, âgé de vingt-neuf ans, Cordonnier, Auguste Mathieu, âgé de quarante-six ans, secrétaire, tous quatre domiciliés à Etoile. Lecture faite du présent acte les témoins et les époux [l'ont] signé avec nous, non les père et mère de l'épouse qui sont illétrés. Deux renvois approuvés.\nSigné : Louise Rambaud, Bretouze, F. A. Rodet, Mathieu, [Chainas] Paul, Rive Martin, Martin\nEn marge : N° 3. Bretouze Louis Isidore et Rambaud Louise",
+      "francais": "Louis Isidore, 21 ans, vit à Étoile avec sa mère veuve. Il épouse Louise Rambaud, 20 ans, fille de fermiers du quartier des Îles. Les deux mariés signent. Trois des témoins sont cordonniers.",
+      "interet": "La mère de la mariée est une Bravais, comme la femme d'un cousin de La Voulte dans les arbres en ligne : lien non cherché.",
+      "doutes": [
+        "L'acte dit le père mort le 9 août 1860 ; son acte de décès dit le 19.",
+        "Le nom du témoin [Chainas] est de lecture incertaine."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "etoile-1861-1874",
+          "image": 288,
+          "page": "gauche",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/86gw5xdvjrzn/f3b33964-9360-4f99-a821-abb49a844e44"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1866-bretouze-rambaud",
+      "filiations": ["bretouze-louis-isidore-1844"]
     },
     {
       "id": "mariage-1866-dumont-bretouze",
@@ -2856,6 +2990,39 @@
       "filiations": ["bertrand-eugenie-d1899"]
     },
     {
+      "id": "naissance-1890-zelie",
+      "type": "naissance",
+      "date": "1890-08-11",
+      "date_affichee": "11 août 1890",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Zélie Ida Alberta Bretouze, à Pommier",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-zelie-1890" },
+        { "role": "père", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "mère", "personne": "courbier-emilie-1850" }
+      ],
+      "transcription": "L'an mil huit cent quatre vingt-dix et le douze Août à neuf heures du matin, devant nous Sibourg Etienne-Henri, maire, officier de l'état-civil de la commune de Livron, canton de Loriol (Drôme), a comparu en la mairie : Bretouze Joseph, cultivateur, âgé de trente-quatre ans, domicilié à Livron au quartier de Pommier ; lequel nous a présenté un enfant du sexe féminin, née hier à quatre heures du matin, dans son domicile susdit, de lui déclarant et de son épouse Emilie Courbier, ménagère, âgée de quarante-deux ans, domiciliée avec lui, et auquel enfant il a déclaré vouloir donner les prénoms de Zélie Ida Alberta ; Les dites déclaration et présentation faites en présence des sieurs : Isnard Jean Auguste, secrétaire de la mairie, âgé de cinquante-quatre ans, Archinard Auguste, garde-champêtre, âgé de cinquante-cinq ans, témoins domiciliés au dit Livron, choisis par le comparant, qui ont signé avec lui et nous le présent acte après lecture faite.\nSigné : Bretouze, A. Isnard, Archinard [et la signature du maire]\nEn marge : N° 55. Bretouze Zélie-Ida-Alberta fille de Joseph et de Emilie Courbier, 11 Août. Mariée à Allex le 23 décembre 1910 avec Blache Ferdinand Frédéric. Valence le 14 janvier 1911. Voir fin de la table\nÀ la fin de la table (vue 78) : N° 55 Bretouze Zélie Ida Alberta 11 août. Divorcée de Blache Fernand Frédéric suivant jug[ement] rendu par le tribunal civil de Carpentras (Vaucluse) le 19 février 1946. Transcrit le 20 avril 1946. Valence 20-7-46. N° 55 (suite) Marié[e] à Marseille le 14 février 1963 avec Bougnard Eugène Louis. Valence, le 4-4-63",
+      "francais": "Joseph Bretouze déclare la naissance de sa fille, née la veille à Pommier. Les marges racontent la suite : un mariage à Allex en 1910, un divorce à Carpentras en 1946 et un second mariage à Marseille en 1963, à 72 ans.",
+      "interet": "La petite sœur d'Émile, née douze ans après lui. Son frère est lui aussi né à Pommier.",
+      "doutes": [
+        "L'acte donne 34 ans au père et 42 à la mère ; ils en ont 43 et 40.",
+        "La table décennale écrit « avril » et « Albertine »."
+      ],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1889-1900",
+          "image": 71,
+          "page": "droite",
+          "rang": 3,
+          "lien": "https://archives.ladrome.fr/ark:/24626/094kb75tzdf3/360f3423-aeb2-4187-b00c-b1ba8b073264"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1890-zelie",
+      "filiations": ["bretouze-zelie-1890"]
+    },
+    {
       "id": "naissance-1893-maria-mazard",
       "type": "naissance",
       "date": "1893-07-08",
@@ -3109,6 +3276,37 @@
       "filiations": []
     },
     {
+      "id": "mariage-1910-blache-bretouze",
+      "type": "mariage",
+      "date": "1910-12-23",
+      "date_affichee": "23 décembre 1910",
+      "lieu": "Allex",
+      "titre": "Zélie Bretouze épouse Ferdinand Blache, charron à Allex",
+      "personnes": [
+        { "role": "époux", "personne": "blache-ferdinand-1878" },
+        { "role": "épouse", "personne": "bretouze-zelie-1890" },
+        { "role": "père de l'épouse", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "mère de l'épouse", "personne": "courbier-emilie-1850" }
+      ],
+      "transcription": "Le vingt-trois décembre mil neuf cent dix, à six heures du soir, Pardevant nous Joseph Ronat, adjoint, remplissant en l'absence du maire empêché les fonctions d'Officier de l'Etat civil de la commune d'Allex, département de la Drôme, sont comparus publiquement en cette mairie, pour contracter mariage, le sieur Ferdinand-Frédéric Blache, charron, né à Allex le trois mars mil huit cent soixante-dix-huit, et y domicilié, fils majeur de Ferdinand-Frédéric Blache, charron, domicilié à Allex, et de défunte Pauline Porte, d'une part ; et demoiselle Zélie-Ida-Alberta Bretouze, ouvrière en soie, née à Livron (Drôme) le onze août mil huit cent quatre-vingt-dix, et domiciliée à Allex, fille mineure de Joseph Bretouze, cultivateur, et de Emilie Courbier, ménagère, tous deux domiciliés à Allex, d'autre part ; lesquels agissant le futur comme libre de l'exercice de ses droits, la future avec la présence et le consentement de ses père et mère nous ont requis de procéder à la célébration du mariage projeté entre eux et dont la publication a été faite sans opposition en notre mairie le onze décembre courant, et ils ont à cet effet déposé pour être annexée au présent registre, après avoir été préalablement paraphée, la pièce justificative suivante : l'acte de naissance de la future. Le futur époux nous a justifié de sa libération du service militaire par la production de son livret que nous lui avons rendu. Puis après vérification et lecture par nous faites de la pièce produite et de l'acte de naissance du futur inscrit sur nos registres et dont la date a été ci-dessus mentionnée, les futurs époux nous ont, sur notre interpellation, fait connaître qu'ils n'avaient pas passé de contrat notarié. Faisant droit à la réquisition des comparants, et après leur avoir fait lecture du chapitre VI du titre V du Code civil sur les droits et les devoirs respectifs des époux, nous avons demandé à chacun d'eux séparément s'ils entendaient se prendre pour mari et pour femme, et nous ayant l'un et l'autre répondu affirmativement, nous avons prononcé au nom de la loi que lesdits Ferdinand-Frédéric Blache et Zélie-Ida-Alberta Bretouze sont unis par le mariage. Et aussitôt lesdits époux nous ont déclaré reconnaître et légitimer un enfant du sexe féminin né le vingt-quatre juin mil neuf cent neuf à Romans (Drôme) inscrit à l'Etat civil sous les nom et prénoms de Bretouze Fernande-Hélène, comme fille de Zélie-Alberta Bretouze ainsi que le témoigne l'acte de naissance de l'enfant, dûment paraphé et annexé au présent registre. Nous avons ensuite du tout rédigé le présent acte en présence de Jules Balayn, cordonnier, âgé de quarante-deux ans, Emile Raspail, cultivateur, âgé de vingt-quatre ans, Ernest Lambert, cordonnier, âgé de cinquante-trois ans, Charles Rouchon, instituteur, âgé de cinquante-deux ans, tous quatre domiciliés à Allex et non parents des parties, lequel acte après lecture faite a été signé par nous, ainsi que les époux les père et mère de l'épouse et les témoins.\nSigné : Zelie Bretouze, Blache Ferdinand, Emilie Courbier, Bretouz, J. Balayn, Lambert Ernest, E. Raspail, Ch. Rouchon, Ronat\nEn marge : N° 5. Blache Ferdinand-Frédéric et Bretouze Zélie-Ida-Alberta mariés le 23 décembre. Mariage dissous par jugement de divorce du tribunal de Carpentras le 19-2-1946. Pour mention, le greffier",
+      "francais": "Zélie, 20 ans, ouvrière en soie, épouse le charron du village, 32 ans. Ses parents ont quitté Livron pour Allex ; ils sont là et signent. Les mariés reconnaissent leur fille, née un an et demi plus tôt.",
+      "interet": "Louis Joseph et Marie Émilie vivent à Allex dès 1910 : voilà pourquoi leurs décès manquent à Livron. En 1907, un acte disait que Marie Émilie ne savait pas signer ; ici, « Emilie Courbier » signe.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "allex-1908-1915",
+          "image": 68,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/d48b61rsjpmf/81018605-640c-4791-9a19-0052912d4184"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1910-blache-bretouze",
+      "filiations": ["bretouze-zelie-1890"]
+    },
+    {
       "id": "deces-1912-jean-pierre-auguste",
       "type": "deces",
       "date": "1912-09-27",
@@ -3207,6 +3405,38 @@
       "filiations": ["joseph-elie-arthaud-1882", "maria-rosalie-mazard-1893"]
     },
     {
+      "id": "deces-1913-louis-joseph",
+      "type": "deces",
+      "date": "1913-12-07",
+      "date_affichee": "7 décembre 1913",
+      "lieu": "Allex",
+      "titre": "Mort de Louis Joseph Bretouze, au village d'Allex",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "épouse", "personne": "courbier-emilie-1850" },
+        { "role": "père", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère", "personne": "favet-jeanne-1812" },
+        { "role": "déclarant", "personne": "blache-ferdinand-1878" }
+      ],
+      "transcription": "Le huit décembre mil neuf cent treize, à dix heures du matin, devant Nous Joseph Ronat, maire et officier de l'Etat civil de la commune d'Allex, département de la Drôme, il a été fait la déclaration que Louis Joseph Bretouze, cultivateur, né à Livron (Drôme) le sept décembre mil huit cent quarante-six et domicilié à Allex, époux de Marie Emilie Courbier, ménagère, fils des défunts Jean Pierre Bretouze et Jeanne Favet, sans autres renseignements, est décédé hier à cinq heures et demie du soir, dans sa maison sise en cette commune au Village. Les déclarants ont été Ferdinand Blache, charron, âgé de trente-cinq ans, gendre du défunt et Louis Tabardel, cultivateur, âgé de trente-deux ans, non parent du défunt, tous les deux domiciliés à Allex. De tout ce et après nous être assuré du décès, avons dressé le présent acte, lequel après lecture faite, a été signé par Nous et les témoins comparants.\nSigné : Blache, L. Tabardel, Ronat\nEn marge : N° 28. Bretouze Louis Joseph décédé le 7 décembre",
+      "francais": "Louis Joseph meurt chez lui, au village d'Allex, le soir de ses 67 ans. Son gendre Ferdinand Blache, le charron, déclare le décès.",
+      "interet": "Le grand-père de Martial meurt le jour de son anniversaire. Martial a un an.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "allex-1908-1915",
+          "image": 157,
+          "page": "gauche",
+          "rang": 3,
+          "lien": "https://archives.ladrome.fr/ark:/24626/d48b61rsjpmf/91d56200-b44a-40e1-9c79-22eeeffb151b"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "deces-1913-louis-joseph",
+      "filiations": ["bretouze-louis-joseph-1846"]
+    },
+    {
       "id": "naissance-1916-marie",
       "type": "naissance",
       "date": "1916-05-08",
@@ -3264,6 +3494,36 @@
       "scans": [],
       "document_de_la_page": "deces-1917-jean-pierre-arthaud",
       "filiations": ["joseph-elie-arthaud-1882"]
+    },
+    {
+      "id": "deces-1919-marie-emilie-courbier",
+      "type": "deces",
+      "date": "1919-11-03",
+      "date_affichee": "3 novembre 1919",
+      "lieu": "Allex",
+      "titre": "Mort de Marie Émilie Courbier, à Allex",
+      "personnes": [
+        { "role": "défunte", "personne": "courbier-emilie-1850" },
+        { "role": "époux", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "déclarant", "personne": "blache-ferdinand-1878" }
+      ],
+      "transcription": "Le trois novembre mil neuf cent dix-neuf, trois heures du matin, Marie Emilie Courbier, née à Mirmande (Drôme) le quatre mai mil huit cent cinquante, ménagère, fille des défunts Joseph Courbier et Marie Moulin, veuve de Louis Joseph Bretouze, est décédée en son domicile, quartier de Barnaire. Dressé le trois novembre mil neuf cent dix-neuf, neuf heures du matin, sur la déclaration de Ferdinand Blache, quarante-un ans, charron, gendre de la défunte et de Henri Chassoulier, vingt-sept ans, boulanger, tous deux domiciliés en cette commune qui, lecture faite, ont signé avec nous Louis Ruchon adjoint faisant fonctions de maire et d'Officier de l'Etat civil de la commune d'Allex par suite du décès du maire.\nSigné : Blache, Chassoulier Henri, Ruchon\nEn marge : N° 54. Courbier Marie Emilie décédée le 3 novembre",
+      "francais": "Marie Émilie meurt à trois heures du matin, à 69 ans, au quartier de Barnaire. Son gendre, le charron, et un boulanger déclarent le décès.",
+      "interet": "La grand-mère de Martial est morte quand il avait bientôt sept ans : il a pu la connaître. Une rue Barnaire existe encore à Allex.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "allex-1916-1923",
+          "image": 105,
+          "page": "gauche",
+          "rang": 3,
+          "lien": "https://archives.ladrome.fr/ark:/24626/wj2xmsdbvn0t/870ab96b-38c4-496b-b3f9-dda757f1a7be"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "deces-1919-marie-emilie-courbier",
+      "filiations": ["courbier-emilie-1850"]
     }
   ]
 }

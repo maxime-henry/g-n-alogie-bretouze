@@ -108,8 +108,8 @@
   {
     "annee": 1816,
     "date": "16 et 17 janvier 1816",
-    "titre": "Des jumeaux d’un jour",
-    "texte": "Pierre et Jean naissent et meurent près du hameau des Robins.",
+    "titre": "Des jumeaux dits morts à un jour",
+    "texte": "Pierre et Jean naissent près du hameau des Robins. Deux actes les disent morts le lendemain. Un mariage de 1843 fait pourtant revivre Pierre.",
     "personnes": ["pierre-bretouze-1785", "louise-bastier"],
     "lieu": "livron",
     "document": "deces-1816-jumeaux",
@@ -356,6 +356,71 @@
     "texte": "Il succède à Roger Marty et reste maire jusqu'en 1983, d'après la liste des maires publiée par la commune.",
     "personnes": ["martial-joseph-bretouze-1912"],
     "lieu": "montmeyran",
+    "demeure": true
+  },
+  {
+    "annee": 1843,
+    "date": "21 septembre 1843",
+    "titre": "Pierre épouse Marie Baux",
+    "texte": "Ses frères Jean et Jean Pierre sont témoins.",
+    "personnes": ["pierre-bretouze-d1860", "marie-baux", "jean-bretouze-d1887", "jean-pierre-bretouze-1808"],
+    "lieu": "ambonil",
+    "document": "mariage-1843-bretouze-baux",
+    "preuve": "acte"
+  },
+  {
+    "annee": 1860,
+    "date": "19 août 1860",
+    "titre": "Pierre meurt à Étoile",
+    "texte": "Granger dans un domaine, il a environ 44 ans. Son frère Louis déclare le décès.",
+    "personnes": ["pierre-bretouze-d1860", "marie-baux", "louis-bretouze-1817"],
+    "lieu": "etoile",
+    "document": "deces-1860-pierre-bretouze",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1890,
+    "date": "11 août 1890",
+    "titre": "Zélie naît à Pommier",
+    "texte": "Émile, son frère, a douze ans.",
+    "personnes": ["louis-joseph-bretouze-1846", "marie-emilie-courbier-1850", "zelie-ida-alberta-bretouze-1890"],
+    "lieu": "pommier",
+    "document": "naissance-1890-zelie",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1910,
+    "date": "23 décembre 1910",
+    "titre": "Zélie épouse le charron d'Allex",
+    "texte": "Ses parents habitent maintenant Allex.",
+    "personnes": ["louis-joseph-bretouze-1846", "marie-emilie-courbier-1850", "zelie-ida-alberta-bretouze-1890"],
+    "lieu": "allex",
+    "document": "mariage-1910-blache-bretouze",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1913,
+    "date": "7 décembre 1913",
+    "titre": "Louis Joseph meurt le jour de ses 67 ans",
+    "texte": "Il s'éteint chez lui, au village d'Allex.",
+    "personnes": ["louis-joseph-bretouze-1846", "marie-emilie-courbier-1850"],
+    "lieu": "allex",
+    "document": "deces-1913-louis-joseph",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1919,
+    "date": "3 novembre 1919",
+    "titre": "Marie Émilie meurt à Allex",
+    "texte": "Elle a 69 ans. Martial, son petit-fils, en a six.",
+    "personnes": ["marie-emilie-courbier-1850"],
+    "lieu": "allex",
+    "document": "deces-1919-marie-emilie-courbier",
+    "preuve": "acte",
     "demeure": true
   }
 ]

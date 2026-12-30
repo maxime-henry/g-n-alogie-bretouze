@@ -520,6 +520,62 @@
       "lien": "https://archives.ardeche.fr/ark:/39673/vta2454ee9f858e6d76/daogrp/0/1",
       "periode_affichee": "1873-1882 (table décennale des décès)"
     },
+    "allex-1908-1915": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Allex",
+      "cote": "4 E 4805",
+      "lien": "https://archives.ladrome.fr/ark:/24626/d48b61rsjpmf",
+      "periode_affichee": "1908-1915"
+    },
+    "allex-1916-1923": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Allex",
+      "cote": "4 E 4806",
+      "lien": "https://archives.ladrome.fr/ark:/24626/wj2xmsdbvn0t",
+      "periode_affichee": "1916-1923"
+    },
+    "livron-1889-1900": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "2 Mi 878/R4",
+      "lien": "https://archives.ladrome.fr/ark:/24626/094kb75tzdf3",
+      "periode_affichee": "1889-1900"
+    },
+    "livron-1843-1852": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "5 Mi 66/R15",
+      "lien": "https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v",
+      "periode_affichee": "1843-1852"
+    },
+    "etoile-1861-1874": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Étoile-sur-Rhône",
+      "cote": "2 Mi 852/R2",
+      "lien": "https://archives.ladrome.fr/ark:/24626/86gw5xdvjrzn",
+      "periode_affichee": "1861-1874"
+    },
+    "etoile-1849-1860": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Étoile-sur-Rhône",
+      "cote": "2 Mi 852/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/c728vh39jwnk",
+      "periode_affichee": "1849-1860"
+    },
+    "ambonil-1836-1896": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Ambonil",
+      "cote": "2 Mi 682/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/plq8x2t5f6jk",
+      "periode_affichee": "1836-1896"
+    },
+    "allex-tables-1913-1922": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Allex",
+      "cote": "5 E 458",
+      "lien": "https://archives.ladrome.fr/ark:/24626/dpmjbxwnt432",
+      "periode_affichee": "1913-1922"
+    },
     "la-voulte-tables-mariages-1802-1812": {
       "depot": "Archives départementales de l'Ardèche",
       "commune": "La Voulte-sur-Rhône",

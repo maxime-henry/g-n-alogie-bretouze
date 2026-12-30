@@ -211,5 +211,32 @@
     "texte": "[[personne:jacques-bertrand|Jacques Bertrand]] et [[personne:victoire-plagnas|Victoire]] y vivent en 1842. Le hameau porte le même nom sur les cartes d'aujourd'hui.",
     "familles": ["bretouze"],
     "precision": "Ardèche"
+  },
+  "allex": {
+    "nom": "Allex",
+    "commune": "Allex",
+    "genre": "bourg",
+    "lat": 44.765,
+    "lon": 4.9155,
+    "texte": "[[personne:louis-joseph-bretouze-1846|Louis Joseph]] et [[personne:marie-emilie-courbier-1850|Marie Émilie]] y finissent leur vie, près de leur fille [[personne:zelie-ida-alberta-bretouze-1890|Zélie]]. Leur gendre est le charron du village.",
+    "familles": ["bretouze"]
+  },
+  "ambonil": {
+    "nom": "Ambonil",
+    "commune": "Ambonil",
+    "genre": "bourg",
+    "lat": 44.7948,
+    "lon": 4.9074,
+    "texte": "[[personne:pierre-bretouze-d1860|Pierre Bretouze]] y épouse [[personne:marie-baux|Marie Baux]] en 1843. Cette année-là, la commune ne compte que deux mariages.",
+    "familles": ["bretouze"]
+  },
+  "etoile": {
+    "nom": "Étoile-sur-Rhône",
+    "commune": "Étoile-sur-Rhône",
+    "genre": "bourg",
+    "lat": 44.8373,
+    "lon": 4.8936,
+    "texte": "[[personne:pierre-bretouze-d1860|Pierre Bretouze]] y est granger et y meurt en 1860. Son fils [[personne:louis-isidore-bretouze-1844|Louis Isidore]] s'y marie en 1866.",
+    "familles": ["bretouze"]
   }
 }
