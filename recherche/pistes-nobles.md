@@ -20,6 +20,8 @@ Enquête du 30 décembre 2026, faite sur les actes déjà transcrits et quelques
 | Jean Jacques de Sinard | Maire de Livron, reçoit des déclarations de la famille de 1811 à 1813 | actes de Livron, 1811 à 1813 |
 | Humbert Isaac Cartier La Fauchetière | Adjoint de Livron, reçoit la déclaration de 1808 | naissance de Jean Pierre, 23 avril 1808 |
 
+- Mirmande, 13 septembre 1783 : sépulture de Jean Baptiste [Leo] de Chabrier, écuyer du roi, chevalier de Saint-Louis (5 Mi 67/R3, vue 464). Voisin des Courbier, sur la même page que le baptême de Jean Pierre. Aucun lien connu.
+
 ## Ce que disent les sources en ligne
 
 - La liste des maires de La Voulte ([Geneawiki](https://fr.geneawiki.com/wiki/07349_-_La_Voulte-sur-Rh%C3%B4ne)) donne Jean Jacques Maleval (1799), Gilbert Molière de Saint Alban, avocat (1799-1800), Antoine Grégoire (1800-1811) et Louis Pierre Martial Dupin (1811-1817). Ce sont les noms des témoins et du parrain. Qu'il s'agisse des mêmes hommes, ou de leurs parents, n'est **pas prouvé**.

@@ -66,7 +66,12 @@
       "lieux": ["Mirmande, quartier des Fougères", "Livron-sur-Drôme"],
       "variantes": ["Émilie (1902)"],
       "note": "Couturière en 1876. Elle signe « Emilie Bretouze » en 1902.",
-      "actes": ["mariage-1876-bretouze-courbier", "naissance-1878-emile", "mariage-1902-bretouze-imbert"]
+      "actes": [
+        "naissance-1850-marie-emilie-courbier",
+        "mariage-1876-bretouze-courbier",
+        "naissance-1878-emile",
+        "mariage-1902-bretouze-imbert"
+      ]
     },
     {
       "id": "imbert-louis",
@@ -97,24 +102,33 @@
       "prenom": "Joseph",
       "nom": "Courbier",
       "sexe": "M",
-      "naissance": null,
+      "naissance": "30 juillet 1814, Mirmande",
       "deces": null,
-      "lieux": ["Mirmande, quartier des Fougères"],
+      "lieux": ["Mirmande, au village", "Mirmande, quartier des Fougères"],
       "variantes": [],
-      "note": "Propriétaire, vivant en 1876.",
-      "actes": ["mariage-1876-bretouze-courbier"]
+      "note": "Moulinier en soie en 1834, cultivateur en 1850, propriétaire en 1876. Il signe.",
+      "actes": [
+        "naissance-1814-joseph-courbier",
+        "mariage-1834-courbier-moulin",
+        "naissance-1850-marie-emilie-courbier",
+        "mariage-1876-bretouze-courbier"
+      ]
     },
     {
       "id": "moulin-marie",
       "prenom": "Marie",
       "nom": "Moulin",
       "sexe": "F",
-      "naissance": null,
+      "naissance": "24 août 1813, Saint-Julien-en-Saint-Alban (Ardèche)",
       "deces": null,
-      "lieux": ["Mirmande, quartier des Fougères"],
-      "variantes": [],
-      "note": "Vivante en 1876.",
-      "actes": ["mariage-1876-bretouze-courbier"]
+      "lieux": ["Saint-Julien-en-Saint-Alban", "Mirmande"],
+      "variantes": ["dite Jeanne (1834)"],
+      "note": "Ouvrière en soie en 1834, ménagère en 1850. Ne sait pas signer.",
+      "actes": [
+        "mariage-1834-courbier-moulin",
+        "naissance-1850-marie-emilie-courbier",
+        "mariage-1876-bretouze-courbier"
+      ]
     },
     {
       "id": "bretouze-jean-pierre-1808",
@@ -1410,6 +1424,107 @@
       "variantes": [],
       "note": "Épouse de Jean Bretouze (mort en 1887). Nom de lecture incertaine.",
       "actes": ["deces-1887-jean"]
+    },
+    {
+      "id": "courbier-jean-pierre-1783",
+      "prenom": "Jean Pierre",
+      "nom": "Courbier",
+      "sexe": "M",
+      "naissance": "7 septembre 1783, Mirmande",
+      "deces": null,
+      "lieux": ["Mirmande"],
+      "variantes": ["Pierre (1814, 1834)"],
+      "note": "Cultivateur, journalier en 1814. Vivant en 1834. Ne sait pas signer.",
+      "actes": [
+        "bapteme-1783-jean-pierre-courbier",
+        "mariage-1806-courbier-robin",
+        "naissance-1814-joseph-courbier",
+        "mariage-1834-courbier-moulin"
+      ]
+    },
+    {
+      "id": "robin-marie",
+      "prenom": "Marie",
+      "nom": "Robin",
+      "sexe": "F",
+      "naissance": "1er septembre 1786 ou vers 1783, Livron",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme", "Cliousclat", "Mirmande"],
+      "variantes": [],
+      "note": "Elle signe « mari robin » en 1806 et en 1834.",
+      "actes": ["mariage-1806-courbier-robin", "naissance-1814-joseph-courbier", "mariage-1834-courbier-moulin"]
+    },
+    {
+      "id": "moulin-francois-d1831",
+      "prenom": "François",
+      "nom": "Moulin",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "11 mai 1831, Rompon (Ardèche)",
+      "lieux": ["Saint-Julien-en-Saint-Alban", "Rompon"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1834-courbier-moulin"]
+    },
+    {
+      "id": "pralon-elisabeth-d1825",
+      "prenom": "Élisabeth",
+      "nom": "Pralon",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "9 novembre 1825, Saint-Julien-en-Saint-Alban (Ardèche)",
+      "lieux": ["Saint-Julien-en-Saint-Alban"],
+      "variantes": ["elizabeth (1834)"],
+      "note": null,
+      "actes": ["mariage-1834-courbier-moulin"]
+    },
+    {
+      "id": "courbier-jean",
+      "prenom": "Jean",
+      "nom": "Courbier",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Mirmande"],
+      "variantes": [],
+      "note": "Cultivateur, vivant en 1806.",
+      "actes": ["bapteme-1783-jean-pierre-courbier", "mariage-1806-courbier-robin"]
+    },
+    {
+      "id": "vallet-marie",
+      "prenom": "Marie",
+      "nom": "Vallet",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Mirmande"],
+      "variantes": ["valet (1806)"],
+      "note": "L'acte de 1806 dit que les pères et mères consentent.",
+      "actes": ["bapteme-1783-jean-pierre-courbier", "mariage-1806-courbier-robin"]
+    },
+    {
+      "id": "robin-pierre",
+      "prenom": "Pierre",
+      "nom": "Robin",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Loriol"],
+      "variantes": [],
+      "note": "Serrurier à Loriol en 1806.",
+      "actes": ["mariage-1806-courbier-robin"]
+    },
+    {
+      "id": "morel-louise",
+      "prenom": "Louise",
+      "nom": "Morel",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": [],
+      "variantes": [],
+      "note": "L'acte de naissance de sa fille est délivré par Simond Morel, secrétaire de Livron : parenté inconnue.",
+      "actes": ["mariage-1806-courbier-robin"]
     }
   ]
 }
