@@ -461,6 +461,86 @@
       "actes": ["naissance-1830-rosalie"],
       "documents_de_la_page": [],
       "confirme": false
+    },
+    {
+      "id": "bretouze-jeanne-marie-louise-1838",
+      "enfant": "bretouze-jeanne-marie-louise-1838",
+      "pere": "bretouze-jean-pierre-1808",
+      "mere": "favet-jeanne-1812",
+      "niveau": "prouvé",
+      "actes": ["mariage-1866-dumont-bretouze", "mariage-1875-batarre-bretouze", "deces-1879-marie"],
+      "documents_de_la_page": ["mariage-1866-dumont-bretouze", "mariage-1875-batarre-bretouze", "deces-1879-marie"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-jean-pierre-auguste-1841",
+      "enfant": "bretouze-jean-pierre-auguste-1841",
+      "pere": "bretouze-jean-pierre-1808",
+      "mere": "favet-jeanne-1812",
+      "niveau": "prouvé",
+      "actes": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre"],
+      "documents_de_la_page": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-jeanne-victoire-1843",
+      "enfant": "bretouze-jeanne-victoire-1843",
+      "pere": "bretouze-jean-pierre-1808",
+      "mere": "favet-jeanne-1812",
+      "niveau": "prouvé",
+      "actes": ["mariage-1867-parpaillon-bretouze"],
+      "documents_de_la_page": ["mariage-1867-parpaillon-bretouze"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-nesida-1850",
+      "enfant": "bretouze-nesida-1850",
+      "pere": "bretouze-jean-pierre-1808",
+      "mere": "favet-jeanne-1812",
+      "niveau": "prouvé",
+      "actes": ["mariage-1870-cliot-bretouze"],
+      "documents_de_la_page": ["mariage-1870-cliot-bretouze"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-casimir-1852",
+      "enfant": "bretouze-casimir-1852",
+      "pere": "bretouze-jean-pierre-1808",
+      "mere": "favet-jeanne-1812",
+      "niveau": "prouvé",
+      "actes": ["mariage-1876-bretouze-durand"],
+      "documents_de_la_page": ["mariage-1876-bretouze-durand"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-louis-1817",
+      "enfant": "bretouze-louis-1817",
+      "pere": "bretouze-pierre-d1836",
+      "mere": "bastier-louise",
+      "niveau": "prouvé",
+      "actes": ["deces-1853-louise-bastier"],
+      "documents_de_la_page": ["deces-1853-louise-bastier"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-jean-d1887",
+      "enfant": "bretouze-jean-d1887",
+      "pere": "bretouze-pierre-d1836",
+      "mere": "bastier-louise",
+      "niveau": "prouvé",
+      "actes": ["deces-1887-jean"],
+      "documents_de_la_page": ["deces-1887-jean"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-jean-francois-1836",
+      "enfant": "bretouze-jean-francois-1836",
+      "pere": "bretouze-jean-pommeau-1796",
+      "mere": "brunet-rosalie",
+      "niveau": "prouvé",
+      "actes": ["naissance-1836-jean-francois"],
+      "documents_de_la_page": ["naissance-1836-jean-francois"],
+      "confirme": false
     }
   ],
   "rapprochements": [
@@ -616,9 +696,10 @@
       "contre": [
         "Elle aurait 36 ans au mariage de 1805, et son mari 22.",
         "Louise a des enfants à Livron jusqu'en 1816 : Marie Louise aurait alors 47 ans.",
-        "Une Louise plus jeune a pu être baptisée ailleurs, à Livron ou à Allex, avant 1784."
+        "Une Louise plus jeune a pu être baptisée ailleurs, à Livron ou à Allex, avant 1784.",
+        "À sa mort, le 24 juin 1853, Louise a 75 ans : elle serait née vers 1778. Marie Louise en aurait eu 84."
       ],
-      "actes": ["bapteme-1768-marie-louise-bastier", "mariage-1805-bretouze-bastier"],
+      "actes": ["bapteme-1768-marie-louise-bastier", "mariage-1805-bretouze-bastier", "deces-1853-louise-bastier"],
       "documents_de_la_page": [],
       "confirme": false,
       "consequence": "La date de naissance de Louise reste inconnue."

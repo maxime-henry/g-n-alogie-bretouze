@@ -215,7 +215,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "[[personne:mathieu-bretouze|Mathieu Bretouze]] meurt à Livron le 29 décembre 1803, à 76 ans. Il demeure à Giton. Son fils [[personne:pierre-bretouze-1785|Pierre]] et un voisin, Étienne Chambon, déclarent le décès."
+          "texte": "[[personne:mathieu-bretouze|Mathieu Bretouze]] meurt à Livron le 29 décembre 1803, à 76 ans. Il demeure à Giton. Son fils [[personne:pierre-bretouze-1785|Pierre]] et un voisin, Étienne Chambon, déclarent le décès. Le plan cadastral de 1809 montre la [[lieu:giton|maison Giton]] au bord du Rhône, contre le vieux chemin de halage."
         },
         {
           "type": "piece",
@@ -402,6 +402,210 @@
       ]
     },
     {
+      "id": "fratrie",
+      "titre": "Six frères et sœurs",
+      "date": "1866-1876",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:louis-joseph-bretouze-1846|Louis Joseph]], le grand-père de Martial, n'était pas seul. [[personne:jean-pierre-bretouze-1808|Jean Pierre]] et [[personne:jeanne-favet-1812|Jeanne Favet]] ont au moins six enfants. Les deux derniers, Nésida et Casimir, naissent à Grane, en 1850 et 1852. En 1866, la famille est à [[lieu:pommier|Pommier]], au bord du Rhône, et le père est dit propriétaire. En dix ans, les six se marient."
+        },
+        {
+          "type": "texte",
+          "texte": "L'aînée connue, Jeanne Marie Louise, a 27 ans. Elle épouse un cultivateur de 42 ans."
+        },
+        {
+          "type": "piece",
+          "titre": "Jeanne Marie Louise Bretouze épouse Jean Antoine Dumont",
+          "date": "13 février 1866",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante six et le treize février à dix heures du matin, pardevant nous Léopold Combier, premier adjoint au maire, remplissant en l'absence de ce magistrat les fonctions d'officier de l'état civil de la commune de Livron, canton de Loriol, Drome, ont comparu publiquement à l'hôtel de Ville, Mr Jean Antoine Dumont, agé de quarante deux ans révolus, cultivateur, né à Loriol le deux Janvier mil huit cent vingt quatre, demeurant à Livron, fils de Antoine Dumont, aussi cultivateur, et de Florence [Barret] son épouse, ménagère demeurant ensemble sur la Commune de Livron, au quartier des îles de la Drôme, ici présents et consentants, d'une part, Et Madlle Jeanne Marie Louise Bretouze, sans profession, agée de vingt sept ans révolus, demeurant à Livron où elle est née le onze du mois d'août mil huit cent trente huit, majeure, fille légitime de Pierre Bretouze et de Jeanne Favet, propriétaires demeurant ensemble sur la dite commune de Livron, au quartier de Pommier, ici présents et consentants. Lesquels justifiant de leurs qualités, de leur position civile et des formalités voulues par la loi, par la présentation qu'ils nous font de l'expédition de l'acte de naissance du futur époux, nous ont requis de procéder à la célébration du mariage projeté entre eux, dont les publications ont eu lieu devant la principale porte de notre hotel de Ville les Dimanches vingt huit Janvier dernier et quatre du présent mois à l'heure de midi. Aucune opposition à ce mariage ne nous ayant été notifiée, faisant droit à la réquisition des futurs époux, après avoir donné lecture de l'expédition de l'acte de naissance du futur, du chapitre six du titre cinq du code Napoléon, intitulé des droits [et] des devoirs respectifs des époux, leur avons demandé à l'un et à l'autre s'ils veulent se prendre pour mari et pour femme. Chacun d'eux nous ayant répondu séparément et affirmativement, Déclarons au nom de la loi que Dumont Jean Antoine et Bretouze Jeanne Marie Louise sont unis par le mariage. De tout ce que dessus avons dressé acte en présence de M.M. Jules [Rouy], agé de trente ans, boucher, François Chirouze, agé de trente huit ans, boulanger, [renvoi : Louis Aurenche, âgé de soixante quinze ans, rentier] et Pierre Beilier, agé de quarante neuf ans, secrétaire de la Mairie, témoins demeurant audit Livron, choisis par les comparants, lesquels ont signé avec le père du futur époux et nous après lecture ; les autres parties n'ont pas signé s'étant déclarées illétrées. Renvoi approuvé et la rature de huit mots nuls.",
+            "Signé : Dumont Antoine, L. Aurenche, Beilier, Chirouze, [Rouy], L. Combier",
+            "En marge : N° 9. Dumont Jean Antoine et Bretouze Jeanne Marie Louise, 13 février"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 107, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/f90ea0bd-f2e7-4e2c-af16-12c9ee8d7429"
+        },
+        {
+          "type": "texte",
+          "texte": "Jeanne Victoire épouse un voisin de Pommier, du même âge qu'elle. Louis Parpaillon n'a pas fait son service : au tirage au sort, il a eu un bon numéro."
+        },
+        {
+          "type": "piece",
+          "titre": "Jeanne Victoire Bretouze épouse Louis Parpaillon",
+          "date": "16 novembre 1867",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante sept et le seize novembre, à dix heures du matin, Devant Nous Ferdinand Lamotte, Conseiller municipal, remplissant les fonctions d'officier de l'Etat civil de la Commune de Livron (Drôme), le maire, les adjoints et les Conseillers inscrits avant Nous sur le tableau étant absents ou empêchés, Ont Comparu : Louis Parpaillon, cultivateur, âgé de vingt quatre ans révolus, né à Livron, le vingt quatre Juillet mil huit cent quarante trois, fils majeur de André Parpaillon et marie [Santel], son épouse, tous les trois domiciliés à Pommier Commune de Livron, d'une part ; (Lesdits mariés Parpaillon aussi cultivateurs) Et Demoiselle Jeanne-Victoire Bretouze, sans profession, également agée de vingt quatre ans révolus, née à Livron, le dix février mil huit cent quarante trois, fille majeure de Jean-pierre Bretouze et Jeanne Favet, son épouse, propriétaires, agriculteurs, domiciliés tous trois ensemble au Même Lieu de Pommier Commune de Livron, d'autre part ; Lesquels agissant avec l'autorisation de leurs pères et mères susnommés, qui sont tous ici présents et consentent au mariage dont il va être parlé, et justifiant de leurs qualités, de leurs positions civiles et de l'accomplissement des formalités voulues par la Loi ; le futur ayant d'ailleurs satisfait à la loi du recrutement comme conscrit de Livron, classe de mil huit cent soixante trois, et ayant été libéré du service militaire par son numéro, nous ont requis de procéder à la Célébration du mariage projeté entre eux dont les publications ont été faites devant la porte de notre hôtel de ville les dimanches vingt sept Octobre dernier et trois novembre courant. Aucune opposition à ce mariage ne nous ayant été notifiée, faisant droit à la réquisition des futurs époux, après avoir donné Lecture des publications précitées, des actes de naissance du futur et de la future, inscrits sur nos régistres, et du Chapitre VI, du Titre V du Code napoléon intitulé « des droits et des devoirs respectifs des époux », leur avons demandé à l'un et à l'autre s'ils veulent se prendre pour Mari et pour femme ; chacun d'eux ayant répondu séparément par l'affirmative, Déclarons, au nom de la LOI, que Parpaillon, Louis, et Bretouze, jeanne-Victoire, sont unis par le mariage. Sur notre interpellation, les nouveaux époux nous ont déclaré avoir passé un contrat relativement aux conditions civiles de leur mariage, le vingt six octobre dernier, devant Me Fournier, notaire, à Livron, et nous ont remis un certificat que celui-ci leur a délivré en conséquence, conformément à l'article 1394 du code napoléon. Et sans désemparer nous avons dressé le présent acte dudit mariage qui a été célébré publiquement à l'hôtel de ville de Livron en présence de Joseph Vivier âgé de vingt un ans, cultivateur ; Jean Bretouze âgé de cinquante un ans, cultivateur, oncle de la mariée ; Jean-Aimé Chaix, âgé de cinquante cinq ans agriculteur, et Xavier-Auguste [Fraysse], âgé de cinquante un ans, Secrétaire de la Mairie, les trois derniers domiciliés à Livron, et le premier à Loriol, témoins choisis par les nouveaux époux, lesquels après Lecture du présent acte l'ont signé avec nous seul, les mariés et leurs pères et mères ayant tous déclaré être illettrés.",
+            "Signé : Vivier, Bretouze, Jn Chaix ainé, [Fraysse], Lamotte",
+            "En marge : 36. Parpaillon Louis et Bretouze Jeanne-Victoire, 16 9bre"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 183, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/eab05f0a-c0f0-40b3-b89c-df9388c09647"
+        },
+        {
+          "type": "texte",
+          "texte": "Jean Pierre Auguste épouse Adélaïde Métifiot. Une Bretouze avait déjà épousé un Métifiot en 1811. Un cousin de la mariée, ouvrier mineur, vient de Privas."
+        },
+        {
+          "type": "piece",
+          "titre": "Jean Pierre Auguste Bretouze épouse Adélaïde Métifiot",
+          "date": "10 juillet 1869",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante neuf et le dix juillet, à onze heures du matin Devant nous Ferdinand Lamotte Conseiller municipal, remplissant les fonctions d'officier de l'état Civil de la Commune de Livron, canton de Loriol (Drôme), le maire, les adjoints et les conseillers inscrits avant nous sur le tableau étant absents ou empêchés, Ont comparu : Jean-pierre-auguste Bretouze, cultivateur, âgé de vingt-sept ans révolus, né à Livron, le sept décembre mil huit cent quarante un, fils majeur de jean-pierre Bretouze, cultivateur, et de Jeanne Favet, son épouse, ménagère, tous trois domiciliés ensemble à [Thiolier], commune de Livron, d'une part. Et demoiselle Adélaïde Métifiot, sans profession agée de vingt un ans révolus, née, à Livron, le vingt huit mars mil huit cent quarante huit, fille majeure de Claude-Auguste Métifiot, agriculteur, et de Philippine Boiron, son épouse, sans profession, domiciliés tous trois ensemble sur la commune de Livron, d'autre part. Lesquels, agissant avec l'autorisation de leurs pères et mères qui sont tous ici présents et consentent au mariage dont il va être parlé et justifiant de leurs qualités, de leurs positions civiles et de l'accomplissement des formalités voulues par la Loi nous ont requis de procéder à la célébration du mariage projeté entre eux dont les publications ont été faites devant la porte de notre hôtel de ville les dimanches vingt et vingt-sept juin dernier. Aucune opposition à ce mariage ne nous ayant été notifiée, et jean-pierre-auguste Bretouze étant libéré du service militaire, faisant droit à la réquisition des futurs Epoux, après avoir donné Lecture de leurs actes de naissance, inscrits sur nos registres, des dites publications, et du chapitre VI du titre V du code napoléon intitulé : « des droits et des devoirs respectifs des Epoux », leur avons demandé à l'un et à l'autre s'ils veulent se prendre pour Mari et pour Femme, chacun d'eux ayant répondu séparément par l'affirmative, Déclarons, au nom de la LOI, que Bretouze, jean-pierre-auguste, et Métifiot, adelaïde, sont unis par le mariage. Sur notre interpellation, les nouveaux époux nous ont déclaré avoir passé un contrat relativement aux conditions Civiles de leur mariage, le dix neuf juin dernier, devant Me Fournier, notaire, à Livron, et nous ont remis un certificat que celui-ci leur a délivré en conséquence, conformément à l'article 1394 du Code napoléon. Et sans désemparer, nous avons dressé le présent acte dudit mariage qui a été célébré publiquement à l'hôtel de ville de Livron en présence de Marius Gaillard, agé de vingt un ans, Ménuisier, cousin germain du Futur ; Lucien Archinard, âgé de vingt neuf ans, cultivateur ; henri Métifiot, âgé de vingt un ans, cultivateur, cousin germain de la mariée et Louis Métifiot, âgé de vingt neuf ans, ouvrier mineur, également cousin germain de la mariée ; les trois premiers domiciliés à Livron et le quatrième à Privas, témoins choisis par les nouveaux époux, lesquels après Lecture du présent acte l'ont signé avec la mariée et nous ; non le marié ni les pères et mères des nouveaux Epoux qui, tous les cinq ont déclaré ne savoir signer.",
+            "Signé : Métifiot, Gaillard, Métifiot, Métifio, Archinard Lucien, Lamotte",
+            "En marge : 25. Bretouze jean-pierre-auguste et Métifiot adelaïde, 10 juillet"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 293, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/0d13558a-5b08-42fa-8e05-1c40ad35a54f"
+        },
+        {
+          "type": "texte",
+          "texte": "Nésida épouse Jean Cliot, lui aussi de Pommier. Leur oncle Jean Bretouze signe."
+        },
+        {
+          "type": "piece",
+          "titre": "Nésida Bretouze épouse Jean Cliot",
+          "date": "23 avril 1870",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante dix et le vingt trois avril à onze heures du matin Devant nous Ferdinand Lamotte, Conseiller municipal, remplissant les fonctions d'officier de l'Etat-civil de la Commune de Livron, canton de Loriol (Drôme) ; le maire, les adjoints et les Conseillers inscrits avant nous sur le Tableau étant absents ou empêchés, Ont comparu : Jean Cliot, cultivateur, agé de vingt sept ans révolus, domicilié à Livron où il est né le quatorze Octobre mil huit cent quarante deux, fils majeur d'autre jean Cliot, aussi cultivateur, et de marie-Jeanne [Freydier], son Epouse, ménagère, avec lesquels il demeure audit Livron, quartier de Pommier, d'une part. Et demoiselle Nézida Bretouze, sans profession, agée de vingt ans révolus, née à Grâne le six mars mil huit cent cinquante, fille mineure de Jean-pierre Bretouze, et de Jeanne Favet, cultivateurs, avec lesquels elle est domiciliée sur la dite commune de Livron au domaine de [Theolier] d'autre part. Lesquels comparants agissant avec l'autorisation de leurs pères et mères susnommés qui sont tous ici présents et consentent à l'union dont il va être parlé et justifiant de leurs qualités de leur position civile et de l'accomplissement des formalités voulues par la Loi par la remise qu'ils nous ont faite de l'expédition de l'acte de naissance de la Future et le futur étant d'ailleurs Libéré du service militaire, Nous ont requis de procéder à la Célébration du mariage projeté entre eux dont les publications ont été faites devant la porte de notre hôtel de ville les dimanches dix et dix sept avril courant. Aucune opposition à ce mariage ne nous ayant été notifiée, Faisant droit à la réquisition des futurs Epoux, après avoir donné Lecture des actes sus mentionnés, ensemble de l'acte de naissance du premier comparant, inscrit sur nos registres et du chapitre VI, du titre V du code napoléon intitulé « des droits et des devoirs respectifs des Epoux », avons demandé aux dits futurs s'ils veulent se prendre pour mari et pour Femme ; Chacun d'eux ayant répondu séparément par l'affirmative, Déclarons, au nom de la LOI, que Cliot, jean, et Bretouze, Nézida, sont unis par le mariage. Sur notre interpellation les nouveaux Epoux nous ont déclaré avoir passé un contrat relativement aux conditions civiles de leur mariage le neuf avril courant [renvoi : devant maître Fournier, notaire, à Livron], et nous ont remis un certificat que celui-ci leur a délivré en conséquence conformément à l'article 1394 du code Napoléon. Et sans désemparer nous avons dressé le présent acte dudit mariage qui a été célébré publiquement à l'hôtel de ville de Livron en présence de henri Métifiot, âgé de vingt-deux ans, cultivateur ; Maurice-Casimir Pain, âgé de cinquante un ans, cultivateur ; François Gratol, âgé de trente ans, cultivateur et jean Bretouze, âgé de cinquante quatre ans, cultivateur, oncle de la mariée, tous les quatre domiciliés à Livron, témoins choisis par les nouveaux Epoux, lesquels après lecture du présent acte l'ont signé avec le marié et nous, non la mariée, non plus que les pères et mères des nouveaux Epoux qui, tous, ont déclaré ne savoir signer. Renvoi approuvé.",
+            "Signé : Cliot, Métifiot, Maurice pain, Gratol françois, Bretouze, Maria a [Chois], Celestine Metiffiot, Charllotte Pain, Bretouze Marie, Lamotte",
+            "En marge : 15. Cliot jean et Bretouze nezida, 23 avril"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 358, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/866c260c-dda5-4fbb-88d0-aef9dd298a19"
+        },
+        {
+          "type": "texte",
+          "texte": "Marie, qui est l'aînée Jeanne Marie Louise, a perdu son mari en octobre 1874. Elle est revenue chez ses parents. À 37 ans, elle se remarie."
+        },
+        {
+          "type": "piece",
+          "titre": "Marie Bretouze, veuve, épouse Antoine Batarre",
+          "date": "4 décembre 1875",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante quinze, et le quatre décembre a quatre heures du soir Devant nous Lamotte Ferdinand Conseiller municipal, remplissant les fonctions d'officier de l'Etat-civil de la commune de Livron, canton de Loriol, Drome Le Maire les adjoints, et les Conseillers inscrits avant nous sur le tableau étant absents ou empêchés. Ont comparu Antoine Batarre cultivateur domicilié a Livron agé de trente-quatre ans révolus, né a Livron le vingt trois juin mil huit cent quarante un fils majeur et légitime de Pierre Batarre décédé audit lieu le seize mars mil huit cent soixante onze et de Elisabeth Claissac ménagère avec laquelle il est domicilié au même lieu au quartier de Belle-vue d'une part. Et Dame Marie Bretouze, ménagère, sans profession agée de trente sept ans revolus née à Livron le onze août mil huit cent trente huit fille majeure et légitime de Jean Pierre Bretouze propriétaire, cultivateur, et de Jeanne Favet, ménagère avec lesquels elle demeure sur la commune de Livron, au quartier de Pommier, veuve de Jacques Dumond décédé à Livron le quinze octobre mil huit cent soixante quatorze d'autre part. Lesquels agissant, savoir ; le premier comparant avec l'autorisation de sa mère, et la dame Bretouze, avec celle de ses père et mère qui sont tous les trois ici présents, et qui consentent à l'union dont il va être parlé ; justifiant de leurs qualités de leur position civile, et de l'accomplissement des formalités voulues par la loi ; Nous ont requis de procéder à la célébration du mariage projeté entre eux, dont les publications ont été faites devant la principale porte de notre hotel-de-Ville les dimanches vingt un et vingt huit novembre dernier à midi. Aucune opposition audit mariage ne nous ayant été notifiée faisant droit à la requisition des futurs époux après avoir donné lecture de toutes les pièces ci-dessus mentionnées inscrites sur nos registres ensemble du chapitre VI du titre V du code civil intitulé (des droits et des devoirs respectifs des époux) avons demandé a l'un et à l'autre des dits futurs s'ils veulent se prendre pour mari et pour femme chacun d'eux ayant répondu séparément par l'affirmative, déclarons au nom de la loi que Batarre Antoine, et Bretouze Marie sont unis par le mariage. Sur notre interpellation les nouveaux époux nous ont déclaré avoir passé un contrat relativement aux conditions civiles de leur mariage devant Me Bérut notaire à Livron, le seize novembre mil huit cent soixante quinze, et nous ont remis un certificat en date du même jour que celui-ci leur a délivré en conséquence conformément a l'article 1394 du code civil et sans désemparer nous avons dressé le présent acte du dit mariage qui a été célébré publiquement a l'hotel-de-Ville de Livron en présence de Messieurs Gontard Pierre cultivateur agé de cinquante ans, Mandaron Léon cultivateur agé de trente ans, Sauvan Pierre aussi cultivateur agé de quarante un ans, et Crumière Jean Cordonnier agé de trente cinq ans tous les quatre domiciliés à Livron, témoins choisis par les nouveaux époux, lesquels ont signé le présent acte avec nous apres lecture, non les nouveaux époux, les père et mère de l'épouse ni la mère de l'époux pour ne le savoir ainsi qu'ils nous l'ont déclaré.",
+            "Signé : Sauvan Pierre, Gontard pierre, Mandaron, Crumière, Lamotte",
+            "En marge : 48. Batarre Antoine et Bretouze Marie, 4 Xbre"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 713, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/4f204354-cf19-498e-a206-7236131b56aa"
+        },
+        {
+          "type": "texte",
+          "texte": "Casimir a échappé au service militaire parce qu'un frère était déjà soldat. Louis Joseph est son témoin, et signe. Trois mois plus tard, il se marie à son tour, à [[recit:bretouze/mirmande|Mirmande]]."
+        },
+        {
+          "type": "piece",
+          "titre": "Casimir Bretouze épouse Marie Louise Henriette Durand",
+          "date": "19 février 1876",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante seize, et le dix neuf Fevrier à dix heures du matin Devant nous Lamotte Ferdinand Conseiller municipal, remplissant les fonctions d'officier de l'Etat-civil de la commune de Livron, canton de Loriol, (Drôme) le Maire, les Adjoints et les Conseillers inscrits avant nous sur le tableau étant absents ou empêchés. Ont comparu Casimir Bretouze, cultivateur, agé de vingt trois ans révolus, né à Grâne le vingt août mil huit cent cinquante deux, fils majeur et légitime de Jean Pierre Bretouze Cultivateur, et dame Jeanne Favet avec lesquels il est domicilié sur la commune de Livron au quartier de Pommier d'une part. Et demoiselle Marie Louise Henriette Durand sans profession agée de vingt quatre ans révolus, née à St Laurent du Pape (Ardèche) le dix huit octobre mil huit cent cinquante un fille majeure et légitime de Jean Isaac Durand Cultivateur et de Marie [Bruesse] menagère avec lesquels elle demeure sur la commune de Livron au quartier de la Massette d'autre part. Lesquels agissant tous les deux avec le consentement, et l'autorisation de leurs pères et mères qui sont tous les quatre ici présents, et qui consentent à l'union dont il va être parlé justifiant de leurs qualités de leur position civile, et de l'accomplissement des formalités voulues par la loi, par la remise qu'ils nous ont faite de leurs actes de naissance respectifs, le futur ayant été dispensé du service militaire ayant un frère sous les drapeaux, Nous ont requis de procéder à la célébration du mariage projeté entre eux, dont les publications ont été faites devant la principale porte de notre hotel de Ville les dimanches trente Janvier dernier et six fevrier courant à midi. Aucune opposition audit mariage ne nous ayant été notifiée faisant droits à la requisition des futurs époux après avoir donné lecture des actes de naissance des futurs ci-dessus mentionnés ainsi que du chapitre VI du titre V du code civil intitulé (des droits et devoirs respectifs des époux) avons demandé a l'un et à l'autre des dits futurs s'ils veulent se prendre pour mari et pour femme chacun d'eux ayant répondu séparément par l'affirmative déclarons au nom de la loi que Bretouze Casimir, et Durand Marie Louise Henriette sont unis par le mariage, sur notre interpellation les nouveaux époux nous ont déclaré avoir passé un contrat relativement aux conditions civiles de leur mariage devant Me Bérut notaire à Livron, et nous ont remis un certificat en date du vingt neuf Janvier écoulé que celui-ci leur a délivré en conséquence conformément à l'article 1394 du code civil et sans désemparer nous avons dressé le présent acte du dit mariage qui a été célébré publiquement a l'hotel de ville de Livron, en présence de Messieurs Cliot Jean cultivateur agé de trente deux ans beau-frère de l'épouse Bretouze Louis Joseph cultivateur frère de l'époux, agé de vingt huit ans, et Durand Isaac cultivateur agé de vingt sept ans, beau-frère de l'épouse, tous les trois domiciliés à Livron, et Louis Achard négociant agé de trente cinq ans, domicilié a Lyon, témoins choisis par les nouveaux époux, lesquels ont signé le présent acte avec les époux le père de l'épouse et nous après lecture, non le père, la mère de l'époux et la mère de l'épouse pour ne le savoir ainsi qu'ils nous l'ont déclaré.",
+            "Signé : Louise Durand, Casimir Bretouze, Cliot jean, Durand, Bretouze, Durand, L. Achard, Louise [Palix], Lamotte",
+            "En marge : 4. Bretouze Casimir et Durand Marie-Louise Henriette, 19 fer"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 764, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/147c1764-e4fc-42f0-826c-0429f9e33d45"
+        }
+      ]
+    },
+    {
+      "id": "annee-1879",
+      "titre": "L'année des deux deuils",
+      "date": "1879",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] meurt en février 1879, aux Basses Domazanes. Sa fille Marie meurt dans le même quartier, deux jours avant Noël. Le frère qui déclare sa mort est appelé Joseph : c'est [[personne:louis-joseph-bretouze-1846|Louis Joseph]]. On comprend mieux que l'acte de naissance d'Émile, un an plus tôt, le nomme ainsi."
+        },
+        {
+          "type": "piece",
+          "titre": "Jean Pierre Bretouze meurt aux Basses Domazanes",
+          "date": "15 février 1879",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante dix neuf et le seize fevrier à neuf heures du matin ; Devant nous, Léopold Combier, Maire officier de l'Etat-civil de la commune de Livron, canton de Loriol, (Drôme) ont comparu Sieurs Bretouze Augustin cultivateur, agé de trente sept ans, et Lamotte ferdinand négociant âgé de quarante sept ans tous les deux domiciliés à Livron, le premier fils et le second, non parent ni voisin du défunt ci-après nommé, lesquels nous ont déclaré que Jean Pierre Bretouze, propriétaire cultivateur agé de soixante dix ans, né à Livron, fils de Jean Pierre, et de Louise Bastier, décédés, époux de Jeanne Favet, est décédé hier à sept heures du soir, dans son domicile situé sur la commune de Livron quartier des basses domazanes. Assuré du décès nous avons dressé le présent acte que nous avons signé avec le second comparant apres lecture non le premier qui s'est déclaré illétré.",
+            "Signé : f. Lamotte, L. Combier",
+            "En marge : 17. Bretouze Jean Pierre, Epoux de Jeanne Favet, 15 fevrier"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 172, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/d0d73313-ca7e-4e56-b4cb-e14079fff080"
+        },
+        {
+          "type": "piece",
+          "titre": "Marie Bretouze, épouse Batarre, meurt la même année que son père",
+          "date": "23 décembre 1879",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante dix neuf, et le vingt quatre Décembre à neuf heures du matin ; Devant nous, Léopold Combier, Maire officier de l'Etat-civil de la commune de Livron, canton de Loriol, (Drôme) ont comparu Sieurs Bretouze Joseph propriétaire cultivateur, âgé de trente deux ans, et Lamotte ferdinand négociant agé de quarante huit ans, le premier frère et le second non parent ni voisin de la défunte ci-après nommée lesquels nous ont déclaré que Marie Bretouze ménagère âgée de quarante ans née à Livron fille de feu Jean et de Vivante Jeanne Favet, est décédée dans leur domicile conjugal situé sur la commune de Livron ou elle était domiciliée avec son époux Batarre Antoine, au quartier des Basses Domazanes, hier a deux heures du matin, assuré du décès nous avons dressé le présent acte que nous avons signé avec les comparants après lecture.",
+            "Signé : f. Lamotte, Bretouz, L. Combier",
+            "En marge : 107. Bretouze Marie épouse de Antoine Batarre, 23 Xbre"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 188, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/4cfb4f93-d076-4d2c-a901-0d054fc5db7c"
+        }
+      ]
+    },
+    {
+      "id": "louise",
+      "titre": "La vieille mère et les fils qui signent",
+      "date": "1834-1887",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:louise-bastier|Louise Bastier]] perd sa fille Marie en 1834, puis son mari en 1836. Elle meurt en 1853 chez son gendre, aux [[lieu:petits-robins|Petits Robins]], le hameau où son père était mort en 1787."
+        },
+        {
+          "type": "piece",
+          "titre": "Marie Bretouze meurt à Giton, à 21 ans",
+          "date": "14 mars 1834",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent trente quatre et le quatorze mars à quatre heures du soir, pardevant nous Joseph Numa Bernard maire officier de l'Etat civil de la Commune de Livron, Canton de Loriol, Département de la Drome, ont comparu Pierre Bretouze, cultivateur, et Réné [frost] cordonnier, majeurs, demeurant le premier sur la Commune de Livron, au quartier de Giton et le second à Livron, lesquels nous ont déclaré que Marie Bretouze, âgée de vingt un an, native de Livron, fille du premier déclarant et de Louise Bastier, demeurant avec ses père et mère audit quartier de Giton, est décédée aujourd'hui à une heure de l'après midi dans sa maison d'habitation, assuré du Décès avons dressé le présent acte que nous avons signé après qu'il en a été donné lecture, non les déclarans pour ne savoir le faire.",
+            "Signé : Bernard",
+            "En marge : 17. Bretouze Marie, fille à Pierre et à Louise Bastier"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 109, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/ea4c61ac-3186-4157-a745-258b296f1cbf"
+        },
+        {
+          "type": "piece",
+          "titre": "Louise Bastier meurt aux Petits Robins, chez son gendre",
+          "date": "24 juin 1853",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent cinquante trois et le vingt quatre juin à cinq heures de l'après midi. Pardevant nous Paul Joseph Gabriel Bernard, adjoint délégué, remplissant les fonctions d'officier de l'état civil de la Commune de Livron, Canton de Loriol, département de la Drôme, sont Comparus à la Mairie Les sieurs Louis Bretouze agé de trente six ans, fils de la décédée, cultivateur demeurant sur la Commune de Grâne et Joseph Girard, Facteur de la Poste aux lettres, demeurant à Livron, âgé de trente sept ans, lesquels nous ont déclaré que Louise Bastier, [renvoi : ménagère] agée de soixante quinze ans, veuve de Pierre Bretouze, fille de feus Bastier, dont le prénom n'est point au souvenir des déclarants, non plus que les nom et prénoms de la mère de la dite Louise Bastier, est décédée aujourd'hui à midi, dans le domicile du sieur Joseph [Broutet] son gendre, situé au quartier des Petits Robins, assuré du décès, nous avons dressé le présent acte, que les déclarants ont signé avec nous après qu'il en a été donné lecture. Ce renvoi approuvé.",
+            "Signé : Bretouze, Girard, P. Bernard adjt",
+            "En marge : 36. Bastier Louise, veuve de Pierre Bretouze"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R1, vue 53, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/3v5x1h8zgk6t/e8b49f4f-8574-4f48-8b08-d918fae95190"
+        },
+        {
+          "type": "texte",
+          "texte": "Cet acte fait apparaître un fils, Louis, cultivateur à Grane. Un autre, Jean, est témoin aux mariages de ses nièces. Tous deux signent, alors que leur frère aîné [[personne:jean-pierre-bretouze-1808|Jean Pierre]] ne sait pas écrire. Jean meurt aux Petits Robins, vingt-cinq ans avant la naissance de Martial dans le même hameau. Son âge pose une énigme : il serait né en 1816, l'année où [[document:deces-1816-jumeaux|les jumeaux Pierre et Jean]] sont morts à un jour."
+        },
+        {
+          "type": "piece",
+          "titre": "Jean Bretouze meurt aux Petits Robins",
+          "date": "25 novembre 1887",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent quatre vingt-sept et le vingt six novembre, à neuf heures du matin, devant nous, Mazade Auguste, maire, officier de l'état civil de la commune de Livron, canton de Loriol (Drôme), ont comparu à la mairie : Rousset Joseph-Félix, cultivateur, âgé de quarante-neuf ans, domicilié à Livron, quartier de la Grand grange, et Fallot François, tailleur d'habits, âgé de soixante-six ans, domicilié à Livron, le premier voisin et le second non parent ni voisin du défunt ci-après nommé ; lesquels nous ont déclaré que, Bretouze Jean, cultivateur, âgé de soixante-onze ans, né à Livron, fils de Bretouze Jean Pierre et de Louise Bastier, décédés, époux de [Chafoi] Jeanne, est décédé hier, à cinq heures du soir, dans son domicile situé à Livron, quartier des Petits-Robins. Assuré du décès, nous avons dressé le présent acte, que les comparants ont signé avec nous après lecture faite.",
+            "Signé : Rousset Félix, fallot, A. Mazade",
+            "En marge : N° 92. Bretouze Jean, époux de [Chafoi] Jeanne, 25 9bre"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 676, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/4427fc0d-8ccd-44bd-87db-1dedd2634fa6"
+        }
+      ]
+    },
+    {
       "id": "marie",
       "titre": "Marie, la sœur de Pierre",
       "date": "3 septembre 1811",
@@ -421,6 +625,23 @@
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 204, page de droite",
           "lien": "https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/c9cc9549-e536-4489-8582-52016a478a3e"
+        },
+        {
+          "type": "texte",
+          "texte": "Elle meurt en 1859 chez son fils Pierre, au quartier de l'Évangile. Ses deux fils ne savent plus comment s'appelaient ses parents, et la croient née à Livron."
+        },
+        {
+          "type": "piece",
+          "titre": "Marie Bretouze, épouse Métifiot, meurt à l'Évangile",
+          "date": "16 mars 1859",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent cinquante-neuf et le dix-sept Mars, à onze heures du Matin, par devant nous Jean Denis, Maire, Officier de l'Etat Civil de la Commune de Livron, Canton de Loriol, Département de la Drome, ont Comparu : sieur Pierre Métifiot, âgé de quarante deux ans, Cultivateur, domicilié sur la Commune de Livron, au quartier de l'Evangile et François Métifiot, âgé de trente-neuf ans, aussi Cultivateur, domicilié sur ladite Commune, au quartier de la Lauze, tous les deux fils de la Décédée, lesquels nous ont déclaré que Marie Bretouze, leur Mère, âgée de soixante et seize ans, née à Livron, et de qui ils ignorent les noms et prénoms de ses Père et Mère, Epouse de François Métifiot, est décédée dans ledit Domicile de son fils Pierre, au quartier de l'Evangile, hier à neuf heures du soir, assuré du décès nous avons dressé le présent acte, que nous avons signé après lecture non les Comparants qui se sont déclarés illettrés.",
+            "Signé : Denis cadet",
+            "En marge : N° 14. Marie Bretouze, Epouse de François Métifiot. 16 Mars."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R1, vue 464, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/3v5x1h8zgk6t/998883e5-c8a2-4129-8e77-0d03a31b0678"
         }
       ]
     },
@@ -491,6 +712,23 @@
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R13, vue 595, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/lxw4nhs0r1fd/29756657-a53c-4ef2-8b9f-77096e4b4da1"
+        },
+        {
+          "type": "texte",
+          "texte": "En 1836, un garçon naît encore à Pommeau. C'est la sage-femme qui le déclare."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Jean François Bretouze, à Pommeau",
+          "date": "15 février 1836",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent trente six et le quinze février à quatre heures du soir pardevant nous Joseph Numa Bernard Maire officier de l'état civil de la commune de Livron, Drome, a comparu Julie Carra épouse Chataigneray, âgée de quarante trois ans, demeurant à Livron ou elle est sage femme, laquelle nous a déclaré que que rosalie Brunet épouse de Jean Bretouze, âgé de trente neuf ans, cultivateur, demeurant au domaine de Pommeau commune de Livron s'est accouchée aujourd'hui à Midi en son domicile, d'un enfant du sexe Masculin, qu'elle nous a présenté et auquel elle a déclaré Vouloir donner les prénoms de Jean françois : lesdites présentation et déclaration faites en présence des Sieurs francois Rigaud âgé de trente neuf ans, propriétaire et francois Ruchon, âgé de trente deux ans, Boulanger, témoins choisis par la comparante demeurant à Livron, lesquels ont signé avec nous et la dite sage femme le présent acte de naissance après qu'il en a été donné lecture.",
+            "Signé : Chataignerey, Rigaud, Ruchon, Bernard",
+            "En marge : 11. Bretouze Jean francois, fils à Jean et à rosalie Brunet"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 196, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/c7d3aaaf-27dc-427b-8f09-dca1a2832c9c"
         }
       ]
     },
@@ -549,6 +787,22 @@
             {
               "titre": "La mort de Maria Mazard",
               "texte": "La marge de [[document:naissance-1893-maria-mazard|sa naissance]] dit le 18 février. L'année a été lue 1952, puis 1954 en agrandissant. Le dernier chiffre reste incertain : l'acte de décès de Montoison tranchera."
+            },
+            {
+              "titre": "La naissance de Louise Bastier",
+              "texte": "Une [[document:bapteme-1768-marie-louise-bastier|Marie Louise]] naît en 1768. À sa [[document:deces-1853-louise-bastier|mort en 1853]], Louise a 75 ans, donc née vers 1778. Retenu : vers 1778. Son baptême reste à trouver."
+            },
+            {
+              "titre": "Marie, la sœur de Pierre",
+              "texte": "Née à La Voulte en [[document:bapteme-1786-marie|1786]]. Ses fils la disent née à Livron et âgée de 76 ans, en [[document:deces-1859-marie-metifiot|1859]]. Retenu : La Voulte, 1786."
+            },
+            {
+              "titre": "Le mari mort en 1874",
+              "texte": "Jean Antoine Dumont au [[document:mariage-1866-dumont-bretouze|mariage de 1866]], Jacques Dumond au [[document:mariage-1875-batarre-bretouze|remariage de sa veuve]]. Retenu : Jean Antoine. La date de naissance de la mariée, 11 août 1838, est la même dans les deux actes."
+            },
+            {
+              "titre": "Jean, mort deux fois ?",
+              "texte": "Un Jean, jumeau, meurt à un jour le [[document:deces-1816-jumeaux|17 janvier 1816]]. Un Jean, fils des mêmes parents, meurt en [[document:deces-1887-jean|1887]] à 71 ans, donc né vers 1816. Sans doute un second Jean, né un peu plus tard hors de Livron. Rien ne le prouve encore."
             }
           ]
         }

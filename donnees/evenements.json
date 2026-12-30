@@ -82,6 +82,37 @@
     "demeure": true
   },
   {
+    "annee": 1853,
+    "date": "24 juin 1853",
+    "titre": "Louise Bastier meurt aux Petits Robins",
+    "texte": "Elle avait 75 ans et vivait chez son gendre. Son fils Louis signe l'acte.",
+    "personnes": ["louise-bastier"],
+    "lieu": "petits-robins",
+    "document": "deces-1853-louise-bastier",
+    "preuve": "acte"
+  },
+  {
+    "annee": 1866,
+    "date": "13 février 1866",
+    "titre": "Une première noce à Pommier",
+    "texte": "Jeanne Marie Louise, fille de Jean Pierre et de Jeanne, se marie. Ses parents sont propriétaires à Pommier.",
+    "personnes": ["jean-pierre-bretouze-1808", "jeanne-favet-1812"],
+    "lieu": "pommier",
+    "document": "mariage-1866-dumont-bretouze",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1879,
+    "date": "15 février 1879",
+    "titre": "Jean Pierre meurt aux Basses Domazanes",
+    "texte": "Il avait 70 ans. Sa fille Marie meurt dans le même quartier, dix mois plus tard.",
+    "personnes": ["jean-pierre-bretouze-1808"],
+    "lieu": "livron",
+    "document": "deces-1879-jean-pierre",
+    "preuve": "acte"
+  },
+  {
     "annee": 1880,
     "date": "février 1880",
     "titre": "Pierre et Françoise meurent à huit jours d'écart",

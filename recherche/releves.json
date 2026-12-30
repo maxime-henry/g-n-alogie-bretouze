@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-29",
+  "mis_a_jour": "2026-12-30",
   "mode_d_emploi": "LISEZMOI.md",
   "pages_lues": [
     {
@@ -189,6 +189,78 @@
       "images": "2-5, 14-30",
       "periode": "1823-1832",
       "note": "Lettre B. Naissances : Lucie (1828) et Rosalie (1830). Décès : Jean (1823), Rosalie (1832), Bastier Jean (1832). Aucun Bretouze à la lettre B des mariés. Aucun décès de Louise Bastier ni de Pierre."
+    },
+    {
+      "registre": "livron-tables-1833-1842",
+      "images": "3, 4, 26, 27, 32-35",
+      "periode": "1833-1842 (lettre B)",
+      "note": "Naissances lues en partie. Bretouze : Jean François (15 février 1836), Jeanne Marie Louise (11 août 1838) ; mariage Bretouze-Favet (8 décembre 1836) ; décès de Marie (14 mars 1834) et de Pierre (21 avril 1836). Mariage de Pierre Bastier et Jeanne Cros (22 septembre 1836), non lu."
+    },
+    {
+      "registre": "livron-tables-1843-1852",
+      "images": "3, 4, 25-27, 32-35",
+      "periode": "1843-1852 (lettre B)",
+      "note": "Naissances lues jusqu’au début de 1848. Bretouze : Jeanne Victorine (10 février 1843), Louis Isidore (15 juillet 1844), Louis Joseph (7 décembre 1846). Ni mariage, ni décès. Les parents de Louis Isidore ne sont pas vérifiés."
+    },
+    {
+      "registre": "livron-tables-1853-1862",
+      "images": "3-6, 24, 25, 33-36",
+      "periode": "1853-1862 (lettre B)",
+      "note": "Bretouze : naissance de [Jeanne] Marie (23 janvier 1855, acte non lu), décès de Marie (16 mars 1859). Bastier : décès de Louise (24 juin 1853), mariage de Jean Pierre Bastier et Rosalie Jacquot (décembre 1858)."
+    },
+    {
+      "registre": "livron-tables-1863-1872",
+      "images": "2-5, 24, 25, 33-35",
+      "periode": "1863-1872",
+      "note": "Ni naissance ni décès Bretouze. Mariages : Dumond (1866), Bretouze-Métifiot (1869), Cliot (1870) ; Parpaillon (1867)."
+    },
+    {
+      "registre": "livron-tables-1873-1882",
+      "images": "3-5, 24, 25, 33-35",
+      "periode": "1873-1882",
+      "note": "Naissances Bretouze : Marie Louise (12 août 1876), Clara Anna (8 mars 1877, morte le 29 octobre 1877), Nathalie (29 avril 1877), Émile Joseph (28 mars 1878), Lina Marguerite (1er avril 1880). Mariages : Batarre (1875), Casimir (1876). Décès : Jean Pierre et Marie (1879). Parents non vérifiés, sauf Émile."
+    },
+    {
+      "registre": "livron-tables-1883-1892",
+      "images": "3, 4, 20, 21, 33-36",
+      "periode": "1883-1892",
+      "note": "Naissances : Albert Hippolyte (19 décembre 1887), Zélie Ida Albertine (avril 1890). Décès : Albert (19 juillet 1885), Jean (25 novembre 1887), Nathalie (23 décembre 1889). Actes non lus, sauf Jean."
+    },
+    {
+      "registre": "livron-tables-1893-1902",
+      "images": "3-5, 20, 28-31",
+      "periode": "1893-1902",
+      "note": "Mariage : Émile et Flavie Imbert (1902). Décès : Nézida (17 mai 1895), Louise (18 novembre 1899), actes non lus."
+    },
+    {
+      "registre": "livron-1833-1842",
+      "images": "109, 196",
+      "periode": "1834-1836",
+      "note": "Décès de Marie, naissance de Jean François"
+    },
+    {
+      "registre": "livron-1853-1864",
+      "images": "22, 53, 61, 464",
+      "periode": "1853-1859",
+      "note": "Décès de Louise Bastier et de Marie Bretouze. Curiosité : les Blake, famille anglaise du chemin de fer (vues 22 et 61)"
+    },
+    {
+      "registre": "livron-1865-1876",
+      "images": "107, 183, 293, 358, 359, 713, 764",
+      "periode": "1866-1876",
+      "note": "six mariages des enfants de Jean Pierre et de Jeanne Favet"
+    },
+    {
+      "registre": "livron-1877-1888",
+      "images": "172, 188, 676",
+      "periode": "1879-1887",
+      "note": "Décès de Jean Pierre, de Marie et de Jean"
+    },
+    {
+      "registre": "livron-cadastre-1809-A",
+      "images": "1",
+      "periode": "25 août 1809",
+      "note": "maisons Giton, Gary, Peyrière et Dojol"
     }
   ],
   "mentions": []
