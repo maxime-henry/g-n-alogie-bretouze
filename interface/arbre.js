@@ -179,7 +179,7 @@ function dessine() {
     if (!angles.has(2 * n) && !angles.has(2 * n + 1)) vides += dessineVide(n, g + 1, a0, (a0 + a1) / 2) + dessineVide(n, g + 1, (a0 + a1) / 2, a1);
   }
   fond.innerHTML = `<defs><pattern id="hachures" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6"/></pattern><g id="arcs"></g></defs>`
-    + `<g id="camera"><g class="cercles">${cercles}</g><g class="vides">${vides}</g><g class="cases">${cases}</g><path class="double"/><g class="noms"></g><g class="reperes">${dessineReperes()}</g><g class="grands"></g></g>`;
+    + `<g id="camera"><g class="cercles">${cercles}</g><g class="vides">${vides}</g><g class="cases">${cases}</g><path class="double"/><g class="noms"></g><g class="grands"></g></g>`;
   ecritNoms();
 }
 
@@ -214,21 +214,6 @@ function meilleurNom(p, r, demi, bas) {
     if (!meilleur || note > meilleur.note) meilleur = { note, f, lignes: toutes, avecDate };
   }
   return meilleur;
-}
-
-/** Qui occupe plusieurs cases porte une lettre, la même partout. */
-function reperes() {
-  const lettres = new Map();
-  for (const [, p] of [...famille.cases].sort(([a], [b]) => a - b)) if (!lettres.has(p.id) && famille.casesDe(p.id).length > 1) lettres.set(p.id, lettres.size < 26 ? String.fromCharCode(65 + lettres.size) : String(lettres.size + 1));
-  return lettres;
-}
-function dessineReperes() {
-  const lettres = reperes();
-  return [...famille.cases].filter(([n, p]) => lettres.has(p.id) && generation(n) > 0).map(([n, p]) => {
-    /* Dans le coin du dehors, à droite de la case. */
-    const [a0, a1] = angles.get(n), r = rayon(generation(n) + 1) - 8, [x, y] = polaire(r, Math.max((a0 + a1) / 2, a1 - 9 / r));
-    return `<g data-n="${n}" transform="translate(${fixe(x)} ${fixe(y)})"><circle r="6"/><text y="3">${lettres.get(p.id)}</text></g>`;
-  }).join('');
 }
 
 const encre = n => { const c = cleDe(n); return GRISES.has(c) ? 'sur-clair' : CLAIRES.has(c) ? 'sur-or' : ''; };
@@ -442,8 +427,7 @@ function cles() {
   const { noms: mots } = MODES[mode], n = new Map();
   for (const k of famille.cases.keys()) { const c = cleDe(k); n.set(c, new Set([...n.get(c) ?? [], famille.cases.get(k).id])); }
   return Object.entries(mots()).filter(([c]) => n.has(c)).map(([c, mot]) => `<button data-cle="${c}" aria-pressed="false"><i style="--c:var(--${c})"></i>${ecrit(mot)}<span>${n.get(c).size}</span></button>`).join('')
-    + ([...famille.cases.values()].some(p => p.preuve === 'lien-a-prouver') ? '<p><i class="raye"></i>Lien à prouver</p>' : '')
-    + (reperes().size ? `<button data-cle="reperes" aria-pressed="false"><i class="lettre">A</i>Même lettre, même personne<span>${reperes().size}</span></button>` : '');
+    + ([...famille.cases.values()].some(p => p.preuve === 'lien-a-prouver') ? '<p><i class="raye"></i>Lien à prouver</p>' : '');
 }
 
 /** « Remonter la lignée » : une étape par génération. */
@@ -519,7 +503,7 @@ export const arbre = {
       if (cle) {
         const allume = cle.getAttribute('aria-pressed') !== 'true';
         $$('[data-cle]', section).forEach(b => b.setAttribute('aria-pressed', String(allume && b === cle)));
-        souligne(allume ? [1, ...[...famille.cases.keys()].filter(n => cle.dataset.cle === 'reperes' ? famille.casesDe(famille.cases.get(n).id).length > 1 : cleDe(n) === cle.dataset.cle)] : null);
+        souligne(allume ? [1, ...[...famille.cases.keys()].filter(n => cleDe(n) === cle.dataset.cle)] : null);
       }
       if (zoom && enPoints()) zoom.dataset.zoom === 'tout' ? points.tout() : points.zoome(+zoom.dataset.zoom);
       else if (zoom) zoom.dataset.zoom === 'tout' ? main.cadre(boite, placeLibre(scene()), 14) : main.zoome(+zoom.dataset.zoom);
