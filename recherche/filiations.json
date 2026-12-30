@@ -571,20 +571,20 @@
       "enfant": "courbier-jean-pierre-1783",
       "pere": "courbier-jean",
       "mere": "vallet-marie",
-      "niveau": "probable",
+      "niveau": "prouvé",
       "actes": ["bapteme-1783-jean-pierre-courbier", "mariage-1806-courbier-robin"],
       "documents_de_la_page": ["bapteme-1783-jean-pierre-courbier", "mariage-1806-courbier-robin"],
-      "confirme": false
+      "confirme": true
     },
     {
       "id": "robin-marie",
       "enfant": "robin-marie",
       "pere": "robin-pierre",
       "mere": "morel-louise",
-      "niveau": "probable",
+      "niveau": "prouvé",
       "actes": ["mariage-1806-courbier-robin"],
       "documents_de_la_page": ["mariage-1806-courbier-robin"],
-      "confirme": false
+      "confirme": true
     },
     {
       "id": "bretouze-jean-d1779",
@@ -937,7 +937,7 @@
       "question": "Pierre Courbier (1814, 1834) est-il Jean Pierre, marié en 1806 ?",
       "personne_a": "courbier-joseph",
       "personne_b": "courbier-jean-pierre-1783",
-      "niveau": "probable",
+      "niveau": "prouvé",
       "pour": [
         "Même épouse, Marie Robin, dans la même commune.",
         "Elle signe « mari robin », de la même main, en 1806 et en 1834.",
@@ -946,8 +946,9 @@
       "contre": ["Les actes de 1814 et de 1834 disent Pierre, pas Jean Pierre."],
       "actes": ["mariage-1806-courbier-robin", "naissance-1814-joseph-courbier", "mariage-1834-courbier-moulin"],
       "documents_de_la_page": ["mariage-1806-courbier-robin", "mariage-1834-courbier-moulin"],
-      "confirme": false,
-      "consequence": "Si oui, Joseph Courbier est le petit-fils de Jean Courbier et de Marie Vallet, et de Pierre Robin et Louise Morel. En attente de la confirmation du responsable."
+      "confirme": true,
+      "consequence": "Joseph Courbier est le petit-fils de Jean Courbier et de Marie Vallet, et de Pierre Robin et Louise Morel : lien confirmé par le responsable le 30 décembre 2026.",
+      "confirmation": { "date": "2026-12-30" }
     },
     {
       "id": "jean-berthouze-1701",

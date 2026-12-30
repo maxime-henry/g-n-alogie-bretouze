@@ -31,7 +31,7 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Domaine habité en 1869-1870 | [Thiolier] (1869). [Theolier] (1870) | Ouvert : pas trouvé sur la carte de l'IGN |
 | Naissance de Joseph Courbier | 31 juillet 1814 (`mariage-1834-courbier-moulin`). 30 juillet 1814 (`naissance-1814-joseph-courbier`) | 30 juillet : acte dressé le lendemain. Le 31 est la date de la déclaration |
 | Naissance de Marie Robin | 1er septembre 1786 et 23 ans, « majeure » (`mariage-1806-courbier-robin`) : 23 ans donneraient 1783 | Ouvert : baptême de Livron à lire |
-| Prénom du père de Joseph Courbier | Jean Pierre (1783, 1806). Pierre (1814, 1834) | Probablement le même homme : même épouse, même signature de Marie Robin. Pas confirmé par le responsable |
+| Prénom du père de Joseph Courbier | Jean Pierre (1783, 1806). Pierre (1814, 1834) | Même homme : même épouse, même signature de Marie Robin. Confirmé par le responsable le 30 décembre 2026 |
 | Nom de Marie Vallet | vallet (1783). valet (1806) | Vallet : acte le plus ancien |
 | Naissance d'Albert Joseph Bretouze | 1905 (arbre en ligne pascaline4). 28 décembre 1904 (table décennale). 27 décembre 1904 (`naissance-1904-albert-joseph`) | 27 décembre : l'acte. Le 28 est le jour de la déclaration |
 | Prénom de la sœur d'Émile | Lina (table des naissances, 1880). Léna (`mariage-1907-dufour-bretouze`). Helena (sa signature, même acte) | Léna : acte de son mariage. Son acte de naissance reste à lire |
