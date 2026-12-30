@@ -7,13 +7,13 @@ import { prepareFamilles } from '../interface/donnees.js';
 import { versSosa } from '../interface/famille.js';
 import { noeudsGedcom } from '../interface/gedcom.js';
 import { Presence } from '../interface/presence.js';
-import { PRUDENCE, retire } from '../interface/vivants.js';
+import { PRUDENCE, retire, sansNom } from '../interface/vivants.js';
 
 /* Les champs connus. Un autre nom est sans doute une faute de frappe : la page l'ignorerait sans rien dire. */
 const CHAMPS = {
   site: 'titre description arbre familleDepart sousTitre focus branches prenoms recits motifs',
   familles: 'id titre nom designation teinte racine reunit lignees recit carte regions frise etapes chemin presences',
-  personnes: 'preuve nomAffiche court datesAffichees ecriture texte enfantsConnus fratrie aChercher alias vivant',
+  personnes: 'preuve nomAffiche court datesAffichees ecriture texte enfantsConnus fratrie aChercher alias vivant anonyme',
   documents: 'id genre annee date titre lieu personnes familles image images page fond vignette texte aujourdhui note mots motDepart comparaison epoques legende lien lecture source',
   lieux: 'nom commune genre precision lat lon texte maison familles',
   evenements: 'annee date titre texte personnes familles lieu demeure document extrait preuve',
@@ -103,6 +103,12 @@ export function verifie() {
 
   /* Ce dépôt est public : personne de vivant ne doit y entrer, même caché par la page. */
   for (const id of caches) erreur(arbre, `« ${id} » est peut-être en vie. Ce dépôt est public : retirez cette personne, ou écrivez "vivant": false dans personnes.json si son décès est certain.`);
+
+  /* Une fiche anonyme ne garde que sa place dans l'arbre. */
+  for (const p of [...gens.values()].filter(x => x.anonyme)) {
+    const trop = racines.find(n => n.ref === p.ref).enfants.filter(e => !/^(NAME|SEX|REFN|FAMC|FAMS)$/.test(e.balise)).map(e => e.balise);
+    if (!sansNom(p) || trop.length) erreur(arbre, `« ${p.id} » est anonyme : elle doit s'appeler « Nom caché », sans date, ni lieu, ni autre renseignement.`);
+  }
 
   /* ---------------------------------------------------------------- les fichiers, un par un */
 

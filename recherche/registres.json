@@ -722,6 +722,13 @@
       "cote": "BMS 1704-1730",
       "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/1",
       "periode_affichee": "avril 1704 à décembre 1730 (paroisse catholique de Saint-André-des-Effangeas)"
+    },
+    "livret-famille-1962": {
+      "depot": "Archives de la famille",
+      "commune": "La Baume-Cornillane",
+      "cote": "Livret de famille, page 2",
+      "lien": null,
+      "periode_affichee": "1962"
     }
   }
 }

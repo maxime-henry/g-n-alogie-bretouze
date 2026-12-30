@@ -442,10 +442,15 @@
     "texte": "Fils de Jean Marie, le tailleur, il naît à La Voulte le 7 juillet 1808, à quatre heures du soir. L'acte écrit « Baselle Cesar ».",
     "aChercher": "La suite de sa vie."
   },
-  "gilbert-bretouze-d2025": {
-    "preuve": "arbre-en-ligne",
+  "gilbert-bretouze": {
+    "preuve": "acte",
     "vivant": false,
-    "texte": "Fils de [[personne:martial-joseph-bretouze-1912|Martial]] et de [[personne:marie-arthaud|Marie Arthaud]], il meurt en 2025, d'après le témoignage de la famille.",
-    "aChercher": "Ses dates et lieux de naissance et de décès."
+    "texte": "Fils de [[personne:martial-joseph-bretouze-1912|Martial]] et de [[personne:marie-arthaud|Marie Arthaud]], il naît à Montmeyran le 28 avril 1938. Il se marie à La Baume-Cornillane le [[document:mariage-1962-gilbert|10 mars 1962]], à seize heures, sans contrat. Il meurt le 11 décembre 2024, à 86 ans, d'après un avis de décès paru à Crest. La famille avait d'abord donné 2025.",
+    "aChercher": "Le lieu de son décès."
+  },
+  "epouse-de-gilbert": {
+    "anonyme": true,
+    "preuve": "arbre-en-ligne",
+    "texte": "Épouse de [[personne:gilbert-bretouze|Gilbert]]. Son nom n'est pas montré."
   }
 }

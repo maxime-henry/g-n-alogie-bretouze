@@ -12,19 +12,19 @@
       "lieux": ["Livron-sur-Drôme, quartier des Petits Robins"],
       "variantes": [],
       "note": null,
-      "actes": ["naissance-1912-martial"]
+      "actes": ["naissance-1912-martial", "mariage-1962-gilbert"]
     },
     {
-      "id": "bretouze-gilbert-d2025",
-      "prenom": "Gilbert",
+      "id": "bretouze-gilbert-1938",
+      "prenom": "Gilbert Martial",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": null,
-      "deces": "2025 (témoignage de la famille)",
-      "lieux": [],
+      "naissance": "28 avril 1938, Montmeyran",
+      "deces": "11 décembre 2024 (avis de décès). 2025 (témoignage de la famille)",
+      "lieux": ["Montmeyran", "La Baume-Cornillane"],
       "variantes": [],
-      "note": "Fils de Martial et de Marie Arthaud, d'après le témoignage du responsable, le 30 décembre 2026. Aucun acte lu.",
-      "actes": []
+      "note": "Fils de Martial et de Marie Arthaud, d'après le responsable et le livret de famille. Un [avis de décès](https://www.simplifia.fr/avis-de-deces/gilbert-bretouze-crest) paru à Crest annonce la mort d'un Gilbert Bretouze le 11 décembre 2024, à 86 ans : c'est l'âge qu'il avait ce jour-là. Lieu du décès inconnu.",
+      "actes": ["mariage-1962-gilbert"]
     },
     {
       "id": "bretouze-emile-1878",
@@ -925,7 +925,7 @@
       "lieux": ["La Rivière, Gigors-et-Lozeron", "Marsanne"],
       "variantes": [],
       "note": "Marie Marcelle naît à la Rivière, hameau de Gigors, le 8 mai 1916, pendant que son père est mobilisé. Elle épouse Martial à Montoison en 1936 et meurt à Marsanne le 4 juin 2019, à 103 ans (fichier des décès de l'Insee).",
-      "actes": ["naissance-1916-marie"]
+      "actes": ["naissance-1916-marie", "mariage-1962-gilbert"]
     },
     {
       "id": "joseph-elie-arthaud-1882",

@@ -4,6 +4,12 @@
 /** Sans date de décès, une personne est tenue pour vivante pendant tout ce temps, en années. */
 export const PRUDENCE = 110;
 
+/** Le seul nom que peut porter une fiche anonyme. */
+export const NOM_CACHE = 'Nom caché';
+
+/** Une place dans l'arbre, sans nom, sans date et sans lieu : `anonyme: true` dans personnes.json. */
+export const sansNom = p => p.anonyme === true && p.nomComplet === NOM_CACHE && !p.naissance && !p.deces;
+
 /** Année de naissance de chacun : écrite, ou estimée d'après ses proches. */
 function naissances(personnes) {
   const annees = new Map();
@@ -31,11 +37,13 @@ function naissances(personnes) {
 /**
  * Les personnes à ne pas montrer.
  * `vivant: true` ou `vivant: false`, écrit dans personnes.json, l'emporte toujours.
+ * Une fiche anonyme se montre : elle ne dit rien de la personne.
  * Sinon : ni décès connu, ni naissance assez ancienne. Dans le doute, la personne est cachée.
  */
 export function vivants(personnes, annee = new Date().getFullYear()) {
   const annees = naissances(personnes);
   return [...personnes.values()].filter(p => {
+    if (sansNom(p)) return false;
     if (typeof p.vivant === 'boolean') return p.vivant;
     if (p.deces) return false;
     return !(annees.get(p.id) < annee - PRUDENCE);
