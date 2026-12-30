@@ -99,13 +99,13 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Jean Pierre Courbier | 7 septembre 1783, Mirmande |  | probable | [1783](https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q/2cdb41c8-b702-426a-a6f5-54b1e1298725), [1806](https://archives.ladrome.fr/ark:/24626/hm2d3s5x6lrq/ed87a3bd-8eb6-404d-8ac2-b255b6fa1cd2) |
+| Jean Pierre Courbier | 7 septembre 1783, Mirmande |  | prouvé | [1783](https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q/2cdb41c8-b702-426a-a6f5-54b1e1298725), [1806](https://archives.ladrome.fr/ark:/24626/hm2d3s5x6lrq/ed87a3bd-8eb6-404d-8ac2-b255b6fa1cd2) |
 
 ### Pierre Robin et Louise Morel
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Marie Robin | 1er septembre 1786 ou vers 1783, Livron |  | probable | [1806](https://archives.ladrome.fr/ark:/24626/hm2d3s5x6lrq/ed87a3bd-8eb6-404d-8ac2-b255b6fa1cd2) |
+| Marie Robin | 1er septembre 1786 ou vers 1783, Livron |  | prouvé | [1806](https://archives.ladrome.fr/ark:/24626/hm2d3s5x6lrq/ed87a3bd-8eb6-404d-8ac2-b255b6fa1cd2) |
 
 ### Jacob Chauvet et Marguerite Bastier
 
@@ -314,14 +314,6 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Aucun acte lu ne dit sa naissance.
 - Pierre, sans doute le frère de Mathieu, est mort à Livron en 1821. Confirmation du responsable à obtenir.
 
-**Pierre Courbier (1814, 1834) est-il Jean Pierre, marié en 1806 ?** (probable)
-
-- Pour : Même épouse, Marie Robin, dans la même commune.
-- Pour : Elle signe « mari robin », de la même main, en 1806 et en 1834.
-- Pour : La table des mariages d'an XI à 1812 n'a qu'un couple Courbier et Robin.
-- Contre : Les actes de 1814 et de 1834 disent Pierre, pas Jean Pierre.
-- Si oui, Joseph Courbier est le petit-fils de Jean Courbier et de Marie Vallet, et de Pierre Robin et Louise Morel. En attente de la confirmation du responsable.
-
 **Jean Berthouze, marié en 1701, est-il le mari de Gabrielle Crespin ?** (probable)
 
 - Pour : Même prénom, même nom rare, même paroisse, même métier de travailleur de terre.
@@ -375,6 +367,14 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Pour : Sa fille Marguerite, au mariage de 1789, le dit mort.
 - Contre : L'acte de 1787 ne nomme pas sa femme.
 - Le père de Louise est mort le 28 avril 1787.
+
+**Pierre Courbier (1814, 1834) est-il Jean Pierre, marié en 1806 ?** (prouvé, confirmé le 30 décembre 2026)
+
+- Pour : Même épouse, Marie Robin, dans la même commune.
+- Pour : Elle signe « mari robin », de la même main, en 1806 et en 1834.
+- Pour : La table des mariages d'an XI à 1812 n'a qu'un couple Courbier et Robin.
+- Contre : Les actes de 1814 et de 1834 disent Pierre, pas Jean Pierre.
+- Joseph Courbier est le petit-fils de Jean Courbier et de Marie Vallet, et de Pierre Robin et Louise Morel : lien confirmé par le responsable le 30 décembre 2026.
 
 **Eugénie Bertrand (1875, 1889) est-elle Rose Virginie, mariée à Louis Imbert en 1873 ?** (prouvé, confirmé le 30 décembre 2026)
 
@@ -623,7 +623,7 @@ Nésida y naît en 1850, Casimir en 1852, et leur oncle Louis y est cultivateur 
 
 Ouverte. Priorité moyenne.
 
-Marie Émilie Courbier est remontée jusqu'à Pierre Courbier et Marie Robin. Au-dessus, Jean Courbier et Marie Vallet, de Mirmande, et Pierre Robin, serrurier à Loriol, et Louise Morel sont probables. Sa mère Marie Moulin vient de Saint-Julien-en-Saint-Alban, en Ardèche.
+Marie Émilie Courbier est remontée jusqu'à Jean Courbier et Marie Vallet, de Mirmande, et à Pierre Robin, serrurier à Loriol, et Louise Morel (confirmé par le responsable le 30 décembre 2026). Sa mère Marie Moulin vient de Saint-Julien-en-Saint-Alban, en Ardèche.
 
 - Pour : Pierre Courbier, parrain en 1783, est peut-être le grand-père ou un oncle.
 - Pour : Antoine Mathieu Courbier, Jean Jacques Courbier et Jean François Courbier ont aussi des enfants à Mirmande vers 1781-1814 : parenté inconnue.
