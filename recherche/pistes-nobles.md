@@ -57,6 +57,7 @@ Aux registres catholiques de La Baume, « Noble » Pierre de Bouilliane épouse 
 - Le grand-père, Noble [ysüe] de Bouilliane, et l'attache à Quint ne sont pas établis.
 
 - Récit « Les titres perdus » (`donnees/recits/titres.json`), 31 décembre 2026. Ajouts des deux sources : noblesse reconnue en 1606, 1619, 1639, 1666 ; maintien provisoire 1780-1783 ; pas de jugement final connu ([association](https://www.asso-richaud-bouillanne.fr/chronologie.php), [aoustois](https://histoire-patrimoine-aoustois.fr/?p=8375)).
+- Arbres en ligne (31 décembre 2026) : aucun couple [Josué ou Isaac] de Bouillane et Eve Allouon trouvé. [L'arbre de Bernard Audra](https://gw.geneanet.org/abgalaxie?lang=fr&m=N&v=de+BOUILLANNE) a un Isaac marié à Marguerite Bouvier (fille mariée en 1706), sans lien montré avec le nôtre. Non lues : bodin.leoncel.free.fr et liroquois.org (inaccessibles), l'article de guyboulianne.com (échec), la « Descendance de François de Bouillanne » sur Scribd.
 - Suite : piste `bouillanne-de-quint`.
 
 ## Ce qui n'est pas retenu
