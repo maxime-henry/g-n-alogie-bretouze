@@ -10,9 +10,18 @@ let choix = 'tout', derniere = null;
 export const autour = a => `<aside class="autour"><small>${ecrit(majuscule(a.date))}</small><h4>${ecrit(a.titre)}</h4><p>${enrichi(a.texte)}</p>${a.image ? `<img loading="lazy" decoding="async" src="${image(a.image.fichier)}" width="${a.image.largeur}" height="${a.image.hauteur}" alt="${ecrit(a.titre)}">` : ''}
   <p class="source">${ecrit(a.source)}.${a.lien ? ` <a href="${ecrit(a.lien)}" target="_blank" rel="noopener">Ouvrir la source</a>` : ''}</p></aside>`;
 
+const archive = s => s.lien ? `<a href="${ecrit(s.lien)}" target="_blank" rel="noopener">${/\/\/archives\./.test(s.lien) ? 'Voir le registre aux archives' : 'Voir la source'}</a>` : '';
+
+/** Les transcriptions d'un texte : la sienne, ou celles des actes que sa note cite par [[document:…]]. */
+export function transcriptions({ texte, note, source }) {
+  const actes = texte ? [{ texte, source }] : [...new Set([...(note ?? '').matchAll(/\[\[document:([^|\]]+)/g)].map(m => m[1]))].map(id => etat.donnees.documents.find(d => d.id === id)).filter(d => d?.texte);
+  return actes.length ? `<details class="repli"><summary>${actes.length > 1 ? 'Lire les transcriptions' : 'Lire la transcription'}</summary>${actes.map(a => `${actes.length > 1 ? `<h4>${ecrit(a.titre)}</h4>` : ''}<p class="transcription">${enrichi(a.texte)}</p>${actes.length > 1 || !texte ? `<p class="source">${ecrit(a.source.texte)}. ${archive(a.source)}</p>` : ''}`).join('')}</details>` : '';
+}
+
 const carte = c => `<article class="trouvaille curiosite">${c.image ? `<a href="#c-${c.id}" aria-label="${ecrit(`Ouvrir : ${c.titre}`)}"><img loading="lazy" decoding="async" src="${image(c.image.fichier)}" width="${c.image.largeur}" height="${c.image.hauteur}" alt=""></a>` : ''}
   <div><small>${ecrit(majuscule(c.date))}<span>${ecrit(c.qui)}</span></small><h3><a href="#c-${c.id}">${ecrit(c.titre)}</a></h3><p>${enrichi(c.note)}</p>
-  ${c.autour ? `<details class="repli"><summary>${ecrit(c.autour.titre)}</summary>${autour(c.autour)}</details>` : ''}</div></article>`;
+  ${c.autour ? `<details class="repli"><summary>${ecrit(c.autour.titre)}</summary>${autour(c.autour)}</details>` : ''}
+  ${transcriptions(c)}<p class="source">${ecrit(c.source.texte)}. ${archive(c.source)}</p></div></article>`;
 
 const garde = (c, filtre) => filtre === 'tout' || (filtre === 'famille' ? c.famille : c.theme === filtre);
 

@@ -145,10 +145,10 @@ Une vue du ciel a `images` (`hier`, `aujourdhui`, `largeur`, `hauteur`), `epoque
 
 **`vie.json`**, la page « La vie quotidienne », dans les récits : comment on naissait, se mariait, travaillait. Des `chapitres` (`id`, `titre`, `court` pour le bouton, `blocs`), avec les mêmes blocs qu'un récit et deux de plus :
 
-- `trouvaille`, une anecdote lue dans un registre : `titre`, `date` (avec la paroisse), `texte`, `source` et, si on l'a, `image` (`fichier`, `largeur`, `hauteur`, `legende`). Dire si c'est un ancêtre ou un voisin ;
+- `trouvaille`, une anecdote lue dans un registre : `titre`, `date` (avec la paroisse), `texte`, `source` et, si on l'a, `lien` (vers le registre) et `image` (`fichier`, `largeur`, `hauteur`, `legende`). Dire si c'est un ancêtre ou un voisin ;
 - `calcul`, un chiffre que la page tire de l'arbre : `quoi` vaut `communes`, `partages` (les ancêtres communs aux deux familles), `prenoms`, `noces`, `distance`, `metiers` ou `anciens`. Rien à mettre à jour quand l'arbre grandit.
 
-**`curiosites.json`**, la page « Curiosités » : ce que les registres ont de drôle ou d'étrange. Elle ne reprend pas les trouvailles de `vie.json`. Des `themes` (`[identifiant, nom]`) et des `curiosites` : `id`, `annee`, `date` (avec la paroisse), `titre`, `theme`, `qui` (« Voisins », « La famille »… : toujours le dire), `famille` (`true` pour le filtre), `personnes`, `note`, `image`, `page` (avec son `cadre`), `texte`, `aujourdhui` et `source`, comme pour un document. `autour` ajoute un document d'archives ou un livre qui l'éclaire : `titre`, `date`, `texte`, `source`, et si possible `lien` et `image`.
+**`curiosites.json`**, la page « Curiosités » : ce que les registres ont de drôle ou d'étrange. Elle ne reprend pas les trouvailles de `vie.json`. Des `themes` (`[identifiant, nom]`) et des `curiosites` : `id`, `annee`, `date` (avec la paroisse), `titre`, `theme`, `qui` (« Voisins », « La famille »… : toujours le dire), `famille` (`true` pour le filtre), `personnes`, `note`, `image`, `page` (avec son `cadre`), `texte`, `aujourdhui` et `source`, comme pour un document. **Chaque curiosité a son `source.lien`, et une transcription** : `texte`, ou bien un lien `[[document:…]]` dans la note, dont le texte s'affiche alors sur la carte. `autour` ajoute un document d'archives ou un livre qui l'éclaire : `titre`, `date`, `texte`, `source`, et si possible `lien` et `image`.
 
 **La frise** a deux vues. « Vies » trace une ligne par ancêtre, de sa naissance à sa mort. Rien n'est à écrire : tout vient de l'arbre et de ce que `presence.js` en déduit.
 

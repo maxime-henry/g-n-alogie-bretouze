@@ -1,5 +1,6 @@
 /* La vie de tous les jours : comment les ancêtres naissaient, se mariaient, travaillaient. Les textes et les trouvailles sont dans donnees/vie.json.
    Les chiffres se calculent ici, à partir de l'arbre : ils suivent chaque ajout. */
+import { transcriptions } from './curiosites.js';
 import { $, calme, etat, image } from './outils.js';
 import { ecrit, enrichi, enumere, majuscule } from './texte.js';
 import { distance, longueur } from './presence.js';
@@ -87,7 +88,7 @@ const CALCULS = {
 
 /** Une trouvaille des registres : son image, son histoire, sa source. */
 const trouvaille = b => `<article class="trouvaille">${b.image ? `<img loading="lazy" decoding="async" src="${image(b.image.fichier)}" width="${b.image.largeur}" height="${b.image.hauteur}" alt="${ecrit(b.image.legende)}">` : ''}
-  <div><small>${ecrit(majuscule(b.date))}</small><h3>${ecrit(b.titre)}</h3><p>${enrichi(b.texte)}</p><p class="source">${ecrit(b.source)}</p></div></article>`;
+  <div><small>${ecrit(majuscule(b.date))}</small><h3>${ecrit(b.titre)}</h3><p>${enrichi(b.texte)}</p><p class="source">${ecrit(b.source)}${b.lien ? `. <a href="${ecrit(b.lien)}" target="_blank" rel="noopener">Voir le registre aux archives</a>` : ''}</p>${transcriptions({ note: b.texte })}</div></article>`;
 
 const BLOCS = { trouvaille, calcul: b => CALCULS[b.quoi]?.() ?? '' };
 

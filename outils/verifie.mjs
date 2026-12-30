@@ -260,6 +260,7 @@ export function verifie() {
     if (b.type === 'calcul') parmi(ou, b.quoi, CALCULS);
     if (b.type === 'trouvaille') {
       if (!b.titre || !b.date || !b.texte || !b.source) erreur(ou, 'une trouvaille a un titre, une date, un texte et une source.');
+      if (!/^https?:/.test(b.lien ?? 'https:')) erreur(ou, `le lien de « ${b.titre} » doit commencer par http.`);
       if (b.image && fs.existsSync(chemin('images', b.image.fichier)) && String(taille(chemin('images', b.image.fichier))) !== String([b.image.largeur, b.image.hauteur])) erreur(ou, `« ${b.image.fichier} » n'a pas la taille annoncée.`);
     }
     for (const p of b.points ?? []) for (const m of p.comparaison ?? []) if (m.document) extrait(ou, m);
@@ -272,6 +273,8 @@ export function verifie() {
     parmi(ou, x.theme, d.curiosites.themes.map(([id]) => id));
     for (const c of ['annee', 'date', 'titre', 'qui', 'note']) if (!x[c]) erreur(ou, `« ${c} » manque.`);
     if (!x.source?.texte || (x.autour && !x.autour.source)) erreur(ou, 'une source manque.');
+    if (!x.source?.lien) erreur(ou, 'le lien vers l\'archive ou la source manque.');
+    if (/\/\/archives\./.test(x.source?.lien) && !x.texte && !/\[\[document:/.test(x.note)) erreur(ou, 'la transcription manque : « texte », ou un lien vers le document dans la note.');
     for (const id of x.personnes ?? []) { existe.personne(ou, id); if (caches.has(id)) erreur(ou, `« ${id} » est peut-être en vie.`); }
     for (const i of [x.image, x.page, x.autour?.image].filter(Boolean)) if (fs.existsSync(chemin('images', i.fichier)) && String(taille(chemin('images', i.fichier))) !== String([i.largeur, i.hauteur])) erreur(ou, `« ${i.fichier} » n'a pas la taille annoncée.`);
   }

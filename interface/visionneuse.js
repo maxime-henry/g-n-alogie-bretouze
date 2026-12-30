@@ -1,7 +1,7 @@
 /* La visionneuse : l'acte en grand, ses mots à toucher, le texte d'époque et sa traduction. */
 import { $, $$, etat, icone, image } from './outils.js';
 import { ecrit, enrichi, majuscule } from './texte.js';
-import { autour } from './curiosites.js';
+import { autour, transcriptions } from './curiosites.js';
 import { geste } from './geste.js';
 import { comparaison, lienDocument, personnel, rangLieu, rangPersonne, rangs, vignette, vueDuCiel } from './morceaux.js';
 
@@ -27,12 +27,12 @@ export function ouvreDocument(d) {
     <div class="lecture sur-fiche"><h2 tabindex="-1">${ecrit(d.titre)}<small>${ecrit(majuscule(d.date))}</small></h2>
       ${d.note ? `<p>${enrichi(d.note)}</p>` : ''}
       ${mots.length ? `<div class="mots" role="group" aria-label="Mots à toucher">${mots.map((m, n) => `<button data-mot="${n}" aria-pressed="false"><b>${n + 1}</b>${ecrit(m.mot)}</button>`).join('')}</div><div class="explication-mot" role="status">${ecrit('Touchez un mot : l\'image s\'en approche.')}</div>` : ''}
-      ${d.texte ? `<div class="segments" role="group" aria-label="Version du texte"><button data-version="texte" aria-pressed="true">Comme à l’époque</button><button data-version="aujourdhui" aria-pressed="false">En français d’aujourd’hui</button></div><p class="transcription">${enrichi(d.texte)}</p>` : ''}
+      ${d.texte ? `<div class="segments" role="group" aria-label="Version du texte"><button data-version="texte" aria-pressed="true">Comme à l’époque</button><button data-version="aujourdhui" aria-pressed="false">En français d’aujourd’hui</button></div><p class="transcription">${enrichi(d.texte)}</p>` : d.genre === 'curiosite' ? transcriptions(d) : ''}
       ${d.comparaison ? comparaison(d.comparaison) : ''}
       ${d.autour ? autour(d.autour) : ''}
       ${rangs([...d.personnes.map(id => rangPersonne(donnees.personnes.get(id))), ...(d.lieu ? [rangLieu(donnees.lieux[d.lieu])] : [])])}
       ${d.genre === 'acte' && d.lien === 'a-prouver' ? `<p class="source">${ecrit(`Acte lu. Le lien avec ${famille.designationDe(d.personnes[0])} reste à prouver.`)}</p>` : ''}
-      <p class="source">${ecrit(d.source.texte)}.${d.source.lien ? ` <a href="${ecrit(d.source.lien)}" target="_blank" rel="noopener">${d.genre === 'acte' || d.genre === 'curiosite' ? 'Voir le registre aux archives' : 'Voir l’original'}</a>` : ''}</p>
+      <p class="source">${ecrit(d.source.texte)}.${d.source.lien ? ` <a href="${ecrit(d.source.lien)}" target="_blank" rel="noopener">${d.genre === 'acte' || /\/\/archives\./.test(d.source.lien) ? 'Voir le registre aux archives' : 'Voir l’original'}</a>` : ''}</p>
       <div class="voisins">${voisin(freres[i - 1], 'avant', 'Précédent')}${voisin(freres[i + 1], 'apres', 'Suivant')}</div>
       <nav class="bande-docs" aria-label="Tous les documents">${freres.map(x => `<a href="#${lienDocument(x)}" ${x === d ? 'aria-current="true"' : ''} aria-label="${ecrit(`${x.annee}, ${x.titre}`)}"><img loading="lazy" src="${vignette(x)}" alt=""><span>${date(x) ? x.annee : ''}</span></a>`).join('')}</nav></div>`;
   zone.hidden = false;

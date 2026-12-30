@@ -650,7 +650,7 @@ img { display: block; filter: var(--image); }
 .lecture .segments { display: flex; margin-top: 22px; }
 .lecture .segments button { flex: 1 1 auto; padding: 0 6px; white-space: nowrap; }
 @media (max-width: 380px) { .lecture .segments button { font-size: 14px; padding: 0 3px; } }
-.transcription { font: italic 400 20px/1.5 var(--livre); text-wrap: pretty; }
+.transcription { font: italic 400 20px/1.5 var(--livre); text-wrap: pretty; white-space: pre-line; }
 .lecture .rangs { margin-top: 20px; }
 .lecture .source { margin-top: 20px; }
 .voisins { display: flex; justify-content: space-between; gap: 8px; margin-top: 20px; }
@@ -867,6 +867,9 @@ img { display: block; filter: var(--image); }
 .curiosite > div > small span { text-align: right; }
 .curiosite h3 a { color: inherit; text-decoration: none; }
 .curiosite .repli { margin-top: 14px; }
+.trouvaille .repli { margin-top: 6px; }
+.trouvaille .transcription { font-size: 18px; }
+.trouvaille .repli h4 { margin-top: 14px; }
 .autour { margin-top: 14px; padding: 16px 18px 18px; border-radius: 16px; background: var(--creux); }
 .autour small { font-size: 14px; color: var(--encre-2); }
 .autour h4 { font: 500 21px/1.25 var(--livre); }

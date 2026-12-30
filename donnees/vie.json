@@ -55,35 +55,40 @@
           "titre": "L'inconnu au chapelet",
           "date": "5 décembre 1769, La Voulte",
           "texte": "Un voisin inconnu : on trouve un homme noyé dans le Rhône. Il a en poche un chapelet de cinq dizaines. Cela décide le curé à l'enterrer en terre d'Église.",
-          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 205"
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 205",
+          "lien": "https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/205"
         },
         {
           "type": "trouvaille",
           "titre": "Noyé en se baignant",
           "date": "29 juillet 1777, La Voulte",
           "texte": "Pierre Augustin Teyssonnier, 16 ans, fils d'un avocat de Valence, s'est noyé le 22 juillet « en prenant les bains ». Le Rhône le porte jusqu'à La Voulte. Le juge fait lever le corps avant l'enterrement.",
-          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 138"
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 138",
+          "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/138"
         },
         {
           "type": "trouvaille",
           "titre": "Écrasé par sa charrette",
           "date": "18 janvier 1779, La Voulte",
           "texte": "Un charretier de Nîmes, Simon, passe sous sa propre charrette le 14 janvier. On le porte au bourg, où il meurt trois jours plus tard.",
-          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 210"
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 210",
+          "lien": "https://archives.ardeche.fr/ark:/39673/6e083a5252725cb50d2da6f2440c88f4/daogrp/0/210"
         },
         {
           "type": "trouvaille",
           "titre": "L'aveugle et son conducteur",
           "date": "21 mars 1787, La Voulte",
           "texte": "Louis Bermond, un pauvre aveugle de 75 ans venu du diocèse de Pignerol, meurt à la grange de Saint-Michel, où vivait Mathieu Bretouze l'année précédente. Son conducteur donne son nom et signe l'acte.",
-          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 139"
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1783-1792, vue 139",
+          "lien": "https://archives.ardeche.fr/ark:/39673/bb43b0f215ccc3ba0b160e5e8f8d0074/daogrp/0/139"
         },
         {
           "type": "trouvaille",
           "titre": "Un divorce de l'an II",
           "date": "1794, La Voulte",
           "texte": "Louise Élisabeth Bertheau Duchesne divorce de Louis François Duparquet, qui ne se présente pas. La loi permet le divorce depuis moins de deux ans.",
-          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 105"
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 105",
+          "lien": "https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/105"
         }
       ]
     },
@@ -97,14 +102,14 @@
           "type": "trouvaille",
           "titre": "Qui sait écrire ?",
           "date": "1831-1880",
-          "texte": "Pierre Arthaud ne sait pas signer en 1831 ni en 1841. Son fils signe à son mariage de 1874 puis aux décès de 1880.",
+          "texte": "Pierre Arthaud ne sait pas signer en 1831 ni en 1841. Son fils signe à son mariage de 1874 puis aux décès de 1880. Les actes : [[document:mariage-1831-arthaud-liotard|1831]], [[document:naissance-1841-jean-pierre-arthaud|1841]], [[document:mariage-1874-arthaud-blache|1874]], [[document:deces-1880-pierre-arthaud|1880]].",
           "source": "Actes de Gigors et d'Eygluy"
         },
         {
           "type": "trouvaille",
           "titre": "Fabricant d'huiles et débitant de tabac",
           "date": "20 juin 1873, Montoison",
-          "texte": "Les témoins du mariage Mazard et Bret : un garde champêtre, un propriétaire, un fabricant d'huiles et un débitant de tabac.",
+          "texte": "Les témoins du mariage Mazard et Bret : un garde champêtre, un propriétaire, un fabricant d'huiles et un débitant de tabac. L'acte : [[document:mariage-1873-mazard-bret|mariage de 1873]].",
           "source": "Acte de mariage de Montoison"
         }
       ]

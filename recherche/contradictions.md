@@ -16,6 +16,9 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Marie Magdeleine Bretouze, transcription du jugement | « quatorze [Avril] » 1820 (lecture). 14 octobre 1820 (déduction) | Octobre : le jugement est du 18 septembre, l'acte suivant du 18 octobre |
 | Décès de Maria Mazard | Février 1952 (première lecture). 18 février [1954] (agrandissement) | Ouvert : acte de Montoison à lire |
 | Décès de Catherine Eynard | [Beaune] (première lecture). [Roynac] (agrandissement de `deces-1880-francoise-liotard`) | Roynac, de lecture incertaine |
+| Inscription de Jean Broussard (voisin) | 17 octobre 1817 (table décennale). 7 octobre 1817 (acte n° 67, 5 Mi 66/R11, vue 322) | 7 octobre : l'acte, et son mariage du même jour |
+| Naissance de Jean Broussard (voisin) | 30 août 1794, acte oublié (jugement de 1817). Un « Broussard Jean » figure pourtant à la table au 27 ventôse an II, 17 mars 1794 (table 1792-an X, vue 3) | Ouvert : rien ne dit si c'est la même personne |
+| Mariage de Joseph Vey et Marie [Plot] (voisins) | « 30 février 1821 » (table décennale, ligne ajoutée d'une autre écriture). Aucun acte à leur nom en février 1821 (5 Mi 66/R12, vues 285 à 288) | Ouvert : acte à trouver |
 | Nom du maire de Livron, 1808-1815 | Jean Jacques de Sinard (actes de 1811 à 1813). Jean-Jacques de Chevallier, « Comte de Sinard » (liste des maires, Geneawiki) | Les deux : sans doute le nom et le titre du même homme. Dans les transcriptions, on garde celui de l'acte |
 
 ## Actes encore incomplets

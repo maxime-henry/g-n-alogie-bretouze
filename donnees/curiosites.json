@@ -50,24 +50,28 @@
       "personnes": [],
       "note": "Pendant la Révolution, les registres de Livron accueillent Souveraine Brun (1793), Octidie Boissonnat (née un octidi, huitième jour de la décade, en 1794), Marat Blache (1794) et Marguerite Louise Floréal Boissonnat (1795).",
       "source": {
-        "texte": "Table décennale de Livron, naissances 1792-an X, Archives de la Drôme",
+        "texte": "Table décennale de Livron, naissances 1792-an X, vues 3 (page droite) et 4 (page gauche), Archives de la Drôme",
         "lien": "https://archives.ladrome.fr/ark:/24626/2gpr0sxqwzk8/4c1f9ea1-d0e3-417f-95e8-7d4eacd7724b"
-      }
+      },
+      "texte": "Noms et prénoms des individus nés, dattes des actes de naissance.\nBrun Souveraine : 23. octobre 1793.\nBoissonnat octidie : 18. Germinal an 2.\nBlache Marat : 1.er thermidor an 2.\nBoissonnat marguerite Louise floreal : 21. floreal an 3.",
+      "aujourdhui": "Quatre lignes de la table des naissances. Souveraine Brun, 23 octobre 1793. Octidie Boissonnat, 18 germinal an II (7 avril 1794). Marat Blache, 1er thermidor an II (19 juillet 1794). Marguerite Louise Floréal Boissonnat, 21 floréal an III (10 mai 1795)."
     },
     {
       "id": "mariages-1792",
       "annee": 1792,
       "date": "Novembre 1792, Livron",
-      "titre": "Vingt mariages en une semaine",
+      "titre": "Vingt-six mariages en une semaine",
       "theme": "registres",
       "qui": "La commune",
       "famille": false,
       "personnes": [],
-      "note": "La loi du 20 septembre 1792 crée le mariage civil, appliqué dans la Drôme à partir du 8 octobre. À Livron, une vingtaine de couples se marient du 12 au 18 novembre.",
+      "note": "La loi du 20 septembre 1792 crée le mariage civil, appliqué dans la Drôme à partir du 8 octobre. À Livron, vingt-six couples se marient du 12 au 18 novembre, dont neuf le seul 13 novembre.",
       "source": {
-        "texte": "Table décennale de Livron, mariages et divorces 1792-an X",
-        "lien": "https://archives.ladrome.fr/ark:/24626/2gpr0sxqwzk8"
-      }
+        "texte": "Table décennale de Livron, mariages et divorces 1792-an X, vues 18 à 21, Archives de la Drôme",
+        "lien": "https://archives.ladrome.fr/ark:/24626/2gpr0sxqwzk8/489a7671-fb1b-4bb1-97c7-d1e123bb6c43"
+      },
+      "texte": "Table décennale des actes de Mariage et de Divorce de la Commune de Livron depuis le 8. octobre 1792. epoque de l'Execution dans le Departement de la Drome, de la Loi du 20 Septembre, 1792. Jusqu'au 1.er Vendemiaire an 11.e de la Republique française dressée Conformement aux dispositions de ladite Loi et de l'arreté des Consuls du 25. Vendemiaire an 9.\n12. novembre 1792 : Lubac Jacques marié à Marguerite Prunier ; Million Jean andré marié à Victoire Granjon.\n13. novembre 1792 : agrel Noel marié à Marguerite Jobert ; Bel Jean marié à Louise Bouvat ; Charier Jean marié à Elizabeth [deffray] ; Combier Gabriel marié à Marie Claissac ; Chanteperdrix Paul marié à Jeanne Vidal ; Eraud Jean marié à Marie Maleval ; Monier Jean pierre marié à Marie Agrel ; Maleval paul marié à françoise [Leorat] ; Rochebois Jean marié à Jeanne Coupier.\n14. novembre 1792 : Balaÿn Laurent marié à Jeanne Pelegrin ; fallot Jean marié à Louise Portier ; fallot andré marié à Jeanne Bel ; Mazade Jean marié à Elizabeth Valayer ; Metiffiot Jacques marié à Marie Didier ; Muletier Philipe marié à antoinette Roux ; Richard mathieu marié à Jeanne Balaÿn.\n15. novembre 1792 : Ducluseau Simon marié à Louise [Choffer deol] ; Perelet Jacob marié à Elizabeth Crispin.\n16 novembre 1792 : Barthelemy Jacques marié à Catherine Lacroix ; Collet Jean Jacques marié à Catherine Chevalier ; Champel Jacques marié à Marie Dumont.\n17 novembre 1792 : Chabrier Jean habraam marié à Marie Merle ; Micaud Jacques marié à Jeanne Vincent.\n18. novembre 1792 : Comer andré marié à antoinette [Poussonnet].",
+      "aujourdhui": "La table range les mariages par lettre. Voici, remis dans l'ordre des jours, tous ceux du 12 au 18 novembre 1792 : deux le 12, neuf le 13, sept le 14, deux le 15, trois le 16, deux le 17 et un le 18. Les mots entre crochets sont de lecture incertaine."
     },
     {
       "id": "trente-fevrier",
@@ -78,26 +82,30 @@
       "qui": "Des voisins",
       "famille": false,
       "personnes": [],
-      "note": "La table des mariages inscrit Joseph Vey et Marie Plot au « 30 février 1821 ». Ce jour n'existe pas.",
+      "note": "La table des mariages inscrit Joseph Vey et Marie Plot au « 30 février 1821 ». Ce jour n'existe pas. La ligne est ajoutée en bas de page, d'une autre écriture. Dans le registre, aucun des mariages de février 1821 n'est le leur : leur acte reste à trouver.",
       "source": {
-        "texte": "Table décennale de Livron 1813-1822, vue 23",
+        "texte": "Table décennale de Livron 1813-1822, vue 23, page gauche ; registre des mariages de 1821, 5 Mi 66/R12, vues 285 à 288, Archives de la Drôme",
         "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p/7deda404-3ef5-4868-adcc-3d2fa80ab5bc"
-      }
+      },
+      "texte": "Vey Joseph et Marie [Plot] : 30 février 1821.",
+      "aujourdhui": "Joseph Vey et Marie Plot, mariés le 30 février 1821. C'est toute la ligne de la table. Les mariages de février 1821 inscrits au registre sont ceux des 10, 17, 20 et 28, entre d'autres époux."
     },
     {
       "id": "broussard-23-ans",
       "annee": 1817,
-      "date": "17 octobre 1817, Livron",
+      "date": "7 octobre 1817, Livron",
       "titre": "Enregistré avec vingt-trois ans de retard",
       "theme": "registres",
       "qui": "Des voisins",
       "famille": false,
       "personnes": [],
-      "note": "Jean Broussard, né le 30 août 1794, n'entre dans les registres que le 17 octobre 1817.",
+      "note": "Jean Broussard, cordonnier, est né le 30 août 1794, mais son acte « a été oublié dans les registres ». Il lui faut un jugement du tribunal de Valence pour être enfin inscrit, le 7 octobre 1817. Il se marie le même jour. La table décennale écrit 17 octobre : on suit l'acte.",
       "source": {
-        "texte": "Table décennale de Livron 1813-1822, vue 4",
-        "lien": "https://archives.ladrome.fr/ark:/24626/7cbxdhlr528p/103c016c-e3dc-43cd-bece-867cc0336063"
-      }
+        "texte": "Livron, naissances de 1817, n° 67, 5 Mi 66/R11, vues 322 à 325 ; mariage n° 8, même registre, vue 340 ; table décennale 1813-1822, vue 4, Archives de la Drôme",
+        "lien": "https://archives.ladrome.fr/ark:/24626/3gzd1lq5tkcv/ee676464-9eb8-47d9-88ff-c622a2cbeaed"
+      },
+      "texte": "L'an mil huit cent dix sept et le et le sept du mois d'[octobre], pardevant nous Jean Antoine Agrel aîné, maire officier de l'état civil de la commune de Livron canton de Loriol département de la Drôme, à dix heures du matin, est comparu le Sieur Jean Brousard cordonnier domicilié sur cette commune, lequel a déposé en nos mains pour être transcrit sur les registres de l'état civil, ainsi que cela est ordonné, le jugement homologatif d'un certificat de notoriété, rendu par le Tribunal civil séant à Valence et dont la teneur suit.\nJugement. Louis par la grace de Dieu, roi de France et de Navarre à tous présens et avenirs salut.\nLe Tribunal civil de l'arrondissement de Valence a rendu le jugement suivant en audience publique du vingt neuf septembre mil huit cent dix sept, présent Messieurs [Boveron des places], président, [finet] juge, Marguery avocat appellé en remplacement, et Monsieur Duplan juge faisant fonction de procureur du Roi.\nEntre Jean Brousard cordonnier demeurant à Livron, demandeur en homologation de certificat de notoriété d'une part, Monsieur le procureur du Roi d'autre,\nMaître [Urtin] père licencié en droit, avoué dudit Jean Brousard, a conclud à ce qu'il plut au Tribunal homologuer le certificat de notoriété délivré par le supléant du juge de paix du canton de Loriol le vingt de ce mois, à l'effet de constater que ledit Brousard fils légitime de feu Jacques Brousard, cultivateur et de vivante Elizabet [Viossat] mariés domiciliés à Livron y est né le trente août mil sept cent quatre vingt quatorze.\nPoint de fait. Jean Brousard demande l'homologation d'un certificat de notoriété pour constater l'époque de sa naissance, dont l'acte a été oublié dans les régistres de l'état civil.\nPoint de droit. La réclamation de Jean Brousard est-elle régulière et fondée ? Ainsi [déposé] par l'avoué soussigné dudit Brousard, signé [Urtin].\nOui Monsieur Duplan juge commissaire en son rapport et le procureur du Roi en ses conclusions.\nConsidérant que les poursuites de Brousard sont régulières.\nLe Tribunal homologant le certificat de notoriété délivré par le supléant du juge de paix du canton de Loriol, le vingt de ce mois, constatant que ledit Jean Brousard, fils légitime de défunt Jacques Brousard cultivateur et d'anne Elizabet [Viossat] mariés domiciliés à Livron, est né le trente août mil sept cent nonante quatre, pour être exécuté selon sa forme et teneur, ordonne que le présent jugement sera transcrit sur les régistres des actes de l'état civil de la commune de Livron et que mention en sera faite sur ceux déposés au greffe du Tribunal à la diligence du procureur du Roi.\nAinsi fait et jugé, lesdits jours et an, signé [Boveron des places] président [Grezier] greffier.\nEnregistré à Valence le trente septembre mil huit cent dix sept fol. 85, C.e 3. reçu cinq francs cinquante centimes, signé [quinque].\nMandons et ordonnons à tous huissiers sur ce requis, de mettre le présent à exécution, à nos procureurs généraux près les tribunaux d'y tenir la main, à tous commandans et officiers de la force publique, d'y prêter main forte quand ils en seront légalement requis, en foi de quoi, le présent a été signé par le greffier, et scellé du sceau du Tribunal signé [Grezier] greffier.\nReçu cinq francs cinquante centimes pour droits de greffe, Valence le deux octobre mil huit cent dix sept. fol. 85 C.e 5. signé [quinque].\nLa présente transcription certifiée conforme à l'expédition que nous a remis ledit Jean Brousard, lesdits jour et an. Agrel aîné maire.",
+      "aujourdhui": "Le 7 octobre 1817, à dix heures du matin, Jean Broussard, cordonnier à Livron, dépose à la mairie un jugement du tribunal civil de Valence, rendu le 29 septembre. Son acte de naissance a été oublié. Un certificat de notoriété, délivré le 20 septembre par le suppléant du juge de paix de Loriol, établit qu'il est né à Livron le 30 août 1794, fils de feu Jacques Broussard, cultivateur, et d'Anne Élisabeth [Viossat]. Le tribunal valide ce certificat et ordonne de le recopier dans le registre. Les mots entre crochets sont de lecture incertaine."
     },
     {
       "id": "garrido",
