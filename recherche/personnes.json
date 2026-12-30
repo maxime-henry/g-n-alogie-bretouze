@@ -462,12 +462,15 @@
       "prenom": "Jean",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "vers 1708 (environ [71] ans en 1779)",
+      "naissance": "vers le 7 juillet 1706, baptisé le 11 à Saint-Laurent-du-Pape (l'âge au décès donnait vers 1708)",
       "deces": "23 février 1779, Saint-Michel, La Voulte-sur-Rhône",
-      "lieux": ["Saint-Michel, La Voulte-sur-Rhône"],
-      "variantes": [],
-      "note": "Père de Mathieu, Pierre et Catherine.",
+      "lieux": ["Saint-Laurent-du-Pape", "Saint-Michel, La Voulte-sur-Rhône"],
+      "variantes": ["bertouse (1706)", "Bretouse (1731)"],
+      "note": "Père de Mathieu, Pierre, Catherine et François.",
       "actes": [
+        "bapteme-1706-jean-bretouze",
+        "mariage-1728-bretouze-malaval",
+        "sepulture-1731-francois-bretouze",
         "mariage-1769-bretouze-usson",
         "mariages-1769-catherine-pierre",
         "bapteme-1771-anne-marie-bretouze",
@@ -482,10 +485,15 @@
       "sexe": "F",
       "naissance": null,
       "deces": "avant le 24 janvier 1769",
-      "lieux": ["La Voulte-sur-Rhône"],
-      "variantes": ["marie anne malaval (1769)", "marianne maleval (1779)"],
+      "lieux": ["Rompon", "La Voulte-sur-Rhône"],
+      "variantes": ["marie malaval, marie anne malaval (1728)", "marie anne malaval (1769)", "marianne maleval (1779)"],
       "note": "",
-      "actes": ["mariage-1769-bretouze-usson", "mariages-1769-catherine-pierre", "mariage-1779-bretouze-desenfants"]
+      "actes": [
+        "mariage-1728-bretouze-malaval",
+        "mariage-1769-bretouze-usson",
+        "mariages-1769-catherine-pierre",
+        "mariage-1779-bretouze-desenfants"
+      ]
     },
     {
       "id": "desenfants-jacques",
@@ -1525,6 +1533,126 @@
       "variantes": [],
       "note": "L'acte de naissance de sa fille est délivré par Simond Morel, secrétaire de Livron : parenté inconnue.",
       "actes": ["mariage-1806-courbier-robin"]
+    },
+    {
+      "id": "bretouze-jean-pere",
+      "prenom": "Jean",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant le 13 janvier 1728",
+      "lieux": ["Saint-Laurent-du-Pape"],
+      "variantes": ["bertouse (1706)"],
+      "note": "Travailleur de terre. Peut-être le Jean Berthouze marié en 1701 : voir les rapprochements.",
+      "actes": ["bapteme-1706-jean-bretouze", "mariage-1728-bretouze-malaval"]
+    },
+    {
+      "id": "crespin-gabrielle",
+      "prenom": "Gabrielle",
+      "nom": "Crespin",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Saint-Laurent-du-Pape"],
+      "variantes": ["crespine (1728)"],
+      "note": "La marraine de son fils vient de Royas, où vivent des Crespin.",
+      "actes": ["bapteme-1706-jean-bretouze", "mariage-1728-bretouze-malaval"]
+    },
+    {
+      "id": "malaval-jean",
+      "prenom": "Jean",
+      "nom": "Malaval",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Rompon"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1728-bretouze-malaval"]
+    },
+    {
+      "id": "balain-anne",
+      "prenom": "Anne",
+      "nom": "Balain",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Rompon"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1728-bretouze-malaval"]
+    },
+    {
+      "id": "bretouze-francois-1730",
+      "prenom": "François",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers septembre 1730",
+      "deces": "août [1731], La Voulte-sur-Rhône",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": ["Bretouse"],
+      "note": "Mort à onze mois.",
+      "actes": ["sepulture-1731-francois-bretouze"]
+    },
+    {
+      "id": "berthouze-jean-m1701",
+      "prenom": "Jean",
+      "nom": "Berthouze",
+      "sexe": "M",
+      "naissance": "vers 1674 (environ 2[7] ans en 1701)",
+      "deces": null,
+      "lieux": ["Le Bousquet, Saint-Laurent-du-Pape"],
+      "variantes": ["berthouse (1702)"],
+      "note": "Veuf en septembre 1702.",
+      "actes": ["mariage-1701-berthouze-chareyre", "bapteme-1702-mariane-berthouze", "sepulture-1702-marie-chareyre"]
+    },
+    {
+      "id": "chareyre-marie",
+      "prenom": "Marie",
+      "nom": "Chareyre",
+      "sexe": "F",
+      "naissance": "vers 1679",
+      "deces": "15 septembre 1702, Saint-Laurent-du-Pape",
+      "lieux": ["Beaumaze, Saint-Laurent-du-Pape"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1701-berthouze-chareyre", "bapteme-1702-mariane-berthouze", "sepulture-1702-marie-chareyre"]
+    },
+    {
+      "id": "berthouze-mariane-1702",
+      "prenom": "Mariane",
+      "nom": "Berthouze",
+      "sexe": "F",
+      "naissance": "2 [mars] 1702",
+      "deces": null,
+      "lieux": ["Le Bousquet, Saint-Laurent-du-Pape"],
+      "variantes": [],
+      "note": "",
+      "actes": ["bapteme-1702-mariane-berthouze"]
+    },
+    {
+      "id": "berthouze-jean-augieres",
+      "prenom": "Jean",
+      "nom": "Berthouze",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant février 1701",
+      "lieux": ["[Augières], paroisse Saint-André"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1701-berthouze-chareyre"]
+    },
+    {
+      "id": "faure-jeanne",
+      "prenom": "Jeanne",
+      "nom": "Faure",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant février 1701",
+      "lieux": ["[Augières], paroisse Saint-André"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1701-berthouze-chareyre"]
     }
   ]
 }

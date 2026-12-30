@@ -462,6 +462,64 @@
       ]
     },
     {
+      "id": "saint-laurent",
+      "titre": "Avant La Voulte, Saint-Laurent",
+      "date": "1706-1731",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Le 13 janvier 1728, [[personne:jean-bretouze-d1779|Jean Bretouze]] épouse [[personne:marianne-malaval|Marianne Malaval]] à [[lieu:la-voulte|La Voulte]]. Aucun des deux n'en est originaire. Lui vient de [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], dans la vallée de l'Eyrieux. Ses parents à elle habitent [[lieu:rompon|Rompon]]. Le père de Jean est déjà mort."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Jean Bretouze et de Marianne Malaval",
+          "date": "13 janvier 1728",
+          "nature": "epoque",
+          "textes": [
+            "l'an mil sept cent vingt huit et le trezieme du mois de janvier apres les publications des promesses de mariage entre honnête jean Bretouze fils naturel et legitime de feu autre jean Bretouze fils naturel et legitime de feu autre jean Bretouze et de gabrielle crespine mariez, natif de la paroisse de St laurent dautussac habitant depuis plusieurs années aud. la voulte d'une part [renvoi au bas de l'acte] et honnête marie malaval fille naturelle et legitime de jean et de anne Balain aussi mariez habitant du lieu et paroisse de Rompon demeurant aussi depuis plusieurs années aud. la voulte d'autre part [fin du renvoi] lesd. publications faites dans cette église pendant trois fois aux Messes de paroisse jour de dimanche ou fête, n'ayant decouvert aucun empechement civil et canonique je leur ay donné la benediction nuptiale en presence de Sr. claude Le jeune temoin sous signé jacques perier, Blaise [otar], charles lombard, françois Bois illiterés, comme aussi les parties.",
+            "Signé : Le Jeune, Baratier curé",
+            "Au bas, à la suite du renvoi : les susd. publications faites aussi dans la paroisse de rompon comme appert par le certificat a moy donné par mre le curé de rompon. Baratier",
+            "En marge : mariage de jean Bretouze et de marie anne Malaval"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 106",
+          "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106"
+        },
+        {
+          "type": "texte",
+          "texte": "Le registre de Saint-Laurent garde le baptême de Jean, le 11 juillet 1706. Son père, [[personne:jean-bretouze|Jean]], y travaille la terre. Le curé écrit « bertouse » ; vingt-deux ans plus tard, celui de La Voulte écrit « Bretouze ». La mère est la même dans les deux actes : [[personne:gabrielle-crespin|Gabrielle Crespin]]."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Jean Bretouze, écrit « bertouse »",
+          "date": "11 juillet 1706",
+          "nature": "epoque",
+          "textes": [
+            "Ce 11e. Juillet 1706 dans L'egl. parlle St Laurens baptisé Jean Né depuis [4 jours] fils Nat. & legit. de Jean bertouse icy pnt. travailleur de tre. hant. [locataire] au Lieu de St Laurens [et de] gabrielle Crespin Mariez ; parr. Jean fustier fils [de] famille Chapellier du bourg du bousquet soussné. Marr. Magdeleine Moyon de la parsse. de Royas, laqlle. et Le[d.] bertouse pere ont dit Ne scauoir signer Interpellez",
+            "Signé : fustier, Bones Curé"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 297",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/297"
+        },
+        {
+          "type": "texte",
+          "texte": "Jean et Marianne ont eu au moins Mathieu, Pierre et Catherine. Un François, fils de Jean Bretouze, meurt aussi à onze mois. C'est sans doute l'un des leurs, mais l'acte ne nomme pas la mère."
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de François Bretouze, onze mois",
+          "date": "15 août [1731]",
+          "nature": "epoque",
+          "textes": [
+            "Lan mil sept cent trente [et un] le quinzieme du mois d'aoust a été enterré dans le cimetiere de cette parroisse francois Bretouse, fils a Jean Bretouse agé d'onze mois.",
+            "Signé : f. J. Reynaud augustin",
+            "En marge : Enterrement de francois Bretouse"
+          ],
+          "source": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 221",
+          "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/221"
+        }
+      ]
+    },
+    {
       "id": "enfants",
       "titre": "Cinq naissances en onze ans",
       "date": "1805-1816",

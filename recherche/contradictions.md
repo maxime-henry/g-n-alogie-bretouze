@@ -9,6 +9,8 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Décès de Pierre (1836) | 21 avril (`deces-1836-bretouze`). 20 avril (`mariage-1836-bretouze-favet`) | 21 avril : acte dressé le jour même |
 | Naissance de Pierre | Vers 1785 (décès, 1836), 1782 (1808), 1784 (1811), 1783 (1813), 1784 (1816), 1780 (1828) | Ouvert. Baptême du 12 février 1783 probable, pas confirmé par le responsable |
 | « St Michel (Ardèche) » | Saint-Michel-de-Chabrillanoux (première idée). Domaine de Saint-Michel, à La Voulte (actes de 1769 à 1786) | La Voulte : ses parents y vivent |
+| Naissance de Jean, père de Mathieu | Vers 1708 (`sepulture-1779-jean-bretouze`, « soixante & [onze] ans »). Juillet 1706 (`bapteme-1706-jean-bretouze`) | Juillet 1706 : baptême, mêmes parents qu'au mariage de 1728 |
+| Nom des Bretouze vers 1700 | Bertouse (1706), Berthouze, Berthouse (1701, 1702). Bretouze (1728), Bretouse (1731) | Bretouze : le mariage de 1728 nomme les mêmes parents que le baptême de 1706 |
 | Naissance de Mathieu | Vers 1732 (`mariage-1794-bastier-bretouse`). Vers 1727 (`deces-1803-mathieu`) | Ouvert : baptême à trouver |
 | Nom de Marianne | desenfans (1803), des enfants (1805), desenfants, desanfans, desanfants (La Voulte) | Desenfants : choix du responsable |
 | Nom de Constance | [Mezent] (1805), mesen (1794), mezens (1771), mezen (1777), mezande (1789), mezene (1790) | Mezen : lecture la plus sûre |

@@ -88,14 +88,14 @@
   "jean-bretouze-d1779": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Le plus ancien Bretouze trouvé. Il meurt le 23 février 1779 à la grange de [[lieu:saint-michel|Saint-Michel]], à La Voulte, à environ 71 ans.",
-    "aChercher": "Son origine et son mariage, dans les registres d'avant 1760."
+    "texte": "Il est baptisé le 11 juillet 1706 à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], où son père travaille la terre. Il descend vivre à La Voulte et y épouse Marianne Malaval le 13 janvier 1728. Il meurt le 23 février 1779 à la grange de [[lieu:saint-michel|Saint-Michel]].",
+    "enfantsConnus": "Mathieu, Pierre, Catherine, et sans doute François, mort à onze mois vers 1731."
   },
   "marianne-malaval": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Mère de Mathieu, de Pierre et de Catherine. Elle est morte avant le triple mariage de ses enfants, en janvier 1769.",
-    "aChercher": "Son décès et ses parents."
+    "texte": "Ses parents sont de [[lieu:rompon|Rompon]], mais elle vit déjà à La Voulte quand elle épouse Jean Bretouze, le 13 janvier 1728. Elle est morte avant le triple mariage de ses enfants, en janvier 1769.",
+    "aChercher": "Son baptême, à Rompon, et son décès."
   },
   "jacques-desenfants": {
     "preuve": "acte",
@@ -221,5 +221,28 @@
     "texte": "Nommée au baptême de son fils, en 1783, et à son mariage, en 1806."
   },
   "pierre-robin": { "preuve": "acte", "vivant": false, "texte": "Serrurier à Loriol en 1806." },
-  "louise-morel": { "preuve": "acte", "vivant": false, "texte": "Nommée au mariage de sa fille Marie, en 1806." }
+  "louise-morel": { "preuve": "acte", "vivant": false, "texte": "Nommée au mariage de sa fille Marie, en 1806." },
+  "jean-bretouze": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Travailleur de terre à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], il ne sait pas signer. Le curé écrit son nom « bertouse ». Il est mort avant le mariage de son fils, en janvier 1728.",
+    "aChercher": "Son mariage avec Gabrielle Crespin, avant 1706, et ses parents."
+  },
+  "gabrielle-crespin": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle met Jean au monde en juillet 1706. La marraine vient de Royas, la paroisse voisine.",
+    "aChercher": "Son baptême et son mariage, peut-être à Royas."
+  },
+  "jean-malaval": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Il habite [[lieu:rompon|Rompon]], d'après le mariage de sa fille en 1728.",
+    "aChercher": "Son mariage avec Anne Balain, vers 1700."
+  },
+  "anne-balain": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle est nommée en 1728 au mariage de sa fille Marianne, avec son mari, de [[lieu:rompon|Rompon]]."
+  }
 }

@@ -167,7 +167,17 @@
     "genre": "bourg",
     "lat": 44.7621,
     "lon": 4.7218,
-    "texte": "[[personne:francois-moulin-d1831|François Moulin]] y meurt le 11 mai 1831.",
+    "texte": "[[personne:francois-moulin-d1831|François Moulin]] y meurt le 11 mai 1831. [[personne:jean-malaval|Jean Malaval]] et [[personne:anne-balain|Anne Balain]] y habitent, d'après un acte de 1728.",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
+  },
+  "saint-laurent-du-pape": {
+    "nom": "Saint-Laurent-du-Pape",
+    "commune": "Saint-Laurent-du-Pape",
+    "genre": "bourg",
+    "lat": 44.8224,
+    "lon": 4.7633,
+    "texte": "Le plus ancien village connu des Bretouze. L'acte de 1728 l'appelle « St laurent dautussac ». [[personne:jean-bretouze-d1779|Jean]] y est baptisé en juillet 1706.",
     "familles": ["bretouze"],
     "precision": "Ardèche"
   }
