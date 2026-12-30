@@ -364,7 +364,7 @@
   "jean-bretouze-d1887": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Témoin au [[document:mariage-1843-bretouze-baux|mariage de son frère Pierre]], qui a 27 ans comme lui, puis à ceux de ses nièces. Il sait signer. Il meurt aux [[lieu:petits-robins|Petits Robins]] [[document:deces-1887-jean|en 1887]]. Est-il l'un des [[document:deces-1816-jumeaux|jumeaux de 1816]] ? On ne sait pas."
+    "texte": "Témoin au [[document:mariage-1843-bretouze-baux|mariage de son frère Pierre]], qui a 27 ans comme lui, puis à ceux de ses nièces. Il sait signer. Avec [[personne:jeanne-chafoix|Jeanne Chafoix]], il a [[personne:jeanne-marie-bretouze-1855|Jeanne Marie]] en 1855. Il meurt aux [[lieu:petits-robins|Petits Robins]] [[document:deces-1887-jean|en 1887]]. Est-il l'un des [[document:deces-1816-jumeaux|jumeaux de 1816]] ? On ne sait pas."
   },
   "louis-bretouze-1817": {
     "preuve": "acte",
@@ -928,5 +928,21 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Sœur de [[personne:marie-bouillanne-1760|Marie]]. Un pasteur clandestin la baptise à La Baume-Cornillane en [[document:bapteme-1757-therese-de-bouillanne|novembre 1757]]. On ne sait pas encore ce qu'elle est devenue."
+  },
+  "jeanne-chafoix": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Ménagère, elle a 32 ans à la [[document:naissance-1855-jeanne-marie|naissance de sa fille]], en 1855. Elle consent à son [[document:mariage-1873-rousset-bretouze|mariage]], en 1873, mais ne sait pas signer. En 1887, un acte écrit son nom « Chafoi ».",
+    "aChercher": "Son mariage avec Jean Bretouze, avant 1855 : il n'est pas à Livron."
+  },
+  "jeanne-marie-bretouze-1855": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cousine germaine de [[personne:louis-joseph-bretouze-1846|Louis Joseph]], elle naît [[document:naissance-1855-jeanne-marie|aux Robins]] le 22 juin 1855. À 17 ans, elle [[document:mariage-1873-rousset-bretouze|épouse Régis Rousset]] et signe de son nom entier. En 1906, elle vit [[document:recensement-1906-marie|dans la section de]] [[lieu:dinetard|Dinetard]]."
+  },
+  "regis-rousset-1840": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Propriétaire cultivateur à Livron, il a 33 ans quand il [[document:mariage-1873-rousset-bretouze|épouse Jeanne Marie Bretouze]], qui en a 17. Son père s'appelle Victor. Il cultive encore ses terres [[document:recensement-1906-marie|en 1906]]."
   }
 }

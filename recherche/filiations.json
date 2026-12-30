@@ -1375,6 +1375,16 @@
       "actes": ["bapteme-1757-therese-de-bouillanne"],
       "documents_de_la_page": ["bapteme-1757-therese-de-bouillanne"],
       "confirme": false
+    },
+    {
+      "id": "bretouze-jeanne-marie-1855",
+      "enfant": "bretouze-jeanne-marie-1855",
+      "pere": "bretouze-jean-d1887",
+      "mere": "chafoi-jeanne",
+      "niveau": "prouvé",
+      "actes": ["naissance-1855-jeanne-marie", "mariage-1873-rousset-bretouze"],
+      "documents_de_la_page": ["naissance-1855-jeanne-marie", "mariage-1873-rousset-bretouze"],
+      "confirme": false
     }
   ],
   "rapprochements": [

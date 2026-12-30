@@ -1450,6 +1450,9 @@
 2 SURN Bretouze
 1 SEX M
 1 REFN jean-bretouze-d1887
+1 OCCU Propriétaire
+2 DATE 1873
+2 SOUR mariage-1873-rousset-bretouze
 1 OCCU Cultivateur
 2 DATE 1843
 2 SOUR mariage-1843-bretouze-baux
@@ -1459,6 +1462,7 @@
 2 DATE 25 NOV 1887
 2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 FAMC @F7@
+1 FAMS @F411@
 0 @I73@ INDI
 1 NAME Louis /Bretouze/
 2 GIVN Louis
@@ -3078,6 +3082,45 @@
 4 LATI N44.9475
 4 LONG E4.8947
 1 FAMS @F300@
+0 @I423@ INDI
+1 NAME Jeanne Marie /Bretouze/
+2 GIVN Jeanne Marie
+2 SURN Bretouze
+1 SEX F
+1 REFN jeanne-marie-bretouze-1855
+1 BIRT
+2 DATE 22 JUN 1855
+2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8014
+4 LONG E4.8182
+1 FAMC @F411@
+1 FAMS @F412@
+0 @I424@ INDI
+1 NAME Jeanne /Chafoix/
+2 GIVN Jeanne
+2 SURN Chafoix
+1 SEX F
+1 REFN jeanne-chafoix
+1 OCCU Ménagère
+2 DATE 1855
+2 SOUR naissance-1855-jeanne-marie
+1 BIRT
+2 DATE ABT 1823
+1 FAMS @F411@
+0 @I425@ INDI
+1 NAME Jean François Régis /Rousset/
+2 GIVN Jean François Régis
+2 SURN Rousset
+1 SEX M
+1 REFN regis-rousset-1840
+1 OCCU Propriétaire cultivateur
+2 DATE 1873
+2 SOUR mariage-1873-rousset-bretouze
+1 BIRT
+2 DATE 18 FEB 1840
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMS @F412@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -3601,4 +3644,14 @@
 3 MAP
 4 LATI N44.8609
 4 LONG E4.9414
+0 @F411@ FAM
+1 HUSB @I72@
+1 WIFE @I424@
+1 CHIL @I423@
+0 @F412@ FAM
+1 HUSB @I425@
+1 WIFE @I423@
+1 MARR
+2 DATE 24 FEB 1873
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 0 TRLR

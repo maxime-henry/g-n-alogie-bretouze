@@ -1583,11 +1583,11 @@
         },
         {
           "type": "texte",
-          "texte": "Une autre Bretouze habite la même section qu'Émile : Marie, femme de Régis Rousset. Son lien avec la famille n'est pas connu."
+          "texte": "Une cousine habite la même section qu'Émile : [[personne:jeanne-marie-bretouze-1855|Jeanne Marie]], femme de Régis Rousset. Son père Jean était le frère de Jean Pierre, le grand-père d'Émile."
         },
         {
           "type": "piece",
-          "titre": "Marie Bretouze, épouse Rousset, au recensement de 1906",
+          "titre": "Jeanne Marie Bretouze, épouse Rousset, au recensement de 1906",
           "date": "1906",
           "nature": "epoque",
           "textes": [
@@ -1715,6 +1715,47 @@
           ],
           "source": "Archives départementales de la Drôme, Étoile-sur-Rhône, 2 Mi 852/R2, vue 288, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/86gw5xdvjrzn/f3b33964-9360-4f99-a821-abb49a844e44"
+        }
+      ]
+    },
+    {
+      "id": "cousine-rousset",
+      "titre": "Jeanne Marie, la cousine qui signe",
+      "date": "1855-1873",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:jean-bretouze-d1887|Jean]], l'autre fils de Pierre et de Louise, vit aux Robins avec [[personne:jeanne-chafoix|Jeanne Chafoix]]. Leur fille [[personne:jeanne-marie-bretouze-1855|Jeanne Marie]] naît à onze heures du soir, et il la présente à la mairie le lendemain matin."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Jeanne Marie Bretouze, aux Robins",
+          "date": "22 juin 1855",
+          "nature": "epoque",
+          "textes": [
+            "L'An Mil huit cent cinquante cinq et le vingt trois Juin à neuf heures du matin, Pardevant nous Paul Joseph Gabriel Bernard Chevalier de la légion d'honneur, adjoint au Maire de la Commune de Livron, Canton de Loriol (Drôme) Délégué aux fonctions d'officier de l'Etat Civil à Comparu, Sieur Bretouze Jean, cultivateur âgé de trente huit ans Domicilié aux Robins, lequel nous a présenté, un Enfant du Sexe féminin, né hier à onze heures du soir, dans son Domicile susdit, de lui Déclarant et de Chafoix Jeanne, son Epouse ménagère âgée de trente Deux ans auquel Il a Déclaré donner les Prénoms de Jeanne Marie, les Dites présentation et Déclaration, faites en présence des Sieurs Ennemond Beilier âgé de quarante un ans Sécrétaire de la Mairie et Eloi Jérémie Chaix âgé de vingt un ans, Commis Négociant, demeurant tous les Deux à Livron, lesquels ont signé avec nous ainsi que le comparant, après lecture faite.",
+            "Signé : E. Chaix, Bretouz, Beilier aîné, G. Bernard",
+            "En marge : N° 48. Bretouze Jeanne Marie fille à Jean et à Chafoix Jeanne. 22 Juin"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R1, vue 174, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/3v5x1h8zgk6t/09aa64d1-659d-4b1c-9c29-1f1f134e003b"
+        },
+        {
+          "type": "texte",
+          "texte": "Elle se marie à 17 ans avec un propriétaire de 33 ans. Les quatre parents sont là. Les mères ne savent pas signer, mais la mariée écrit son nom en entier."
+        },
+        {
+          "type": "piece",
+          "titre": "Jeanne Marie Bretouze épouse Régis Rousset",
+          "date": "24 février 1873",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent soixante treize et le vingt quatre fevrier, à quatre heures du soir. Devant nous Ferdinand Lamotte conseiller municipal remplissant les fonctions d'officier de l'état civil de la commune de Livron, canton de Loriol (Drôme), le Maire, les adjoints, et les conseillers inscrits avant nous sur le tableau étant absents ou empêchés. Ont comparu Jean françois Regis Rousset, propriétaire cultivateur agé de de trente trois ans, né a Livron le Dix huit fevrier mil huit cent quarante fils légitime et majeur de Rousset Victor propriétaire cultivateur et de Marguerite [Beroule] ménagère avec lesquels il demeure sur la commune de Livron, d'une part. Et demoiselle Jeanne Marie Bretouze, sans profession agée de Dix sept ans révolus née a Livron le Vingt deux Juin mil huit cent cinquante cinq, fille mineure et légitime de Jean Bretouze propriétaire cultivateur et de Jeanne Chafoix avec lesquels elle demeure sur la commune de Livron d'autre part. Lesquels agissant, savoir : le premier comparant avec l'autorisation de ses père & mère, et la demoiselle Bretouze, également avec l'autorisation de ses père & mère qui sont tous les quatre ici présents et qui consentent au mariage dont il va être parlé, justifiant de leurs qualités de leur position civile, et de l'accomplissement des formalités voulues par la loi. Nous ont requis de procéder à la célébration du mariage projeté entre eux dont les publications ont été faites devant la principale porte de notre hotel-de-ville les dimanches Neuf et seize février courant. Aucune opposition à ce mariage ne nous ayant été notifiée, faisant droit à la requisition des futurs époux, après avoir donné lecture de leurs actes de naissance inscrits sur nos registres, ensemble du chapitre Six du titre cinq du code civil intitulé (des droits et des devoirs respectifs des époux) avons demandé à l'un et a l'autre des dits futurs, s'ils veulent se prendre pour mari et pour femme ; chacun d'eux nous ayant répondu séparément par l'affirmative, déclarons au nom de la loi, que Rousset Jean françois Régis, et Bretouze Jeanne Marie, sont unis par le mariage, Sur notre interpellation, les nouveaux époux, nous ont déclaré avoir passé un contrat relativement aux conditions civiles de leur mariage devant Me Gustave Eymard représentant Me de Bonval, en l'étude de défunt Me Fournier à Livron le vingt quatre février mil huit cent soixante treize, ce jourd'hui et nous ont remis un certificat qui leur a été délivré en conséquence conformément a l'article 1394 du code civil, et sans désemparer, nous avons dressé le présent acte du dit mariage qui a été célébré publiquement a l'hotel de ville de Livron, en présence de Messieurs Fallot françois tailleur d'habits agé de cinquante trois ans, Bouvat casimir cultivateur, agé de vingt sept ans, Tabardel Joseph cordonnier agé de cinquante quatre ans, & Sayn henri cultivateur agé de vingt six ans, tous les quatre domiciliés à Livron, témoins choisis par les nouveaux époux, lesquels après lecture du présent acte l'ont signé avec les père du marié et de la mariée et nous, non les mère du marié et de la mariée pour ne le savoir ainsi qu'ils nous l'ont déclaré",
+            "Signé : Tabardel, Jeanne Marie Bretouze, Rousset R, fallot, Rousset, Bretouze, Bouvat, H Sayn, Lamotte",
+            "En marge : 8. Rousset Jean François Régis et Bretouze Jeanne Marie"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 551, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/dba0b06e-bbd8-4014-a1b3-c5c0b975f128"
         }
       ]
     },

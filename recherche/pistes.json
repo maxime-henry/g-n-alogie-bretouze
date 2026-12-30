@@ -591,7 +591,8 @@
       "indices_pour": [
         "Il a 51 ans en novembre 1867, 54 en avril 1870 et 71 en novembre 1887.",
         "Le mariage de 1843 donne à Pierre la date exacte de naissance des jumeaux.",
-        "Pierre et Jean ont le même âge en 1843 : 27 ans."
+        "Pierre et Jean ont le même âge en 1843 : 27 ans.",
+        "Il a 38 ans le 23 juin 1855 : né entre juin 1816 et juin 1817, si l'âge est exact, donc un peu après les jumeaux."
       ],
       "indices_contre": [
         "L'acte du 17 janvier 1816 dit Jean mort à un jour.",
@@ -1237,18 +1238,14 @@
       "id": "marie-bretouze-rousset",
       "question": "Qui sont les parents de Marie Bretouze, née à Livron vers 1855, épouse de Régis Rousset ?",
       "priorite": "basse",
-      "statut": "ouverte",
-      "reponse_actuelle": "Inconnus. Elle n'est lue qu'au recensement de 1906. Rien ne la relie encore à l'arbre.",
+      "statut": "résolue",
+      "reponse_actuelle": "Jean Bretouze (mort en 1887) et Jeanne Chafoix. Née le 22 juin 1855 aux Robins, mariée le 24 février 1873. Jean est fils de Pierre et de Louise Bastier : elle est la cousine germaine de Louis Joseph.",
       "candidats": [],
       "indices_pour": [],
       "indices_contre": [],
-      "actes_lus": ["recensement-1906-marie"],
-      "documents_de_la_page": ["recensement-1906-marie"],
-      "prochaines_etapes": [
-        {
-          "texte": "Chercher son mariage avec Régis Rousset (avant 1890) dans les tables de Livron, puis sa naissance vers 1855."
-        }
-      ]
+      "actes_lus": ["recensement-1906-marie", "naissance-1855-jeanne-marie", "mariage-1873-rousset-bretouze"],
+      "documents_de_la_page": ["recensement-1906-marie", "naissance-1855-jeanne-marie", "mariage-1873-rousset-bretouze"],
+      "prochaines_etapes": []
     }
   ]
 }

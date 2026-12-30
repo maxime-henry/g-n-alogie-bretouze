@@ -206,7 +206,7 @@
       "registre": "livron-tables-1853-1862",
       "images": "3-6, 24, 25, 33-36",
       "periode": "1853-1862 (lettre B)",
-      "note": "Bretouze : naissance de [Jeanne] Marie (23 janvier 1855, acte non lu), décès de Marie (16 mars 1859). Bastier : décès de Louise (24 juin 1853), mariage de Jean Pierre Bastier et Rosalie Jacquot (décembre 1858)."
+      "note": "Bretouze : naissance de [Jeanne] Marie, d'abord lue « 23 janvier 1855 » ; l'acte, lu depuis, est du 23 juin 1855 (née le 22), décès de Marie (16 mars 1859). Bastier : décès de Louise (24 juin 1853), mariage de Jean Pierre Bastier et Rosalie Jacquot (décembre 1858)."
     },
     {
       "registre": "livron-tables-1863-1872",
@@ -932,6 +932,30 @@
       "images": "1-32, 65, 67-73, 75-95 (impaires), 97-99",
       "periode": "1753-1763",
       "note": "pasteur Ranc : tables 1753-1756 et noms en marge. Baptême de Thérèse de Bouillanne (vue 72). Pas de Marie vue en marge, pas de mariage Boulliane x Reynier dans les tables"
+    },
+    {
+      "registre": "livron-tables-1883-1892",
+      "images": "28-31",
+      "periode": "1883-1892",
+      "note": "mariages, lettre R : pas de Rousset avec une Bretouze"
+    },
+    {
+      "registre": "livron-tables-1873-1882",
+      "images": "30-32",
+      "periode": "1873-1882",
+      "note": "mariages, lettre R : Rousset Jean François Régis et Bretouze Jeanne Marie, février 1873"
+    },
+    {
+      "registre": "livron-1853-1864",
+      "images": "80, 130, 148-176 (une sur quatre), 173-175",
+      "periode": "1854-1855",
+      "note": "naissance de Jeanne Marie. Curiosité : au 13 septembre 1854, le registre en est déjà au 236e décès de l'année"
+    },
+    {
+      "registre": "livron-1865-1876",
+      "images": "525, 540, 550-552, 555",
+      "periode": "1873",
+      "note": "mariage de Jeanne Marie (vue 551)"
     }
   ],
   "mentions": []

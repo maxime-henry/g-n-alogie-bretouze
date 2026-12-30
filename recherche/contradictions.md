@@ -98,3 +98,5 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 - Couple Bretouze et Métifiot aux Pommiers : « Augustin » et « Célina » au recensement ; Jean Pierre Auguste et Adélaïde à l'état civil (1869, 1910, 1912). **Retenu : l'état civil.** Mêmes noms de famille, mêmes années (1841, 1848), même quartier.
 - Naissance d'Albert Joseph : 1905 au recensement, 27 décembre 1904 d'après son acte. **Retenu : l'acte.**
 - Naissance de Marie Émilie Courbier : 1849 au recensement, 4 mai 1850 d'après son acte. **Retenu : l'acte.**
+- Mère de Jeanne Marie : « Chafoix » en 1855 et en 1873, « [Chafoi] » en 1887. **Retenu : Chafoix**, deux actes sur trois.
+- Naissance de Jeanne Marie : la table avait été lue « 23 janvier 1855 » ; l'acte, dressé le 23 juin, dit « hier ». **Retenu : 22 juin 1855**, d'accord avec le mariage.

@@ -1367,8 +1367,10 @@
       "note": "Fils de Pierre et de Louise Bastier, époux de Jeanne Chafoi. Il sait signer. Peut-être un jumeau de 1816 : voir contradictions.md.",
       "actes": [
         "mariage-1843-bretouze-baux",
+        "naissance-1855-jeanne-marie",
         "mariage-1867-parpaillon-bretouze",
         "mariage-1870-cliot-bretouze",
+        "mariage-1873-rousset-bretouze",
         "deces-1887-jean"
       ]
     },
@@ -1557,12 +1559,12 @@
       "prenom": "Jeanne",
       "nom": "Chafoi",
       "sexe": "F",
-      "naissance": null,
+      "naissance": "vers 1823 (32 ans en 1855)",
       "deces": null,
       "lieux": ["Livron-sur-Drôme"],
-      "variantes": [],
-      "note": "Épouse de Jean Bretouze (mort en 1887). Nom de lecture incertaine.",
-      "actes": ["deces-1887-jean"]
+      "variantes": ["Chafoix"],
+      "note": "Épouse de Jean Bretouze (mort en 1887). « Chafoix » en 1855 et en 1873, « Chafoi » en 1887. Vivante en 1873, elle ne sait pas signer.",
+      "actes": ["naissance-1855-jeanne-marie", "mariage-1873-rousset-bretouze", "deces-1887-jean"]
     },
     {
       "id": "courbier-jean-pierre-1783",
@@ -3739,6 +3741,30 @@
       "variantes": ["Bouillanne", "de Boulliane"],
       "note": "Sœur de Marie.",
       "actes": ["bapteme-1757-therese-de-bouillanne"]
+    },
+    {
+      "id": "bretouze-jeanne-marie-1855",
+      "prenom": "Jeanne Marie",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "22 juin 1855, Livron-sur-Drôme, les Robins",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": ["Marie"],
+      "note": "Fille de Jean et de Jeanne Chafoix, épouse de Régis Rousset en 1873. Elle signe. Vivante en 1906.",
+      "actes": ["naissance-1855-jeanne-marie", "mariage-1873-rousset-bretouze", "recensement-1906-marie"]
+    },
+    {
+      "id": "rousset-regis-1840",
+      "prenom": "Jean François Régis",
+      "nom": "Rousset",
+      "sexe": "M",
+      "naissance": "18 février 1840, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": ["Régis"],
+      "note": "Fils de Victor Rousset et de Marguerite [Beroule]. Propriétaire cultivateur, vivant en 1906.",
+      "actes": ["mariage-1873-rousset-bretouze", "recensement-1906-marie"]
     }
   ]
 }
