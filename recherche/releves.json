@@ -956,6 +956,18 @@
       "images": "525, 540, 550-552, 555",
       "periode": "1873",
       "note": "mariage de Jeanne Marie (vue 551)"
+    },
+    {
+      "registre": "la-baume-cornillane-1686-1717",
+      "images": "55, 57-68",
+      "periode": "1712-1717",
+      "note": "mariage de Pierre de Bouilliane et Marie Marquet, leurs premiers enfants"
+    },
+    {
+      "registre": "la-baume-cornillane-1717-1746",
+      "images": "7-24, 30-44",
+      "periode": "1718-1727, et déclarations tardives",
+      "note": "baptême de Jean Pierre Bouilliane (vue 35)"
     }
   ],
   "mentions": []

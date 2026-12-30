@@ -1006,6 +1006,18 @@
       "cote": "5 Mi 380/R1 (4 E 391)",
       "lien": "https://archives.ladrome.fr/ark:/24626/r27519nfc8qs",
       "periode_affichee": "1753-1770"
+    },
+    "la-baume-cornillane-1686-1717": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6",
+      "periode_affichee": "1686-1717"
+    },
+    "la-baume-cornillane-1717-1746": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "lien": "https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf",
+      "periode_affichee": "1717-1746"
     }
   }
 }
