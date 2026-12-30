@@ -18,8 +18,8 @@
 2 DATE 1989
 2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
 3 MAP
-4 LATI N44.8362
-4 LONG E4.9821
+4 LATI N44.834
+4 LONG E4.9745
 1 FAMC @F2@
 1 FAMS @F1@
 0 @I2@ INDI
@@ -1082,8 +1082,8 @@
 2 DATE 4 APR 1902
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 3 MAP
-4 LATI N44.7912
-4 LONG E4.8257
+4 LATI N44.7681
+4 LONG E4.8405
 0 @F3@ FAM
 1 HUSB @I5@
 1 WIFE @I6@

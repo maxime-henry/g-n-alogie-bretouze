@@ -3,16 +3,16 @@
     "nom": "Livron-sur-Drôme",
     "commune": "Livron-sur-Drôme",
     "genre": "bourg",
-    "lat": 44.7912,
-    "lon": 4.8257,
+    "lat": 44.7681,
+    "lon": 4.8405,
     "familles": ["bretouze"]
   },
   "montmeyran": {
     "nom": "Montmeyran",
     "commune": "Montmeyran",
     "genre": "bourg",
-    "lat": 44.8362,
-    "lon": 4.9821,
+    "lat": 44.834,
+    "lon": 4.9745,
     "familles": ["bretouze"]
   },
   "mirmande": {

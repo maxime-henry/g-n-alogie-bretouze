@@ -1,5 +1,5 @@
 {
-  "image": { "fichier": "cartes/rhone/em.webp" },
+  "image": { "document": "carte-livron-pont" },
   "couches": [
     {
       "annee": 1912,
@@ -7,11 +7,11 @@
       "a": 1950,
       "titre": "Aux Petits Robins",
       "texte": "Martial Joseph naît le 20 novembre 1912, à neuf heures du soir, au quartier des Petits Robins, à Livron.",
-      "lieu": "Livron-sur-Drôme, carte de 1950",
-      "lien": "recit-bretouze",
+      "lieu": "Les Petits Robins, vus du ciel",
+      "lien": "recit-bretouze/petits-robins",
       "bouton": "Lire les actes",
       "personne": "martial-joseph-bretouze-1912",
-      "image": { "fichier": "cartes/valence/s50_1_2.webp" }
+      "ciel": "petits-robins"
     },
     {
       "annee": 1902,
@@ -19,11 +19,11 @@
       "a": 1900,
       "titre": "L'ouvrière en soie",
       "texte": "Émile Joseph, cultivateur, épouse Flavie Imbert, ouvrière en soie, née à Chanéac, en Ardèche.",
-      "lieu": "Chanéac, carte d'état-major",
-      "lien": "recit-bretouze",
+      "lieu": "Limis, à Chanéac, où Flavie est née",
+      "lien": "recit-bretouze/soie",
       "bouton": "Lire les actes",
       "personne": "emile-joseph-bretouze-1878",
-      "image": { "fichier": "cartes/rhone/em_0_0.webp" }
+      "ciel": "limis"
     },
     {
       "annee": 1836,
@@ -31,11 +31,12 @@
       "a": 1850,
       "titre": "Le domaine de Giton",
       "texte": "Pierre Bretouze, né en Ardèche, meurt à Livron en avril 1836. Son fils Jean Pierre se marie en décembre.",
-      "lieu": "Livron-sur-Drôme, carte d'état-major",
-      "lien": "recit-bretouze",
+      "lieu": "Jeton, à Livron : le lieu retenu pour Giton",
+      "lien": "recit-bretouze/giton",
       "bouton": "Lire les actes",
       "personne": "jean-pierre-bretouze-1808",
-      "image": { "fichier": "cartes/valence/em_1_2.webp" }
+      "ciel": "giton",
+      "cielDepart": "plan"
     },
     {
       "annee": 1785,
@@ -43,11 +44,12 @@
       "a": 1800,
       "titre": "L'homme venu d'Ardèche",
       "texte": "Pierre, fils de Mathieu Bretouze, naît au domaine de Saint-Michel, à La Voulte, sur l'autre rive du Rhône.",
-      "lieu": "Ardèche, carte de Cassini",
-      "lien": "recit-bretouze",
+      "lieu": "Saint-Michel, au bord du Rhône",
+      "lien": "recit-bretouze/saint-michel",
       "bouton": "Lire les actes",
       "personne": "pierre-bretouze-1785",
-      "image": { "fichier": "cartes/rhone/cassini_1_1.webp" }
+      "ciel": "saint-michel",
+      "cielDepart": "plan"
     }
   ]
 }

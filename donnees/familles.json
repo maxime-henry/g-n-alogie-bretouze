@@ -8,7 +8,54 @@
     "regions": ["France", "Drôme", "Ardèche"],
     "carte": "rhone",
     "designation": "la famille Bretouze",
-    "recit": "recits/bretouze.json"
+    "recit": "recits/bretouze.json",
+    "chemin": [
+      {
+        "lieu": "saint-laurent-du-pape",
+        "annee": 1706,
+        "texte": "[[personne:jean-bretouze-d1779|Jean Bretouze]] y est baptisé le 11 juillet 1706. C'est le plus ancien village connu de la famille.",
+        "document": "bapteme-1706-jean-bretouze"
+      },
+      {
+        "lieu": "la-voulte",
+        "annee": 1728,
+        "texte": "Jean y épouse Marianne Malaval le 13 janvier 1728. Leur fils [[personne:mathieu-bretouze|Mathieu]] y est baptisé en 1732.",
+        "document": "mariage-1728-bretouze-malaval"
+      },
+      {
+        "lieu": "saint-michel",
+        "annee": 1779,
+        "texte": "Mathieu vit dans ce domaine de La Voulte, tout près du Rhône. Son père y meurt en 1779, l'année où Mathieu épouse Marianne Desenfants.",
+        "document": "sepulture-1779-jean-bretouze"
+      },
+      {
+        "lieu": "giton",
+        "annee": 1789,
+        "texte": "La famille est maintenant sur l'autre rive, à la grange de Giton. Mathieu y meurt en 1803, son fils [[personne:pierre-bretouze-1785|Pierre]] en 1836.",
+        "document": "bapteme-1789-marianne-giton"
+      },
+      {
+        "lieu": "pommier",
+        "annee": 1866,
+        "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] et Jeanne Favet y sont propriétaires. Leur petit-fils [[personne:emile-joseph-bretouze-1878|Émile]] y naît en 1878.",
+        "document": "mariage-1866-dumont-bretouze"
+      },
+      {
+        "lieu": "petits-robins",
+        "annee": 1912,
+        "texte": "Émile et Flavie Imbert s'y installent. [[personne:martial-joseph-bretouze-1912|Martial]] y naît le 20 novembre 1912."
+      },
+      {
+        "lieu": "montoison",
+        "annee": 1936,
+        "texte": "Martial y épouse [[personne:marie-arthaud|Marie Arthaud]] le 20 mai 1936, d'après la marge de son acte de naissance."
+      },
+      {
+        "lieu": "montmeyran",
+        "annee": 1977,
+        "texte": "Martial en devient maire en 1977, et le reste jusqu'en 1983."
+      }
+    ]
   },
   {
     "id": "arthaud",
@@ -19,6 +66,32 @@
     "regions": ["France", "Drôme"],
     "carte": "rhone",
     "designation": "la famille Arthaud",
-    "recit": "recits/arthaud.json"
+    "recit": "recits/arthaud.json",
+    "chemin": [
+      {
+        "lieu": "riviere",
+        "annee": 1800,
+        "texte": "[[personne:pierre-arthaud-1800|Pierre Arthaud]] y naît le 1er janvier 1800, d'après un acte de notoriété. Son père André y est cultivateur."
+      },
+      {
+        "lieu": "eygluy",
+        "annee": 1874,
+        "texte": "[[personne:jean-pierre-arthaud-1841|Jean Pierre]] y épouse Marie Émilie Blache en 1874. Le couple vit ensuite à la Rivière.",
+        "document": "mariage-1874-arthaud-blache"
+      },
+      {
+        "lieu": "upie",
+        "annee": 1913,
+        "texte": "Joseph Élie y épouse Maria Rosalie Mazard en 1913.",
+        "document": "mariage-1913-arthaud-mazard"
+      },
+      {
+        "lieu": "riviere",
+        "annee": 1916,
+        "texte": "[[personne:marie-arthaud|Marie]] y naît le 8 mai 1916, pendant que son père est mobilisé.",
+        "document": "naissance-1916-marie"
+      },
+      { "lieu": "montoison", "annee": 1936, "texte": "Marie y épouse Martial Bretouze le 20 mai 1936." }
+    ]
   }
 ]

@@ -25,7 +25,7 @@ export function ouvreDocument(d) {
       <div class="commandes"><div><button class="noir" data-voir="fermer" aria-label="Fermer le document">${icone('ferme')}</button></div>
         <div>${mots.length ? `<button class="noir" data-voir="reperes" aria-pressed="true" aria-label="Montrer ou cacher les repères">${icone('reperes')}</button>` : ''}${d.page ? '<button class="noir mots-longs" data-voir="page">Page entière</button>' : ''}</div></div></div>
     <div class="lecture sur-fiche"><h2 tabindex="-1">${ecrit(d.titre)}<small>${ecrit(majuscule(d.date))}</small></h2>
-      ${d.note ? `<p>${enrichi(d.note)}</p>` : ''}
+      ${d.note ? `<p>${enrichi(d.note)}</p>` : ''}${d.images && d.legende ? `<p>${ecrit(d.legende)}</p>` : ''}
       ${mots.length ? `<div class="mots" role="group" aria-label="Mots à toucher">${mots.map((m, n) => `<button data-mot="${n}" aria-pressed="false"><b>${n + 1}</b>${ecrit(m.mot)}</button>`).join('')}</div><div class="explication-mot" role="status">${ecrit('Touchez un mot : l\'image s\'en approche.')}</div>` : ''}
       ${d.texte ? `<div class="segments" role="group" aria-label="Version du texte"><button data-version="texte" aria-pressed="true">Comme à l’époque</button><button data-version="aujourdhui" aria-pressed="false">En français d’aujourd’hui</button></div><p class="transcription">${enrichi(d.texte)}</p>` : d.genre === 'curiosite' ? transcriptions(d) : ''}
       ${d.comparaison ? comparaison(d.comparaison) : ''}

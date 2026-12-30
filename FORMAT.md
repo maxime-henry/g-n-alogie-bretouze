@@ -70,7 +70,7 @@ Tout s'y calcule (`interface/chiffres.js`), sur les seules personnes montrées. 
 
 ## `accueil.json`
 
-L'accueil. `image` est celle du haut. Chaque élément de `couches` est une époque : `annee`, `de` et `a` (pour compter les naissances), `titre`, `texte`, `lieu`, `lien` et `bouton`, `personne` (la lignée à cette époque), et une `image` (`document` ou `fichier`, `position`, `forme`) ou un `ciel` (un lieu qui a une vue avant et après). Des faits, pas de phrases d'ambiance.
+L'accueil. `image` est celle du haut. Chaque élément de `couches` est une époque : `annee`, `de` et `a` (pour compter les naissances), `titre`, `texte`, `lieu`, `lien` et `bouton`, `personne` (la lignée à cette époque), et une `image` (`document` ou `fichier`, `position`, `forme`) ou un `ciel` (un lieu qui a une vue avant et après ; `"cielDepart": "plan"` commence par la carte ancienne). Des faits, pas de phrases d'ambiance.
 
 ## `familles.json`
 
@@ -133,7 +133,7 @@ Sans `texte`, la fiche raconte la vie en quelques phrases, d'après les dates de
 
 Pour les archives, noter toujours `fichier` et `vue` en plus du `lien` : les adresses changent.
 
-Une vue du ciel a `images` (`hier`, `aujourdhui`, `largeur`, `hauteur`), `epoques` et `legende`. Une carte a `fond`, un fond de `cartes.json`.
+Une vue du ciel a `images` (`hier`, `aujourdhui`, `largeur`, `hauteur`, et si l'on veut `plan`, la carte d'état-major du même endroit), `epoques` et `legende`. `python3 outils/ciel.py` la fabrique pour chaque lieu de `lieux.json` qui n'en a pas ; `python3 outils/ciel.py livron` la refait. Une carte a `fond`, un fond de `cartes.json`.
 
 ## Les autres fichiers
 
@@ -166,7 +166,7 @@ Une vue du ciel a `images` (`hier`, `aujourdhui`, `largeur`, `hauteur`), `epoque
 
 **Un récit sur un lieu**, comme `recits/le-moulin.json`, s'annonce dans `site.json` : `"recits": [{ "id": "le-moulin", "recit": "recits/le-moulin.json" }]`. Il a son bouton dans les récits. Si son `id` est celui d'un lieu, la fiche de ce lieu y mène.
 
-**`recits/<famille>.json`** (annoncé par `recit` dans `familles.json`) : un nom `court` pour son bouton, et des chapitres (`titre`, `date`, `blocs`, et un `id` si un lien y mène). Un bloc est un `texte`, un `extrait` d'acte, une `image`, une `vue-du-ciel`, une `liste`, un `encadre`, une `source`, ou :
+**`recits/<famille>.json`** (annoncé par `recit` dans `familles.json`) : un nom `court` pour son bouton, et des chapitres (`titre`, `date`, `blocs`, et un `id` si un lien y mène). À partir de quatre chapitres, une table reste en haut de l'écran. Les fiches des personnes et des lieux renvoient d'elles-mêmes aux chapitres qui les citent par un lien `[[personne:…]]` ou `[[lieu:…]]`. Un bloc est un `texte`, un `extrait` d'acte, une `image`, une `vue-du-ciel`, une `liste`, un `encadre`, une `source`, ou :
 
 - `piece`, un texte d'origine : `titre`, `date`, `nature` (`epoque`, `temoignage` ou `recit` pour ce qui est écrit bien plus tard), `textes`, `source` et `lien`. Un interrogatoire ajoute un `dialogue` (`question`, `reponse`). Ne mettre que des textes libres de droits, et dire si l'original a été lu ;
 - `carte`, une carte propre au récit : `image`, ses limites (`ouest`, `est`, `nord`, `sud`, en Mercator), des `points` (`lieu`, `nom`, `cote` de l'étiquette : `droite`, `gauche` ou `bas`), un `chemin` facultatif (des lieux) et une `legende` ;
@@ -194,7 +194,7 @@ Une vue du ciel a `images` (`hier`, `aujourdhui`, `largeur`, `hauteur`), `epoque
 { "id": "arthaud", "titre": "Les Arthaud", "nom": "Arthaud", "teinte": "corail", "racine": ["marie-arthaud", "martial-joseph-bretouze-1912"] }
 ```
 
-**Un autre secteur de carte.** `python3 outils/carte.py <id> "<nom>" <ouest> <est> <sud> <nord>` télécharge les cartes de Cassini, d'état-major et de 1950 de l'IGN, et les déclare dans `cartes.json` et `documents.json`. Il reste à écrire `"carte": "<id>"` dans la famille.
+**Un autre secteur de carte.** `python3 outils/carte.py <id> "<nom>" <ouest> <est> <sud> <nord>` télécharge les cartes de Cassini, d'état-major et de 1950, et le plan actuel de l'IGN, et les déclare dans `cartes.json` et `documents.json`. Il reste à écrire `"carte": "<id>"` dans la famille.
 
 ## De la recherche à la page
 

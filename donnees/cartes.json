@@ -46,12 +46,12 @@
     "id": "rhone",
     "nom": "Du Vivarais à la Drôme",
     "ouest": 4.28,
-    "est": 5.04,
-    "nord": 44.96,
-    "sud": 44.66,
-    "largeur": 1300,
-    "hauteur": 723,
-    "tuiles": [4, 4],
+    "est": 5.24,
+    "nord": 45,
+    "sud": 44.54,
+    "largeur": 1640,
+    "hauteur": 1107,
+    "tuiles": [6, 5],
     "fondDepart": "em",
     "fonds": [
       {
@@ -81,6 +81,15 @@
         "document": "carte-rhone-s50",
         "image": "cartes/rhone/s50.webp",
         "tuile": "cartes/rhone/s50_{x}_{y}.webp",
+        "credit": "Carte : IGN"
+      },
+      {
+        "id": "ajd",
+        "nom": "Actuelle",
+        "detail": "plan IGN",
+        "document": "carte-rhone-ajd",
+        "image": "cartes/rhone/ajd.webp",
+        "tuile": "cartes/rhone/ajd_{x}_{y}.webp",
         "credit": "Carte : IGN"
       }
     ]

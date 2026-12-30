@@ -30,36 +30,6 @@
     "source": { "texte": "IGN, Géoplateforme" }
   },
   {
-    "id": "carte-rhone-cassini",
-    "genre": "carte",
-    "annee": 1760,
-    "date": "XVIIIe siècle",
-    "titre": "La carte de Cassini",
-    "fond": "cassini",
-    "vignette": "vignettes/carte-rhone-cassini.webp",
-    "source": { "texte": "BnF et IGN, Géoplateforme" }
-  },
-  {
-    "id": "carte-rhone-em",
-    "genre": "carte",
-    "annee": 1850,
-    "date": "1820-1866",
-    "titre": "La carte d’état-major",
-    "fond": "em",
-    "vignette": "vignettes/carte-rhone-em.webp",
-    "source": { "texte": "IGN, Géoplateforme" }
-  },
-  {
-    "id": "carte-rhone-s50",
-    "genre": "carte",
-    "annee": 1950,
-    "date": "vers 1950",
-    "titre": "La carte de 1950",
-    "fond": "s50",
-    "vignette": "vignettes/carte-rhone-s50.webp",
-    "source": { "texte": "IGN, Géoplateforme" }
-  },
-  {
     "id": "bapteme-1768-marie-louise-bastier",
     "genre": "acte",
     "annee": 1768,
@@ -2582,5 +2552,577 @@
       "lien": "https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/17"
     },
     "lieu": "la-voulte"
+  },
+  {
+    "id": "ciel-mirmande",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Mirmande, vu du ciel",
+    "personnes": [],
+    "lieu": "mirmande",
+    "images": {
+      "plan": "ciel/mirmande-plan.webp",
+      "hier": "ciel/mirmande-hier.webp",
+      "aujourdhui": "ciel/mirmande-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-chaneac",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Chanéac, vu du ciel",
+    "personnes": [],
+    "lieu": "chaneac",
+    "images": {
+      "plan": "ciel/chaneac-plan.webp",
+      "hier": "ciel/chaneac-hier.webp",
+      "aujourdhui": "ciel/chaneac-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-montoison",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Montoison, vu du ciel",
+    "personnes": [],
+    "lieu": "montoison",
+    "images": {
+      "plan": "ciel/montoison-plan.webp",
+      "hier": "ciel/montoison-hier.webp",
+      "aujourdhui": "ciel/montoison-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-petits-robins",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Les Petits Robins, vu du ciel",
+    "personnes": [],
+    "lieu": "petits-robins",
+    "images": {
+      "plan": "ciel/petits-robins-plan.webp",
+      "hier": "ciel/petits-robins-hier.webp",
+      "aujourdhui": "ciel/petits-robins-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-pommier",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Pommier, vu du ciel",
+    "personnes": [],
+    "lieu": "pommier",
+    "images": {
+      "plan": "ciel/pommier-plan.webp",
+      "hier": "ciel/pommier-hier.webp",
+      "aujourdhui": "ciel/pommier-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-fougeres",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Les Fougères, vu du ciel",
+    "personnes": [],
+    "lieu": "fougeres",
+    "images": {
+      "plan": "ciel/fougeres-plan.webp",
+      "hier": "ciel/fougeres-hier.webp",
+      "aujourdhui": "ciel/fougeres-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-la-voulte",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "La Voulte-sur-Rhône, vu du ciel",
+    "personnes": [],
+    "lieu": "la-voulte",
+    "images": {
+      "plan": "ciel/la-voulte-plan.webp",
+      "hier": "ciel/la-voulte-hier.webp",
+      "aujourdhui": "ciel/la-voulte-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-saint-michel",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Saint-Michel, vu du ciel",
+    "personnes": [],
+    "lieu": "saint-michel",
+    "images": {
+      "plan": "ciel/saint-michel-plan.webp",
+      "hier": "ciel/saint-michel-hier.webp",
+      "aujourdhui": "ciel/saint-michel-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-gigors",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Gigors-et-Lozeron, vu du ciel",
+    "personnes": [],
+    "lieu": "gigors",
+    "images": {
+      "plan": "ciel/gigors-plan.webp",
+      "hier": "ciel/gigors-hier.webp",
+      "aujourdhui": "ciel/gigors-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-riviere",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "La Rivière, vu du ciel",
+    "personnes": [],
+    "lieu": "riviere",
+    "images": {
+      "plan": "ciel/riviere-plan.webp",
+      "hier": "ciel/riviere-hier.webp",
+      "aujourdhui": "ciel/riviere-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-eygluy",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Eygluy, vu du ciel",
+    "personnes": [],
+    "lieu": "eygluy",
+    "images": {
+      "plan": "ciel/eygluy-plan.webp",
+      "hier": "ciel/eygluy-hier.webp",
+      "aujourdhui": "ciel/eygluy-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-upie",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Upie, vu du ciel",
+    "personnes": [],
+    "lieu": "upie",
+    "images": {
+      "plan": "ciel/upie-plan.webp",
+      "hier": "ciel/upie-hier.webp",
+      "aujourdhui": "ciel/upie-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-picous",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Les Picous, vu du ciel",
+    "personnes": [],
+    "lieu": "picous",
+    "images": {
+      "plan": "ciel/picous-plan.webp",
+      "hier": "ciel/picous-hier.webp",
+      "aujourdhui": "ciel/picous-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-plan-de-baix",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Plan-de-Baix, vu du ciel",
+    "personnes": [],
+    "lieu": "plan-de-baix",
+    "images": {
+      "plan": "ciel/plan-de-baix-plan.webp",
+      "hier": "ciel/plan-de-baix-hier.webp",
+      "aujourdhui": "ciel/plan-de-baix-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-giton",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Giton, vu du ciel",
+    "personnes": [],
+    "lieu": "giton",
+    "images": {
+      "plan": "ciel/giton-plan.webp",
+      "hier": "ciel/giton-hier.webp",
+      "aujourdhui": "ciel/giton-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-saint-julien",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Saint-Julien-en-Saint-Alban, vu du ciel",
+    "personnes": [],
+    "lieu": "saint-julien",
+    "images": {
+      "plan": "ciel/saint-julien-plan.webp",
+      "hier": "ciel/saint-julien-hier.webp",
+      "aujourdhui": "ciel/saint-julien-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-rompon",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Rompon, vu du ciel",
+    "personnes": [],
+    "lieu": "rompon",
+    "images": {
+      "plan": "ciel/rompon-plan.webp",
+      "hier": "ciel/rompon-hier.webp",
+      "aujourdhui": "ciel/rompon-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-saint-laurent-du-pape",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Saint-Laurent-du-Pape, vu du ciel",
+    "personnes": [],
+    "lieu": "saint-laurent-du-pape",
+    "images": {
+      "plan": "ciel/saint-laurent-du-pape-plan.webp",
+      "hier": "ciel/saint-laurent-du-pape-hier.webp",
+      "aujourdhui": "ciel/saint-laurent-du-pape-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-limis",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Limis, vu du ciel",
+    "personnes": [],
+    "lieu": "limis",
+    "images": {
+      "plan": "ciel/limis-plan.webp",
+      "hier": "ciel/limis-hier.webp",
+      "aujourdhui": "ciel/limis-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-saint-julien-boutieres",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Saint-Julien-Boutières, vu du ciel",
+    "personnes": [],
+    "lieu": "saint-julien-boutieres",
+    "images": {
+      "plan": "ciel/saint-julien-boutieres-plan.webp",
+      "hier": "ciel/saint-julien-boutieres-hier.webp",
+      "aujourdhui": "ciel/saint-julien-boutieres-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-chambonnet-haut",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Chambonnet haut, vu du ciel",
+    "personnes": [],
+    "lieu": "chambonnet-haut",
+    "images": {
+      "plan": "ciel/chambonnet-haut-plan.webp",
+      "hier": "ciel/chambonnet-haut-hier.webp",
+      "aujourdhui": "ciel/chambonnet-haut-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-allex",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Allex, vu du ciel",
+    "personnes": [],
+    "lieu": "allex",
+    "images": {
+      "plan": "ciel/allex-plan.webp",
+      "hier": "ciel/allex-hier.webp",
+      "aujourdhui": "ciel/allex-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-ambonil",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Ambonil, vu du ciel",
+    "personnes": [],
+    "lieu": "ambonil",
+    "images": {
+      "plan": "ciel/ambonil-plan.webp",
+      "hier": "ciel/ambonil-hier.webp",
+      "aujourdhui": "ciel/ambonil-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-etoile",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Étoile-sur-Rhône, vu du ciel",
+    "personnes": [],
+    "lieu": "etoile",
+    "images": {
+      "plan": "ciel/etoile-plan.webp",
+      "hier": "ciel/etoile-hier.webp",
+      "aujourdhui": "ciel/etoile-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-royas",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Royas, vu du ciel",
+    "personnes": [],
+    "lieu": "royas",
+    "images": {
+      "plan": "ciel/royas-plan.webp",
+      "hier": "ciel/royas-hier.webp",
+      "aujourdhui": "ciel/royas-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-prieuron",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Prieuron, vu du ciel",
+    "personnes": [],
+    "lieu": "prieuron",
+    "images": {
+      "plan": "ciel/prieuron-plan.webp",
+      "hier": "ciel/prieuron-hier.webp",
+      "aujourdhui": "ciel/prieuron-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-livron",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Livron-sur-Drôme, vu du ciel",
+    "personnes": [],
+    "lieu": "livron",
+    "images": {
+      "plan": "ciel/livron-plan.webp",
+      "hier": "ciel/livron-hier.webp",
+      "aujourdhui": "ciel/livron-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-montmeyran",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Montmeyran, vu du ciel",
+    "personnes": [],
+    "lieu": "montmeyran",
+    "images": {
+      "plan": "ciel/montmeyran-plan.webp",
+      "hier": "ciel/montmeyran-hier.webp",
+      "aujourdhui": "ciel/montmeyran-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "carte-rhone-cassini",
+    "genre": "carte",
+    "annee": 1760,
+    "date": "XVIIIe siècle",
+    "titre": "La carte de Cassini",
+    "fond": "cassini",
+    "vignette": "vignettes/carte-rhone-cassini.webp",
+    "source": { "texte": "BnF et IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-rhone-em",
+    "genre": "carte",
+    "annee": 1850,
+    "date": "1820-1866",
+    "titre": "La carte d’état-major",
+    "fond": "em",
+    "vignette": "vignettes/carte-rhone-em.webp",
+    "source": { "texte": "IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-rhone-s50",
+    "genre": "carte",
+    "annee": 1950,
+    "date": "vers 1950",
+    "titre": "La carte de 1950",
+    "fond": "s50",
+    "vignette": "vignettes/carte-rhone-s50.webp",
+    "source": { "texte": "IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-rhone-ajd",
+    "genre": "carte",
+    "annee": 2026,
+    "date": "aujourd’hui",
+    "titre": "La carte actuelle",
+    "fond": "ajd",
+    "vignette": "vignettes/carte-rhone-ajd.webp",
+    "source": { "texte": "IGN, Géoplateforme" }
   }
 ]

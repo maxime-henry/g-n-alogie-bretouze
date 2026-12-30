@@ -25,7 +25,7 @@ import { curiosites } from './curiosites.js';
 import { documents } from './documents.js';
 import { frise } from './frise.js';
 import { lieux } from './lieux.js';
-import { recit } from './recit.js';
+import { centrePuce, recit } from './recit.js';
 import { vie } from './vie.js';
 import { FICHES, ouvreFiche, fermeFiche, ficheOuverte } from './fiches.js';
 import { ouvreDocument, fermeDocument, documentOuvert, recadre, tourne } from './visionneuse.js';
@@ -58,6 +58,7 @@ function montre(onglet) {
     pretes.add(onglet);
     vue.prepare($(`#v-${onglet}`));
   } else if (change) vue.montre?.();
+  if (change) centrePuce($(`#v-${onglet}`));
 }
 
 function ferme() {
