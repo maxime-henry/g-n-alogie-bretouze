@@ -777,16 +777,22 @@ Les actes donnent leurs quartiers de 1789 à 1912, avec des trous. Les recenseme
 
 En cours. Priorité haute.
 
-Non prouvé. Son père est « Jean Pierre de Boulliane », de La Baume-Cornillane, protestant.
+Non prouvé, mais des indices plus forts : le même nom « De Boulliane » est porté à Quint en 1752. Le mariage des parents de Marie reste introuvable.
 
 - Pour : La particule « de Boulliane » dans deux actes, en 1779 et en 1799, et la signature « De Bollane » du père.
 - Pour : Le nom est rare et vient de la vallée de Quint, à une vingtaine de kilomètres à vol d'oiseau. Des branches ont essaimé dans la Drôme, d'après [Histoire et patrimoine aoustois](https://histoire-patrimoine-aoustois.fr/?p=8375).
+- Pour : Le 22 novembre 1752, le pasteur Descours écrit « Sr claude De Boulliane » pour un marié de Saint-Julien-en-Quint, la même forme que pour Jean Pierre à La Baume ([vue 58](https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx/97116c4a-bc07-4718-a356-634749275baf)).
+- Pour : En novembre 1745, un arrêt déchoit de noblesse des Richaud et des Bouillane de Quint pour avoir assisté à des assemblées protestantes, et des familles quittent la vallée ([association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/chronologie.php)). Jean Pierre est protestant et vit à La Baume.
+- Pour : D'autres porteurs des deux noms vivent tout près : Izabeau Bouillanne, du mandement de Chabeuil, en 1750 ([vue 16](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/5df319c3-7c8f-4bba-8da4-0b866c197981)), et un « Derichaud » né à Barcelonne en 1752 ([vue 26](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/83a656a8-9264-448b-b755-75dfa3b6d954)).
 - Contre : Aucun acte lu ne dit d'où vient Jean Pierre, ni le qualifie de noble.
+- Contre : La chronologie de l'[association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/chronologie.php) ne cite pas La Baume-Cornillane.
 
 À faire :
 
-- Mariage de Jean Pierre de Boulliane et d'Anne Reynier, vers 1750 : registres du Désert de La Baume-Cornillane, 1747-1769. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/5qg2rc94v0f7)
-- Baptême de Marie, vers 1760 : registre du pasteur Marcel, 1760-1764. Seules les vues 1 à 8 sont lues. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46)
+- Mariage des parents de Marie : registres du pasteur Ranc, 1753-1770 (noms en marge, tables en tête). [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/r27519nfc8qs)
+- Même mariage : fin du registre du pasteur Descours, après la vue 76. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx)
+- Baptême de Marie, vers 1760 : registre du pasteur Ranc d'abord ; celui du pasteur Marcel (vues 1 à 20 et 96 à 101 lues) concerne surtout le Diois. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46)
+- Contrat de mariage chez Me Bouchon, notaire à Charmes, en Vivarais : il reçoit beaucoup de contrats de ces mariages interdits.
 - Mémoire de Barnave sur les familles de Richaud et de Bouillanne, Archives de la Drôme, J 692/2 : une généalogie y figure peut-être.
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
@@ -4515,3 +4521,6 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Ourches, 5 Mi 211/R3 | 25 | an IV (naissance de Jean Louis Perrier) |
 | Étoile-sur-Rhône, 2 Mi 852/R1 | 430 | 1855 (mariage Bonnet × Mas) |
 | Étoile-sur-Rhône, 5 Mi 5/R18 | 13 | 1823 (naissance de Marie Thérèse Mas) |
+| La Baume-Cornillane, 5 Mi 380/R17 | 5-35 | 1744-1754 (pasteur Vouland, parcouru en entier : pas de mariage de Jean Pierre de Boulliane et d'Anne Reynier repéré) |
+| La Baume-Cornillane, 5 Mi 380/R22 (4 E 394) | 5-76 | 1749-mai 1753 (pasteur Descours, parcouru : mariage non repéré. Reste la fin, après la vue 76) |
+| La Baume-Cornillane, undefined | 1-20, 96-101 | 1760-1764 (pasteur Marcel : actes du Diois et de la Drôme voisine, aucun de La Baume-Cornillane dans les pages lues) |

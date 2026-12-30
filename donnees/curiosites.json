@@ -377,6 +377,29 @@
       }
     },
     {
+      "id": "boulliane-quint-1752",
+      "annee": 1752,
+      "date": "22 novembre 1752, Saint-Julien-en-Quint",
+      "titre": "Un Bouillane épouse une Richaud",
+      "theme": "prenoms",
+      "qui": "Autour de la famille",
+      "famille": false,
+      "personnes": ["marie-bouillanne-1760", "jean-pierre-de-boulliane"],
+      "note": "Les deux noms de la légende de l'ours se retrouvent dans un même mariage protestant, béni en cachette. Sept ans plus tôt, le parlement de Grenoble avait déchu de leur noblesse des Bouillane et des Richaud de Quint, pour avoir assisté à des assemblées interdites, et plusieurs familles avaient quitté la vallée. Le pasteur écrit ici « De Boulliane », comme on écrira en 1779 le nom de [[personne:jean-pierre-de-boulliane|Jean Pierre]], à La Baume-Cornillane. La parenté n'est pas prouvée.",
+      "autour": {
+        "titre": "Déchus pour leur foi",
+        "date": "6 novembre 1745",
+        "texte": "L'association des deux familles raconte l'arrêt de 1745, les amendes et les départs.",
+        "source": "Association Richaud et Bouillanne",
+        "lien": "https://www.asso-richaud-bouillanne.fr/chronologie.php"
+      },
+      "texte": "L'an 1752 et le 22e Novembre. j'ai beni le mariage de Sr claude De Boulliane fils legme de feu Noé et de marie Brunel du lieu de Richauds paroisse de St jullien en quin d'une part ; Et de izabeau De Richaud fille legme de David jean et de jeanne Lantheaume du lieu de la cime susde paroisse D'autre. Sans qu'il nous ait parut aucun empechement civil ni canonique.",
+      "source": {
+        "texte": "Archives départementales de la Drôme, registres du Désert, pasteur Descours, 5 Mi 380/R22, vue 58, page de droite, n° 327",
+        "lien": "https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx/97116c4a-bc07-4718-a356-634749275baf"
+      }
+    },
+    {
       "id": "ours-bouillanne",
       "annee": 1779,
       "date": "27 juin 1779, La Baume-Cornillane",
