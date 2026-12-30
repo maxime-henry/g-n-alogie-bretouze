@@ -335,13 +335,14 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 
 **Jean Annet Bretouze, mort en 1772, est-il un fils de Jean Bretouze et de Marianne Malaval ?** (probable)
 
+- Pour : Baptême du 24 février 1745 à La Voulte : Jean Annet, fils de Jean Bretouse et de Marianne Malaval. Mort en décembre 1772 à environ 27 ans : l'âge est exact.
 - Pour : Le parrain de Jean Marie, en 1772, est « jean bretouze Son grand pere » : le père de Jean Annet s'appelle donc Jean et vit encore.
 - Pour : Jean, de Saint-Michel, vit à La Voulte et meurt en 1779. Aucun autre Jean Bretouze de cet âge n'est connu dans la paroisse.
 - Pour : Né vers 1745, Jean Annet a l'âge d'être un des derniers enfants du couple marié en 1728.
 - Pour : Ce grand-père ne sait pas signer.
-- Contre : Aucun acte lu ne nomme la mère de Jean Annet.
-- Contre : Son baptême et son mariage ne sont pas trouvés.
-- Si oui, Jean Annet est le frère de Mathieu, et Jean Marie, le tailleur, est le cousin germain de Pierre. En attente de la confirmation du responsable.
+- Contre : Aucun acte ne dit que le Jean Annet baptisé en 1745 est celui mort en 1772 ; mais le nom, la paroisse, l'âge et le grand-père Jean concordent.
+- Contre : Son mariage n'est pas trouvé. (Avant le 30 décembre 2026, son baptême ne l'était pas non plus.)
+- Jean Annet est le frère de Mathieu, et Jean Marie, le tailleur, le cousin germain de Pierre. Le responsable a choisi le 30 décembre 2026 d'attendre une preuve ; la preuve est trouvée le même jour. En attente de son accord pour l'arbre.
 
 **Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?** (piste)
 
@@ -444,7 +445,7 @@ De Saint-Laurent-du-Pape, puis de La Voulte. Jean Bretouze y est baptisé le 11 
 
 - La Voulte, 1725-1734, vues 224 à 309 non encore lues, puis 1735-1748 : baptêmes de Pierre et de Catherine. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/224)
 - Chercher les Malaval : un « Sr. Jean Jacques Malaval » de La Voulte est parrain en 1789.
-- La Voulte, 1735-1748 : baptême de Jean Annet, vers 1745, qui nommerait ses parents. François Bretouze, tailleur, né vers 1752, peut-être de la même maison.
+- La Voulte, 1735-1743 et 1745-1760 : baptêmes de Pierre, de Catherine et de François, tailleur, né vers 1752. Celui de Jean Annet est trouvé (24 février 1745, vue 268). [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/1d1f77b24d7d80e24f91e14964aea2c1/daogrp/0/1)
 
 ### Quand et où est mort Mathieu Bretouze ?
 
@@ -969,6 +970,20 @@ Pourquoi il compte : Tranche l'âge de Mathieu : né en 1732, il avait 71 ans à
 Doutes : Le nom de la marraine : [crouaises], ou [crouvieres] d'après une seconde lecture. Le premier signataire : [Dhurly] ou [Thurlyé].
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 244, page de seule. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/244) et avancer jusqu'à la vue 244.
+
+### 24 février 1745 : Baptême de Jean Annet Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> L'an mil Sept Cent quarante Cinq & Le vingt quatre fevrier a Eté Baptisé jean anné né Le jour precedent fils Legitime de jean Bretouse & de marianne malaval. Le parrain a Eté jean vernet & La marainne [mondaine] Coutier. presens jean Carias & francois Boix illes. de Ce Enquis & Requis. Bouvier vic. En marge : B. De jean-annet Bretouse
+
+Jean Annet naît le 23 février 1745, fils de Jean Bretouze et de Marianne Malaval. Il est baptisé le lendemain.
+
+Pourquoi il compte : Il nomme les deux parents : Jean Annet est donc un frère de Mathieu. Ses 27 ans de décembre 1772 tombent juste.
+
+Doutes : Le prénom de la marraine, [mondaine], est à relire. Le nom est « jean anné » dans l'acte et « jean-annet » en marge.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1735-1748, vue 268, page de seule, 3e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/1d1f77b24d7d80e24f91e14964aea2c1/daogrp/0/268) et avancer jusqu'à la vue 268.
 
 ### 29 novembre 1768 : Baptême de Marie Louise Bastier
 
@@ -2648,3 +2663,4 @@ Source : Archives départementales de la Drôme, Allex, 4 E 4806, vue 105, page 
 | La Voulte-sur-Rhône, NC 2146 | 1 | 1813-1822 (lettre B : aucun Bretouze) |
 | La Voulte-sur-Rhône, 4 E 349 5 | 85, 92, 94, 97, 98 | 1805 (la table annuelle de l'an XIV est à la vue 94) |
 | La Voulte-sur-Rhône, 4 E 349 6 | 15, 17, 18 | mai à juillet 1808 |
+| La Voulte-sur-Rhône, BMS 1735-1748 | 200, 215, 240-279 | août 1742, janvier 1743, octobre 1743 à août 1745 (marges lues de 240 à 279. Un seul Bretouze : Jean Annet (vue 268). Curiosité : Jean Baptiste Duserre et Catherine Dachard, marraine de Jean Marie en 1772, se marient le 30 mars 1745 (vue 271). Restent 1735-1742 et 1745-1748 : baptêmes de Pierre et de Catherine) |
