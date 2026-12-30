@@ -47,7 +47,7 @@ Un fichier GEDCOM ordinaire, 5.5, 5.5.1 ou 7, en UTF-8. La page y lit :
 
 Un ancêtre dont on descend par plusieurs de ses enfants n'a qu'une fiche dans le fichier. « Points » et « Arbre » n'en font qu'un seul point, entouré d'un anneau, d'où part un trait vers chacun de ces enfants. « Cercle » le montre à chacune de ses places, marquées de la même lettre : le toucher allume les autres, reliées par un arc. Sa fiche dit par qui l'on descend de lui.
 
-Le jumeau d'un ancêtre se dessine tout seul dans « Points » et « Arbre », en point creux à côté de lui : il suffit que sa fiche ait les mêmes parents et exactement la même date de naissance. Comme toute fiche, elle demande un décès établi.
+Les frères et sœurs d'un ancêtre se dessinent tout seuls dans « Points » et « Arbre », en points creux à côté de lui, réunis par un râteau : il suffit que leur fiche ait les mêmes père et mère. Dans « Arbre », ils vont de l'aîné, à gauche, au cadet. Deux jumeaux, nés exactement le même jour, sont joints par un trait double. Comme toute fiche, celle d'un frère ou d'une sœur demande un décès établi ou une naissance ancienne.
 
 Les dates suivent le GEDCOM : `ABT` et `CAL` donnent « vers », `EST` donne « peut-être », `BEF` « avant », `AFT` « après », `BET … AND …` « entre ». Le calendrier républicain est converti.
 

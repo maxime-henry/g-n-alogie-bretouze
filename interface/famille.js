@@ -113,12 +113,22 @@ export class Famille {
   /** Toutes les cases d'une personne. Elle en a plusieurs quand on descend d'elle par plusieurs de ses enfants. */
   casesDe(id) { return [...this.cases].filter(([, p]) => p.id === id).map(([n]) => n).sort((a, b) => a - b); }
 
-  /** Les jumeaux d'une personne : mêmes parents, même jour de naissance. */
-  jumeauxDe(p) {
-    const ne = p?.naissance;
-    if (!ne?.jour || ne.precision !== 'exacte' || !p.pere || !p.mere) return [];
-    return [...this.donnees.personnes.values()].filter(x => x !== p && x.pere === p.pere && x.mere === p.mere
-      && ['precision', 'jour', 'mois', 'annee'].every(c => x.naissance?.[c] === ne[c]));
+  /** Les frères et sœurs d'une personne, de mêmes père et mère, de l'aîné au cadet. Ceux dont on ignore la naissance viennent à la fin. */
+  fratrieDe(p) {
+    if (!p?.pere || !p.mere) return [];
+    return this.range([...this.donnees.personnes.values()].filter(x => x !== p && x.pere === p.pere && x.mere === p.mere));
+  }
+
+  /** De l'aîné au cadet. */
+  range(gens) {
+    const quand = x => { const { annee = 9999, mois = 0, jour = 0 } = x.naissance ?? {}; return annee * 1e4 + mois * 100 + jour; };
+    return gens.sort((x, y) => quand(x) - quand(y));
+  }
+
+  /** Deux jumeaux ont les mêmes parents et le même jour de naissance. */
+  jumeaux(p, q) {
+    const a = p.naissance, b = q.naissance;
+    return Boolean(a?.jour && b) && a.precision === 'exacte' && ['precision', 'jour', 'mois', 'annee'].every(c => a[c] === b[c]);
   }
 
   trouve(id) { return this.casesDe(id).length > 0; }
@@ -214,8 +224,8 @@ export class Famille {
     if (this.parties.length) return this.partieDe(p.id)?.lien(p) ?? '';
     const n = this.sosa(p.id), femme = p.sexe === 'F';
     if (n === undefined) {
-      const autre = this.jumeauxDe(p).find(x => this.sosas.has(x.id));
-      return autre ? `${femme ? 'Sœur jumelle' : 'Frère jumeau'} ${de(autre.court)}` : '';
+      const autre = this.fratrieDe(p).find(x => this.sosas.has(x.id));
+      return autre ? `${this.jumeaux(p, autre) ? femme ? 'Sœur jumelle' : 'Frère jumeau' : femme ? 'Sœur' : 'Frère'} ${de(autre.court)}` : '';
     }
     if (n === 2) return '';
     if (n === 3) return `${femme ? 'Épouse' : 'Époux'} ${de(this.cases.get(2).court)}`;
