@@ -78,12 +78,20 @@ Lus dans le registre BMS 1688-1710. Points d'après la Géoplateforme et l'API G
 | Nom dans les actes | Aujourd'hui | Actes |
 |---|---|---|
 | St Laurens, St Laurent d'Autussac | Saint-Laurent-du-Pape, 44.8224, 4.7633. Restent le chemin et la montée d'Autussac | 1700 à 1728 |
-| Bourg du Bousquet ; « bourg du pape » en janvier 1708 (vue 304) | Rue et calade du Bousquet, 44.825, 4.765. Le bourg semble changer de nom dans le registre vers 1707 : à vérifier | 1701 à 1708 |
+| Bourg du Bousquet ; « bourg du pape » en janvier 1708 (vue 304) | Rue et calade du Bousquet, 44.825, 4.765. Première idée : le bourg change de nom vers 1707. Corrigé : « lieu du pape » est déjà écrit en octobre 1703, à Royas | 1701 à 1708 |
 | Beaumaze | Beaumazet, 44.8266, 4.7494 | 1701, 1702 |
 | Royas, paroisse voisine | Royas, 44.8185, 4.7392, dans la commune de Saint-Laurent-du-Pape | 1706, 1769 |
+| Priouron, paroisse de Royas | Prieuron, Saint-Laurent-du-Pape, 44.8043, 4.7444 | 1703 |
 | Hauteville, demeure des Rioufol, maires de la terre de Pierregourde | Domaine d'Hauteville, 44.8241, 4.7425 | 1700 à 1707 |
 | [Augières], paroisse Saint-André | **Pas situé** | 1701 |
 
-**Les troubles de 1704.** Le curé Bones baptise des enfants d'autres paroisses parce que leurs curés ont fui (vues 278 et 279). Il écrit, en février 1704 : « Ces troubles arriuez dans Le Viuarez et icy passez ayant obligé Mr Le Curé de [Gruzac] de s'absenter son Egl. par[lle] ayant été brulée, et Luy ne pouuant resider ny [faire] ses fonctions ». Extrait seulement : l'acte entier est à relire en grand. C'est l'époque des camisards ; le registre ne les nomme pas.
+**Les troubles de 1704.** Le curé Bones baptise des enfants d'autres paroisses parce que leurs curés ont fui (vues 278 et 279). Il écrit, en février 1704 : « Ces troubles arriuez dans Le Viuarez et icy passez ayant obligé Mr Le Curé de [Gruzac] de s'absenter son Egl. par[lle] ayant été brulée, et Luy ne pouuant resider ny [faire] ses fonctions ». Correction après relecture en grand : le mot lu [Gruzac] est « brusac », la paroisse de Bruzac. Les quatre actes sont transcrits en entier dans `actes.json` : `bapteme-1704-pierre-chabal`, `bapteme-1704-simon-pierre-mayre`, `bapteme-1704-antoine-vernet`, `bapteme-1704-antoine-peyret`. Le registre ne nomme pas les camisards, mais les historiens racontent les mêmes faits :
+
+- 18 février : une troupe camisarde tue le curé et le vicaire de Gluiras et brûle l'église. Chefs cités : Dortial, Charmasson, Mercier dit Descombes. Effectif : une centaine d'hommes (HiSCoD), environ 200 (Mazon).
+- 20 février : à Saint-Fortunat, les ornements de l'église sont détruits et la maison du notaire Retourna incendiée. Le curé se réfugie au château de la Tourette.
+- Nuit suivante : l'église de Bruzac est brûlée.
+- Vers le 23 février : le brigadier Julien surprend la troupe à Franchessin (Franchassis, Pranles). Une soixantaine de morts, hameau incendié. La date varie : le 23 (Mazon) ou le 24 (medarus.org).
+
+Sources : Albin Mazon, [Voyage au pays des Boutières, chapitre IX](https://docteur-francus.eu.org/boutieres/09.html), d'après la lettre d'un témoin publiée en 1882 ; base HiSCoD, [Saint-Fortunat](https://www.unicaen.fr/hiscod/fr/france/conflits_sociaux65.xml/ead/HISCOD_02247fr.pdf) et [Gluiras](https://www.unicaen.fr/hiscod/fr/france/conflits_sociaux65.xml/ead/HISCOD_02244fr.pdf) ; [medarus.org](https://www.medarus.org/Ardeche/07genera/07genTex/huguenots.html). Rien ne dit ce que faisaient les Bretouze pendant ces journées.
 
 **Mourir sans curé.** Le même curé note, en 1702 et 1705, des morts enterrés sans cérémonie, « suivant les declarations du Roy », parce qu'ils n'ont pas demandé de prêtre (vues 265, 266 et 289).

@@ -238,5 +238,25 @@
     "lon": 4.8936,
     "texte": "[[personne:pierre-bretouze-d1860|Pierre Bretouze]] y est granger et y meurt en 1860. Son fils [[personne:louis-isidore-bretouze-1844|Louis Isidore]] s'y marie en 1866.",
     "familles": ["bretouze"]
+  },
+  "royas": {
+    "nom": "Royas",
+    "commune": "Saint-Laurent-du-Pape",
+    "genre": "hameau",
+    "lat": 44.8185,
+    "lon": 4.7392,
+    "texte": "Ancienne paroisse voisine de Saint-Laurent. [[personne:jean-bretouze|Jean Bretouze]] et [[personne:gabrielle-crespin|Gabrielle Crespin]] s'y marient en octobre 1703.",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
+  },
+  "prieuron": {
+    "nom": "Prieuron",
+    "commune": "Saint-Laurent-du-Pape",
+    "genre": "hameau",
+    "lat": 44.8043,
+    "lon": 4.7444,
+    "texte": "Le « lieu de priouron » de l'acte de 1703, d'où vient [[personne:gabrielle-crespin|Gabrielle Crespin]].",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
   }
 }

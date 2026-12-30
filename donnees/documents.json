@@ -2388,5 +2388,48 @@
       "rang": 3,
       "lien": "https://archives.ladrome.fr/ark:/24626/wj2xmsdbvn0t/870ab96b-38c4-496b-b3f9-dda757f1a7be"
     }
+  },
+  {
+    "id": "mariage-1703-bretouze-crespin",
+    "genre": "acte",
+    "annee": 1703,
+    "date": "9 octobre 1703",
+    "titre": "Mariage de Jean Bretouze et de Gabrielle Crespin, écrits « bertouse » et « Crispin »",
+    "personnes": ["jean-bretouze", "gabrielle-crespin"],
+    "texte": "Ce neufuiesme 8bre 1703 a Esté beny le mariage de Jean bertouse & de gabrielle Crispin du lieu de priouron parr. de Royas les ordres de l'eglise obserués & duemt. con[tro]llé a la Voutte le 9e du Courant pnts. Jean Coste pratitien [mot rayé] gyraud mouyon de la parr. de Royas soubsés. & Jean pierre faure du lieu du pape parr. St laurans dautussac Illittere anquis.\nSigné : Coste pnt, Mouyon",
+    "aujourdhui": "Jean Bretouze et Gabrielle Crespin se marient à Royas. Gabrielle est de Priouron, aujourd'hui Prieuron. Les témoins sont Jean Coste, praticien, Giraud Mouyon, de Royas, et Jean Pierre Faure, du lieu du Pape, qui ne sait pas signer.",
+    "note": "L'acte ne nomme pas les parents des époux. Des arbres en ligne donnaient la bonne date, mais à Saint-Laurent : le registre est celui de Royas, la paroisse voisine.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, Royas, BMS 1676-1793, vue 63",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "BMS 1676-1793",
+      "vue": 63,
+      "page": "seule",
+      "rang": 2,
+      "lien": "https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/63"
+    },
+    "lieu": "royas"
+  },
+  {
+    "id": "bapteme-1732-mathieu",
+    "genre": "acte",
+    "annee": 1732,
+    "date": "22 mai 1732",
+    "titre": "Baptême de Mathieu Augustin Bretouze",
+    "personnes": ["mathieu-bretouze", "jean-bretouze-d1779", "marianne-malaval"],
+    "texte": "Lan mil sept cent trente deux et Le vingt deuxieme du mois de may [mot rayé] a esté baptisé dans cette eglise paroissiale de St vincent de la voutte mathieu augustin bretouze né Le 21 a sept heures du matin fils naturel et legitime a Jean bretouze travailleur de terre de la voutte et a marie anne malaval mariés son parrain a esté mathieu nas travailleur de terre sa marraine anne [crouaises] ainsy L'atteste moy qui l'ay baptisé en presence des temoins signés avec moy.\nSigné : [Dhurly], [Bouzan…], f. Merlin pr. des aug. vicaire\nEn marge : Bapteme de mathieu augustin bretouze",
+    "aujourdhui": "Mathieu Augustin est né la veille, le 21 mai 1732, à sept heures du matin. Il est le fils de Jean Bretouze, travailleur de terre à La Voulte, et de Marianne Malaval. Son parrain est Mathieu Nas, travailleur de terre. Le vicaire est un religieux augustin.",
+    "note": "L'acte tranche : Mathieu avait 71 ans à sa mort, et non 76. Son frère Pierre épousera une Magdeleine Nas ; son lien avec le parrain n'est pas connu.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 244",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "BMS 1725-1734",
+      "vue": 244,
+      "page": "seule",
+      "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/244"
+    },
+    "lieu": "la-voulte"
   }
 ]

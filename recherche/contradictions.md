@@ -11,7 +11,7 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | « St Michel (Ardèche) » | Saint-Michel-de-Chabrillanoux (première idée). Domaine de Saint-Michel, à La Voulte (actes de 1769 à 1786) | La Voulte : ses parents y vivent |
 | Naissance de Jean, père de Mathieu | Vers 1708 (`sepulture-1779-jean-bretouze`, « soixante & [onze] ans »). Juillet 1706 (`bapteme-1706-jean-bretouze`) | Juillet 1706 : baptême, mêmes parents qu'au mariage de 1728 |
 | Nom des Bretouze vers 1700 | Bertouse (1706), Berthouze, Berthouse (1701, 1702). Bretouze (1728), Bretouse (1731) | Bretouze : le mariage de 1728 nomme les mêmes parents que le baptême de 1706 |
-| Naissance de Mathieu | Vers 1732 (`mariage-1794-bastier-bretouse`). Vers 1727 (`deces-1803-mathieu`) | Ouvert : baptême à trouver |
+| Naissance de Mathieu | Vers 1732 (`mariage-1794-bastier-bretouse`). Vers 1727 (`deces-1803-mathieu`) | 21 mai 1732 : baptême du 22 mai 1732 (`bapteme-1732-mathieu`). Il avait 71 ans à sa mort, non 76 |
 | Nom de Marianne | desenfans (1803), des enfants (1805), desenfants, desanfans, desanfants (La Voulte) | Desenfants : choix du responsable |
 | Nom de Constance | [Mezent] (1805), mesen (1794), mezens (1771), mezen (1777), mezande (1789), mezene (1790) | Mezen : lecture la plus sûre |
 | Père d'Émile | Joseph (1878, 1902). Louis Joseph (1876) | Même homme : confirmé par le responsable |
@@ -48,7 +48,9 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Âge de Marie Baux | Née le 22 septembre 18[17], mais 27 ans (`mariage-1843-bretouze-baux`). 28 ans en 1844, 50 ans en 1866, donc vers 1816 | Ouvert : naissance à lire à Ambonil |
 | Marie Émilie Courbier sait-elle signer ? | Non (`mariage-1907-dufour-bretouze`). Elle signe « Emilie Courbier » (`mariage-1910-blache-bretouze`) | Les deux actes sont gardés tels quels |
 | Décès de Flavie Imbert | 8 décembre 1958 (marge de sa naissance). 2 décembre 1958 (arbres pascaline4 et bridget2607) | 8 décembre : état civil |
-| Naissance de Mathieu, arbres en ligne | 21 mai 1732, La Voulte, « Mathieu Augustin » (arbres saintland et ollioules1871) | Ouvert : va avec l'âge de 1794, pas avec celui de 1803. Baptême à lire |
+| Naissance de Mathieu, arbres en ligne | 21 mai 1732, La Voulte, « Mathieu Augustin » (arbres saintland et ollioules1871) | Confirmé par l'acte : né le 21, baptisé le 22 mai 1732 (`bapteme-1732-mathieu`) |
+| Lieu du mariage de Jean Bretouze et de Gabrielle Crespin | Saint-Laurent-du-Pape (arbre saintland). Royas (`mariage-1703-bretouze-crespin`) | Royas : l'acte est dans son registre. La date, 9 octobre 1703, est la même |
+| Date du combat de Franchassis | 23 février 1704 (Mazon). 24 février 1704 (medarus.org) | Ouvert : écrit « vers le 23 février » |
 
 ## Actes encore incomplets
 

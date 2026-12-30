@@ -132,7 +132,7 @@
       "pere": "bretouze-jean-d1779",
       "mere": "malaval-marianne",
       "niveau": "prouvé",
-      "actes": ["mariage-1769-bretouze-usson", "mariage-1779-bretouze-desenfants"],
+      "actes": ["bapteme-1732-mathieu", "mariage-1769-bretouze-usson", "mariage-1779-bretouze-desenfants"],
       "documents_de_la_page": [],
       "confirme": false
     },
@@ -592,7 +592,7 @@
       "pere": "bretouze-jean-pere",
       "mere": "crespin-gabrielle",
       "niveau": "prouvé",
-      "actes": ["mariage-1728-bretouze-malaval", "bapteme-1706-jean-bretouze"],
+      "actes": ["mariage-1728-bretouze-malaval", "bapteme-1706-jean-bretouze", "mariage-1703-bretouze-crespin"],
       "documents_de_la_page": ["mariage-1728-bretouze-malaval", "bapteme-1706-jean-bretouze"],
       "confirme": false
     },
@@ -803,10 +803,11 @@
         "Aucun Mathieu Bretouze dans les tables des décès de La Voulte de 1792 à 1812."
       ],
       "contre": [
-        "Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803.",
+        "Les âges : né vers 1732 selon l'acte de 1794, vers 1727 selon celui de 1803. Le baptême du 22 mai 1732, trouvé depuis, donne raison au premier.",
         "L'acte de 1794 ne nomme pas l'épouse de Mathieu."
       ],
       "actes": [
+        "bapteme-1732-mathieu",
         "mariage-1779-bretouze-desenfants",
         "bapteme-1789-marianne-giton",
         "mariage-1794-bastier-bretouse",
@@ -958,14 +959,21 @@
       "niveau": "probable",
       "pour": [
         "Même prénom, même nom rare, même paroisse, même métier de travailleur de terre.",
-        "Il est veuf en septembre 1702 ; Jean, fils de Gabrielle Crespin, naît en juillet 1706.",
-        "Le parrain de 1706 est du bourg du Bousquet, où vivait Jean Berthouze en 1702."
+        "Il est veuf le 15 septembre 1702 ; Jean et Gabrielle se marient le 9 octobre 1703, un an plus tard.",
+        "Le parrain de 1706 est du bourg du Bousquet, où vivait Jean Berthouze en 1702.",
+        "Un témoin du mariage de 1703 s'appelle Jean Pierre Faure ; la mère de Jean Berthouze s'appelle Jeanne Faure."
       ],
       "contre": [
-        "Aucun acte ne dit le mari de Gabrielle veuf de Marie Chareyre.",
-        "Leur mariage, entre 1702 et 1706, n'est pas trouvé."
+        "Aucun acte ne dit le mari de Gabrielle veuf de Marie Chareyre : le mariage de 1703 ne le précise pas.",
+        "Le mariage de 1703 ne nomme pas les parents des époux.",
+        "Faure peut être un nom courant dans le pays : à vérifier."
       ],
-      "actes": ["mariage-1701-berthouze-chareyre", "sepulture-1702-marie-chareyre", "bapteme-1706-jean-bretouze"],
+      "actes": [
+        "mariage-1701-berthouze-chareyre",
+        "sepulture-1702-marie-chareyre",
+        "bapteme-1706-jean-bretouze",
+        "mariage-1703-bretouze-crespin"
+      ],
       "documents_de_la_page": [],
       "confirme": false,
       "consequence": "Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable."

@@ -79,8 +79,7 @@
   "mathieu-bretouze": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Laboureur au domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Il épouse Marguerite Usson le 24 janvier 1769, le jour où son frère et sa sœur se marient aussi. Veuf en 1778, il épouse Marianne Desenfants en juin 1779. La famille passe le Rhône : elle est à la grange de Giton en mars 1789. Il y meurt fin décembre 1803, à minuit, à 76 ans d'après l'acte. Son fils Pierre et un voisin, Étienne Chambon, déclarent le décès.",
-    "aChercher": "Son baptême. Il serait né vers 1727 ou vers 1732, selon les actes.",
+    "texte": "Il naît à [[lieu:la-voulte|La Voulte]] le 21 mai 1732, à sept heures du matin. Il devient laboureur au domaine de [[lieu:saint-michel|Saint-Michel]], à La Voulte. Il épouse Marguerite Usson le 24 janvier 1769, le jour où son frère et sa sœur se marient aussi. Veuf en 1778, il épouse Marianne Desenfants en juin 1779. La famille passe le Rhône : elle est à la grange de Giton en mars 1789. Il y meurt fin décembre 1803, à minuit, à 71 ans ; l'acte lui en donne 76. Son fils Pierre et un voisin, Étienne Chambon, déclarent le décès.",
     "enfantsConnus": "Avec Marianne : Antoine (1779), Marie Catherine (1781-1782), Jean Pierre (1783), Marie (1786, mariée à Livron en 1811 à Jean François Metiffiot), Marianne (1789, morte le lendemain) et Jacques (1790).",
     "fratrie": "Pierre, époux de Magdeleine Nas, et Catherine, épouse de Jacques Crespin, de Royas."
   },
@@ -243,14 +242,14 @@
   "jean-bretouze": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Travailleur de terre à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], il ne sait pas signer. Le curé écrit son nom « bertouse ». Il est mort avant le mariage de son fils, en janvier 1728.",
-    "aChercher": "Son mariage avec Gabrielle Crespin, avant 1706, et ses parents."
+    "texte": "Il épouse Gabrielle Crespin à [[lieu:royas|Royas]], le 9 octobre 1703. Travailleur de terre à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], il ne sait pas signer. Le curé écrit son nom « bertouse ». Il est mort avant le mariage de son fils, en janvier 1728.",
+    "aChercher": "Ses parents : son mariage ne les nomme pas."
   },
   "gabrielle-crespin": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle met Jean au monde en juillet 1706. La marraine vient de Royas, la paroisse voisine.",
-    "aChercher": "Son baptême et son mariage, peut-être à Royas."
+    "texte": "Elle est de [[lieu:prieuron|Priouron]], dans la paroisse de [[lieu:royas|Royas]], où elle se marie le 9 octobre 1703. Elle met Jean au monde en juillet 1706.",
+    "aChercher": "Son baptême, à Royas, et ses parents."
   },
   "jean-malaval": {
     "preuve": "acte",

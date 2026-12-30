@@ -575,6 +575,13 @@
       "cote": "5 E 458",
       "lien": "https://archives.ladrome.fr/ark:/24626/dpmjbxwnt432",
       "periode_affichee": "1913-1922"
+    },
+    "royas-bms-1676-1793": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-Laurent-du-Pape (Royas)",
+      "cote": "BMS 1676-1793",
+      "lien": "https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/1",
+      "periode_affichee": "1676-1793 (paroisse de Royas)"
     }
   }
 }

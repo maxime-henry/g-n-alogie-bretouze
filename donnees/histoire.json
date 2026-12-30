@@ -1,5 +1,13 @@
 [
   {
+    "annee": 1704,
+    "date": "février 1704",
+    "region": "Ardèche",
+    "titre": "Les camisards dans les Boutières",
+    "texte": "Une troupe de protestants révoltés brûle des églises, dont celle de Bruzac. Les soldats du roi l'écrasent à Franchassis.",
+    "familles": { "bretouze": "Jean et Gabrielle sont mariés depuis quatre mois." }
+  },
+  {
     "annee": 1767,
     "date": "1767",
     "region": "Drôme",
