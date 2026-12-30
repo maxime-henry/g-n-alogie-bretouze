@@ -519,6 +519,41 @@
       "cote": "NC 17095",
       "lien": "https://archives.ardeche.fr/ark:/39673/vta2454ee9f858e6d76/daogrp/0/1",
       "periode_affichee": "1873-1882 (table décennale des décès)"
+    },
+    "la-voulte-tables-mariages-1802-1812": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 11",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtaab8cd7d424044543/daogrp/0/1",
+      "periode_affichee": "1802-1812 (table des mariages)"
+    },
+    "la-voulte-tables-naissances-1802-1812": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 9",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta21fb6da2111c077d/daogrp/0/1",
+      "periode_affichee": "1802-1812 (table des naissances)"
+    },
+    "la-voulte-tables-mariages-1813-1822": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "NC 2146",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtae2dfdb1873453aae/daogrp/0/1",
+      "periode_affichee": "1813-1822 (table des mariages)"
+    },
+    "la-voulte-naissances-1803-1807": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "4 E 349 5",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtacd9f3b603c11b8ff/daogrp/0/1",
+      "periode_affichee": "1803-1807 (naissances)"
+    },
+    "la-voulte-naissances-1808-1812": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "4 E 349 6",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/1",
+      "periode_affichee": "1808-1812 (naissances)"
     }
   }
 }

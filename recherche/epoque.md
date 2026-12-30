@@ -34,7 +34,7 @@ Relevé le 29 décembre 2026. Les dates sont dans `donnees/histoire.json`, les c
 | [Pommier] | Livron | 1878, naissance d'Émile | Pommier, 44.7790, 4.7763, au bord du Rhône. « Pomier » sur la carte d'état-major |
 | Fougères | Mirmande | 1876, mariage de Louis Joseph | Les Fougères, 44.6946, 4.8177. Un autre lieu du même nom est à Livron |
 | Giton | Livron | 1803, 1805, 1836 | **Pas situé.** Peut-être Jeton, 44.8057, 4.8113 : hypothèse, voir la piste `situer-giton` |
-| Giton (ajout du 30 décembre 2026) | Livron | 1789 à 1836 | Maison « Giton » sur le [plan cadastral du 25 août 1809](https://archives.ladrome.fr/ark:/24626/wvd6zjktsm75), au bord du Rhône. Sa position est celle de Jeton |
+| Giton (ajout du 30 décembre 2026) | Livron | 1789 à 1836 | Maison « Giton » sur le [plan cadastral du 25 août 1809](https://archives.ladrome.fr/ark:/24626/wvd6zjktsm75), au bord du Rhône. Sa position est celle de Jeton. Confirmé par le responsable le 30 décembre 2026 ; déduit du plan, aucun acte ne le dit |
 | Basses Domazanes | Livron | 1879, deux décès | Domazane, 44.7734, 4.8087 |
 | L'Évangile, la Lauze | Livron | 1859, décès de Marie | L'Évangile, 44.7941, 4.8430 ; la Lauze, 44.8047, 4.8469 |
 | La Massette, Bellevue | Livron | 1876 et 1875, mariages | La Massette, 44.7865, 4.7947 ; Bellevue, 44.8006, 4.8384 |

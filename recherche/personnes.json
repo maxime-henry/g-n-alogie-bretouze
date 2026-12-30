@@ -1792,6 +1792,91 @@
         "mariage-1873-imbert-bertrand",
         "deces-1889-eugenie-bertrand"
       ]
+    },
+    {
+      "id": "bretouze-jean-annet-d1772",
+      "prenom": "Jean Annet",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "vers 1745",
+      "deces": "4 décembre 1772, La Voulte-sur-Rhône",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "Fils d'un Jean Bretouze, vivant en 1772 : probablement celui de Saint-Michel. À confirmer.",
+      "actes": [
+        "bapteme-1772-jean-marie-bretouze",
+        "sepulture-1772-jean-annet-bretouze",
+        "mariage-1800-bretouze-boissier"
+      ]
+    },
+    {
+      "id": "chabert-jeanne",
+      "prenom": "Jeanne",
+      "nom": "Chabert",
+      "sexe": "F",
+      "naissance": "inconnue",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "Veuve de Jean Annet Bretouze, remariée en avril 1780 (La Voulte, vue 190). Vivante en 1800.",
+      "actes": ["bapteme-1772-jean-marie-bretouze", "mariage-1800-bretouze-boissier"]
+    },
+    {
+      "id": "bretouze-jean-marie-1772",
+      "prenom": "Jean Marie",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "17 novembre 1772, La Voulte-sur-Rhône",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": ["Jean (table de 1800, 1805, 1808)"],
+      "note": "Tailleur d'habits à La Voulte. Ne sait pas signer. Dit « Jean » en 1805 et 1808.",
+      "actes": [
+        "bapteme-1772-jean-marie-bretouze",
+        "mariage-1800-bretouze-boissier",
+        "naissance-1805-jean-baptiste-bretouze",
+        "naissance-1808-basile-cesar-bretouze"
+      ]
+    },
+    {
+      "id": "boissier-marguerite-1779",
+      "prenom": "Marguerite",
+      "nom": "Boissier",
+      "sexe": "F",
+      "naissance": "vers janvier 1779",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "Fille de Jean Baptiste Boissier et de Françoise [Greignac], de La Voulte.",
+      "actes": [
+        "mariage-1800-bretouze-boissier",
+        "naissance-1805-jean-baptiste-bretouze",
+        "naissance-1808-basile-cesar-bretouze"
+      ]
+    },
+    {
+      "id": "bretouze-jean-baptiste-1805",
+      "prenom": "Jean Baptiste",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "9 octobre 1805, La Voulte-sur-Rhône",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": [],
+      "note": "Fils de Jean Marie et de Marguerite Boissier.",
+      "actes": ["naissance-1805-jean-baptiste-bretouze"]
+    },
+    {
+      "id": "bretouze-basile-cesar-1808",
+      "prenom": "Basile César",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "7 juillet 1808, La Voulte-sur-Rhône",
+      "deces": "inconnu",
+      "lieux": ["La Voulte-sur-Rhône"],
+      "variantes": ["Baselle Cesar (1808)"],
+      "note": "Fils de Jean Marie et de Marguerite Boissier.",
+      "actes": ["naissance-1808-basile-cesar-bretouze"]
     }
   ]
 }

@@ -323,6 +323,16 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Leur mariage, entre 1702 et 1706, n'est pas trouvé.
 - Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable.
 
+**Jean Annet Bretouze, mort en 1772, est-il un fils de Jean Bretouze et de Marianne Malaval ?** (probable)
+
+- Pour : Le parrain de Jean Marie, en 1772, est « jean bretouze Son grand pere » : le père de Jean Annet s'appelle donc Jean et vit encore.
+- Pour : Jean, de Saint-Michel, vit à La Voulte et meurt en 1779. Aucun autre Jean Bretouze de cet âge n'est connu dans la paroisse.
+- Pour : Né vers 1745, Jean Annet a l'âge d'être un des derniers enfants du couple marié en 1728.
+- Pour : Ce grand-père ne sait pas signer.
+- Contre : Aucun acte lu ne nomme la mère de Jean Annet.
+- Contre : Son baptême et son mariage ne sont pas trouvés.
+- Si oui, Jean Annet est le frère de Mathieu, et Jean Marie, le tailleur, est le cousin germain de Pierre. En attente de la confirmation du responsable.
+
 **Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?** (piste)
 
 - Pour : Mêmes parents.
@@ -417,13 +427,14 @@ De Saint-Laurent-du-Pape, puis de La Voulte. Jean Bretouze y est baptisé le 11 
 - Pour : Table des mariages de La Voulte, 1792-1802 : Jean Bretouse et Marguerite Boissier, 10 ventôse an VIII. Table des décès : Marie Anne Bretouse, 10 juillet 1793. Actes non lus.
 - Pour : Mariage de Mathieu et de Marianne Desenfants, La Voulte, 8 juin 1779.
 - Pour : Saint-Michel et les Gonnettes, où vivent les deux frères, sont encore des lieux de La Voulte (IGN).
+- Pour : Le mariage du 10 ventôse an VIII est lu : l'époux est Jean Marie, tailleur d'habits, fils de Jean Annet et petit-fils d'un Jean Bretouze. Voir le rapprochement « jean-annet-jean-1779 ».
 - Contre : Le lieu de naissance de Mathieu n'est toujours dit par aucun acte.
 
 À faire :
 
 - La Voulte, 1725-1734, vues 224 à 309, puis 1735-1748 : baptêmes de Mathieu, Pierre et Catherine. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/224)
 - Chercher les Malaval : un « Sr. Jean Jacques Malaval » de La Voulte est parrain en 1789.
-- La Voulte, mariage de Jean Bretouse et de Marguerite Boissier, 10 ventôse an VIII. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/1)
+- La Voulte, 1735-1748 : baptême de Jean Annet, vers 1745, qui nommerait ses parents. François Bretouze, tailleur, né vers 1752, peut-être de la même maison.
 
 ### Quand et où est mort Mathieu Bretouze ?
 
@@ -438,15 +449,16 @@ Résolue. Priorité haute.
 
 Ouverte. Priorité haute.
 
-Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé. Aucun mariage d’Antoine à Livron de 1792 à 1822 (tables lues). Aucun Bretouze à Livron de 1792 à l’an X dans les tables.
+Oncle d'un enfant Bretouze mort à 22 mois le 3 octobre 1807. L'enfant est très probablement le fils de Pierre et de Louise Bastier, né le 27 novembre 1805. Antoine serait donc le frère de Pierre, et sans doute un fils de Mathieu. Probable, pas prouvé. Aucun mariage d’Antoine à Livron de 1792 à 1822 (tables lues). Aucun Bretouze à Livron de 1792 à l’an X dans les tables. Rien non plus à La Voulte de 1802 à 1822.
 
 - Pour : Voir le rapprochement « jean-pierre-1807-pierre ».
 - Pour : Un Antoine, fils de Mathieu et de Marianne Desenfants, est baptisé à La Voulte le 21 septembre 1779.
 - Contre : Aucun décès à son nom à Livron, à la lettre B, de l'an XI à 1812 (vues 22 à 24), ni du courant de 1813 à 1822.
+- Contre : Aucun mariage d'un Bretouze à La Voulte de 1802 à 1822, et aucun enfant d'Antoine dans les naissances de 1802 à 1812 (tables lues le 30 décembre 2026).
 
 À faire :
 
-- Chercher son mariage ou son décès hors de Livron (La Voulte, Loriol), et les tables de 1823 à 1902 de Livron. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct)
+- Chercher son mariage ou son décès à Loriol, à Étoile ou à Grane, et les tables de 1823 à 1902 de Livron. La Voulte est faite jusqu'en 1822 pour les mariages. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/p2l8r53jx1ct)
 
 ### Qui sont les parents de Jean Bretouze, mari de Gabrielle Crespin ?
 
@@ -570,7 +582,7 @@ D'après un article du journal Le Crestois de mars 2015, cité dans un arbre en 
 
 Ouverte. Priorité moyenne.
 
-Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », près du Rhône ; [Couol] serait « Couthiol », au nord du bourg. Ajout du 30 décembre 2026 : le plan cadastral du 25 août 1809 (section A, les Îles) porte la maison « Giton », au bord du Rhône, sur le chemin de Livron aux Gonnettes et contre le vieux chemin de halage. Sa place, au sud-ouest de Gary, est celle du lieu-dit actuel Jeton. Le même plan porte Gary, Peyrière et « Dojol », peut-être le « [Donzol] » de 1790. Le [Couol] reste à situer.
+Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », près du Rhône ; [Couol] serait « Couthiol », au nord du bourg. Ajout du 30 décembre 2026 : le plan cadastral du 25 août 1809 (section A, les Îles) porte la maison « Giton », au bord du Rhône, sur le chemin de Livron aux Gonnettes et contre le vieux chemin de halage. Sa place, au sud-ouest de Gary, est celle du lieu-dit actuel Jeton. Le même plan porte Gary, Peyrière et « Dojol », peut-être le « [Donzol] » de 1790. Le [Couol] reste à situer. Giton = Jeton : confirmé par le responsable le 30 décembre 2026. La nuance reste : c'est une déduction d'après la place de la maison sur le plan, aucun acte lu ne le dit en toutes lettres.
 
 - Pour : Jeton est un lieu-dit habité de Livron (IGN, 44.8057, 4.8113), déjà sur la carte de 1950, à 700 m environ des Petits Robins où naît Martial en 1912. Giton et Jeton se prononcent presque pareil.
 - Pour : Couthiol est un lieu-dit habité de Livron (IGN, 44.7845, 4.8417). La carte de Cassini écrit à cet endroit un nom lu « Couthole ».
@@ -916,6 +928,34 @@ Pourquoi il compte : C'est l'acte cité au mariage de 1794 avec Jean Charles Bas
 
 Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 253, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/253) et avancer jusqu'à la vue 253.
 
+### 17 novembre 1772 : Baptême de Jean Marie Bretouze
+
+La Voulte-sur-Rhône. Lecture difficile.
+
+> Le dixseptieme novembre mil Sept Cent Soixante & [douze] a Eté baptizé dans L'Eglise paroissialle de Lavoulte jean marie bretouze né Le meme jour fils Legitime de jean annet bretouze & de jeanne Chabert de Cette ville de Lavo[ulte]. Son parrain [a Eté] jean bretouze Son grand pere & Sa marraine demlle marie Catherine dachard Epouse de [Sr.] duserre. ont Eté présents Sr. jean baptiste duserre & Sr. [mot dans la reliure] [perrin] tous dud. Lavoulte Signés avec moi, Le parrain illiteré de Ce Enquis. dachard duserre. Duserre. [perrin]. Levêque Curé
+
+Jean Marie, fils de Jean Annet Bretouze et de Jeanne Chabert, est baptisé le jour de sa naissance. Son parrain est Jean Bretouze, son grand-père.
+
+Pourquoi il compte : Il nomme un grand-père Jean Bretouze, vivant à La Voulte en 1772 : très probablement celui de Saint-Michel, mort en 1779.
+
+Doutes : Encre qui traverse et reliure serrée : quelques mots en fin de ligne sont à relire. L'acte ne dit pas où vit le grand-père ni le nom de sa femme.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 285, page de seule, 2e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/285) et avancer jusqu'à la vue 285.
+
+### 5 décembre 1772 : Sépulture de Jean Annet Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> Lan mil sept cens soixante Douze Et Le cinquieme Jour Du mois de decembre a Eté Enterré au cimetiere de L'Eglise parroissialle de lavoulte jean annet Bretouze decedé Le Jour precedent Dans cette ville agé D'Environ vingt sept ans muni des sacrements de penitence Et de L'extremonction ont assisté au convoy andré Vigier Et jean [Bernard] illiterés de ce Enquis. Levêque Curé
+
+Jean Annet Bretouze meurt le 4 décembre 1772 à La Voulte, à environ 27 ans.
+
+Pourquoi il compte : Son fils Jean Marie a dix-sept jours. Né vers 1745, il a l'âge d'être un fils de Jean Bretouze et de Marianne Malaval, mariés en 1728.
+
+Doutes : L'acte ne nomme pas ses parents.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1761-1772, vue 294, page de seule, 3e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/ae6035905fcfca25b59aa324cf2eaaf6/daogrp/0/294) et avancer jusqu'à la vue 294.
+
 ### 1er avril 1777 : Baptême de Jean Antoine Bastier
 
 La Voulte-sur-Rhône. Lecture sûre.
@@ -1124,6 +1164,24 @@ Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vu
 
 Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 107, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/107) et avancer jusqu'à la vue 107.
 
+### 10 ventôse an VIII (1er mars 1800) : Mariage de Jean Marie Bretouze et de Marguerite Boissier
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> L'an huit de La Répque. française une et indivisible et le dixieme jour du mois de Ventose à Dix heures du matin par devant nous Gilbert Moliere St. Alban agent Municipal par interim de La Commune de La Voulte, En L'absence du président de L'admon. Municipale du Canton dudit La Voulte département de L'ardèche, fesant Les fonctions d'officier civil quant à La célébration des mariages conformément à La loy du Treize fructidor an six. Sont Comparûs dans Le local destiné aux Réunions Décadaires pour contracter mariage Le citoyen jean Marie Bretouze Tailleur d'habits Domicilié audit La Voulte agé de Vingt sept ans Trois mois onze jours Ainsy qu'il conste de son Extrait de Naissance par luy Remis sur Le Bureau, fils légitime de deffunt jean annet Bretouze et de La Cne. jeanne Chabert dudit La Voulte d'une part. Et La Cne. Marguerite Boissier demeurant aud. La Voulte agée de Vingt un an un mois Treize jours Ainsy qu'il conste de son Extrait de Naissance Egalement Remis sur Le Bureau, fille Légitime du Cen. jean Baptiste Boissier Agriculteur et de La Cne. françoise [Greignac] domiciliés aud. La Voulte d'autre part. Les quelles parties sont accompagnées du Cen. Gilbert Moliere [d'Evienne] Receveur de L'Enregistrement au Bureau dud. La Voulte Agé de soixante quatre ans, du Cen. françois Bretouze Tailleur d'habits agé de quarante huit ans, du Cen. jean Soubeyrand Agriculteur agé de cinquante six ans, domiciliés aud. La Voulte, et du Cen. jerome Antoine [Duflossai] agriculteur agé de quarante cinq ans, domicilié à [flaviac], tous amis Et de la Connaissance des parties. Nous agent Municipal fesant Les fonctions de président, après avoir fait Lecture en presence des parties et des Temoins de Tous Les actes que La loy Exige et notamment de L'acte de publication de promesse de mariage entre Les futurs conjoints dressé par nous Le sept du mois et affiché Le même jour à La porte de La maison Commune dud. La Voulte, domicile des parties. Après aussy que Led. Cen. jean Marie Bretouze et La Cne. Marguerite Boissier ont été déclarés à haute voix se prendre Mutuellement pour Epoux, j'ay prononcé Au nom de La loy que Led. Cen. Bretouze et Lade. Cne. Boissier, sont unis En mariage et j'ay Rédigé Le present acte que j'ay signé avec Le secretaire provisoire de L'admon. du Canton Les Cens. Moliere [d'Evienne], Soubeyrand, et [Duflossai] Temoins, non Led. Cen. Bretouze autre temoin Ainsy que Les futurs conjoints qui ont déclarés ne savoir signer de ce Enquis. fait à La Voulte Chef lieu de Canton Les jour, mois et an susdit. [flossai]. soubeyrant. [signature]. Moliere St alban agt. mpal. par interim pr. Le pt. fraisse sre. pre.
+
+Jean Marie Bretouze, tailleur d'habits, 27 ans, épouse Marguerite Boissier, 21 ans. Son père Jean Annet est mort. François Bretouze, tailleur lui aussi, 48 ans, est témoin.
+
+Pourquoi il compte : Le « Jean » de la table est Jean Marie, né en 1772. L'acte révèle un métier dans la famille, tailleur d'habits, et un François Bretouze né vers 1752.
+
+Doutes : Le nom de la mère de la mariée et ceux de deux témoins sont à relire. Le lien de François avec le marié n'est pas dit.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 990, page de seule, 2e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/990) et avancer jusqu'à la vue 990.
+
+Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 991, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/991) et avancer jusqu'à la vue 991.
+
+Suite : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, NC 3, vue 992, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtab4a12beb56f5882f/daogrp/0/992) et avancer jusqu'à la vue 992.
+
 ### 7 nivôse an XII (29 décembre 1803) : Décès de Mathieu Bretouze
 
 Livron-sur-Drôme. Lecture bonne.
@@ -1154,6 +1212,18 @@ Pourquoi il compte : Nomme les parents des deux époux. L'acte de décès de Mat
 Doutes : Nom de la mère de l'époux : « des enfants », écrit en deux mots. L'acte de 1803 donne [desenfans], en un mot. Nom de la mère de l'épouse : [Mezent]. L'acte ne dit pas où les époux sont nés.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R9, vue 166, page de droite, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/pn4g6x2tr5cl/2b4e574d-c6ff-46e8-bcf5-5eed106e6feb) et avancer jusqu'à la vue 166.
+
+### 20 vendémiaire an XIV (12 octobre 1805) : Naissance de Jean Baptiste Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> L'an quatorze de la République, Et le Vingt du mois de Vendemiaire à neuf heures du matin par-devant nous Antoine Grégoire Maire officier de l'état civil de la commune de Lavoulte canton de Lavoulte département de l'Ardèche, Est comparu Jean Bretouze âgé de trente Deux ans, profession de tailleur d'habits demeurant à Lavoulte lequel nous a présenté un enfant du sexe masculin né le Dix-Sept dudit mois de lui, déclarant, et de Marguerite Boissier, son épouse, à neuf heures du Soir, et auquel il a déclaré vouloir donner les prénoms de Jean Baptiste Bretouze. Lesdites déclaration et présentation faites en présence de Citoyen Jean Baptiste Boissier âgé de Soixante Six ans profession de propriétaire demeurant à Lavoulte et de Cen. Jacques Boissier âgé de Vingt-quatre ans, profession de propriétaire demeurant à Lavoulte. Et ont Signés, non Bretouze pere de l'enfant qui a dit être illiteré. le présent acte de naissance, après qu'il leur en a été fait lecture. Boissier. Boissier. Grégoire Maire
+
+Jean Baptiste naît le 9 octobre 1805. Son père Jean est tailleur d'habits ; son grand-père Boissier est témoin.
+
+Pourquoi il compte : Premier enfant connu du couple marié en 1800.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, 4 E 349 5, vue 97, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtacd9f3b603c11b8ff/daogrp/0/97) et avancer jusqu'à la vue 97.
 
 ### 6 frimaire an XIV (27 novembre 1805) : Naissance de Jean Pierre Bretouze, premier du nom
 
@@ -1220,6 +1290,20 @@ Pourquoi il compte : Confirme les parents de Jean Pierre. Le père aurait 26 ans
 Doutes : Le père est nommé Jean Pierre, comme dans l'acte de mariage de décembre 1836.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R10, vue 15, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/tcsg6dv72jwx/97b58fde-8776-4e1e-a567-062c1bd15bc5) et avancer jusqu'à la vue 15.
+
+### 8 juillet 1808 : Naissance de Basile César Bretouze
+
+La Voulte-sur-Rhône. Lecture bonne.
+
+> L'an Mil huit Cent huit le huitieme Jour du mois de Juillet, à dix heures du matin par-devant nous Antoine Grégoire Maire officier de l'état civil de la commune de La Voulte, canton dudit La Voulte, département de l'Ardèche ; Est comparu Jean Bretouze, âgé de trente Six ans, profession de tailleur d'habits demeurant à La Voulte, lequel nous a présenté un enfant du sexe Masculin né le Jour précédent, de lui, déclarant, et de Marguerite Boissier, son épouse à quatre heures du Soir, et auquel il a déclaré vouloir donner les prénoms de Baselle Cesar. Lesdites déclaration et présentation faites en présence de Pierre Bleymet âgé de quarante ans, profession de Cordonnier demeurant à La Voulte et de François Cariar fils âgé de vingt quatre ans, profession de Cultivateur demeurant à La Voulte, Et ont signé non ledit Jean Bretouze pour être illiteré de ce Enquis et requis. le présent acte de naissance, après qu'il leur en a été fait lecture, Cariar. Bleymet. Grégoire maire
+
+Basile César naît le 7 juillet 1808, fils de Jean Bretouze, tailleur, et de Marguerite Boissier.
+
+Pourquoi il compte : Deuxième enfant connu du couple.
+
+Doutes : Le prénom est écrit « Baselle » dans l'acte.
+
+Source : Archives départementales de l'Ardèche, La Voulte-sur-Rhône, 4 E 349 6, vue 17, page de droite, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta3a5059e70dc6565c/daogrp/0/17) et avancer jusqu'à la vue 17.
 
 ### 21 juillet 1811 : Naissance de Louise Bretouze
 
@@ -2306,3 +2390,9 @@ Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vu
 | Saint-Julien-Boutières, NC 17095 | 4-5 | 1873 (Mariage Imbert et Bertrand, n° 3.) |
 | Saint-Julien-Boutières, NC 17036 | 8-10, 21 | 1842 (Naissance de Rose Virginie Bertrand, n° 13.) |
 | Chanéac, NC 17095 | 1, 4 | 1873-1882 (Aucun Bertrand de 1873 à 1879 (la fin de la lettre B n'est pas lue). Imbert : Marguerite (4 mars 1873), Magdeleine (8 juillet 1874), Félix Eugène Julien (14 mai 1875), Marie Victoire (30 novembre 1876), Régis (8 janvier 1882). Parentés inconnues.) |
+| La Voulte-sur-Rhône, NC 3 | 980, 990-1003 | an VIII (mariages de nivôse à germinal ; mariage Bretouze et Boissier aux vues 990 à 992) |
+| La Voulte-sur-Rhône, NC 11 | 1 | 1802-1812 (lettre B : aucun Bretouze, donc pas de mariage d'Antoine) |
+| La Voulte-sur-Rhône, NC 9 | 1-3 | 1802-1812 (lettre B : Baptiste Jean, 20 vendémiaire an XIV, et Basile César, 8 juillet 1808 ; aucun enfant d'Antoine) |
+| La Voulte-sur-Rhône, NC 2146 | 1 | 1813-1822 (lettre B : aucun Bretouze) |
+| La Voulte-sur-Rhône, 4 E 349 5 | 85, 92, 94, 97, 98 | 1805 (la table annuelle de l'an XIV est à la vue 94) |
+| La Voulte-sur-Rhône, 4 E 349 6 | 15, 17, 18 | mai à juillet 1808 |

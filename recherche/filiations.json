@@ -972,6 +972,29 @@
       "confirme": true,
       "consequence": "Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin : lien confirmé par le responsable le 30 décembre 2026.",
       "confirmation": { "date": "2026-12-30" }
+    },
+    {
+      "id": "jean-annet-jean-1779",
+      "question": "Jean Annet Bretouze, mort en 1772, est-il un fils de Jean Bretouze et de Marianne Malaval ?",
+      "personne_a": "bretouze-jean-annet-d1772",
+      "personne_b": "bretouze-jean-d1779",
+      "niveau": "probable",
+      "pour": [
+        "Le parrain de Jean Marie, en 1772, est « jean bretouze Son grand pere » : le père de Jean Annet s'appelle donc Jean et vit encore.",
+        "Jean, de Saint-Michel, vit à La Voulte et meurt en 1779. Aucun autre Jean Bretouze de cet âge n'est connu dans la paroisse.",
+        "Né vers 1745, Jean Annet a l'âge d'être un des derniers enfants du couple marié en 1728.",
+        "Ce grand-père ne sait pas signer."
+      ],
+      "contre": ["Aucun acte lu ne nomme la mère de Jean Annet.", "Son baptême et son mariage ne sont pas trouvés."],
+      "actes": [
+        "bapteme-1772-jean-marie-bretouze",
+        "sepulture-1772-jean-annet-bretouze",
+        "mariage-1800-bretouze-boissier",
+        "sepulture-1779-jean-bretouze"
+      ],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Si oui, Jean Annet est le frère de Mathieu, et Jean Marie, le tailleur, est le cousin germain de Pierre. En attente de la confirmation du responsable."
     }
   ]
 }
