@@ -38,10 +38,13 @@ const ONGLET = { vie: 'recit', curiosites: 'recit', chiffres: 'recit' };
 const pretes = new Set();
 let pile = [];
 
+/** Où l'appareil garde la réponse à « qui êtes-vous ? ». Elle se compte depuis le couple de départ : s'il change, on redemande. */
+const cleMoi = f => `${f.id}-moi-${f.racine[0]}`;
+
 /** Change de famille : toutes les vues se redessineront à leur prochaine ouverture. */
 export function choisisFamille(famille) {
   etat.famille = famille;
-  for (const f of famille.simples) f.moi = +(memoire.lit(`${f.id}-moi`) ?? 0);
+  for (const f of famille.simples) f.moi = +(memoire.lit(cleMoi(f)) ?? 0);
   pretes.clear();
   explore(null);
   document.documentElement.style.setProperty('--teinte', `var(--${famille.teinte})`);
@@ -183,7 +186,7 @@ export function ecoute() {
     if (reponse) {
       const f = etat.famille.simples.find(f => f.id === reponse.dataset.de);
       f.moi = +reponse.dataset.moi;
-      memoire.note(`${f.id}-moi`, f.moi);
+      memoire.note(cleMoi(f), f.moi);
       /* Un arbre commun pose la question deux fois : la fiche reste ouverte. */
       va(etat.famille.parties.length ? 'moi' : 'arbre');
     }

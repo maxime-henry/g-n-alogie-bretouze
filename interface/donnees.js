@@ -97,7 +97,7 @@ export function relie(d, gedcom, recits) {
   if (!d.familles.length) throw new Error(`Aucune famille de familles.json ne se retrouve dans ${d.site.arbre}.`);
 
   /* Tous les ancêtres, toutes branches réunies : pour savoir qui vivait près de qui, on ne s'arrête pas à une famille. */
-  d.ancetres = [...new Set(d.familles.flatMap(f => [...f.sosas.keys()]))];
+  d.ancetres = [...new Set(d.familles.flatMap(f => [...f.sosas.keys()]))].filter(id => !d.personnes.get(id).anonyme);
   return d;
 }
 

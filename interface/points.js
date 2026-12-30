@@ -34,7 +34,7 @@ const enHauteur = s => disposition === 'arbre' ? Math.min(s, HAUTEUR_MAX) : s;
 
 const connu = n => n === 1 || famille.cases.has(n) || famille.anonymes.has(n);
 /** La branche d'un point : celle de l'arrière-grand-parent, ou du grand-parent dans l'arbre d'un seul couple. */
-const rang = () => famille.parties.length ? 3 : 2;
+const rang = () => famille.huit ? 3 : 2;
 const racine = n => n >> Math.max(0, etage(n) - rang());
 
 function place() {

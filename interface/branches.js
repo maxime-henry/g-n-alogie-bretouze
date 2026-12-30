@@ -23,7 +23,7 @@ const etatDe = d => d.recit ? 'Racontée' : d.lus > 3 ? 'En partie lue' : 'À fo
 
 export const branches = {
   prepare(section) {
-    const { famille, donnees: { site } } = etat, rang = famille.parties.length ? 8 : 4;
+    const { famille, donnees: { site } } = etat, rang = famille.huit ? 8 : 4;
     const tous = Array.from({ length: rang }, (_, i) => rang + i).filter(n => famille.cases.has(n)).map(dossier).sort((a, b) => (b.b.id === site.focus) - (a.b.id === site.focus) || Boolean(b.recit) - Boolean(a.recit) || b.lus - a.lus || b.gens - a.gens);
     const de = Math.floor(Math.min(...tous.map(d => d.debut)) / PAS) * PAS, a = Math.max(...tous.flatMap(d => d.annees)), pas = Array.from({ length: Math.floor((a - de) / PAS) + 1 }, (_, i) => de + i * PAS);
     const haut = Math.max(...tous.flatMap(d => pas.map(x => d.annees.filter(y => y >= x && y < x + PAS).length)));

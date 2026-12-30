@@ -164,7 +164,7 @@ function ficheBranche(b) {
 
 /* ------------------------------------------------------------------ « qui êtes-vous ? » */
 
-const couple = f => enumere(f.racine.map(personne).filter(Boolean).map(p => p.court));
+const couple = f => enumere(f.racine.map(personne).filter(p => p && !p.anonyme).map(p => p.court));
 
 const REPONSES = [[1, 'Enfant'], [2, 'Petit-enfant'], [3, 'Arrière-petit-enfant'], [4, 'Arrière-arrière-petit-enfant'], [0, 'Je regarde simplement']];
 
