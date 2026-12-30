@@ -58,6 +58,7 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Place du bourg de Montmeyran | 44,8362 et 4,9821 (premier repère du site). 44,834 et 4,9745 (geo.api.gouv.fr) | La seconde, pour la même raison |
 | Mort de Catherine Gautier, veuve de Jean Pierre Arthaud | Déjà défunte le 9 février 1789 (`mariage-1789-antoine-arthaud-teste`). Morte le 10 avril 1790 (`sepulture-1790-catherine-gautier`) | Ouvert : erreur du curé en 1789, ou deux femmes du même nom |
 | Décès de Gilbert Bretouze | 2025 (témoignage de la famille, 30 décembre 2026). 11 décembre 2024, à 86 ans ([avis de décès](https://www.simplifia.fr/avis-de-deces/gilbert-bretouze-crest), Crest) | 11 décembre 2024 : né le 28 avril 1938 (`mariage-1962-gilbert`), il avait bien 86 ans ce jour-là, et en 2025 il en aurait eu 87 après avril. Le responsable a demandé le 30 décembre 2026 d'ajouter les trouvailles à l'arbre. Confirmé par le fichier des décès de l'Insee : mêmes prénoms, même naissance à Montmeyran, mort à Valence, acte n° 1440. Confirmé par le responsable le 30 décembre 2026 |
+| Naissance de Lydie Lombard | 26 novembre 1877 (`naissance-1877-lydie-lombard`, `mariage-1898-charras-lombard`). « 26 7bre 1877 », septembre (marge de `naissance-1872-elie-auguste-charras`) | 26 novembre : acte dressé le jour même |
 
 ## Actes encore incomplets
 

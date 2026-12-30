@@ -93,5 +93,15 @@
       },
       { "lieu": "montoison", "annee": 1936, "texte": "Marie y épouse Martial Bretouze le 20 mai 1936." }
     ]
+  },
+  {
+    "id": "charras",
+    "titre": "Les Charras",
+    "nom": "Charras",
+    "teinte": "vert",
+    "racine": ["rene-andre-gabriel-charras-1914", "therese-louise-lydie-bertrand-1917"],
+    "regions": ["France", "Drôme"],
+    "carte": "rhone",
+    "designation": "la famille Charras"
   }
 ]

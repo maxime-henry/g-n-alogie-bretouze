@@ -222,6 +222,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Nésida Bretouze | 6 mars 1850, Grane | 17 mai 1895, Livron-sur-Drôme (table décennale, acte non lu) | prouvé | [1870](https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/866c260c-dda5-4fbb-88d0-aef9dd298a19) |
 | Casimir Bretouze | 20 août 1852, Grane |  | prouvé | [1876](https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/147c1764-e4fc-42f0-826c-0429f9e33d45) |
 
+### Jean Lombard et Henriette Giraud
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jean Pierre Lombard | 15 février 1839, Montmeyran | 21 septembre 1898, La Baume-Cornillane | prouvé | [1898](https://archives.ladrome.fr/ark:/24626/7zr6cvd0xftn/8b8ff0d6-44fe-4f25-b837-570c62af967a), [1862](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/84948c79-05e6-4b8c-a939-e8d313c92036) |
+
 ### Pierre Arthaud et Françoise Liotard
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -239,6 +245,12 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Louis Imbert | 4 décembre 1843, Chanéac (mariage de 1873), ou vers 1841 (34 ans en 1875) |  | prouvé | [1873](https://archives.ardeche.fr/ark:/39673/vta54f1efdbec5a7bd5/daogrp/0/4) |
+
+### Louis Valentin et Justine Chazalet
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Justine Valentin | 16 mars 1843, La Baume-Cornillane | 14 mars 1913, La Baume-Cornillane | prouvé | [1913](https://archives.ladrome.fr/ark:/24626/lstzxpkcfgn0/7bba1daa-16c2-43b6-b17d-5bc5fb2c9e49), [1862](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/84948c79-05e6-4b8c-a939-e8d313c92036) |
 
 ### Pierre Bretouze et Marie Baux
 
@@ -270,11 +282,23 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Marie Adélaïde Bret | 21 septembre 1854 | 5 novembre 1897 | prouvé | [1873](https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/a62768ac-2bbd-4398-adc2-aee9f2ce43d0) |
 
+### Élie Charras et Émilie Coupier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Élie Auguste Charras | 27 juillet 1872, Combovin | 19 octobre 1948, La Baume-Cornillane | prouvé | [1898](https://archives.ladrome.fr/ark:/24626/7zr6cvd0xftn/1cb7b2ef-1045-4497-ba74-55e2ce1bb599), [1872](https://archives.ladrome.fr/ark:/24626/5k2j9mc3vf7p/e0b75976-a1ab-4524-9e61-5b3cb4ac0df2) |
+
 ### Louis Imbert et Eugénie Bertrand
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Marie Victoire Flavie Imbert | 25 septembre 1875, Chanéac (Ardèche) | 8 décembre 1958, Montmeyran (mention sur son acte de naissance) | prouvé | [1902](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/574b2572-dda0-4821-a70d-bb2de2e5bae5), [1875](https://archives.ardeche.fr/ark:/39673/vtaf86623b2f1559eb0/daogrp/0/15) |
+
+### Jean Pierre Lombard et Justine Valentin
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Justine Marie Lydie Lombard | 26 novembre 1877, La Baume-Cornillane |  | prouvé | [1898](https://archives.ladrome.fr/ark:/24626/7zr6cvd0xftn/1cb7b2ef-1045-4497-ba74-55e2ce1bb599), [1877](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/1d1b841c-2dea-4b1f-bfcc-4159e10e1f04) |
 
 ### Louis Joseph Bretouze et Marie Émilie Courbier
 
@@ -304,11 +328,23 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 | Alberta Germaine Bretouze | 6 octobre 1906, Livron-sur-Drôme, quartier de [Dinetard] | 17 mai 1988, Livron-sur-Drôme (marge de l'acte de naissance) | prouvé | [1906](https://archives.ladrome.fr/ark:/24626/nvmxwpk628zt/0ecddb73-430e-4cca-8e0c-953cfae50772) |
 | Martial Joseph Bretouze | 20 novembre 1912, Livron-sur-Drôme | 1989, Montmeyran (fichier des décès de l'Insee) | prouvé | [1912](https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c) |
 
+### Élie Auguste Charras et Justine Marie Lydie Lombard
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| René André Gabriel Charras | 22 mars 1914, La Baume-Cornillane | 9 novembre 1991, Bron (fichier des décès de l'Insee) | prouvé | [1914](https://archives.ladrome.fr/ark:/24626/lstzxpkcfgn0/0573c0f5-973a-4013-8f97-9bac29ce4090) |
+
 ### Joseph Élie Arthaud et Maria Rosalie Mazard
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
 | Marie Marcelle Arthaud | 8 mai 1916 | 4 juin 2019 | prouvé | [1916](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40) |
+
+### Louis Aimé Bertrand et Marie Denise Perrier
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Thérèse Louise Lydie Bertrand | 1er octobre 1917, Beaumont-lès-Valence |  | prouvé | [1917](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/9c45a123-5d26-4950-8dcc-aba0e1be52d0) |
 
 ### Martial Joseph Bretouze et Marie Marcelle Arthaud
 
@@ -564,6 +600,23 @@ Cinq arbres Geneanet lus le 30 décembre 2026 : michelemarieg, saintland, olliou
 - La Voulte, 1843, et Toulon, 1871 : naissance et décès d'Eugène Jean Antoine. [Ouvrir le registre](https://gw.geneanet.org/ollioules1871?lang=fr&n=bretouze&p=eugene+jean+antoine)
 - Le Mérite agricole d'Émile Bretouze : retrouver le dossier et situer « Brunen ».
 - Situer [Dinetard], [Miraillet] et [la Faure] à Livron, la [Vinouille] à Étoile.
+
+### Jusqu'où remontent les Charras de Combovin, les Lombard de Montmeyran et les Bertrand de Beaumont-lès-Valence ?
+
+En cours. Priorité haute.
+
+Prouvé jusqu'à Élie Charras et Émilie Coupier, Jean Lombard et Henriette Giraud, Louis Valentin et Justine Chazalet, Louis Aimé Bertrand et Marie Denise Perrier.
+
+- Pour : Tables décennales de La Baume-Cornillane : trois autres enfants Charras, sans doute du même couple. Auguste Samuel (8 mai 1899 - 18 février 1900), René Auguste (17 mai 1901 - 22 août 1901), Emma Émilie Lydie (14 juin 1904, morte à Montélimar le 19 décembre 1988, fichier des décès). Actes à lire.
+- Contre : Le mariage d'Élie Charras et d'Émilie Coupier n'est pas à la table de Combovin de 1863 à 1872.
+- Contre : Aucun lien trouvé entre les Bertrand de Beaumont et ceux de Saint-Julien-Boutières (Flavie Imbert) : le nom est courant.
+
+À faire :
+
+- Montmeyran, naissances de 1839 : Jean Pierre Lombard, 15 février. Puis le mariage de Jean Lombard et d'Henriette Giraud. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bxp8ft65l31j)
+- La Baume-Cornillane, naissance de Justine Valentin, 16 mars 1843, et mariage de ses parents. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv)
+- Mariage d'Élie Charras et d'Émilie Coupier, avant 1872 : la table d'Allex, puis celles de Combovin et des communes voisines.
+- Beaumont-lès-Valence, mariage de Louis Aimé Bertrand et de Marie Denise Perrier, avant 1917. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/37sgdl4qtv06)
 
 ### Que dit l'acte de mariage de Martial Bretouze et de Marie Arthaud ?
 
@@ -2662,6 +2715,22 @@ Doutes : Le nom du domaine, [Vinouille], celui du hameau du voisin, [Beauches], 
 
 Source : Archives départementales de la Drôme, Étoile-sur-Rhône, 2 Mi 852/R1, vue 729, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/c728vh39jwnk/a054063e-a32b-44ec-bb55-3d81da1453c2) et avancer jusqu'à la vue 729.
 
+### 13 septembre 1862 : Jean Pierre Lombard épouse Justine Valentin
+
+La Baume-Cornillane. Lecture bonne.
+
+> L'an mil huit cent soixante-deux, le Treize Septembre, à dix heures du matin, devant nous Jean-Pierre Crozat, maire, officier de l'Etat-civil de la commune de la Baume-Cornillanne, canton de Chabeuil, arrondissement de Valence, Département de la Drome, et dans la mairie dudit lieu, sont comparus Sr Jean-Pierre Lombard, domestique, domicilié en cette commune, au quartier de Perrot, majeur, âgé de vingt-trois ans révolus, né à Montmeyran (Drôme), le quinze Février mil huit cent trente-neuf, ainsi que cela résulte de son acte de naissance relaté ci-après, qui a été produit, et qui demeurera annexé au présent acte, fils légitime de Sr Lombard Jean et de dame Henriette Giraud, cultivateurs, domiciliés audit Montmeyran ; et dlle Justine Valentin, sans profession, domiciliée audit la Baume, audit quartier de Perrot, mineure, âgée de dix-neuf ans révolus, née dans la présente commune le seize Mars mil huit cent quarante-trois, ainsi qu'il résulte de son acte de naissance, inscrit sur nos registres, et que nous avons vérifié, fille légitime de Sr Louis Valentin et de de Justine Chazalet, cultivateurs, domiciliés dans la présente commune. Lesdits comparants, procédant avec l'assistance de leurs pères et mères, ici présents et expressément consentants, nous ont requis de procéder à la célébration de leur mariage, dont les publications ont été faites dans la présente commune et dans celle de Montmeyran, les dimanches trente-un Août et sept Septembre de la présente année, sans qu'aucune opposition ne nous ait été signifiée, non plus qu'à l'officier de l'Etat-civil de ladite commune de Montmeyran, ainsi que l'atteste d'ailleurs, le certificat de publication de mariage ci-après relaté. Les futurs époux ainsi que les personnes ici présentes pour autoriser le mariage, interpellés par nous en exécution de la loi du dix Juillet mil huit cent cinquante, nous ont déclaré qu'il a été fait un contrat de mariage, reçu Me J. A. [F.] Méry-Durozet, notaire à la résidence de Montmeyran, le quatre Septembre mil huit cent soixante-deux, ainsi qu'il résulte du certificat par lui délivré le même jour, et à nous présenté sur notre demande, pour demeurer annexé au présent acte. A l'appui de leur réquisition les parties ont produit en outre : 1° L'acte de naissance du futur, sous la date du huit Septembre dernier ; 2° Le certificat de publication de mariage et de non-opposition, délivré sous la date du neuf Septembre courant ; 3° Le certificat de libération du service militaire, sous cette dernière date. Aucune opposition à ce mariage ne nous ayant été signifiée, nous, officier de l'Etat-civil, faisant droit à la réquisition des parties, avons donné lecture des pièces ci-dessus mentionnées et des dispositions du Code Napoléon au chapitre six du titre du mariage sur les droits et les devoirs respectifs des époux ; après quoi, nous avons demandé au futur époux et à la future épouse s'ils voulaient se prendre pour mari et pour femme : Chacun d'eux ayant répondu séparément et affirmativement, nous avons prononcé au nom de la Loi que Jean-Pierre Lombard et Justine Valentin sont unis par le mariage. Le tout a été fait publiquement et en présence des sieurs Jean-Pierre Crozat, âgé de quatre-vingt-cinq ans, propriétaire, Doumergue, Philippe-Emile âgé de trente ans, pasteur protestant, Cheyssière Benjamin, âgé de trente-six ans, garde-champêtre, et Charles-Etienne-Jean-Pierre-Elie Crozat, âgé de vingt-deux ans, propriétaire, tous quatre domiciliés dans cette commune, non parents des parties, témoins choisis par les parties contractantes. Et nous avons dressé immédiatement le présent acte, dont nous avons donné lecture aux parties et aux témoins et que nous avons ensuite signé avec eux, à l'exception des père et mère de l'époux et des père et mère de l'épouse sus-désignés et qualifiés qui ont déclaré ne savoir signer, de ce par nous requis.
+> Signé : Lombard Jean, Justine Valentin, Crozat, Ph. Doumergue, B. Cheyssière, Crozat. Le Maire, Crozat
+> En marge : N° 6. Jean-Pierre Lombard et Justine Valentin. 13 7bre
+
+Jean Pierre a 23 ans, il est domestique au quartier Perrot. Justine a 19 ans et vit au même quartier. Leurs parents sont là mais ne savent pas signer ; les mariés, si. Le contrat a été passé à Montmeyran le 4 septembre.
+
+Pourquoi il compte : Un des quatre témoins est le pasteur protestant de La Baume-Cornillane, Philippe Émile Doumergue. Cela ne prouve pas la religion de la famille.
+
+Doutes : Une initiale du notaire : [F.].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 2 Mi 703/R1, vue 266, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/84948c79-05e6-4b8c-a939-e8d313c92036) et avancer jusqu'à la vue 266.
+
 ### 29 janvier 1866 : Louis Isidore Bretouze épouse Louise Rambaud, à Étoile
 
 Étoile-sur-Rhône. Lecture bonne.
@@ -2741,6 +2810,22 @@ Pourquoi il compte : Les Bretouze ont vécu à Grane vers 1850. Le prénom Nési
 Doutes : « Theolier » : lecture incertaine, « Thiolier » en 1869. Marie Bretouze, qui signe, n'est pas identifiée.
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R2, vue 358, page de droite, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/866c260c-dda5-4fbb-88d0-aef9dd298a19) et avancer jusqu'à la vue 358.
+
+### 27 juillet 1872 : Naissance d'Élie Auguste Charras
+
+Combovin. Lecture bonne.
+
+> L'an mil huit cent soixante douze le vingt-septième jour du mois de juillet, à midi, pardevant nous Breynat jean pierre, maire et officier de l'état civil de la commune de Combovin, canton de Chabeuil, département de la Drôme, est comparu en la mairie le sieur Elie Charras, âgé de trente trois ans, cultivateur, domicilié en cette commune, lequel nous a présenté un enfant du sexe masculin, né ce matin à une heure, de lui déclarant dans son habitation située à Combovin, et de son épouse Emilie Coupier, âgée de vingt quatre ans, menagère, domiciliée au même lieu, auquel il a donné les prénoms de Elie-Auguste. Les dites présentation et déclaration faites en présence des sieurs Camille Claude Debardonenche, âgé de soixante neuf ans, instituteur, Jean pierre Combe, âgé de trente cinq [renvoi : ans, renvoi approuvé] garde champêtre, domiciliés à Combovin ; Et après qu'il a été fait lecture du présent acte au déclarant et aux témoins, ils l'ont tous signé avec nous.
+> Signé : Charra, J P Combe, Debardonenche, J Breynat
+> En marge : N° 7. Charras Elie-Auguste. Marié le 21 mai 1898 à La Beaume Cornillanne avec Melle Lombard Justine Marie-Lydie née à La Beaume Cne le 26 7bre 1877. Valence le 10 Juin 1898. Le Greffier. Décédé à La Baume Cornillane le 19 octobre 1948. Valence 25.11.48
+
+Élie Auguste naît à une heure du matin à Combovin. Son père Élie a 33 ans et cultive la terre. Sa mère, Émilie Coupier, a 24 ans. La marge donne son mariage de 1898 et sa mort à La Baume-Cornillane, le 19 octobre 1948.
+
+Pourquoi il compte : L'acte prouve ses parents. La marge se trompe sur la naissance de Lydie : septembre au lieu de novembre 1877.
+
+Doutes : Le jour du greffe en 1948 : 25 novembre.
+
+Source : Archives départementales de la Drôme, Combovin, 2 Mi 827/R1, vue 542, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/5k2j9mc3vf7p/e0b75976-a1ab-4524-9e61-5b3cb4ac0df2) et avancer jusqu'à la vue 542.
 
 ### 4 juin 1873 : Mariage de Louis Imbert et de Rose Virginie Bertrand
 
@@ -2861,6 +2946,20 @@ Pourquoi il compte : Il relie Louis Joseph au couple marié à Livron en 1836.
 Source : Archives départementales de la Drôme, Mirmande, 2 Mi 900/R2, vue 60, page de droite, dernier acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/a28e0d3a-2ea0-4b62-90cf-fc133782157e) et avancer jusqu'à la vue 60.
 
 Suite : Archives départementales de la Drôme, Mirmande, 2 Mi 900/R2, vue 61, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/svjndbf84cg6/0efa5bb1-f47b-48fd-833e-418cff31f6dc) et avancer jusqu'à la vue 61.
+
+### 26 novembre 1877 : Naissance de Lydie Lombard
+
+La Baume-Cornillane. Lecture sûre.
+
+> L'an mil huit cent soixante-dix-sept, le vingt-six Novembre, à six heures du soir, devant nous Jean Béranger, Maire et officier de l'Etat-civil de la commune de La Baume-Cornillanne, canton de Chabeuil, arrondissement de Valence, Département de la Drôme, est comparu le sieur Lombard, Jean-Pierre, âgé de trente-huit ans, propriétaire, domicilié dans cette commune, au quartier des Perrots, lequel nous a déclaré qu'aujourd'hui, à trois heures du matin, dame Valantin, Justine, son épouse, âgée de trente-cinq ans, ménagère, domiciliée avec lui, est accouchée, dans son domicile, d'un enfant du sexe féminin, qu'il nous présente, et auquel il déclare vouloir donner les prénoms de Justine-Marie-Lydie. Ces déclaration et présentation ont été faites en présence des sieurs Jean-Pierre Théolier, âgé de quarante ans, Instituteur-communal, et Auguste Sayn, âgé de quarante-trois ans, Garde-champêtre, tous les deux domiciliés dans cette commune. Et nous avons dressé le présent acte que nous avons signé avec le déclarant et les témoins, après lecture.
+> Signé : J.P. Théolier, Lombard Jean, Auguste Sayn. Le Maire, Beranger
+> En marge : N° 9. Lombard Justine-Marie-Lydie. 26 Novembre. Mariée le 21 mai 1898 à La Beaume Cornillanne avec sieur Charras Elie auguste, né à Combovin (Drôme) le 27 juillet 1872. Valence le 31 mai 1898. Le Greffier
+
+Lydie naît à trois heures du matin, au quartier des Perrots. Son père Jean Pierre Lombard y est propriétaire. Sa mère est Justine Valentin.
+
+Pourquoi il compte : L'acte prouve les parents de Lydie. Sa marge annonce son mariage avec Élie Auguste Charras.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 2 Mi 703/R1, vue 449, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/1d1b841c-2dea-4b1f-bfcc-4159e10e1f04) et avancer jusqu'à la vue 449.
 
 ### 30 mars 1878 : Naissance d'Émile Joseph Bretouze
 
@@ -3036,6 +3135,38 @@ Doutes : Son père est dit « Victor » ici et « Jean Frédéric » au mariage.
 
 Source : Archives départementales de la Drôme, Vaunaveys-la-Rochette, 2 Mi 2765/R2, vue 163, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/0vcbdslrjm6f/b7eb5844-8932-4d79-b645-9fa5612c005e) et avancer jusqu'à la vue 163.
 
+### 21 mai 1898 : Élie Auguste Charras épouse Lydie Lombard
+
+La Baume-Cornillane. Lecture bonne.
+
+> L'an mil huit cent quatre vingt dix huit, le vingt-un mai, à deux heures du soir, par devant nous Auguste [Melcit] Fraud, Maire, officier de l'Etat-Civil de la commune de La Baume Cornillanne, Canton de Chabeuil, arrondissement de Valence, département de la Drôme, sont comparus le sieur Charras Elie Auguste, Cultivateur, demeurant et domicilié à Allex arrondissement de Die, majeur âgé de vingt cinq ans révolus, né à Combovin du présent arrondissement, le vingt sept Juillet mil huit cent soixante douze, fils légitime de Sieur Charras, Elie, et de dame Coupier, Emilie propriétaires-Cultivateurs, domiciliés audit Allex ; ledit procédant avec l'assistance de sesdits père et mère, ici présents et expressément consentants ; et la demoiselle Lombard, Justine-Marie-Lydie, sans profession, domiciliée dans cette commune, mineure âgée de vingt ans révolus née dans la présente Commune le vingt six novembre mil huit cent soixante dix sept, ainsi qu'il résulte de son acte de naissance inscrit sur les registres dont l'original a été mis sous nos yeux, fille légitime de sieur Lombard, Jean-Pierre, et de dame Valantin Justine, propriétaires domiciliés dans cette Commune ; ladite procédant avec l'assistance de sesdits père et mère, ici présents et expressément consentants. Lesquels comparants nous ont requis de procéder à la célébration de leur mariage, dont les publications ont été faites, savoir : dans la commune d'Allex les dimanches huit et quinze mai dernier, et dans la présente commune, les mêmes dimanches que ceux prémentionnés, ainsi qu'il résulte du registre des publications de notre commune, dont l'original a été mis sous nos yeux, sans qu'aucune opposition à ce mariage nous ait été signifiée, non plus qu'à l'officier de l'Etat-Civil de la commune d'Allex. Nous nous sommes fait remettre l'acte de naissance du futur époux et le certificat de publication et de non opposition dans la commune d'Allex. Ces pièces ont été dûment paraphées par nous et par les parties produisantes pour demeurer annexées au présent acte. [Renvoi : Passé dans la réserve le 1er octobre 1894, renvoi approuvé.] Les futurs époux, ainsi que les personnes ici présentes pour autoriser le mariage, interpellés par nous en exécution de la loi du dix Juillet mil huit cent cinquante, nous ont déclaré qu'il a été fait un contrat de mariage, reçu Me Jean Victor Roux, notaire à la résidence de Chabeuil, le sept mai dernier, ainsi qu'il résulte du certificat par lui délivré le même jour et à nous présenté sur notre demande. Après avoir fait lecture aux parties des pièces ci-dessus énoncées, et des dispositions du code civil au chapitre six du titre du mariage sur les devoirs et les droits respectifs des époux, nous avons demandé au futur époux et la future épouse s'ils voulaient se prendre pour mari et pour femme : Chacun d'eux ayant répondu séparément et affirmativement, nous avons déclaré au nom de la Loi, que Charras, Elie-Auguste, et Lombard, Justine Marie-Lydie, sont unis par le mariage. Le tout a été fait publiquement, à la Mairie, les portes ouvertes, et en présence des sieurs Charras, Jean-Jacques-Gabriel, âgé de vingt-trois ans, Cultivateur domicilié audit Allex, frère du futur époux ; Lombard Elisé âgé de quarante neuf ans propriétaire domicilié à Montmeyran, du présent arrondissement, oncle de la future épouse du côté paternel ; Valantin, Joseph, âgé de quarante huit ans propriétaire oncle de la future épouse du côté maternel, et Lombard, Louis-Jean-Pierre Elie, âgé de trente cinq ans propriétaire, frère de la future épouse ces deux derniers domiciliés dans la présente commune, témoins choisis par les parties contractantes. Et nous avons immédiatement dressé le présent acte, dont nous avons donné lecture aux parties et aux témoins, et que nous avons signé avec eux après lecture.
+> Signé : Charras Auguste, Lombard Lydie, Lombard Jean, Justine Lombard, [Emile] Charas, [Charas], Lombard Elisée, Valantin [Joseph], Charras Gabriel, E Lombard, Emma Charras, Lombard, [illisible], J. Allovon, [illisible], A Fraud, Louis Escoffier, Marie Lombard, Rachel Lombard, Clara Charras, Joseph Valentin. Le Maire : [A M] Fraud
+> En marge : N° 3. Charras Elie-Auguste, et Lombard Justine-Marie-Lydie. 21 Mai
+
+Élie Auguste a 25 ans. Il est né à Combovin et vit à Allex avec ses parents, Élie Charras et Émilie Coupier. Lydie a 20 ans et vit à La Baume-Cornillane avec les siens, Jean Pierre Lombard et Justine Valentin. Les quatre parents sont là. Un contrat a été passé à Chabeuil le 7 mai. Les témoins sont un frère du marié, un frère de la mariée et deux de ses oncles.
+
+Pourquoi il compte : L'acte prouve les parents des deux époux. Une vingtaine de personnes signent. Le marié est passé dans la réserve de l'armée en 1894.
+
+Doutes : Le deuxième prénom du maire : [Melcit]. Plusieurs signatures d'invités.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 2 Mi 3132/R1, vue 22, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7zr6cvd0xftn/1cb7b2ef-1045-4497-ba74-55e2ce1bb599) et avancer jusqu'à la vue 22.
+
+### 21 septembre 1898 : Décès de Jean Pierre Lombard
+
+La Baume-Cornillane. Lecture sûre.
+
+> L'an mil huit cent quatre vingt dix huit, le vingt-deux septembre, à huit heures du matin, devant nous Auguste [Melcit] Fraud, maire officier de l'Etat-Civil de la commune de La Baume Cornillanne, Canton de Chabeuil, arrondissement de Valence, département de la Drôme, sont comparus les sieurs Charras, Elie-Auguste, âgé de vingt six ans, et Lombard, Louis-Jean-Pierre-Elie, âgé de trente cinq ans, tous les deux cultivateurs, domiciliés dans cette commune, le premier gendre et le second fils tous les deux voisins, du défunt ci-après désigné ; lesquels nous ont déclaré qu'hier vingt un septembre à onze heures et demie du soir, Lombard, Jean-Pierre, âgé de cinquante neuf ans, propriétaire cultivateur, domicilié dans cette commune, au quartier des Perrots, né à Montmeyran du présent arrondissement, le quinze février mil huit cent trente-neuf, fils des défunts Lombard, Jean, et Giraud Henriette, en leur vivant propriétaires-cultivateurs, domiciliés audit Montmeyran, où ils sont décédés, époux de Valentin, Justine, ménagère domiciliée dans cette commune audit quartier des Perrots, est décédé dans sa maison d'habitation. Et, après nous être assuré [renvoi : du décès. Renvoi approuvé], nous avons dressé le présent acte que nous avons signé avec les déclarants, après lecture.
+> Signé : Charras A, E Lombard. Le Maire, [A M] Fraud
+> En marge : N° 7. Lombard Jean-Pierre. 21 Septembre
+
+Jean Pierre meurt chez lui, au quartier des Perrots, à 59 ans, quatre mois après le mariage de sa fille. Il était né à Montmeyran, où ses parents, Jean Lombard et Henriette Giraud, sont morts.
+
+Pourquoi il compte : L'acte confirme ses parents et sa date de naissance.
+
+Doutes : Le deuxième prénom du maire : [Melcit].
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 2 Mi 3132/R1, vue 28, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7zr6cvd0xftn/8b8ff0d6-44fe-4f25-b837-570c62af967a) et avancer jusqu'à la vue 28.
+
 ### 4 avril 1902 : Mariage d'Émile Joseph Bretouze et de Marie Victoire Flavie Imbert
 
 Livron-sur-Drôme. Lecture sûre.
@@ -3177,6 +3308,20 @@ Doutes : La famille situait le mariage à Montmeyran, le 19 mai 1936. Le respons
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vue 91, page de gauche, 2e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c) et avancer jusqu'à la vue 91.
 
+### 14 mars 1913 : Décès de Justine Valentin
+
+La Baume-Cornillane. Lecture sûre.
+
+> Le quinze Mars de l'année mil neuf cent treize, à neuf heures du matin, devant nous Emile Imbert, maire, officier de l'Etat Civil de la Commune de la Baume-Cornillane, canton de Chabeuil, arrondissement de Valence, département de la Drôme, il a été fait la déclaration que Madame Justine Valentin, ménagère, âgée de soixante-dix ans, née en cette commune, le seize mars mil huit cent quarante trois, et y domiciliée, veuve de Jean-Pierre Lombard fille de Louis Valentin et de Justine Chazalet, décédés. Est décédée hier, quatorze mars mil neuf cent treize, à dix heures du soir, dans la maison d'habitation de son gendre ci-dessous désigné, sise au quartier des Granges, en cette commune. Les déclarants, ont été Monsieur Auguste Charras, propriétaire, âgé de quarante-un an, gendre de la défunte, et Monsieur Elie Lombard, propriétaire, âgé de cinquante et un an, fils de la défunte, tous les deux domiciliés en cette commune. De tout ce, et après nous être assuré du décès, nous avons dressé le présent acte lequel, après lecture faite, a été signé par nous, et les témoins comparants.
+> Signé : E Lombard, Charras. Le Maire : E Imbert
+> En marge : N° 1. Décès de : Justine Valentin. Veuve de Jean Pierre Lombard. le 14 Mars 1913
+
+Justine meurt chez son gendre Auguste Charras, au quartier des Granges, deux jours avant ses 70 ans. Son gendre et son fils Élie déclarent le décès.
+
+Pourquoi il compte : L'acte confirme ses parents et sa date de naissance, déjà donnés à son mariage.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 4 E 5241, vue 69, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lstzxpkcfgn0/7bba1daa-16c2-43b6-b17d-5bc5fb2c9e49) et avancer jusqu'à la vue 69.
+
 ### 25 novembre 1913 : Mariage de Joseph Élie Arthaud et Maria Rosalie Mazard
 
 Upie. Lecture sûre.
@@ -3207,6 +3352,20 @@ Pourquoi il compte : Le grand-père de Martial meurt le jour de son anniversaire
 
 Source : Archives départementales de la Drôme, Allex, 4 E 4805, vue 157, page de gauche, 3e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/d48b61rsjpmf/91d56200-b44a-40e1-9c79-22eeeffb151b) et avancer jusqu'à la vue 157.
 
+### 22 mars 1914 : Naissance de René Charras
+
+La Baume-Cornillane. Lecture sûre.
+
+> Le vingt-deux Mars mil neuf cent quatorze, midi, est né, quartier dit : Perrot, René André Gabriel, du sexe masculin, fils de Elie Auguste Charras, quarante-deux ans et de Justine Marie Lydie Lombard son épouse trente-sept ans, propriétaires, domiciliés à ce dit quartier de Perrot, en cette commune. Dressé par nous le vingt-quatre Mars mil neuf cent quatorze, quatre heures du soir, sur présentation de l'enfant et déclaration faite par le père, en présence de Elie Lombard propriétaire, et de Théophile Arnoux, Instituteur demeurant tous deux en cette commune, qui lecture faite ont signé avec le déclarant et Nous Emile Imbert, maire de La Baume-Cornillane.
+> Signé : Charras, E Lombard, Arnoux. Le Maire : E Imbert
+> En marge : N° 1. Naissance de : Charras René André Gabriel. 22 Mars 1914. Marié à Beaumont les Valence le 9 novembre 1940 avec Bertrand Thérèse Louise Lydie. Valence, le 28 nov 1940. Le Greffier
+
+René naît à midi au quartier Perrot. Ses parents, Élie Auguste Charras et Lydie Lombard, y sont propriétaires. Élie Lombard, le frère de Lydie, est témoin avec l'instituteur. En 1940, René épouse Thérèse Bertrand à Beaumont-lès-Valence.
+
+Pourquoi il compte : L'acte prouve les parents de René. Il est le premier né de l'année 1914 dans la commune.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 4 E 5241, vue 73, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lstzxpkcfgn0/0573c0f5-973a-4013-8f97-9bac29ce4090) et avancer jusqu'à la vue 73.
+
 ### 8 mai 1916 : Naissance de Marie Marcelle Arthaud
 
 Gigors-et-Lozeron. Lecture sûre.
@@ -3218,6 +3377,22 @@ Marie Marcelle naît le 8 mai 1916 à quatre heures du matin, à la Rivière. So
 Pourquoi il compte : Il prouve les parents de Marie.
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 4 E 7520, vue 127, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bg6mndtj3qf8/764eba11-6b83-4c92-9c4e-895b5d004d40) et avancer jusqu'à la vue 127.
+
+### 1er octobre 1917 : Naissance de Thérèse Bertrand
+
+Beaumont-lès-Valence. Lecture bonne.
+
+> Le premier octobre mil neuf cent dix-sept sept heures et demie du soir, est né au quartier de la Plaine, Thérèse Louise Lydie Bertrand, du sexe féminin, premier jumeau, de Louis Aimé Bertrand, vingt-neuf ans, cultivateur, et de Marie Denise Perrier, trente ans, ménagère, son épouse, domiciliés audit quartier, commune de Beaumont. Dressé par nous le trois octobre mil neuf cent dix-sept, neuf heures du matin, sur présentation de l'enfant et déclaration faite par le père susdit, en présence d'Eugène Lacroix, cinquante-un ans, bourrelier et d'Eugène [Sivas], soixante ans, retraité, domiciliés en cette commune qui, après lecture faite, ont signé avec le déclarant et nous Alcide Chanas, Maire de Beaumont-lès-Valence
+> Signé : [Sivas], E. Lacroix, L. Bertrand, Alcide Chanas
+> En marge : N° 11. Thérèse Louise Lydie Bertrand née le 1er octobre 1917. Mariée à Beaumont les Valence le 9 novembre 1940 avec Charras René André Gabriel. Valence, le 28 nov 1940. Le Greffier
+
+Thérèse naît au quartier de la Plaine, à Beaumont-lès-Valence. Elle est la première de deux jumeaux. Son père, Louis Aimé, a 29 ans et cultive la terre. Sa mère, Marie Denise Perrier, a 30 ans. En 1940, elle épouse René Charras dans la même commune.
+
+Pourquoi il compte : L'acte prouve les parents de Thérèse, et sa marge le mariage avec René Charras. L'autre jumeau a son propre acte, juste après.
+
+Doutes : Le nom du second témoin : [Sivas].
+
+Source : Archives départementales de la Drôme, Beaumont-lès-Valence, undefined, vue 41, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149/9c45a123-5d26-4950-8dcc-aba0e1be52d0) et avancer jusqu'à la vue 41.
 
 ### 12 octobre 1917 : Décès de Jean Pierre Arthaud
 
@@ -3385,3 +3560,8 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Gilhac-et-Bruzac, BMS 1692-1735 | 2-60 | 1692-1702 (Parcouru en petit format : aucun Berthouze. Des Crespin à Gilhac et à Pierregourde. Pas de registre plus ancien.) |
 | Saint-Laurent-du-Pape (Royas), BMS 1676-1793 | 2-61 | 1688-1703 (Parcouru en petit format. Malgré le titre, les actes commencent en 1688 : pas de baptême de Gabrielle Crespin. Pages en désordre : 1699 à la vue 2, 1688-1691 aux vues 3 à 14, 1692-1696 aux vues 17 à 38, 1697 à 1702 aux vues 39 à 58. À Combe Chaude, Jean Ithalide et Catherine Crispin ont des enfants en 1698, 1702 et 1703 ; un parrain est Giraud Mouyon, témoin du mariage de 1703. Parenté avec Gabrielle inconnue.) |
 | Saint-André-en-Vivarais, BMS 1704-1730 | 2-323 | 1704-1730 (Parcouru en petit format : marges et débuts d'actes. Un acte sans nom de hameau en marge (avant 1710), ou un parrain Bertouze, a pu échapper. Treize actes transcrits. Aucun mariage ni aucune sépulture d'un adulte Bertouze. Après 1717, plus aucun baptême Bertouze ; après mai 1724, plus aucune mention vue. Claude Bertouze est aussi parrain d'Anne Poulenard (26 décembre 1711, vue 70) et de Françoise Saignes (8 février 1716, vue 125), toutes deux de Faugères. Jacques Béal, mari de Marie Bertouze, meurt à Vacheresse le 22 octobre 1727 (vue 285) ; un autre Jacques Béal, environ 16 ans, meurt à Faugères le 2 mai 1730 (vue 311). Curiosités : prises d'habit et vœux des sœurs de Saint-Joseph ; un dragon normand, Geoffroy Mauger, mort aux Fayes en mai 1722.) |
+| La Baume-Cornillane, 4 E 5241 | 60-66, 69-74 | 1913-1914 (fin des actes de 1913, naissances de 1914) |
+| La Baume-Cornillane, 2 Mi 3132/R1 | 14-30 | 1897-1899 (fin de 1897, année 1898) |
+| La Baume-Cornillane, 2 Mi 703/R1 | 150, 264-281, 300, 449, 450 | 1862-1863 et 1877 (mariages de 1862, naissances de 1877) |
+| Combovin, 2 Mi 827/R1 | 538-545, 555, 565 | 1872 (naissances de 1872) |
+| Beaumont-lès-Valence, undefined | 38-47 | 1917 (naissances et mariages de 1917) |

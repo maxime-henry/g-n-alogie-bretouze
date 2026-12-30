@@ -451,5 +451,81 @@
     "anonyme": true,
     "preuve": "arbre-en-ligne",
     "texte": "Épouse de [[personne:gilbert-bretouze|Gilbert]]. Son nom n'est pas montré."
+  },
+  "rene-andre-gabriel-charras-1914": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Fils d'[[personne:elie-auguste-charras-1872|Élie Auguste]] et de [[personne:justine-marie-lydie-lombard-1877|Lydie Lombard]], il naît au quartier Perrot, à La Baume-Cornillane, le [[document:naissance-1914-rene-charras|22 mars 1914]], à midi. Il épouse [[personne:therese-louise-lydie-bertrand-1917|Thérèse Bertrand]] à Beaumont-lès-Valence le 9 novembre 1940. Il meurt à Bron le 9 novembre 1991, à 77 ans, d'après le fichier des décès de l'Insee."
+  },
+  "therese-louise-lydie-bertrand-1917": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle naît au quartier de la Plaine, à Beaumont-lès-Valence, le [[document:naissance-1917-therese-bertrand|1er octobre 1917]], à sept heures et demie du soir : l'aînée de deux jumeaux. Elle épouse [[personne:rene-andre-gabriel-charras-1914|René Charras]] dans la même commune le 9 novembre 1940.",
+    "aChercher": "La date et le lieu de son décès."
+  },
+  "elie-auguste-charras-1872": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à Combovin le [[document:naissance-1872-elie-auguste-charras|27 juillet 1872]], il est cultivateur à Allex quand il épouse [[personne:justine-marie-lydie-lombard-1877|Lydie Lombard]] en [[document:mariage-1898-charras-lombard|1898]]. Il s'installe dans le village de sa femme, où il est propriétaire. Il y meurt le 19 octobre 1948, à 76 ans. On l'appelait Auguste : c'est ainsi qu'il signe à son mariage."
+  },
+  "justine-marie-lydie-lombard-1877": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle naît au quartier des Perrots, à La Baume-Cornillane, le [[document:naissance-1877-lydie-lombard|26 novembre 1877]]. Elle signe « Lombard Lydie » à son [[document:mariage-1898-charras-lombard|mariage]], à 20 ans. Elle vit encore en 1914, à la naissance de [[personne:rene-andre-gabriel-charras-1914|René]].",
+    "aChercher": "Son décès, après 1914."
+  },
+  "louis-aime-bertrand-1888": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur au quartier de la Plaine, à Beaumont-lès-Valence, il a 29 ans à la [[document:naissance-1917-therese-bertrand|naissance de Thérèse]], en 1917.",
+    "aChercher": "Son mariage avec Marie Denise Perrier : l'acte nommera les parents des deux époux."
+  },
+  "marie-denise-perrier-1887": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle a 30 ans quand naissent ses jumeaux, le [[document:naissance-1917-therese-bertrand|1er octobre 1917]]."
+  },
+  "elie-charras-1839": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Combovin, il a 33 ans à la [[document:naissance-1872-elie-auguste-charras|naissance d'Élie Auguste]]. En [[document:mariage-1898-charras-lombard|1898]], il est propriétaire à Allex.",
+    "aChercher": "Son mariage avec Émilie Coupier, avant 1872. Il n'est pas à Combovin entre 1863 et 1872."
+  },
+  "emilie-coupier-1848": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle a 24 ans à la [[document:naissance-1872-elie-auguste-charras|naissance d'Élie Auguste]], à Combovin. Elle vit à Allex en [[document:mariage-1898-charras-lombard|1898]], au mariage de son fils."
+  },
+  "jean-pierre-lombard-1839": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à Montmeyran, il est domestique au quartier Perrot, à La Baume-Cornillane, quand il y épouse [[personne:justine-valentin-1843|Justine Valentin]] en [[document:mariage-1862-lombard-valentin|1862]]. Quinze ans plus tard, il y est propriétaire. Il y meurt le [[document:deces-1898-jean-pierre-lombard|21 septembre 1898]], à 59 ans, quatre mois après le mariage de sa fille [[personne:justine-marie-lydie-lombard-1877|Lydie]]."
+  },
+  "justine-valentin-1843": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à La Baume-Cornillane, elle se marie à 19 ans, en [[document:mariage-1862-lombard-valentin|1862]]. Elle signe, alors que ses parents ne savent pas écrire. Elle meurt chez son gendre, au quartier des Granges, le [[document:deces-1913-justine-valentin|14 mars 1913]], deux jours avant ses 70 ans."
+  },
+  "jean-lombard": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Montmeyran, présent au [[document:mariage-1862-lombard-valentin|mariage de son fils]] en 1862, il ne sait pas signer. Il meurt à Montmeyran avant 1898.",
+    "aChercher": "Son mariage avec Henriette Giraud, avant 1839."
+  },
+  "henriette-giraud": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle vit à Montmeyran et assiste au [[document:mariage-1862-lombard-valentin|mariage de son fils]] en 1862. Elle ne sait pas signer. Elle meurt à Montmeyran avant 1898."
+  },
+  "louis-valentin": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à La Baume-Cornillane, il assiste au [[document:mariage-1862-lombard-valentin|mariage de Justine]] en 1862. Il ne sait pas signer.",
+    "aChercher": "Son mariage avec Justine Chazalet, avant 1843."
+  },
+  "justine-chazalet": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle vit à La Baume-Cornillane et assiste au [[document:mariage-1862-lombard-valentin|mariage de sa fille]] en 1862. Elle ne sait pas signer."
   }
 }
