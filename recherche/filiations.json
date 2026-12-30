@@ -48,8 +48,8 @@
       "pere": "bretouze-jean-pierre-1808",
       "mere": "favet-jeanne-1812",
       "niveau": "prouvé",
-      "actes": ["mariage-1876-bretouze-courbier", "deces-1913-louis-joseph"],
-      "documents_de_la_page": ["deces-1913-louis-joseph"],
+      "actes": ["mariage-1876-bretouze-courbier", "deces-1913-louis-joseph", "naissance-1846-louis-joseph"],
+      "documents_de_la_page": ["deces-1913-louis-joseph", "naissance-1846-louis-joseph"],
       "confirme": false
     },
     {
@@ -392,8 +392,8 @@
       "pere": "joseph-mazard-pere",
       "mere": "rosalie-hugon",
       "niveau": "prouvé",
-      "actes": ["mariage-1873-mazard-bret"],
-      "documents_de_la_page": ["mariage-1873-mazard-bret"],
+      "actes": ["mariage-1873-mazard-bret", "naissance-1851-joseph-mazard"],
+      "documents_de_la_page": ["mariage-1873-mazard-bret", "naissance-1851-joseph-mazard"],
       "confirme": false
     },
     {
@@ -402,8 +402,8 @@
       "pere": "jean-frederic-bret",
       "mere": "marie-fumat",
       "niveau": "prouvé",
-      "actes": ["mariage-1873-mazard-bret"],
-      "documents_de_la_page": ["mariage-1873-mazard-bret"],
+      "actes": ["mariage-1873-mazard-bret", "naissance-1854-marie-adelaide-bret"],
+      "documents_de_la_page": ["mariage-1873-mazard-bret", "naissance-1854-marie-adelaide-bret"],
       "confirme": false
     },
     {
@@ -482,8 +482,18 @@
       "pere": "bretouze-jean-pierre-1808",
       "mere": "favet-jeanne-1812",
       "niveau": "prouvé",
-      "actes": ["mariage-1866-dumont-bretouze", "mariage-1875-batarre-bretouze", "deces-1879-marie"],
-      "documents_de_la_page": ["mariage-1866-dumont-bretouze", "mariage-1875-batarre-bretouze", "deces-1879-marie"],
+      "actes": [
+        "mariage-1866-dumont-bretouze",
+        "mariage-1875-batarre-bretouze",
+        "deces-1879-marie",
+        "naissance-1838-jeanne-marie-louise"
+      ],
+      "documents_de_la_page": [
+        "mariage-1866-dumont-bretouze",
+        "mariage-1875-batarre-bretouze",
+        "deces-1879-marie",
+        "naissance-1838-jeanne-marie-louise"
+      ],
       "confirme": false
     },
     {
@@ -492,8 +502,18 @@
       "pere": "bretouze-jean-pierre-1808",
       "mere": "favet-jeanne-1812",
       "niveau": "prouvé",
-      "actes": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre", "deces-1912-jean-pierre-auguste"],
-      "documents_de_la_page": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre", "deces-1912-jean-pierre-auguste"],
+      "actes": [
+        "mariage-1869-bretouze-metifiot",
+        "deces-1879-jean-pierre",
+        "deces-1912-jean-pierre-auguste",
+        "naissance-1841-jean-pierre-auguste"
+      ],
+      "documents_de_la_page": [
+        "mariage-1869-bretouze-metifiot",
+        "deces-1879-jean-pierre",
+        "deces-1912-jean-pierre-auguste",
+        "naissance-1841-jean-pierre-auguste"
+      ],
       "confirme": false
     },
     {
@@ -502,8 +522,8 @@
       "pere": "bretouze-jean-pierre-1808",
       "mere": "favet-jeanne-1812",
       "niveau": "prouvé",
-      "actes": ["mariage-1867-parpaillon-bretouze"],
-      "documents_de_la_page": ["mariage-1867-parpaillon-bretouze"],
+      "actes": ["mariage-1867-parpaillon-bretouze", "naissance-1843-jeanne-victorine"],
+      "documents_de_la_page": ["mariage-1867-parpaillon-bretouze", "naissance-1843-jeanne-victorine"],
       "confirme": false
     },
     {
@@ -512,8 +532,8 @@
       "pere": "bretouze-jean-pierre-1808",
       "mere": "favet-jeanne-1812",
       "niveau": "prouvé",
-      "actes": ["mariage-1870-cliot-bretouze"],
-      "documents_de_la_page": ["mariage-1870-cliot-bretouze"],
+      "actes": ["mariage-1870-cliot-bretouze", "naissance-1850-nesida"],
+      "documents_de_la_page": ["mariage-1870-cliot-bretouze", "naissance-1850-nesida"],
       "confirme": false
     },
     {
@@ -522,8 +542,8 @@
       "pere": "bretouze-jean-pierre-1808",
       "mere": "favet-jeanne-1812",
       "niveau": "prouvé",
-      "actes": ["mariage-1876-bretouze-durand"],
-      "documents_de_la_page": ["mariage-1876-bretouze-durand"],
+      "actes": ["mariage-1876-bretouze-durand", "naissance-1852-casimir"],
+      "documents_de_la_page": ["mariage-1876-bretouze-durand", "naissance-1852-casimir"],
       "confirme": false
     },
     {
@@ -672,8 +692,8 @@
       "pere": "bretouze-louis-joseph-1846",
       "mere": "courbier-emilie-1850",
       "niveau": "prouvé",
-      "actes": ["mariage-1907-dufour-bretouze"],
-      "documents_de_la_page": ["mariage-1907-dufour-bretouze"],
+      "actes": ["mariage-1907-dufour-bretouze", "naissance-1880-lena"],
+      "documents_de_la_page": ["mariage-1907-dufour-bretouze", "naissance-1880-lena"],
       "confirme": false
     },
     {

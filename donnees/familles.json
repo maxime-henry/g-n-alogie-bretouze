@@ -35,6 +35,12 @@
         "document": "bapteme-1789-marianne-giton"
       },
       {
+        "lieu": "trinquet",
+        "annee": 1852,
+        "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] et Jeanne Favet passent quelques années à Grane. [[personne:casimir-bretouze-1852|Casimir]], leur dernier enfant connu, y naît.",
+        "document": "naissance-1852-casimir"
+      },
+      {
         "lieu": "pommier",
         "annee": 1866,
         "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] et Jeanne Favet y sont propriétaires. Leur petit-fils [[personne:emile-joseph-bretouze-1878|Émile]] y naît en 1878.",

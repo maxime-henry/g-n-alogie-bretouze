@@ -313,7 +313,7 @@
       "question": "Où étaient le domaine de Giton et celui du [Couol], à Livron ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », près du Rhône ; [Couol] serait « Couthiol », au nord du bourg. Ajout du 30 décembre 2026 : le plan cadastral du 25 août 1809 (section A, les Îles) porte la maison « Giton », au bord du Rhône, sur le chemin de Livron aux Gonnettes et contre le vieux chemin de halage. Sa place, au sud-ouest de Gary, est celle du lieu-dit actuel Jeton. Le même plan porte Gary, Peyrière et « Dojol », peut-être le « [Donzol] » de 1790. Le [Couol] reste à situer. Giton = Jeton : confirmé par le responsable le 30 décembre 2026. La nuance reste : c'est une déduction d'après la place de la maison sur le plan, aucun acte lu ne le dit en toutes lettres.",
+      "reponse_actuelle": "Pas encore situés. Deux hypothèses à confirmer : Giton serait « Jeton », près du Rhône ; [Couol] serait « Couthiol », au nord du bourg. Ajout du 30 décembre 2026 : le plan cadastral du 25 août 1809 (section A, les Îles) porte la maison « Giton », au bord du Rhône, sur le chemin de Livron aux Gonnettes et contre le vieux chemin de halage. Sa place, au sud-ouest de Gary, est celle du lieu-dit actuel Jeton. Le même plan porte Gary, Peyrière et « Dojol », peut-être le « [Donzol] » de 1790. Le [Couol] reste à situer. Giton = Jeton : confirmé par le responsable le 30 décembre 2026. La nuance reste : c'est une déduction d'après la place de la maison sur le plan, aucun acte lu ne le dit en toutes lettres. Ajout du 30 décembre 2026 : en 1846, le domaine appartient à monsieur Philippe [Dupin], et Jean Pierre y est granger.",
       "candidats": [],
       "indices_pour": [
         "Jeton est un lieu-dit habité de Livron (IGN, 44.8057, 4.8113), déjà sur la carte de 1950, à 700 m environ des Petits Robins où naît Martial en 1912. Giton et Jeton se prononcent presque pareil.",
@@ -330,7 +330,8 @@
         "naissance-1805-jean-pierre",
         "deces-1836-bretouze",
         "mariage-1836-bretouze-favet",
-        "bapteme-1789-marianne-giton"
+        "bapteme-1789-marianne-giton",
+        "naissance-1846-louis-joseph"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
@@ -344,7 +345,10 @@
           "texte": "Lire l'état des sections pour savoir à qui appartenait Giton (parcelles 57 à 62 de la section A) : les Bretouze y étaient-ils fermiers ?",
           "lien": "https://archives.ladrome.fr/ark:/24626/h8r71mtsgplf"
         },
-        { "texte": "Situer « Thiolier » ou « Theolier », où vit Jean Pierre en 1869 et 1870." }
+        { "texte": "« Thiolier » est situé : Théolier, au cadastre, contre Pommier (30 décembre 2026)." },
+        {
+          "texte": "Chercher Philippe [Dupin] à Livron vers 1846 : matrices du cadastre, baux chez un notaire."
+        }
       ]
     },
     {
@@ -468,7 +472,13 @@
       "candidats": [],
       "indices_pour": [],
       "indices_contre": [],
-      "actes_lus": ["mariage-1873-mazard-bret", "mariage-1874-arthaud-blache", "deces-1823-jean-liotard"],
+      "actes_lus": [
+        "mariage-1873-mazard-bret",
+        "mariage-1874-arthaud-blache",
+        "deces-1823-jean-liotard",
+        "naissance-1851-joseph-mazard",
+        "naissance-1854-marie-adelaide-bret"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         { "texte": "Mariage Blache-Bonnet (vers 1845-1854) à Eygluy ou alentour." },
@@ -517,17 +527,27 @@
       "question": "Que font les Bretouze à Grane vers 1850 ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Nésida y naît en 1850, Casimir en 1852, et leur oncle Louis y est cultivateur en 1853. La famille est revenue à Livron en 1866 au plus tard, propriétaire à Pommier.",
+      "reponse_actuelle": "Nésida y naît en 1850, Casimir en 1852, et leur oncle Louis y est cultivateur en 1853. La famille est revenue à Livron en 1866 au plus tard, propriétaire à Pommier. Ajout du 30 décembre 2026 : Nésida naît au quartier de Viron, Casimir à Trinquet. Avant, à Giton en décembre 1846.",
       "candidats": [],
       "indices_pour": [],
       "indices_contre": [],
-      "actes_lus": ["mariage-1870-cliot-bretouze", "mariage-1876-bretouze-durand", "deces-1853-louise-bastier"],
+      "actes_lus": [
+        "mariage-1870-cliot-bretouze",
+        "mariage-1876-bretouze-durand",
+        "deces-1853-louise-bastier",
+        "naissance-1850-nesida",
+        "naissance-1852-casimir"
+      ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
           "texte": "Tables décennales de Grane, 1833-1862 : mariages de Louis et de Jean Bretouze, naissances de leurs enfants."
         },
-        { "texte": "Recensement de Grane de 1851, pour le domaine." }
+        { "texte": "Recensement de Grane de 1851, pour le domaine." },
+        {
+          "texte": "Situer Viron : cadastre ancien de Grane. Recensements : 1851 (1 Num 911) et 1856 (6 M 293).",
+          "lien": "https://archives.ladrome.fr/ark:/24626/62lm5t81znsj"
+        }
       ]
     },
     {
@@ -946,6 +966,38 @@
         {
           "texte": "Beaumont-lès-Valence, mariage de Louis Aimé Bertrand et de Marie Denise Perrier, avant 1917.",
           "lien": "https://archives.ladrome.fr/ark:/24626/37sgdl4qtv06"
+        }
+      ]
+    },
+    {
+      "id": "recensements-livron",
+      "question": "Où vivent les Bretouze à Livron, tous les cinq ans, de 1836 à 1936 ?",
+      "priorite": "haute",
+      "statut": "ouverte",
+      "reponse_actuelle": "Les actes donnent leurs quartiers de 1789 à 1912, avec des trous. Les recensements de Livron sont en ligne, de 1836 à 1936 : ils nommeraient toute la maison, domestiques compris. Aucun n'est lu.",
+      "candidats": [],
+      "indices_pour": [
+        "Adresses connues : Giton (1838 à 1846), Grane (1850, 1852), Pommier (1866, 1867), Théolier (1869, 1870), Pommier (1875 à 1890), Petits Robins (1904), Dinetard (1906), Miraillet (1907), Petits Robins (1912)."
+      ],
+      "indices_contre": [],
+      "actes_lus": [],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "1906 (1 Num 995, 143 vues) puis 1911 (6 M 312, 135 vues) : chercher Dinetard et les Petits Robins.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst"
+        },
+        { "texte": "1911.", "lien": "https://archives.ladrome.fr/ark:/24626/fdg983b7szrl" },
+        {
+          "texte": "1846 (6 M 309, 138 vues) : Giton et Pommeau, l'un près de l'autre ?",
+          "lien": "https://archives.ladrome.fr/ark:/24626/ph02x3jdvt9z"
+        },
+        {
+          "texte": "1872 et 1876 : Théolier ou Pommier ?",
+          "lien": "https://archives.ladrome.fr/ark:/24626/mvzhgr1cb9xq"
+        },
+        {
+          "texte": "Confirmer ou écarter Pommeau = Pommet, [la faure] = les Vaures, domaine Blache = les Blaches (voir epoque.md)."
         }
       ]
     }

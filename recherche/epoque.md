@@ -40,9 +40,22 @@ Relevé le 29 décembre 2026. Les dates sont dans `donnees/histoire.json`, les c
 | La Massette, Bellevue | Livron | 1876 et 1875, mariages | La Massette, 44.7865, 4.7947 ; Bellevue, 44.8006, 4.8384 |
 | [Thiolier], [Theolier] | Livron | 1869, 1870, mariages | **Pas situé** |
 | [Couol] | Livron | 1836, mariage de Jean Pierre | **Pas situé.** Peut-être Couthiol, 44.7845, 4.8417 : hypothèse |
+| Dinetard (ajout du 30 décembre 2026) | Livron | 1906, naissance d'Alberta | Dinetard, 44.7874, 4.8102 (IGN et cadastre) |
+| Miraillet (ajout) | Livron | 1907, décès d'Albert Joseph | Miraillet, 44.7890, 4.8040 (IGN et cadastre) |
+| Thiolier, Theolier (ajout) | Livron | 1869, 1870 | Théolier, 44.7775, 4.7861, lieu-dit du cadastre, contre Pommier |
+| Trinquet | Grane | 1852, naissance de Casimir | Trinquet, 44.7512, 4.8799 (IGN et cadastre) |
+| Viron | Grane | 1850, naissance de Nésida | **Pas situé** : ni IGN, ni cadastre |
+| Les Moniers | Montoison | 1851, naissance de Joseph Mazard | Les Monniers, 44.7790, 4.9353 (IGN et cadastre) |
+| Rousset | Montoison | 1854, naissance de Marie Adélaïde Bret | Rousset, 44.8122, 4.9211 (IGN et cadastre) |
+| Barnaire | Allex | 1919, décès de Marie Émilie | Barnaire, 44.7644, 4.9107 (IGN) |
+| [Beauches] | Étoile | 1860, voisin de Pierre | Les Beauches, 44.8351, 4.8345 (cadastre) : le domaine de la [Vinouille] était sans doute près de là |
+| [la faure] | Livron | 1844, naissance de Louis Isidore | **Pas situé.** Peut-être les Vaures, lieu-dit du cadastre : hypothèse |
+| Pommeau | Livron | 1823 à 1836 | **Pas situé.** Peut-être Pommet, 44.8035, 4.8083, à 300 m de Jeton : hypothèse |
+| Domaine Blache | Gigors | 1823, décès de Jean Liotard | Peut-être les Blaches, 44.7863, 5.1063, près du village : hypothèse |
+| Dupin, propriétaire de Giton | Livron | 1846, naissance de Louis Joseph | Voir la piste `situer-giton` |
 | Champagna | Livron | 1803, décès d'un voisin | « Champagna » sur la carte de Cassini, au nord du bourg |
 
-Coordonnées : IGN, BD Topo, Géoplateforme.
+Coordonnées : IGN, BD Topo, Géoplateforme, et lieux-dits du [cadastre](https://cadastre.data.gouv.fr/).
 
 ## Des chiffres pour situer
 

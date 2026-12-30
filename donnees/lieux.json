@@ -58,7 +58,7 @@
     "genre": "hameau",
     "lat": 44.779,
     "lon": 4.7763,
-    "texte": "[[personne:emile-joseph-bretouze-1878|Émile]] y naît le 28 mars 1878. Le quartier est au bord du Rhône, près de l'embouchure de la Drôme. Une maison y porte les marques des crues de 1856 et de 1896.",
+    "texte": "[[personne:emile-joseph-bretouze-1878|Émile]] y naît le 28 mars 1878, puis ses sœurs [[personne:lena-marguerite-bretouze-1880|Léna]] en 1880 et [[personne:zelie-ida-alberta-bretouze-1890|Zélie]] en 1890. Le quartier est au bord du Rhône, près de l'embouchure de la Drôme. Une maison y porte les marques des crues de 1856 et de 1896.",
     "maison": ["bretouze"],
     "familles": ["bretouze"]
   },
@@ -148,7 +148,7 @@
     "genre": "hameau",
     "lat": 44.8057,
     "lon": 4.8113,
-    "texte": "Les Bretouze y vivent de 1789 à 1836 au moins. [[personne:mathieu-bretouze|Mathieu]] y meurt en 1803, [[personne:pierre-bretouze-1785|Pierre]] en 1836. Le plan cadastral du 25 août 1809 dessine la « maison Giton » au bord du Rhône, contre le vieux chemin de halage. C'est le lieu-dit actuel de Jeton, d'après la place de la maison sur ce plan. La famille retient cette lecture, mais aucun acte lu ne le dit en toutes lettres.",
+    "texte": "Les Bretouze y vivent de 1789 à 1846 au moins, sur trois générations. [[personne:louis-joseph-bretouze-1846|Louis Joseph]] y naît en [[document:naissance-1846-louis-joseph|1846]], comme ses trois aînés : leur père est alors granger de monsieur Philippe [Dupin], le propriétaire. [[personne:mathieu-bretouze|Mathieu]] y meurt en 1803, [[personne:pierre-bretouze-1785|Pierre]] en 1836. Le plan cadastral du 25 août 1809 dessine la « maison Giton » au bord du Rhône, contre le vieux chemin de halage. C'est le lieu-dit actuel de Jeton, d'après la place de la maison sur ce plan. La famille retient cette lecture, mais aucun acte lu ne le dit en toutes lettres.",
     "maison": ["bretouze"],
     "familles": ["bretouze"]
   },
@@ -275,7 +275,7 @@
     "genre": "bourg",
     "lat": 44.7313,
     "lon": 4.9229,
-    "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] et [[personne:jeanne-favet-1812|Jeanne Favet]] y vivent vers 1850. Leurs deux derniers enfants, [[personne:nesida-bretouze-1850|Nésida]] et [[personne:casimir-bretouze-1852|Casimir]], y naissent en 1850 et 1852.",
+    "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] et [[personne:jeanne-favet-1812|Jeanne Favet]] y vivent vers 1850. Leurs deux derniers enfants, [[personne:nesida-bretouze-1850|Nésida]] et [[personne:casimir-bretouze-1852|Casimir]], y naissent : elle au quartier de Viron en [[document:naissance-1850-nesida|1850]], lui à [[lieu:trinquet|Trinquet]] en [[document:naissance-1852-casimir|1852]].",
     "familles": ["bretouze"]
   },
   "la-baume-cornillane": {
@@ -304,5 +304,83 @@
     "lon": 4.9414,
     "familles": ["charras"],
     "texte": "[[personne:therese-louise-lydie-bertrand-1917|Thérèse Bertrand]] y naît en 1917, au quartier de la Plaine, et s'y marie en 1940."
+  },
+  "dinetard": {
+    "nom": "Dinetard",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.7874,
+    "lon": 4.8102,
+    "texte": "[[personne:alberta-germaine-bretouze-1906|Alberta]] y naît le [[document:naissance-1906-alberta-germaine|6 octobre 1906]]. Émile et Flavie n'y restent que quelques mois.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "miraillet": {
+    "nom": "Miraillet",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.789,
+    "lon": 4.804,
+    "texte": "[[personne:emile-joseph-bretouze-1878|Émile]] et Flavie y sont cultivateurs, dans la maison Marsal. Leur fils [[personne:albert-joseph-bretouze-1904|Albert Joseph]] y meurt à deux ans, le [[document:deces-1907-albert-joseph|2 mars 1907]].",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "theolier": {
+    "nom": "Théolier",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.7775,
+    "lon": 4.7861,
+    "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] et Jeanne Favet y vivent en [[document:mariage-1869-bretouze-metifiot|1869]] et en [[document:mariage-1870-cliot-bretouze|1870]]. Les actes écrivent « Thiolier » et « Theolier ». Le cadastre garde le nom, juste à côté de [[lieu:pommier|Pommier]].",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "domazane": {
+    "nom": "Domazane",
+    "commune": "Livron-sur-Drôme",
+    "genre": "hameau",
+    "lat": 44.7734,
+    "lon": 4.8087,
+    "texte": "Les actes disent les Basses Domazanes. [[personne:jean-pierre-bretouze-1808|Jean Pierre]] y meurt en [[document:deces-1879-jean-pierre|février 1879]], et sa fille [[personne:jeanne-marie-louise-bretouze-1838|Jeanne Marie Louise]] [[document:deces-1879-marie|deux jours avant Noël]].",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "trinquet": {
+    "nom": "Trinquet",
+    "commune": "Grane",
+    "genre": "hameau",
+    "lat": 44.7512,
+    "lon": 4.8799,
+    "texte": "[[personne:casimir-bretouze-1852|Casimir]] y naît le [[document:naissance-1852-casimir|19 août 1852]], dans la plaine entre Grane et Livron. Deux ans plus tôt, la famille était au quartier de Viron, encore à situer.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
+  },
+  "monniers": {
+    "nom": "Les Monniers",
+    "commune": "Montoison",
+    "genre": "hameau",
+    "lat": 44.779,
+    "lon": 4.9353,
+    "texte": "[[personne:joseph-mazard-1851|Joseph Mazard]] y naît le [[document:naissance-1851-joseph-mazard|15 juillet 1851]]. L'acte écrit « quartier des Moniers ».",
+    "familles": ["bretouze", "arthaud"]
+  },
+  "rousset": {
+    "nom": "Rousset",
+    "commune": "Montoison",
+    "genre": "hameau",
+    "lat": 44.8122,
+    "lon": 4.9211,
+    "texte": "[[personne:marie-adelaide-bret-1854|Marie Adélaïde Bret]] y naît le [[document:naissance-1854-marie-adelaide-bret|21 septembre 1854]].",
+    "familles": ["bretouze", "arthaud"]
+  },
+  "barnaire": {
+    "nom": "Barnaire",
+    "commune": "Allex",
+    "genre": "hameau",
+    "lat": 44.7644,
+    "lon": 4.9107,
+    "texte": "[[personne:marie-emilie-courbier-1850|Marie Émilie Courbier]] y meurt le [[document:deces-1919-marie-emilie-courbier|3 novembre 1919]], six ans après son mari.",
+    "maison": ["bretouze"],
+    "familles": ["bretouze"]
   }
 }

@@ -17,7 +17,7 @@
     "preuve": "acte",
     "vivant": false,
     "fratrie": "Il a deux sœurs et un frère aînés, [[document:mariage-1866-dumont-bretouze|Jeanne Marie Louise]], [[document:mariage-1869-bretouze-metifiot|Jean Pierre Auguste]] et [[document:mariage-1867-parpaillon-bretouze|Jeanne Victoire]], puis une sœur et un frère cadets, [[document:mariage-1870-cliot-bretouze|Nésida]] et [[document:mariage-1876-bretouze-durand|Casimir]]. On l'appelle Joseph au [[document:deces-1879-marie|décès de sa sœur]], en 1879.",
-    "texte": "Cultivateur puis propriétaire à Livron, on l'appelle Joseph. Il assiste au [[document:mariage-1907-dufour-bretouze|mariage de sa fille Léna]] en 1907, puis à celui de [[document:mariage-1910-blache-bretouze|sa fille Zélie]] en 1910. Il vit alors à [[lieu:allex|Allex]]. Il y meurt [[document:deces-1913-louis-joseph|le 7 décembre 1913]], le jour de ses 67 ans."
+    "texte": "Il naît [[document:naissance-1846-louis-joseph|à dix heures du matin]] au domaine de [[lieu:giton|Giton]], où son père est granger. Cultivateur puis propriétaire à Livron, on l'appelle Joseph. Il assiste au [[document:mariage-1907-dufour-bretouze|mariage de sa fille Léna]] en 1907, puis à celui de [[document:mariage-1910-blache-bretouze|sa fille Zélie]] en 1910. Il vit alors à [[lieu:allex|Allex]]. Il y meurt [[document:deces-1913-louis-joseph|le 7 décembre 1913]], le jour de ses 67 ans."
   },
   "marie-emilie-courbier-1850": {
     "preuve": "acte",
@@ -50,7 +50,7 @@
   "jean-pierre-bretouze-1808": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Giton, cultivateur, il ne sait pas signer. Il épouse Jeanne Favet en 1836. Vers 1850, la famille vit à Grane. En 1866, elle est propriétaire à [[lieu:pommier|Pommier]]. Il meurt le [[document:deces-1879-jean-pierre|15 février 1879]] au quartier des Basses Domazanes, à 70 ans.",
+    "texte": "Né à Livron, sans doute à Giton, où son père vit en 1805. Cultivateur, il ne sait pas signer. Il épouse Jeanne Favet en 1836. La famille vit à Giton jusqu'en [[document:naissance-1846-louis-joseph|1846]] au moins, puis à [[document:naissance-1850-nesida|Grane]]. En 1866, elle est propriétaire à [[lieu:pommier|Pommier]]. Il meurt le [[document:deces-1879-jean-pierre|15 février 1879]] au quartier des Basses Domazanes, à 70 ans.",
     "enfantsConnus": "Jeanne Marie Louise, dite Marie (1838-1879) ; Jean Pierre Auguste, né en 1841 ; Jeanne Victoire, née en 1843 ; Louis Joseph, né en 1846 ; Nésida, née en 1850 ; Casimir, né en 1852. Les tables de Livron nomment aussi Louis Isidore (1844) et une Marie (1855), dont les parents restent à vérifier."
   },
   "jeanne-favet-1812": {
@@ -160,13 +160,13 @@
   "joseph-mazard-1851": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur, puis métayer à Vaunaveys. En 1873, un certificat du préfet le dit exempté du service militaire « pour défaut de taille ».",
+    "texte": "Né au quartier des [[lieu:monniers|Monniers]], [[document:naissance-1851-joseph-mazard|à Montoison]]. Cultivateur, puis métayer à Vaunaveys. En 1873, un certificat du préfet le dit exempté du service militaire « pour défaut de taille ».",
     "aChercher": "Sa date de décès."
   },
   "marie-adelaide-bret-1854": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Montoison en 1854, mariée à 18 ans. Elle meurt à 43 ans au quartier des Picous."
+    "texte": "Née à Montoison en 1854, [[document:naissance-1854-marie-adelaide-bret|au quartier de]] [[lieu:rousset|Rousset]], mariée à 18 ans. Elle meurt à 43 ans au quartier des Picous."
   },
   "pierre-arthaud-1800": {
     "preuve": "acte",
@@ -270,32 +270,32 @@
   "jeanne-marie-louise-bretouze-1838": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Dite Marie. Elle épouse [[document:mariage-1866-dumont-bretouze|Jean Antoine Dumont]] en 1866 puis [[document:mariage-1875-batarre-bretouze|Antoine Batarre]] en 1875. Elle meurt le [[document:deces-1879-marie|23 décembre 1879]], dix mois après son père."
+    "texte": "Dite Marie, née [[document:naissance-1838-jeanne-marie-louise|dans la maison]] de [[lieu:giton|Giton]]. Elle épouse [[document:mariage-1866-dumont-bretouze|Jean Antoine Dumont]] en 1866 puis [[document:mariage-1875-batarre-bretouze|Antoine Batarre]] en 1875. Elle meurt le [[document:deces-1879-marie|23 décembre 1879]], dix mois après son père."
   },
   "jean-pierre-auguste-bretouze-1841": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur, il épouse [[document:mariage-1869-bretouze-metifiot|Adélaïde Métifiot]] en 1869. Il ne sait pas signer. Il meurt à [[lieu:pommier|Pommier]] le [[document:deces-1912-jean-pierre-auguste|27 septembre 1912]], deux ans après [[document:deces-1910-adelaide-metifiot|sa femme]]. C'est son neveu Émile, le père de Martial, qui le déclare."
+    "texte": "Il naît à onze heures du soir au domaine de [[lieu:giton|Giton]], et c'est [[document:naissance-1841-jean-pierre-auguste|la sage-femme]] qui le déclare. Cultivateur, il épouse [[document:mariage-1869-bretouze-metifiot|Adélaïde Métifiot]] en 1869. Il ne sait pas signer. Il meurt à [[lieu:pommier|Pommier]] le [[document:deces-1912-jean-pierre-auguste|27 septembre 1912]], deux ans après [[document:deces-1910-adelaide-metifiot|sa femme]]. C'est son neveu Émile, le père de Martial, qui le déclare."
   },
   "jeanne-victoire-bretouze-1843": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Elle épouse [[document:mariage-1867-parpaillon-bretouze|Louis Parpaillon]] en 1867."
+    "texte": "Née au domaine de [[lieu:giton|Giton]], sous le prénom de [[document:naissance-1843-jeanne-victorine|Victorine]]. Elle épouse [[document:mariage-1867-parpaillon-bretouze|Louis Parpaillon]] en 1867."
   },
   "nesida-bretouze-1850": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Née à Grane, elle épouse [[document:mariage-1870-cliot-bretouze|Jean Cliot]] en 1870. D'après la table des décès de Livron, elle meurt le 17 mai 1895. L'acte n'est pas encore lu."
+    "texte": "Née à Grane, [[document:naissance-1850-nesida|au quartier de Viron]], elle épouse [[document:mariage-1870-cliot-bretouze|Jean Cliot]] en 1870. D'après la table des décès de Livron, elle meurt le 17 mai 1895. L'acte n'est pas encore lu."
   },
   "casimir-bretouze-1852": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Né à Grane, il épouse [[document:mariage-1876-bretouze-durand|Marie Louise Henriette Durand]] en 1876. Il sait signer."
+    "texte": "Né à Grane, [[document:naissance-1852-casimir|au quartier de]] [[lieu:trinquet|Trinquet]], il épouse [[document:mariage-1876-bretouze-durand|Marie Louise Henriette Durand]] en 1876. Il sait signer. Son acte de mariage le fait naître le 20 août, son acte de naissance le 19."
   },
   "lena-marguerite-bretouze-1880": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "La table des naissances l'appelle Lina, son acte de mariage Léna, et elle signe Helena. Elle épouse [[document:mariage-1907-dufour-bretouze|Auguste Dufour]], agriculteur d'Étoile, en 1907."
+    "texte": "Elle naît à [[lieu:pommier|Pommier]], d'après [[document:naissance-1880-lena|son acte de naissance]]. La table des naissances l'appelle Lina, son acte de mariage Léna, et elle signe Helena. Elle épouse [[document:mariage-1907-dufour-bretouze|Auguste Dufour]], agriculteur d'Étoile, en 1907. Elle meurt à Grenoble le 27 novembre 1950, d'après la marge du même acte."
   },
   "albert-joseph-bretouze-1904": {
     "preuve": "acte",
