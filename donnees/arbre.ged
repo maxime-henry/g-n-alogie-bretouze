@@ -2056,6 +2056,17 @@
 1 DEAT
 2 DATE BEF NOV 1799
 1 FAMS @F47@
+0 @I422@ INDI
+1 NAME Thérèse /de Bouillanne/
+2 GIVN Thérèse
+2 SURN de Bouillanne
+1 SEX F
+1 REFN therese-de-bouillanne-1757
+1 BIRT
+2 DATE 14 NOV 1757
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+2 SOUR bapteme-1757-therese-de-bouillanne
+1 FAMC @F47@
 0 @I110@ INDI
 1 NAME Pierre /Chazalet/
 2 GIVN Pierre
@@ -3412,6 +3423,7 @@
 1 HUSB @I108@
 1 WIFE @I109@
 1 CHIL @I105@
+1 CHIL @I422@
 0 @F48@ FAM
 1 HUSB @I112@
 1 WIFE @I113@

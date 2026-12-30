@@ -1093,26 +1093,29 @@
         "Le nom est rare et vient de la vallée de Quint, à une vingtaine de kilomètres à vol d'oiseau. Des branches ont essaimé dans la Drôme, d'après [Histoire et patrimoine aoustois](https://histoire-patrimoine-aoustois.fr/?p=8375).",
         "Le 22 novembre 1752, le pasteur Descours écrit « Sr claude De Boulliane » pour un marié de Saint-Julien-en-Quint, la même forme que pour Jean Pierre à La Baume ([vue 58](https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx/97116c4a-bc07-4718-a356-634749275baf)).",
         "En novembre 1745, un arrêt déchoit de noblesse des Richaud et des Bouillane de Quint pour avoir assisté à des assemblées protestantes, et des familles quittent la vallée ([association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/chronologie.php)). Jean Pierre est protestant et vit à La Baume.",
-        "D'autres porteurs des deux noms vivent tout près : Izabeau Bouillanne, du mandement de Chabeuil, en 1750 ([vue 16](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/5df319c3-7c8f-4bba-8da4-0b866c197981)), et un « Derichaud » né à Barcelonne en 1752 ([vue 26](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/83a656a8-9264-448b-b755-75dfa3b6d954))."
+        "D'autres porteurs des deux noms vivent tout près : Izabeau Bouillanne, du mandement de Chabeuil, en 1750 ([vue 16](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/5df319c3-7c8f-4bba-8da4-0b866c197981)), et un « Derichaud » né à Barcelonne en 1752 ([vue 26](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/83a656a8-9264-448b-b755-75dfa3b6d954)).",
+        "Jean Pierre et Anne font baptiser une fille, Thérèse de Bouillanne, au Désert en novembre 1757 (registre Ranc, vue 72)."
       ],
       "indices_contre": [
         "Aucun acte lu ne dit d'où vient Jean Pierre, ni le qualifie de noble.",
         "La chronologie de l'[association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/chronologie.php) ne cite pas La Baume-Cornillane."
       ],
-      "actes_lus": ["mariage-1779-boulliane-berard", "deces-1799-pierre-de-boulliane", "deces-1852-marie-bouillanne"],
-      "documents_de_la_page": ["mariage-1779-boulliane-berard", "deces-1799-pierre-de-boulliane", "deces-1852-marie-bouillanne"],
+      "actes_lus": [
+        "mariage-1779-boulliane-berard",
+        "deces-1799-pierre-de-boulliane",
+        "deces-1852-marie-bouillanne",
+        "bapteme-1757-therese-de-bouillanne"
+      ],
+      "documents_de_la_page": [
+        "mariage-1779-boulliane-berard",
+        "deces-1799-pierre-de-boulliane",
+        "deces-1852-marie-bouillanne",
+        "bapteme-1757-therese-de-bouillanne"
+      ],
       "prochaines_etapes": [
         {
-          "texte": "Mariage des parents de Marie : registres du pasteur Ranc, 1753-1770 (noms en marge, tables en tête).",
+          "texte": "Baptême de Marie : après la vue 99 du registre Ranc (1763 et suivantes), ou un autre registre.",
           "lien": "https://archives.ladrome.fr/ark:/24626/r27519nfc8qs"
-        },
-        {
-          "texte": "Même mariage : fin du registre du pasteur Descours, après la vue 76.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx"
-        },
-        {
-          "texte": "Baptême de Marie, vers 1760 : registre du pasteur Ranc d'abord ; celui du pasteur Marcel (vues 1 à 20 et 96 à 101 lues) concerne surtout le Diois.",
-          "lien": "https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46"
         },
         {
           "texte": "Contrat de mariage chez Me Bouchon, notaire à Charmes, en Vivarais : il reçoit beaucoup de contrats de ces mariages interdits."

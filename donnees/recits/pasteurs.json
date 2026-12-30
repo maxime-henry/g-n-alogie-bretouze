@@ -1,0 +1,145 @@
+{
+  "court": "Les pasteurs clandestins",
+  "chapeau": "Dans la Drôme du XVIIIe siècle, des familles protestantes se marient et font baptiser leurs enfants en cachette. Les registres de leurs pasteurs ont survécu. Les mots entre crochets sont de lecture incertaine.",
+  "chapitres": [
+    {
+      "id": "desert",
+      "titre": "Une Église hors la loi",
+      "date": "1685 à 1787",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En 1685, le roi interdit la religion protestante. Les pasteurs continuent pourtant, en secret. Les protestants appellent ce temps « le Désert ». Le mariage béni par un pasteur ne compte pas devant la loi : seul le mariage à l'église catholique est reconnu."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1760, le pasteur Gaspard Marcel ouvre son registre par ces mots : « Livre des Baptêmes et Mariages commencé le 27 Avril 1760 par moy Gaspard Marcel, Ministre du St Evangile et pasteur des Eglises Réformées et protestantes du Dauphiné sous la Croix »."
+        },
+        {
+          "type": "source",
+          "texte": "Archives départementales de la Drôme, registre du pasteur Marcel, 5 Mi 25/R5, vue 2",
+          "lien": "https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46"
+        },
+        {
+          "type": "texte",
+          "texte": "Ces registres sont classés par pasteur et non par village. Un pasteur passe de commune en commune, et chaque famille se cherche page par page."
+        }
+      ]
+    },
+    {
+      "id": "bouillanne",
+      "titre": "Une petite Thérèse de Bouillanne",
+      "date": "14 novembre 1757",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "À La Baume-Cornillane, [[personne:jean-pierre-de-boulliane|Jean Pierre]] et [[personne:anne-reynier|Anne Reynier]] font baptiser leur fille [[personne:therese-de-bouillanne-1757|Thérèse]] par un pasteur, le jour de sa naissance. C'est la sœur de [[personne:marie-bouillanne-1760|Marie]], une ancêtre de la famille. Le baptême de Marie, lui, n'a pas encore été trouvé."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Thérèse de Bouillanne",
+          "date": "14 novembre 1757",
+          "nature": "epoque",
+          "textes": [
+            "Id. a été Batisée Therese de Bouillanne du lieu de la baume Cornillanne né le même jour fils leg[itim]e à jean pierre et à anne Reinier son parain pierre faux & sa maraine Therese de Bouillanne.",
+            "En marge : « B. de Therese de Bouillanne. » L'acte suit le n° 446, daté du « quatorze » novembre 1757."
+          ],
+          "source": "Archives départementales de la Drôme, registres du Désert, pasteur Ranc, 5 Mi 380/R1 (4 E 391), vue 72, page de gauche, n° 448",
+          "lien": "https://archives.ladrome.fr/ark:/24626/r27519nfc8qs/35a2d8e0-9cba-439f-b22a-ffa74c7bcdb2"
+        }
+      ]
+    },
+    {
+      "id": "quint",
+      "titre": "Un Bouillane épouse une Richaud",
+      "date": "22 novembre 1752",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Les Bouillane et les Richaud sont deux familles nobles de la vallée de Quint. En novembre 1745, le parlement de Grenoble déchoit plusieurs d'entre eux de leur noblesse, pour avoir assisté à des assemblées protestantes. Des familles quittent la vallée."
+        },
+        {
+          "type": "texte",
+          "texte": "Sept ans plus tard, un pasteur marie un « de Boulliane » et une « de Richaud » à Saint-Julien-en-Quint. **Rien ne prouve que Marie descende de ces nobles.** Elle porte le même nom, sa famille est protestante, et c'est tout ce que les actes disent aujourd'hui."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Claude de Boulliane et d'Izabeau de Richaud",
+          "date": "22 novembre 1752",
+          "nature": "epoque",
+          "textes": [
+            "L'an 1752 et le 22e Novembre. j'ai beni le mariage de Sr claude De Boulliane fils legme de feu Noé et de marie Brunel du lieu de Richauds paroisse de St jullien en quin d'une part ; Et de izabeau De Richaud fille legme de David jean et de jeanne Lantheaume du lieu de la cime susde paroisse D'autre. Sans qu'il nous ait parut aucun empechement civil ni canonique."
+          ],
+          "source": "Archives départementales de la Drôme, registres du Désert, pasteur Descours, 5 Mi 380/R22, vue 58, page de droite, n° 327",
+          "lien": "https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx/97116c4a-bc07-4718-a356-634749275baf"
+        },
+        {
+          "type": "source",
+          "texte": "Arrêt de 1745 : chronologie de l'association Richaud et Bouillanne",
+          "lien": "https://www.asso-richaud-bouillanne.fr/chronologie.php"
+        }
+      ]
+    },
+    {
+      "id": "madeleine",
+      "titre": "1779 : deux familles de La Baume",
+      "date": "juin et juillet 1779",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Vingt-sept ans plus tard, le pasteur Marcel est à La Baume-Cornillane. En juin 1779, il marie [[document:mariage-1779-boulliane-berard|Pierre de Boulliane]], le frère de Marie. Un mois après, il baptise [[personne:marie-madeleine-drogue-1779|Madeleine Drogue]], une autre ancêtre de la famille."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Pierre de Boulliane",
+          "date": "27 juin 1779",
+          "nature": "epoque",
+          "textes": [
+            "Lan Mil sept Cent soixante & dix neuf & le vingt septieme juin : jay benit selon La forme de nos Eglises Le Mariage de Jean pierre [Jean rayé] DeBoulliane fils Legitime à autre Jean pierre DeBoulliane & de anne Renier du mand. de La Beaume Cornilliane Dioseze de valance. Dune part & de honnete Marie Berard native de Montmeyrand fille Legitime de feu Jean francois Berard & de Defunte francoise Cherfil : Dautre En presence de sr Jean francois Berard oncle a lad. mariée du Mand. de Chateaudouble & de pierre Chessiere & simon Berrard de Chateaudouble & de sr Pierre Beranguier hânt a la Beaume Cornilliane [ainsi] que Led. pierre Chessiere temoins Requis & signés avec Lepoux Le pere dud. Epoux & non Lepouse pour ne scavoir de ce Enquis & Requis : pierre de Boulhane, f Berard, Simond Berard, pierre Cheissiere, Berengier, De Bollane, Marcel ministre du saint evangile."
+          ],
+          "source": "Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R8, 1778-1783, vue 35, pages de gauche et de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/ca1ed2ea-ccd1-421a-b59e-b090b4fc3488"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Madeleine Drogue",
+          "date": "21 juillet 1779",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil sept Cent soixante dizeneuf & le vingte unnieme juillet jai Baptisé selon la forme de nos Eglises Marie Magdelaine drogue du mandement de la Beaume Cornillanne diocèse de valence née le meme jour fille legitime de jean drogue & de lucresse Cerpeille son parrain a eté jean pierre lioutard & sa maraine Magdelaine faure sa femme du Mandement de la Beaume en presence de Charle Banc & de pierre Marquet tous habitans dudit la Beaume temoins requis & signés avec le parain & non le pere ni la maraine pour ne savoir de ce enquis & requis.",
+            "Signé : J P liotard, Charles banct, pierre marquet, Marcel ministre du saint evangile. Marge « expedié »."
+          ],
+          "source": "Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R8, 1778-1783, vue 38, pages de gauche et de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/4phg9f7jntcv/3709aba8-059c-4340-a811-855b9ff882da"
+        }
+      ]
+    },
+    {
+      "id": "tolerance",
+      "titre": "Le pasteur en témoin",
+      "date": "1787 à 1803",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En novembre 1787, un édit de Louis XVI permet aux protestants de faire reconnaître leurs mariages. Après la Révolution, les pasteurs n'ont plus à se cacher. En 1803, au mariage de [[personne:marie-madeleine-drogue-1779|Madeleine]] et de [[personne:pierre-chazalet-1778|Pierre Chazalet]], le pasteur Hippolyte Feyne signe parmi les témoins, à la mairie."
+        },
+        {
+          "type": "piece",
+          "titre": "Mariage de Pierre Chazalet et de Madeleine Drogue",
+          "date": "15 novembre 1803",
+          "nature": "epoque",
+          "textes": [
+            "Mairie De la beaume Cornilliane arrondissemant Communal, De valance Du vingte troisieme jour du mois De brumaire l'an douzieme de la Republique francoise acte de mariage de pierre Chazalet, cultivateur agé de vingte Cinq an né à la beaume Cornilliane Departemant De la Drome, le huitieme avril mille Sept Cent Septente huit Demeurant à la beaume Cornilliane Departemant Susd. fils legitime de feux Jean Chazalet, & de Marguerite Chessiere, Et De Marie Madelaine Drogue agéé de vingte quatre an néé à la beaume Cornilliane, Departemant de la Drome, le vingte unieme jour du mois de Juilliet mille Sept Cent Septente neuf, demeurant à la beaume Cornilliane Departemant Susdit filles legitime de Jean David Drogue, & de füe lucresse Serpeille Mineure agissant Du Consentemant De Son pere, les acte preliminaire Sonts Extraits Des Registre des publication faites a la prote de la Maison Commune des partie Contratante & affiche aux termes De la loi le tout en formes de tous l'ésquel actes il à été donné lecture par moy off. public au terme de la loi. Lesd. Epoux présant, ont Déclaré, prandre en mariage, l'un, la Citoyenne Marie Madelaine Drogue, l'autre le Citoyen pierre Chazalet, En présence de antoine Cornand, Secretaire De la mairie Dud. lieu agé de quarante un an de Jean pierre alovon Macon agé de vingte un an, de Jean Cornand Cultivateur agé de trante un an, domicilié a la beaume Cornilliane & De hypolite feyne Ministre Du culte protestant agé de trante an Demeurant a livron Departemant De la Drome. Apres quoy moy loüis Etienne Jmbert Dumairis Maire De la beaume Cornilliane fesant les fonction D'off. public De letat Civil, ay prononcé qu'au non de la loi lesd. Epoux Sont unis En mariage, & ont les temoins Signé avec Moy non aucune Des partie pour ne Savoir De Ce Enqui & Requi.\nSigné : A Cornand, hypolyte Feyne, J Louis Leygat, JP Allovon, [J. Cont], pierre Leygat, Dumairie maire.\nEn marge : « 23 brumaire an 12. pierre Chazalet Marie Madelaine Drogue. 3 »."
+          ],
+          "source": "Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 25/R12, an XI-1812, vue 28, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/lfj1gd9n4s67/5b4de77c-b782-42ee-9efe-a61b7d0ced76"
+        },
+        {
+          "type": "renvoi",
+          "recit": "arthaud/protestants",
+          "texte": "À Gigors, les Arthaud et les deux religions"
+        }
+      ]
+    }
+  ]
+}

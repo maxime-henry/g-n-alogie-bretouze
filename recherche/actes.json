@@ -1486,6 +1486,36 @@
       "filiations": []
     },
     {
+      "id": "bapteme-1757-therese-de-bouillanne",
+      "type": "bapteme",
+      "date": "1757-11-14",
+      "date_affichee": "14 novembre 1757",
+      "lieu": "La Baume-Cornillane",
+      "titre": "Baptême protestant de Thérèse de Bouillanne",
+      "personnes": [
+        { "role": "enfant", "personne": "bouillanne-therese-1757" },
+        { "role": "père", "personne": "boulliane-jean-pierre" },
+        { "role": "mère", "personne": "reynier-anne" }
+      ],
+      "transcription": "Id. a été Batisée Therese de Bouillanne du lieu de la baume Cornillanne né le même jour fils leg[itim]e à jean pierre et à anne Reinier son parain pierre faux & sa maraine Therese de Bouillanne. En marge : « B. de Therese de Bouillanne. » L'acte suit le n° 446, daté du « quatorze » novembre 1757.",
+      "francais": "Thérèse, fille de Jean Pierre de Bouillanne et d'Anne Reinier, est baptisée par le pasteur le jour de sa naissance.",
+      "interet": "Il donne à Marie une sœur et montre que la famille était déjà protestante en 1757.",
+      "doutes": ["« fils leg[itim]e » au masculin, comme dans l'acte."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "desert-ranc-1753-1770",
+          "image": 72,
+          "page": "gauche",
+          "rang": 448,
+          "lien": "https://archives.ladrome.fr/ark:/24626/r27519nfc8qs/35a2d8e0-9cba-439f-b22a-ffa74c7bcdb2"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "bapteme-1757-therese-de-bouillanne",
+      "filiations": ["bouillanne-therese-1757"]
+    },
+    {
       "id": "sepulture-1759-paul-bertouze",
       "type": "sepulture",
       "date": "1759-03-17",

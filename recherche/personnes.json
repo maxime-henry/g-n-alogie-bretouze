@@ -2818,7 +2818,12 @@
       "lieux": ["La Baume-Cornillane"],
       "variantes": ["de Boulliane", "De Bollane", "Bouilhanne", "Boulhiane"],
       "note": "Un « pierre boulhiane » de 80 ans meurt le 22 novembre 1800 à La Baume-Cornillane, déclaré par sa belle-fille Jeanne Mounier : sans doute lui, non prouvé.",
-      "actes": ["mariage-1779-boulliane-berard", "deces-1799-pierre-de-boulliane", "deces-1852-marie-bouillanne"]
+      "actes": [
+        "bapteme-1757-therese-de-bouillanne",
+        "mariage-1779-boulliane-berard",
+        "deces-1799-pierre-de-boulliane",
+        "deces-1852-marie-bouillanne"
+      ]
     },
     {
       "id": "reynier-anne",
@@ -2830,7 +2835,12 @@
       "lieux": ["La Baume-Cornillane"],
       "variantes": ["Renier"],
       "note": null,
-      "actes": ["mariage-1779-boulliane-berard", "deces-1799-pierre-de-boulliane", "deces-1852-marie-bouillanne"]
+      "actes": [
+        "bapteme-1757-therese-de-bouillanne",
+        "mariage-1779-boulliane-berard",
+        "deces-1799-pierre-de-boulliane",
+        "deces-1852-marie-bouillanne"
+      ]
     },
     {
       "id": "chazalet-pierre-1778",
@@ -3718,6 +3728,17 @@
       "variantes": [],
       "note": "Fille d'Élie Fernand Fraisse et de Julie Pouyet. Épouse de Fernand Amédée Bertrand.",
       "actes": ["naissance-1919-marguerite-fraisse"]
+    },
+    {
+      "id": "bouillanne-therese-1757",
+      "prenom": "Thérèse",
+      "nom": "de Bouillanne",
+      "sexe": "F",
+      "naissance": "14 novembre 1757, La Baume-Cornillane",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Bouillanne", "de Boulliane"],
+      "note": "Sœur de Marie.",
+      "actes": ["bapteme-1757-therese-de-bouillanne"]
     }
   ]
 }

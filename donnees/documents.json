@@ -5722,5 +5722,26 @@
       "vue": 97,
       "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/134ef887-864e-435b-b330-6abdcb92b19e"
     }
+  },
+  {
+    "id": "bapteme-1757-therese-de-bouillanne",
+    "genre": "acte",
+    "annee": 1757,
+    "date": "14 novembre 1757",
+    "titre": "Baptême protestant de Thérèse de Bouillanne",
+    "personnes": ["therese-de-bouillanne-1757", "jean-pierre-de-boulliane", "anne-reynier"],
+    "lieu": "la-baume-cornillane",
+    "texte": "Id. a été Batisée Therese de Bouillanne du lieu de la baume Cornillanne né le même jour fils leg[itim]e à jean pierre et à anne Reinier son parain pierre faux & sa maraine Therese de Bouillanne.\nEn marge : « B. de Therese de Bouillanne. » L'acte suit le n° 446, daté du « quatorze » novembre 1757.",
+    "aujourdhui": "Thérèse de Bouillanne, de La Baume-Cornillane, est baptisée le jour de sa naissance. Elle est la fille de Jean Pierre et d'Anne Reinier. Son parrain est Pierre Faux, sa marraine une autre Thérèse de Bouillanne.",
+    "note": "Cet acte donne une sœur à Marie, inconnue jusqu'ici.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, registres du Désert, pasteur Ranc, 5 Mi 380/R1 (4 E 391), vue 72, page de gauche, n° 448",
+      "depot": "Archives départementales de la Drôme",
+      "cote": "5 Mi 380/R1",
+      "vue": 72,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/r27519nfc8qs/35a2d8e0-9cba-439f-b22a-ffa74c7bcdb2"
+    }
   }
 ]

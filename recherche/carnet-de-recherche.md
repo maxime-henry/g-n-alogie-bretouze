@@ -109,6 +109,7 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
+| Thérèse de Bouillanne | 14 novembre 1757, La Baume-Cornillane |  | prouvé | [1757](https://archives.ladrome.fr/ark:/24626/r27519nfc8qs/35a2d8e0-9cba-439f-b22a-ffa74c7bcdb2) |
 | Marie Bouillanne | vers 1760, La Baume-Cornillane | 6 avril 1852, La Baume-Cornillane | prouvé | [1852](https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv/387215df-48d7-474f-99f7-8877e4327d94) |
 
 ### Antoine Arthaud et Marguerite Gautier
@@ -835,14 +836,13 @@ Non prouvé, mais des indices plus forts : le même nom « De Boulliane » est p
 - Pour : Le 22 novembre 1752, le pasteur Descours écrit « Sr claude De Boulliane » pour un marié de Saint-Julien-en-Quint, la même forme que pour Jean Pierre à La Baume ([vue 58](https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx/97116c4a-bc07-4718-a356-634749275baf)).
 - Pour : En novembre 1745, un arrêt déchoit de noblesse des Richaud et des Bouillane de Quint pour avoir assisté à des assemblées protestantes, et des familles quittent la vallée ([association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/chronologie.php)). Jean Pierre est protestant et vit à La Baume.
 - Pour : D'autres porteurs des deux noms vivent tout près : Izabeau Bouillanne, du mandement de Chabeuil, en 1750 ([vue 16](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/5df319c3-7c8f-4bba-8da4-0b866c197981)), et un « Derichaud » né à Barcelonne en 1752 ([vue 26](https://archives.ladrome.fr/ark:/24626/0zn7j15svpwt/83a656a8-9264-448b-b755-75dfa3b6d954)).
+- Pour : Jean Pierre et Anne font baptiser une fille, Thérèse de Bouillanne, au Désert en novembre 1757 (registre Ranc, vue 72).
 - Contre : Aucun acte lu ne dit d'où vient Jean Pierre, ni le qualifie de noble.
 - Contre : La chronologie de l'[association Richaud et Bouillanne](https://www.asso-richaud-bouillanne.fr/chronologie.php) ne cite pas La Baume-Cornillane.
 
 À faire :
 
-- Mariage des parents de Marie : registres du pasteur Ranc, 1753-1770 (noms en marge, tables en tête). [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/r27519nfc8qs)
-- Même mariage : fin du registre du pasteur Descours, après la vue 76. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/mbvptwnqh4sx)
-- Baptême de Marie, vers 1760 : registre du pasteur Ranc d'abord ; celui du pasteur Marcel (vues 1 à 20 et 96 à 101 lues) concerne surtout le Diois. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/lgxvnqscbw46)
+- Baptême de Marie : après la vue 99 du registre Ranc (1763 et suivantes), ou un autre registre. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/r27519nfc8qs)
 - Contrat de mariage chez Me Bouchon, notaire à Charmes, en Vivarais : il reçoit beaucoup de contrats de ces mariages interdits.
 - Mémoire de Barnave sur les familles de Richaud et de Bouillanne, Archives de la Drôme, J 692/2 : une généalogie y figure peut-être.
 
@@ -1886,6 +1886,20 @@ Pourquoi il compte : Les parents portent les mêmes noms que ceux de Marguerite 
 Doutes : Plusieurs Antoine Arthaud vivent alors à Gigors.
 
 Source : Archives départementales de la Drôme, Gigors-et-Lozeron, 5 Mi 206/R1, vue 214, page de droite. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/7j2q1mkwpr5t/f6684cc8-7721-4100-be8c-78cbbef7f77b) et avancer jusqu'à la vue 214.
+
+### 14 novembre 1757 : Baptême protestant de Thérèse de Bouillanne
+
+La Baume-Cornillane. Lecture bonne.
+
+> Id. a été Batisée Therese de Bouillanne du lieu de la baume Cornillanne né le même jour fils leg[itim]e à jean pierre et à anne Reinier son parain pierre faux & sa maraine Therese de Bouillanne. En marge : « B. de Therese de Bouillanne. » L'acte suit le n° 446, daté du « quatorze » novembre 1757.
+
+Thérèse, fille de Jean Pierre de Bouillanne et d'Anne Reinier, est baptisée par le pasteur le jour de sa naissance.
+
+Pourquoi il compte : Il donne à Marie une sœur et montre que la famille était déjà protestante en 1757.
+
+Doutes : « fils leg[itim]e » au masculin, comme dans l'acte.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, 5 Mi 380/R1 (4 E 391), vue 72, page de gauche, 448e acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/r27519nfc8qs/35a2d8e0-9cba-439f-b22a-ffa74c7bcdb2) et avancer jusqu'à la vue 72.
 
 ### 17 mars 1759 : Sépulture de Paul Bertouze, quatre ans
 
@@ -4989,3 +5003,4 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Beaumont-lès-Valence, undefined | 31, 77, 91 | 1916, 1919 (décès de Louis Bonnet et de Louis Aimé, naissance de Marguerite Fraisse) |
 | Beaumont-lès-Valence, 4 E 4868 | 65 | 1923 (décès de Louise Bonnet) |
 | Livron-sur-Drôme, 1 Num 995 | 1-12, 60-142 | 1906 (noms parcourus, bourg (vues 13 à 59) non lu : Bretouze aux vues 87, 95, 97 et 112) |
+| La Baume-Cornillane, 5 Mi 380/R1 (4 E 391) | 1-32, 65, 67-73, 75-95 (impaires), 97-99 | 1753-1763 (pasteur Ranc : tables 1753-1756 et noms en marge. Baptême de Thérèse de Bouillanne (vue 72). Pas de Marie vue en marge, pas de mariage Boulliane x Reynier dans les tables) |
