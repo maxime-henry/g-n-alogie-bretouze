@@ -3294,5 +3294,43 @@
     "note": "Le livret prouve les parents de Gilbert. Les dates de naissance de Martial et de Marie, ajoutées plus tard au stylo bleu, sont celles de leurs actes. La page de l'épouse n'est ni montrée ni transcrite.",
     "lecture": "sûre",
     "source": { "texte": "Livret de famille, mairie de La Baume-Cornillane, page 2. Archives de la famille" }
+  },
+  {
+    "id": "ciel-fougere",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Fougère, vu du ciel",
+    "personnes": [],
+    "lieu": "fougere",
+    "images": {
+      "plan": "ciel/fougere-plan.webp",
+      "hier": "ciel/fougere-hier.webp",
+      "aujourdhui": "ciel/fougere-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "ciel-grane",
+    "genre": "vue-du-ciel",
+    "annee": 1950,
+    "date": "1950-1965 et aujourd'hui",
+    "titre": "Grane, vu du ciel",
+    "personnes": [],
+    "lieu": "grane",
+    "images": {
+      "plan": "ciel/grane-plan.webp",
+      "hier": "ciel/grane-hier.webp",
+      "aujourdhui": "ciel/grane-aujourdhui.webp",
+      "largeur": 1000,
+      "hauteur": 750
+    },
+    "epoques": ["1950-1965", "Aujourd'hui"],
+    "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
+    "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
   }
 ]

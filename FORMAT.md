@@ -138,7 +138,7 @@ Une vue du ciel a `images` (`hier`, `aujourdhui`, `largeur`, `hauteur`, et si l'
 
 ## Les autres fichiers
 
-**`lieux.json`**, par identifiant : `nom`, `commune`, `genre` (`bourg`, `hameau`, `chateau`), `lat`, `lon`, `texte`, `maison` (les familles qui y ont vécu), `familles` (celles qui le montrent, même si aucun de leurs documents n'en parle). `precision` remplace la ligne sous le nom : « Finistère ».
+**`lieux.json`**, par identifiant : `nom`, `commune`, `genre` (`bourg`, `hameau`, `chateau`), `lat`, `lon`, `texte`, `maison` (les familles qui y ont vécu), `familles` (celles qui le montrent, même si aucun de leurs documents n'en parle). `precision` remplace la ligne sous le nom : « Finistère ». La fiche d'une personne montre toute seule son lieu de naissance, avec sa vue avant et après, si ce lieu est ici : même hameau ou même commune que dans l'arbre, ou à moins de 300 mètres.
 
 **`evenements.json`**, la vie de la famille : `annee`, `date`, `titre`, `texte`, `personnes` (la première donne sa couleur), `lieu`, `document`, `extrait` (`document`, `cadre`), `preuve`. `"demeure": true` dit que ces personnes habitent alors la commune : sans lui, un événement au bourg dit seulement qu'elles y passent. Dans un hameau, c'est toujours chez elles. Avec un `lieu`, l'événement s'écrit aussi sur la carte, année par année, trois ans avant et après. La fiche « En 1794 » raconte tout ce qui porte cette date, ici et dans `histoire.json`.
 

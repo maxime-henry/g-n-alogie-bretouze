@@ -40,7 +40,9 @@ function vieEnBref(p, enfants) {
   const elle = p.sexe === 'F', il = elle ? 'elle' : 'il', ou = d => d.lieu ? ` à ${litLieu(d.lieu).commune}`.replace(' à Le ', ' au ').replace(' à Les ', ' aux ') : '', phrases = [];
   const net = d => d?.annee && d.precision === 'exacte', datee = d => d?.annee && ['exacte', 'vers'].includes(d.precision), quand = d => `${net(d) ? 'en' : 'vers'} ${d.annee}`;
   const age = d => datee(p.naissance) && net(d) ? `À ${net(p.naissance) ? '' : 'environ '}${ans(p.naissance, d)} ans, ` : '';
-  if (datee(p.naissance)) phrases.push(`${p.prenom || p.nomComplet} naît ${quand(p.naissance)}${ou(p.naissance)}.`);
+  const berceau = etat.donnees.presence.berceau(p), commune = p.naissance?.lieu && litLieu(p.naissance.lieu).commune;
+  const natal = berceau ? ou(p.naissance).replace(commune.replace(/^Les? /, ''), nom => `[[lieu:${berceau.id}|${nom}]]`) : ou(p.naissance ?? {});
+  if (datee(p.naissance)) phrases.push(`${p.prenom || p.nomComplet} naît ${quand(p.naissance)}${natal}.`);
   for (const u of p.unions.filter(net).sort((a, b) => a.annee - b.annee)) {
     const autre = personne(u.conjoint);
     if (autre) phrases.push(`${age(u) || `En ${u.annee}, `}${il} épouse [[personne:${autre.id}|${autre.nomComplet}]].`);
@@ -64,6 +66,15 @@ function deSonVivant(p) {
   return vus.length ? `<ul class="vivant">${vus.map(h => `<li><time>${h.annee - naissance.annee} ans</time><a href="#en-${h.annee}">${ecrit(h.titre)}<small>${h.annee}</small></a></li>`).join('')}</ul>` : '';
 }
 
+/** Le lieu de sa naissance, hier et aujourd'hui, avec un lien vers sa fiche. */
+function paysNatal(p) {
+  const l = etat.donnees.presence.berceau(p);
+  if (!l) return '';
+  const vue = vueDuCiel(l.id), { hameau } = litLieu(p.naissance.lieu);
+  const dit = l.genre !== 'bourg' ? '' : hameau ? `Le hameau (${hameau}) n'est pas encore situé : la vue montre le bourg.` : 'L\'arbre ne connaît que la commune : la vue montre le bourg, pas la maison.';
+  return `${rangs([rangLieu(l)])}${vue ? `<div class="natal">${vue}${dit ? `<p class="legende">${ecrit(dit)}</p>` : ''}</div>` : ''}`;
+}
+
 function fichePersonne(p) {
   const { famille, donnees } = etat, tous = ids => [...new Set(ids)].map(personne).filter(Boolean);
   const parents = tous([p.pere, p.mere]), conjoints = tous(p.conjoints), enfants = tous(p.enfants);
@@ -80,6 +91,7 @@ function fichePersonne(p) {
     ${texte ? `<p>${enrichi(texte)}</p>` : ''}
     ${fois ? `<p class="carrefour">${icone('rejoint')}<span>${enrichi(fois)}</span></p>` : ''}
     ${ruban(actes)}
+    ${section(p.sexe === 'F' ? 'Là où elle est née' : 'Là où il est né', paysNatal(p))}
     ${section('Sa vie en dates', dates(vie))}
     ${section('Ce qui se passe de son vivant', deSonVivant(p))}
     ${section('Sa famille', groupe(p.parentsIncertains ? 'Ses parents probables' : 'Ses parents', parents.map(x => rangPersonne(x)))
