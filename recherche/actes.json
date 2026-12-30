@@ -6671,6 +6671,120 @@
       "filiations": ["bretouze-albert-joseph-1904"]
     },
     {
+      "id": "recensement-1906-emile",
+      "type": "autre",
+      "date": "1906",
+      "date_affichee": "1906",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Émile Bretouze au recensement de 1906, à Dinetard",
+      "personnes": [
+        { "role": "chef de ménage", "personne": "bretouze-emile-1878" },
+        { "role": "épouse", "personne": "imbert-flavie-1875" },
+        { "role": "fils", "personne": "bretouze-albert-joseph-1904" }
+      ],
+      "transcription": "[Les Renoncées, Dinetard.] Maison 19, ménage 28.\n101. Bretouze Émile, 1878, Livron, française, cultivateur [journalier], employé par divers\n102. Bretouze Flavie, 1875, Chanéac, française, épouse, sans profession\n103. Bretouze Albert, 1905, Livron, française, fils, sans profession",
+      "francais": "Émile et Flavie vivent dans la section « Les Renoncées, Dinetard » avec leur petit Albert. Émile travaille la terre à la journée, chez plusieurs patrons.",
+      "interet": "Albert est né le 27 décembre 1904 ; la liste écrit 1905. Leur fille Alberta, née à Dinetard le 6 octobre 1906, n'y est pas.",
+      "doutes": ["[journalier] : mot abrégé, « journl. »."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-recensement-1906",
+          "image": 95,
+          "page": null,
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/651fd844-af13-4a68-b538-628720ad807d"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "recensement-1906-emile",
+      "filiations": []
+    },
+    {
+      "id": "recensement-1906-louis-joseph",
+      "type": "autre",
+      "date": "1906",
+      "date_affichee": "1906",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Louis Joseph Bretouze au recensement de 1906, aux Petits Robins",
+      "personnes": [
+        { "role": "chef de ménage", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "épouse", "personne": "courbier-emilie-1850" }
+      ],
+      "transcription": "[Les Petits Robins.] Maison 41, ménage 43.\n105. Bretouze Joseph, 1846, Livron, française, ouvrier agricole, employé par divers\n106. Bretouze Émilie, 1849, Mirmande, française, épouse, sans profession",
+      "francais": "Louis Joseph et Marie Émilie vivent seuls aux Petits Robins. À près de 60 ans, il est ouvrier agricole chez plusieurs patrons.",
+      "interet": "Marie Émilie est née en 1850 ; la liste écrit 1849. Leur fille Zélie, 15 ans, n'est pas inscrite chez eux.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-recensement-1906",
+          "image": 87,
+          "page": null,
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/efc5277c-9f68-422b-8c18-2c2e85c0e7af"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "recensement-1906-louis-joseph",
+      "filiations": []
+    },
+    {
+      "id": "recensement-1906-auguste",
+      "type": "autre",
+      "date": "1906",
+      "date_affichee": "1906",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "« Augustin » Bretouze au recensement de 1906, aux Pommiers",
+      "personnes": [
+        { "role": "chef de ménage", "personne": "bretouze-jean-pierre-auguste-1841" },
+        { "role": "épouse", "personne": "metifiot-adelaide-1848" }
+      ],
+      "transcription": "[Les Pommiers.] Maison 36, ménage 39.\n145. Bretouze Augustin, 1841, Livron, française, fermier\n146. Métifiot Célina, 1848, Livron, française, épouse, sans profession\nMême maison, ménage 40.\n147. Chautard Eugène, 1870, Livron, française, ouvrier agricole, employé par Bretouze\n148. Grangeon Marie, 1881, Livron, française, épouse, sans profession",
+      "francais": "Jean Pierre Auguste, 64 ou 65 ans, est fermier aux Pommiers. Sous le même toit vit Eugène Chautard, l'ouvrier agricole qu'il emploie, avec sa femme.",
+      "interet": "La liste dit « Augustin » et « Célina » ; les actes disent Jean Pierre Auguste et Adélaïde. Les noms de famille, les années et le quartier concordent.",
+      "doutes": ["Prénoms différents de ceux des actes."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-recensement-1906",
+          "image": 112,
+          "page": null,
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/f4d1f8fa-3356-4bd2-b247-3e6aa104db9d"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "recensement-1906-auguste",
+      "filiations": []
+    },
+    {
+      "id": "recensement-1906-marie",
+      "type": "autre",
+      "date": "1906",
+      "date_affichee": "1906",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Marie Bretouze, épouse Rousset, au recensement de 1906",
+      "personnes": [],
+      "transcription": "[Les Renoncées, Dinetard.] Maison 50, ménage 69.\n236. Rousset Régis, 1840, Livron, française, cultivateur propriétaire\n237. Bretouze Marie, 1855, Livron, française, épouse, sans profession\n238. Rousset Madeleine, 1890, Livron, française, fils [sic], sans profession\n239. Rousset Maurice, 1892, Livron, française, fils, sans profession",
+      "francais": "Dans la même section qu'Émile, une Marie Bretouze, née à Livron en 1855, vit avec son mari Régis Rousset et deux enfants.",
+      "interet": "Son lien avec la famille n'est pas connu. Seul son mariage ou sa naissance le dirait.",
+      "doutes": ["Parents de Marie inconnus : aucune filiation proposée."],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-recensement-1906",
+          "image": 97,
+          "page": null,
+          "rang": null,
+          "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/134ef887-864e-435b-b330-6abdcb92b19e"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "recensement-1906-marie",
+      "filiations": []
+    },
+    {
       "id": "naissance-1906-alberta-germaine",
       "type": "naissance",
       "date": "1906-10-06",

@@ -40,6 +40,7 @@
         "naissance-1878-emile",
         "mariage-1902-bretouze-imbert",
         "naissance-1904-albert-joseph",
+        "recensement-1906-emile",
         "naissance-1906-alberta-germaine",
         "deces-1907-albert-joseph",
         "deces-1912-jean-pierre-auguste",
@@ -60,6 +61,7 @@
         "naissance-1875-flavie-imbert",
         "mariage-1902-bretouze-imbert",
         "naissance-1904-albert-joseph",
+        "recensement-1906-emile",
         "naissance-1906-alberta-germaine",
         "deces-1907-albert-joseph",
         "naissance-1912-martial"
@@ -84,6 +86,7 @@
         "naissance-1880-lena",
         "naissance-1890-zelie",
         "mariage-1902-bretouze-imbert",
+        "recensement-1906-louis-joseph",
         "mariage-1907-dufour-bretouze",
         "mariage-1910-blache-bretouze",
         "deces-1913-louis-joseph",
@@ -107,6 +110,7 @@
         "naissance-1880-lena",
         "naissance-1890-zelie",
         "mariage-1902-bretouze-imbert",
+        "recensement-1906-louis-joseph",
         "mariage-1907-dufour-bretouze",
         "mariage-1910-blache-bretouze",
         "deces-1913-louis-joseph",
@@ -1459,6 +1463,7 @@
         "naissance-1841-jean-pierre-auguste",
         "mariage-1869-bretouze-metifiot",
         "deces-1879-jean-pierre",
+        "recensement-1906-auguste",
         "deces-1910-adelaide-metifiot",
         "deces-1912-jean-pierre-auguste"
       ]
@@ -1473,7 +1478,7 @@
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Fille de Claude Auguste Métifiot et de Philippine Boiron. Elle sait signer.",
-      "actes": ["mariage-1869-bretouze-metifiot", "deces-1910-adelaide-metifiot"]
+      "actes": ["mariage-1869-bretouze-metifiot", "recensement-1906-auguste", "deces-1910-adelaide-metifiot"]
     },
     {
       "id": "bretouze-jeanne-victoire-1843",
@@ -1790,7 +1795,7 @@
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Frère aîné de Martial.",
-      "actes": ["naissance-1904-albert-joseph", "deces-1907-albert-joseph"]
+      "actes": ["naissance-1904-albert-joseph", "recensement-1906-emile", "deces-1907-albert-joseph"]
     },
     {
       "id": "bretouze-alberta-germaine-1906",

@@ -92,3 +92,9 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 - Âge de Jean Pierre Mazard en octobre 1825 : 30 ans d'après la naissance de son fils, 28 ans d'après la date de naissance donnée la veille. **Retenu : né le 19 floréal an V (8 mai 1797).**
 - Nom Chastaing : Chastand, Chattain, Chastain, Chattaing. **Retenu : Chastaing**, forme des tables décennales.
 - Quartier de Marie Bonnet en 1875 : « Tarruelles » ou « Carruelles ». **Retenu : les Taruelles**, seul nom proche au cadastre d'Eygluy-Escoulin.
+
+## Ajouts du 30 décembre 2026, recensement de 1906 à Livron
+
+- Couple Bretouze et Métifiot aux Pommiers : « Augustin » et « Célina » au recensement ; Jean Pierre Auguste et Adélaïde à l'état civil (1869, 1910, 1912). **Retenu : l'état civil.** Mêmes noms de famille, mêmes années (1841, 1848), même quartier.
+- Naissance d'Albert Joseph : 1905 au recensement, 27 décembre 1904 d'après son acte. **Retenu : l'acte.**
+- Naissance de Marie Émilie Courbier : 1849 au recensement, 4 mai 1850 d'après son acte. **Retenu : l'acte.**

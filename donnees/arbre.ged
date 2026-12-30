@@ -84,6 +84,9 @@
 3 MAP
 4 LATI N44.8014
 4 LONG E4.8182
+1 OCCU Journalier
+2 DATE 1906
+2 SOUR recensement-1906-emile
 1 FAMC @F3@
 1 FAMS @F2@
 0 @I4@ INDI
@@ -172,6 +175,15 @@
 3 MAP
 4 LATI N44.779
 4 LONG E4.7763
+1 OCCU Ouvrier agricole
+2 DATE 1906
+2 SOUR recensement-1906-louis-joseph
+1 RESI
+2 DATE 1906
+2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8014
+4 LONG E4.8182
 1 FAMC @F5@
 1 FAMS @F3@
 0 @I6@ INDI
@@ -216,6 +228,12 @@
 3 MAP
 4 LATI N44.779
 4 LONG E4.7763
+1 RESI
+2 DATE 1906
+2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8014
+4 LONG E4.8182
 1 FAMC @F6@
 1 FAMS @F3@
 0 @I7@ INDI
@@ -1238,6 +1256,15 @@
 1 DEAT
 2 DATE 27 SEP 1912
 2 PLAC Pommier, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 OCCU Fermier
+2 DATE 1906
+2 SOUR recensement-1906-auguste
+1 RESI
+2 DATE 1906
+2 PLAC Pommier, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7790
+4 LONG E4.7763
 1 FAMC @F5@
 0 @I59@ INDI
 1 NAME Jeanne Victoire /Bretouze/

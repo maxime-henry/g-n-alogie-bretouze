@@ -824,22 +824,6 @@ Prouvé jusqu'à Élie Charras et Émilie Coupier ; Joseph Lombard et Jeanne Mar
 - Mirabel : naissance de Joseph Valentin, vers 1745.
 - La Baume-Cornillane, an V : décès de Marguerite Cheyssière, 9 pluviôse. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fhczdk4rt5wp)
 
-### Où vivent les Bretouze à Livron, tous les cinq ans, de 1836 à 1936 ?
-
-Ouverte. Priorité haute.
-
-Les actes donnent leurs quartiers de 1789 à 1912, avec des trous. Les recensements de Livron sont en ligne, de 1836 à 1936 : ils nommeraient toute la maison, domestiques compris. Aucun n'est lu.
-
-- Pour : Adresses connues : Giton (1838 à 1846), Grane (1850, 1852), Pommier (1866, 1867), Théolier (1869, 1870), Pommier (1875 à 1890), Petits Robins (1904), Dinetard (1906), Miraillet (1907), Petits Robins (1912).
-
-À faire :
-
-- 1906 (1 Num 995, 143 vues) puis 1911 (6 M 312, 135 vues) : chercher Dinetard et les Petits Robins. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst)
-- 1911. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fdg983b7szrl)
-- 1846 (6 M 309, 138 vues) : Giton et Pommeau, l'un près de l'autre ? [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/ph02x3jdvt9z)
-- 1872 et 1876 : Théolier ou Pommier ? [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/mvzhgr1cb9xq)
-- Confirmer ou écarter Pommeau = Pommet, [la faure] = les Vaures, domaine Blache = les Blaches (voir epoque.md).
-
 ### Marie Bouillanne descend-elle des Bouillane nobles de la vallée de Quint ?
 
 En cours. Priorité haute.
@@ -1202,6 +1186,32 @@ Aucun ancêtre noble trouvé : dans les actes lus, les Bretouze sont laboureurs,
 - La Voulte, avant 1760 : le mariage de Jean Bretouze et de Marianne Malaval dirait le rang des Malaval et leur lien avec Jean Jacques. À lire avec la piste origine-ardeche.
 - Notaires de La Voulte, dont Fabrice Dupin, notaire royal en 1769 : contrats de mariage de janvier 1769 et baux de la grange de Saint-Michel, qui nommeraient le propriétaire.
 - Cadastre ancien de Livron et état des sections : propriétaires de Giton et de Pommeau.
+
+### Où vivent les Bretouze à Livron, tous les cinq ans, de 1836 à 1936 ?
+
+Ouverte. Priorité basse.
+
+Seule la liste de 1906 est lue, hors du bourg. Louis Joseph et Marie Émilie vivent seuls aux Petits Robins, Émile et Flavie dans la section « Les Renoncées, Dinetard » avec Albert, Jean Pierre Auguste aux Pommiers. En pause depuis le 30 décembre 2026, à la demande du responsable : lire toutes les années coûte trop cher.
+
+- Pour : Adresses connues : Giton (1838 à 1846), Grane (1850, 1852), Pommier (1866, 1867), Théolier (1869, 1870), Pommier (1875 à 1890), Petits Robins (1904), Dinetard (1906), Miraillet (1907), Petits Robins (1912).
+
+À faire :
+
+- 1906 : vues 1 à 12 et 60 à 142 parcourues ; les vues 13 à 59 (le bourg) ne sont pas lues. Zélie, 15 ans, et Casimir n'ont pas été trouvés dans les pages lues. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst)
+- 1911 (6 M 312, 135 vues) : seules les vues 118 à 135 (Fontgrand à la fin) sont parcourues, sans Bretouze. Le récapitulatif donne l'ordre des quartiers : Gare, Couthiol, Chambaud, Champagnac, Robins, Dinetard, Bompard, Domazane, Pommier, Brézem, la Rollière, Fontgrand, Saint-Genys, Ozon, les Julliens. Pour les Robins, viser le premier tiers de la campagne. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/fdg983b7szrl)
+- Aucune autre année n'est lue : 1811, 1817, 1831 (1 Num 995), 1836 à 1846 (6 M 309), 1851 à 1861 et 1872 (6 M 310), 1866 (1 Num 995), 1876 à 1901 (6 M 311), 1921 à 1936 (6 M 312). Dans la recherche des Archives, le filtre est facet_geographicName=Livron-sur-Drôme.
+- Si l'on reprend : 1846 (Giton et Pommeau), une seule année et un seul quartier à la fois. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/ph02x3jdvt9z)
+- Confirmer ou écarter Pommeau = Pommet, [la faure] = les Vaures, domaine Blache = les Blaches (voir epoque.md).
+
+### Qui sont les parents de Marie Bretouze, née à Livron vers 1855, épouse de Régis Rousset ?
+
+Ouverte. Priorité basse.
+
+Inconnus. Elle n'est lue qu'au recensement de 1906. Rien ne la relie encore à l'arbre.
+
+À faire :
+
+- Chercher son mariage avec Régis Rousset (avant 1890) dans les tables de Livron, puis sa naissance vers 1855.
 
 ## Les actes
 
@@ -4362,6 +4372,74 @@ Pourquoi il compte : Le premier enfant connu d'Émile et de Flavie, frère aîn�
 
 Source : Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 1467/R1, vue 183, page de gauche, 1er acte. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/b04dcb5c-d367-4fc2-8a99-b2ea23848624) et avancer jusqu'à la vue 183.
 
+### 1906 : Émile Bretouze au recensement de 1906, à Dinetard
+
+Livron-sur-Drôme. Lecture bonne.
+
+> [Les Renoncées, Dinetard.] Maison 19, ménage 28.
+> 101. Bretouze Émile, 1878, Livron, française, cultivateur [journalier], employé par divers
+> 102. Bretouze Flavie, 1875, Chanéac, française, épouse, sans profession
+> 103. Bretouze Albert, 1905, Livron, française, fils, sans profession
+
+Émile et Flavie vivent dans la section « Les Renoncées, Dinetard » avec leur petit Albert. Émile travaille la terre à la journée, chez plusieurs patrons.
+
+Pourquoi il compte : Albert est né le 27 décembre 1904 ; la liste écrit 1905. Leur fille Alberta, née à Dinetard le 6 octobre 1906, n'y est pas.
+
+Doutes : [journalier] : mot abrégé, « journl. ».
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, vue 95. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/651fd844-af13-4a68-b538-628720ad807d) et avancer jusqu'à la vue 95.
+
+### 1906 : Louis Joseph Bretouze au recensement de 1906, aux Petits Robins
+
+Livron-sur-Drôme. Lecture sûre.
+
+> [Les Petits Robins.] Maison 41, ménage 43.
+> 105. Bretouze Joseph, 1846, Livron, française, ouvrier agricole, employé par divers
+> 106. Bretouze Émilie, 1849, Mirmande, française, épouse, sans profession
+
+Louis Joseph et Marie Émilie vivent seuls aux Petits Robins. À près de 60 ans, il est ouvrier agricole chez plusieurs patrons.
+
+Pourquoi il compte : Marie Émilie est née en 1850 ; la liste écrit 1849. Leur fille Zélie, 15 ans, n'est pas inscrite chez eux.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, vue 87. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/efc5277c-9f68-422b-8c18-2c2e85c0e7af) et avancer jusqu'à la vue 87.
+
+### 1906 : « Augustin » Bretouze au recensement de 1906, aux Pommiers
+
+Livron-sur-Drôme. Lecture bonne.
+
+> [Les Pommiers.] Maison 36, ménage 39.
+> 145. Bretouze Augustin, 1841, Livron, française, fermier
+> 146. Métifiot Célina, 1848, Livron, française, épouse, sans profession
+> Même maison, ménage 40.
+> 147. Chautard Eugène, 1870, Livron, française, ouvrier agricole, employé par Bretouze
+> 148. Grangeon Marie, 1881, Livron, française, épouse, sans profession
+
+Jean Pierre Auguste, 64 ou 65 ans, est fermier aux Pommiers. Sous le même toit vit Eugène Chautard, l'ouvrier agricole qu'il emploie, avec sa femme.
+
+Pourquoi il compte : La liste dit « Augustin » et « Célina » ; les actes disent Jean Pierre Auguste et Adélaïde. Les noms de famille, les années et le quartier concordent.
+
+Doutes : Prénoms différents de ceux des actes.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, vue 112. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/f4d1f8fa-3356-4bd2-b247-3e6aa104db9d) et avancer jusqu'à la vue 112.
+
+### 1906 : Marie Bretouze, épouse Rousset, au recensement de 1906
+
+Livron-sur-Drôme. Lecture sûre.
+
+> [Les Renoncées, Dinetard.] Maison 50, ménage 69.
+> 236. Rousset Régis, 1840, Livron, française, cultivateur propriétaire
+> 237. Bretouze Marie, 1855, Livron, française, épouse, sans profession
+> 238. Rousset Madeleine, 1890, Livron, française, fils [sic], sans profession
+> 239. Rousset Maurice, 1892, Livron, française, fils, sans profession
+
+Dans la même section qu'Émile, une Marie Bretouze, née à Livron en 1855, vit avec son mari Régis Rousset et deux enfants.
+
+Pourquoi il compte : Son lien avec la famille n'est pas connu. Seul son mariage ou sa naissance le dirait.
+
+Doutes : Parents de Marie inconnus : aucune filiation proposée.
+
+Source : Archives départementales de la Drôme, Livron-sur-Drôme, 1 Num 995, vue 97. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst/134ef887-864e-435b-b330-6abdcb92b19e) et avancer jusqu'à la vue 97.
+
 ### 6 octobre 1906 : Naissance d'Alberta Germaine Bretouze, au quartier de Dinetard
 
 Livron-sur-Drôme. Lecture bonne.
@@ -4910,3 +4988,4 @@ Source : Archives de la famille, La Baume-Cornillane, 1962, image null. [Voir l'
 | Beaumont-lès-Valence, 6 M 190 | 18-20 | 1931 (Clairac : Bertrand (vue 20)) |
 | Beaumont-lès-Valence, undefined | 31, 77, 91 | 1916, 1919 (décès de Louis Bonnet et de Louis Aimé, naissance de Marguerite Fraisse) |
 | Beaumont-lès-Valence, 4 E 4868 | 65 | 1923 (décès de Louise Bonnet) |
+| Livron-sur-Drôme, 1 Num 995 | 1-12, 60-142 | 1906 (noms parcourus, bourg (vues 13 à 59) non lu : Bretouze aux vues 87, 95, 97 et 112) |

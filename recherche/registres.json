@@ -992,6 +992,13 @@
       "cote": "6 M 190",
       "lien": "https://archives.ladrome.fr/ark:/24626/dsh08kf6ljrw",
       "periode_affichee": "recensement de 1936"
+    },
+    "livron-recensement-1906": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "1 Num 995",
+      "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst",
+      "periode_affichee": "recensement de 1906"
     }
   }
 }

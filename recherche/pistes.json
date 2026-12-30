@@ -1040,29 +1040,41 @@
     {
       "id": "recensements-livron",
       "question": "Où vivent les Bretouze à Livron, tous les cinq ans, de 1836 à 1936 ?",
-      "priorite": "haute",
+      "priorite": "basse",
       "statut": "ouverte",
-      "reponse_actuelle": "Les actes donnent leurs quartiers de 1789 à 1912, avec des trous. Les recensements de Livron sont en ligne, de 1836 à 1936 : ils nommeraient toute la maison, domestiques compris. Aucun n'est lu.",
+      "reponse_actuelle": "Seule la liste de 1906 est lue, hors du bourg. Louis Joseph et Marie Émilie vivent seuls aux Petits Robins, Émile et Flavie dans la section « Les Renoncées, Dinetard » avec Albert, Jean Pierre Auguste aux Pommiers. En pause depuis le 30 décembre 2026, à la demande du responsable : lire toutes les années coûte trop cher.",
       "candidats": [],
       "indices_pour": [
         "Adresses connues : Giton (1838 à 1846), Grane (1850, 1852), Pommier (1866, 1867), Théolier (1869, 1870), Pommier (1875 à 1890), Petits Robins (1904), Dinetard (1906), Miraillet (1907), Petits Robins (1912)."
       ],
       "indices_contre": [],
-      "actes_lus": [],
-      "documents_de_la_page": [],
+      "actes_lus": [
+        "recensement-1906-emile",
+        "recensement-1906-louis-joseph",
+        "recensement-1906-auguste",
+        "recensement-1906-marie"
+      ],
+      "documents_de_la_page": [
+        "recensement-1906-emile",
+        "recensement-1906-louis-joseph",
+        "recensement-1906-auguste",
+        "recensement-1906-marie"
+      ],
       "prochaines_etapes": [
         {
-          "texte": "1906 (1 Num 995, 143 vues) puis 1911 (6 M 312, 135 vues) : chercher Dinetard et les Petits Robins.",
+          "texte": "1906 : vues 1 à 12 et 60 à 142 parcourues ; les vues 13 à 59 (le bourg) ne sont pas lues. Zélie, 15 ans, et Casimir n'ont pas été trouvés dans les pages lues.",
           "lien": "https://archives.ladrome.fr/ark:/24626/v6fp4l9d5hst"
         },
-        { "texte": "1911.", "lien": "https://archives.ladrome.fr/ark:/24626/fdg983b7szrl" },
         {
-          "texte": "1846 (6 M 309, 138 vues) : Giton et Pommeau, l'un près de l'autre ?",
-          "lien": "https://archives.ladrome.fr/ark:/24626/ph02x3jdvt9z"
+          "texte": "1911 (6 M 312, 135 vues) : seules les vues 118 à 135 (Fontgrand à la fin) sont parcourues, sans Bretouze. Le récapitulatif donne l'ordre des quartiers : Gare, Couthiol, Chambaud, Champagnac, Robins, Dinetard, Bompard, Domazane, Pommier, Brézem, la Rollière, Fontgrand, Saint-Genys, Ozon, les Julliens. Pour les Robins, viser le premier tiers de la campagne.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/fdg983b7szrl"
         },
         {
-          "texte": "1872 et 1876 : Théolier ou Pommier ?",
-          "lien": "https://archives.ladrome.fr/ark:/24626/mvzhgr1cb9xq"
+          "texte": "Aucune autre année n'est lue : 1811, 1817, 1831 (1 Num 995), 1836 à 1846 (6 M 309), 1851 à 1861 et 1872 (6 M 310), 1866 (1 Num 995), 1876 à 1901 (6 M 311), 1921 à 1936 (6 M 312). Dans la recherche des Archives, le filtre est facet_geographicName=Livron-sur-Drôme."
+        },
+        {
+          "texte": "Si l'on reprend : 1846 (Giton et Pommeau), une seule année et un seul quartier à la fois.",
+          "lien": "https://archives.ladrome.fr/ark:/24626/ph02x3jdvt9z"
         },
         {
           "texte": "Confirmer ou écarter Pommeau = Pommet, [la faure] = les Vaures, domaine Blache = les Blaches (voir epoque.md)."
@@ -1215,6 +1227,23 @@
         {
           "texte": "Ourches en décembre 1851 : deux habitants enfermés à la Tour de Crest après le coup d'État. Leurs noms ne sont pas connus ; chercher si un Perrier en est.",
           "lien": "https://fr.geneawiki.com/wiki/26224_-_Ourches"
+        }
+      ]
+    },
+    {
+      "id": "marie-bretouze-rousset",
+      "question": "Qui sont les parents de Marie Bretouze, née à Livron vers 1855, épouse de Régis Rousset ?",
+      "priorite": "basse",
+      "statut": "ouverte",
+      "reponse_actuelle": "Inconnus. Elle n'est lue qu'au recensement de 1906. Rien ne la relie encore à l'arbre.",
+      "candidats": [],
+      "indices_pour": [],
+      "indices_contre": [],
+      "actes_lus": ["recensement-1906-marie"],
+      "documents_de_la_page": ["recensement-1906-marie"],
+      "prochaines_etapes": [
+        {
+          "texte": "Chercher son mariage avec Régis Rousset (avant 1890) dans les tables de Livron, puis sa naissance vers 1855."
         }
       ]
     }
