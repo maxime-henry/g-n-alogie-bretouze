@@ -3787,6 +3787,46 @@
       "variantes": [],
       "note": "",
       "actes": ["mariage-1713-bouilliane-marquet", "bapteme-1723-jean-pierre-bouilliane", "deces-1752-marie-marquet"]
+    },
+    {
+      "id": "bouilliane-josue",
+      "prenom": "[Josué]",
+      "nom": "de Bouilliane",
+      "sexe": "M",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": [],
+      "note": "Prénom de lecture incertaine.",
+      "actes": ["mariage-1713-bouilliane-marquet"]
+    },
+    {
+      "id": "allouon-eve",
+      "prenom": "Eve",
+      "nom": "Allouon",
+      "sexe": "F",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1713-bouilliane-marquet"]
+    },
+    {
+      "id": "marquet-pierre",
+      "prenom": "Pierre",
+      "nom": "Marquet",
+      "sexe": "M",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1713-bouilliane-marquet"]
+    },
+    {
+      "id": "chessiere-marguerite",
+      "prenom": "Marguerite",
+      "nom": "Chessière",
+      "sexe": "F",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": [],
+      "note": "",
+      "actes": ["mariage-1713-bouilliane-marquet"]
     }
   ]
 }

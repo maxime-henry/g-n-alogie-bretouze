@@ -955,5 +955,25 @@
     "preuve": "lien-a-prouver",
     "vivant": false,
     "texte": "Femme de [[personne:pierre-de-bouilliane|Pierre de Bouilliane]]. Elle meurt en octobre 1752 et est [[document:deces-1752-marie-marquet|enterrée « en terre profane »]], comme les protestants qui refusaient les sacrements."
+  },
+  "josue-de-bouilliane": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Père de [[personne:pierre-de-bouilliane|Pierre]], nommé « Noble » au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]. Le prénom est de lecture incertaine (Josué ou Isaac)."
+  },
+  "eve-allouon": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mère de [[personne:pierre-de-bouilliane|Pierre]]. Elle est déjà morte au [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]."
+  },
+  "pierre-marquet": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Père de [[personne:marie-marquet|Marie]], d'après le [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]."
+  },
+  "marguerite-chessiere": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Mère de [[personne:marie-marquet|Marie]], d'après le [[document:mariage-1713-bouilliane-marquet|mariage de 1713]]."
   }
 }
