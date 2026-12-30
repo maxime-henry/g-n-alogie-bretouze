@@ -834,7 +834,7 @@
     {
       "id": "faugeres",
       "titre": "Faugères, un hameau huguenot",
-      "date": "1667-1701",
+      "date": "1667-1724",
       "blocs": [
         {
           "type": "texte",
@@ -943,6 +943,165 @@
         {
           "type": "texte",
           "texte": "Notre Jean n'est pas celui-là : il vit déjà à [[lieu:saint-laurent-du-pape|Saint-Laurent-du-Pape]], et il ne sait pas signer. En 1701, l'acte lui donne environ 27 ans, dont plus de dix à Saint-Laurent. Il aurait donc quitté le plateau vers 1690, encore adolescent. Son baptême, vers 1674, manque : le registre de Saint-André n'a rien de 1671 à 1679, et un enfant protestant n'y serait pas forcément écrit."
+        },
+        {
+          "type": "texte",
+          "texte": "Au début du XVIIIe siècle, les Bertouze sont toujours à Faugères. Jean Bertouze et Marie Virilha y ont trois enfants, de 1707 à 1711. En 1708, le curé les dit « nouveaux convertis » : c'est ainsi qu'on appelle les protestants devenus catholiques, souvent de force. Ce Jean est peut-être le mari de Claire Mazel, remarié, mais aucun acte ne le dit."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Marie Bertouze, de Faugères",
+          "date": "13 avril 1707",
+          "nature": "epoque",
+          "textes": [
+            "le 12 apuril 1707 est nee a fougeres marie bertouse fille naturelle et legetime de jean bertouse et marie virilha mariez et a esté baptisee le tresiesme son parrain a esté iaques viallette et sa marraine marie champaurie"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 27",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/27"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'Anne Bertouze, enfant de « nouveaux convertis »",
+          "date": "décembre 1708",
+          "nature": "epoque",
+          "textes": [
+            "le [12] decembre 1708 est nee a fogeres [anne] bertouse fille naturelle et legitime de iean bertouse et marie virilha mariez et nouueaux conuertis et a este baptisee le mesme iour son parrain a esté iean dumont et sa marraine anne cursoux du [ce lieu]"
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 38",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/38"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Pierre Bertouze, de Faugères",
+          "date": "14 mai 1711",
+          "nature": "epoque",
+          "textes": [
+            "Pierre Bertouze fils Legitime a Jean et a Marie Virilha mariés du Lieu de faugere Paroisse de St. andré des Effangeas etant né le douzieme jour du mois de May Mil sept cents onze a eté baptisé Le quatorzieme jour desd. mois et an : son parrain Claude Bertouze hnt dud. Lieu de faugere a la place de pierre valla. Sa marraine Marie Gyre du Lieu de La Pyreyre paroisse de St. Romain Le Desert tous deux illiterés de cé enquis et requis. Mezard curé. En marge : faugere. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 55",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/55"
+        },
+        {
+          "type": "texte",
+          "texte": "Le parrain de 1711, Claude Bertouze, a aussi une famille. Sa fille Jeanne naît au hameau en 1712. Puis il s'installe au bourg, où sa femme, Louise Collange, met au monde trois autres enfants."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Jeanne Bertouze, de Faugères",
+          "date": "11 janvier 1712",
+          "nature": "epoque",
+          "textes": [
+            "Jeanne Bertouze fille Legitime a [Jaques, rayé] Claude et a Louize Colange mariés du Lieu de faugeres paroisse de St. André des Effangeas etant née Le neuvieme jour du mois de janvier Mil sept cents douze a eté baptisée [à la page suivante] Le onzieme jour desd. mois et an : son parrain Gabriel Collange du Lieu de La Grange paroisse de Montregard nayant pû signer : sa marraine Jeanne Baud dud. [lieu de] faugeres qui n'a sceu signer de cé enquis. Mezard [curé]. En marge : [faugeres]. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 70",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/70"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Marie Bertouze, fille de Claude",
+          "date": "4 juin 1714",
+          "nature": "epoque",
+          "textes": [
+            "Marie Bertouze fille Legitime a Claude Bertouze et a Louize Collange mariez hnts au lieu et paroisse de St. andré, etant née Le troisieme [à la page suivante] Le 3e jour du mois de juin Mil sept cents quatorze fut baptisée Le quatrieme jour desd. mois et an son parrain Claude Collange hnt au Lieu de La souchere paroisse de Dunieres, sa marraine Marie Baud hnte aux effangeas susd. paroisse de St. andré illiterés de ce enquis et requis. Mezard curé. En marge : St. andré. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 104",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/104"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Françoise Bertouze, fille de Claude",
+          "date": "24 février 1716",
+          "nature": "epoque",
+          "textes": [
+            "françoise Bertouze fille Legitime de Claude et de Louize Collange mariez hnts au Lieu et paroisse de St. andré d[es] Effangeas etant née Le vingt-unieme jour du mo[is de] fevrier Mil sept cents seize at été baptisée Le vingt-quatrieme jour desd. mois et an : son parrain Jaques André hnt aud. [St.] andré sa marraine Françoise Collange du Lieu de [mot perdu] parroisse de Montregard illiterez. Martin vic[aire]. En marge : St. André. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 125",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/125"
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de Françoise Bertouze, quarante jours",
+          "date": "30 mars 1716",
+          "nature": "epoque",
+          "textes": [
+            "françoise Bertouze agée environ de quarente jours etant decedée Le 2[9] fevrier fut inhumée Le 30e Mars 1716 dans Le Cimetiere dud. St. andré pnts jean Chabanis et gabriel mezard hants aud. St. andré. Mezar[d]. En marge : St. andré. Enterrem."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 127",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/127"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Jacques Bertouze, fils de Claude",
+          "date": "8 mars 1717",
+          "nature": "epoque",
+          "textes": [
+            "Jaques Bertouze fils Legitime a Claude et a Louize Collange mariés hnts au Lieu et parroisse de St. andré des Effangeas etant né sixieme jour du mois de Mars Mil sept cents dixsept a eté baptisé Le huitieme desd. mois et an : son parrain Me. Jaques André cherpentier du Lieu du Mas parroisse de Tense ; la marraine catherine Collange du Lieu du Chatel parroisse de montregard tous deux illiterés de ce enquis et req. Martin vicar. En marge : Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 138",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/138"
+        },
+        {
+          "type": "texte",
+          "texte": "Marie Bertouze, elle, vit au Grand Vacheresse avec Jacques Béal. En 1719, leur fille est ondoyée à la maison, dès sa naissance. Le vicaire note que la sage-femme est « ancienne catholique » : dans ce pays de protestants, la précision compte. L'enfant vit cinq semaines. En mai 1724, un petit Jean est baptisé, et sa mère est déjà dite morte."
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Marie Béal, ondoyée par la sage-femme",
+          "date": "2 juillet 1719",
+          "nature": "epoque",
+          "textes": [
+            "Marie Beal fille legitime a Jaques et a marie Bertouse demurant au grand vacheresse parroisse de St. André des Effangeas estant née le premier jour du mois de juillet Mil sept cens dixneuf le meme jour fut ondoyée a la maison par la sage famme antiene catholique et reputée bien instruite et le second desd. mois et an [luy] ont eté faites les Ceremonies du St. bapteme ayant ete tenues sur les fons baptismaux par Jean Dumon sousigné et par catherine nairon famme dud. dumon qui n'a seu signer demurant aud. lieu et parroisse de St. André. Martin vicar. Dumon[t]. En marge : Grand vacheresse. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 181",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/181"
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture de Marie Béal, un mois",
+          "date": "6 août 1719",
+          "nature": "epoque",
+          "textes": [
+            "Marie Beal mentionnée cy dessus en La pnte page etant decedée Le cinquieme jour d'aoust Mil sept cents dixneuf fut inhumée Le six[ieme] jour desd. mois et an dans Le cimetiere de St. andr[é] en presence de Jean Dumond sousne. hnt aud. [St.] andré et de Laurens pyreire hnt au Lieu de faugeres susd. paroisse illiteré. Dumont. Mezard curé. En marge : Grand vacheresse. Enterr."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 181",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/181"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême de Jean Béal",
+          "date": "4 août 1720",
+          "nature": "epoque",
+          "textes": [
+            "Jean Beal fils Legitime a Jaques et a Marie Bertouze mariez demeurant au Grand vacheresse paroisse de St. andré des Effangeas etant né Le troisieme jour du mois d'aoust Mil sept cents vingt a eté baptisé sous condition Le quatrieme jour desd. mois et an, son parrain Jean la marse dud. Lieu et parroisse de St. André : sa marraine Magdeleine Chabanacy demeurant au Lieu de Montiver[t] susd. parroisse tous deux sousnez. Martin vicar. En marge : Grand vacheresse. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 195",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/195"
+        },
+        {
+          "type": "piece",
+          "titre": "Baptême d'un second Jean Béal",
+          "date": "28 mai 1724",
+          "nature": "epoque",
+          "textes": [
+            "Jean Beal fils Legitime a Jaques et a feu Marie [blanc] mariez demeurant au Lieu du Grand vacheresse parroisse de St. andré des Effangeas etant né Le vingt-septieme jour du mois de May Mil sept cents vingt-quatre, a eté baptisé Le vingt-huitieme jour desd. mois et an : son parrain Jean Dumont demeurant aud. Lieu de St. andré sousné. sa marraine Marie Boit demeurant au Lieu de ruelle susd. parroisse qui a declaré ne savoir signer de cé enquise. Dumont. Mezard curé. En marge : vacheresse. Bapt."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 252",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/252"
+        },
+        {
+          "type": "texte",
+          "texte": "En 1712 meurt à Faugères une Jeanne Faure, d'environ 62 ans. C'est aussi le nom de [[personne:jeanne-faure|la mère du marié de 1701]]. Mais l'acte de 1701 dit cette mère déjà morte. Il s'agit donc sans doute d'une autre femme du même nom."
+        },
+        {
+          "type": "piece",
+          "titre": "Sépulture d'une Jeanne Faure, de Faugères",
+          "date": "12 décembre 1712",
+          "nature": "epoque",
+          "textes": [
+            "Jeanne faure du Lieu de faugere paroisse de St. andré des Effangeas agée d'environ soixante deux ans apres avoir receu Les Sacremens en professant La Religion Cath. etant decedée Le onzieme jour du mois de Decembre Mil sept cents douze, fut inhumée dans Le cimetiere dud. St. andré Le douzieme desd. mois et an pnts Michel poulenard dud. Lieu de faugere et Jean Chabans hnt aud. St. andré illiterés. Mezard curé. En marge : faugere. Enterr."
+          ],
+          "source": "Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 84",
+          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/84"
         },
         {
           "type": "texte",

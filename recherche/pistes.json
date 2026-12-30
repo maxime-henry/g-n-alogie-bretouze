@@ -667,11 +667,13 @@
         "La marraine de 1706 vient de Royas. Le mariage de 1703 s'y est fait, et Gabrielle est du lieu de Priouron.",
         "L'arbre saintland (Geneanet) datait bien le mariage du 9 octobre 1703, mais à Saint-Laurent-du-Pape : l'acte est au registre de Royas.",
         "Jean Pierre Faure, du lieu du Pape, est témoin en 1703 : même nom que Jeanne Faure.",
-        "À Faugères, paroisse Saint-André des Effangeas, vivent des Bertouze : Marguerite (1667, 1670), Abel, huguenot (1670), Jean (1688), André et Jeanne (1692). Des Faure y vivent aussi."
+        "À Faugères, paroisse Saint-André des Effangeas, vivent des Bertouze : Marguerite (1667, 1670), Abel, huguenot (1670), Jean (1688), André et Jeanne (1692). Des Faure y vivent aussi.",
+        "Une Jeanne Faure vit à Faugères et y meurt le 11 décembre 1712, à environ 62 ans : les deux noms de 1701 existent bien dans ce hameau."
       ],
       "indices_contre": [
         "Le mariage de 1703 ne dit pas Jean veuf et ne nomme pas ses parents.",
-        "À Faugères, aucun acte lu ne nomme ensemble Jean Bertouze et Jeanne Faure."
+        "À Faugères, aucun acte lu ne nomme ensemble Jean Bertouze et Jeanne Faure.",
+        "Cette Jeanne Faure ne peut pas être la mère du marié de 1701 si l'acte de 1701 dit vrai : il dit ses deux parents « feus ». Son acte ne nomme pas de mari."
       ],
       "actes_lus": [
         "bapteme-1706-jean-bretouze",
@@ -685,7 +687,9 @@
         "mariage-1691-bertouze-mazel",
         "bapteme-1692-jumeaux-bertouze",
         "bapteme-1694-marie-bertouze",
-        "bapteme-1696-isabeau-bertouze"
+        "bapteme-1696-isabeau-bertouze",
+        "sepulture-1712-jeanne-faure",
+        "bapteme-1708-anne-bertouze"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
@@ -802,7 +806,8 @@
       "indices_pour": [
         "Le Jean Berthouze marié en 1701 à Saint-Laurent-du-Pape est fils d'un Jean de « [faugieres] », paroisse Saint-André (relu ; première lecture : « [Augieres] »). C'est sans doute le même hameau que la famille de François.",
         "En 1800, François est témoin du petit-fils de Jean Bretouze, tailleur comme lui.",
-        "Jean, l'un des jumeaux de Jean Bertouze et de Claire Mazel, né à Faugères le 18 janvier 1692, a l'âge d'être le père de François : hypothèse, aucun acte ne le dit."
+        "Jean, l'un des jumeaux de Jean Bertouze et de Claire Mazel, né à Faugères le 18 janvier 1692, a l'âge d'être le père de François : hypothèse, aucun acte ne le dit.",
+        "Le registre 1704-1730 ne donne aucun baptême d'un Jean Bertouze. Le père de François est donc né avant 1704, ou ailleurs, ou bien son baptême manque. Un Pierre Valla devait être parrain de Pierre Bertouze en 1711 : les deux familles se connaissaient déjà."
       ],
       "indices_contre": [
         "L'acte de 1800 dit les témoins « amis », pas parents.",
@@ -825,13 +830,24 @@
         "sepulture-1745-marguerite-bertouze",
         "bapteme-1745-isabeau-bertouze",
         "sepulture-1759-paul-bertouze",
-        "mariage-1746-gire-reboul"
+        "mariage-1746-gire-reboul",
+        "bapteme-1707-marie-bertouze",
+        "bapteme-1708-anne-bertouze",
+        "bapteme-1711-pierre-bertouze",
+        "bapteme-1712-jeanne-bertouze",
+        "bapteme-1714-marie-bertouze",
+        "bapteme-1716-francoise-bertouze",
+        "sepulture-1716-francoise-bertouze",
+        "bapteme-1717-jacques-bertouze",
+        "bapteme-1719-marie-beal",
+        "sepulture-1719-marie-beal",
+        "bapteme-1720-jean-beal",
+        "bapteme-1724-jean-beal"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Saint-André-en-Vivarais, 1636-1698 et 1704-1730 : le Jean Berthouze de 1701 et le père de François.",
-          "lien": "https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0"
+          "texte": "Registre 1704-1730 lu le 30 décembre 2026 : ni mariage de Jean et d'Isabeau, ni sépulture de Jean. Chercher au Chambon-sur-Lignon (Haute-Loire), d'où venait Claire Mazel, et à Tence et Montregard."
         },
         {
           "texte": "Pourquoi des enfants « naturels » pendant dix ans : chercher un mariage protestant, ou un mariage tardif de Jean et d'Isabeau après 1745."
