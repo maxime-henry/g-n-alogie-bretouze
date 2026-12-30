@@ -24,7 +24,15 @@
       "lieux": ["Livron-sur-Drôme, quartier de [Pommier]", "Montmeyran"],
       "variantes": ["Joseph Émile (1912)"],
       "note": "Cultivateur.",
-      "actes": ["naissance-1878-emile", "mariage-1902-bretouze-imbert", "naissance-1912-martial"]
+      "actes": [
+        "naissance-1878-emile",
+        "mariage-1902-bretouze-imbert",
+        "naissance-1904-albert-joseph",
+        "naissance-1906-alberta-germaine",
+        "deces-1907-albert-joseph",
+        "deces-1912-jean-pierre-auguste",
+        "naissance-1912-martial"
+      ]
     },
     {
       "id": "imbert-flavie-1875",
@@ -36,7 +44,13 @@
       "lieux": ["Chanéac", "Livron-sur-Drôme"],
       "variantes": ["Marie Victorine Flavie (1902, une fois)"],
       "note": "Ouvrière en soie en 1902.",
-      "actes": ["mariage-1902-bretouze-imbert", "naissance-1912-martial"]
+      "actes": [
+        "mariage-1902-bretouze-imbert",
+        "naissance-1904-albert-joseph",
+        "naissance-1906-alberta-germaine",
+        "deces-1907-albert-joseph",
+        "naissance-1912-martial"
+      ]
     },
     {
       "id": "bretouze-louis-joseph-1846",
@@ -53,7 +67,8 @@
         "mariage-1876-bretouze-courbier",
         "naissance-1878-emile",
         "deces-1879-marie",
-        "mariage-1902-bretouze-imbert"
+        "mariage-1902-bretouze-imbert",
+        "mariage-1907-dufour-bretouze"
       ]
     },
     {
@@ -70,7 +85,8 @@
         "naissance-1850-marie-emilie-courbier",
         "mariage-1876-bretouze-courbier",
         "naissance-1878-emile",
-        "mariage-1902-bretouze-imbert"
+        "mariage-1902-bretouze-imbert",
+        "mariage-1907-dufour-bretouze"
       ]
     },
     {
@@ -150,7 +166,8 @@
         "mariage-1875-batarre-bretouze",
         "mariage-1876-bretouze-durand",
         "mariage-1876-bretouze-courbier",
-        "deces-1879-jean-pierre"
+        "deces-1879-jean-pierre",
+        "deces-1912-jean-pierre-auguste"
       ]
     },
     {
@@ -174,7 +191,8 @@
         "mariage-1876-bretouze-durand",
         "mariage-1876-bretouze-courbier",
         "deces-1879-jean-pierre",
-        "deces-1879-marie"
+        "deces-1879-marie",
+        "deces-1912-jean-pierre-auguste"
       ]
     },
     {
@@ -1331,11 +1349,16 @@
       "nom": "Bretouze",
       "sexe": "M",
       "naissance": "7 décembre 1841, Livron-sur-Drôme",
-      "deces": null,
+      "deces": "27 septembre 1912, Livron-sur-Drôme, quartier de Pommier",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Dit Augustin en 1879. Ne sait pas signer. Libéré du service militaire en 1869.",
-      "actes": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre"]
+      "actes": [
+        "mariage-1869-bretouze-metifiot",
+        "deces-1879-jean-pierre",
+        "deces-1910-adelaide-metifiot",
+        "deces-1912-jean-pierre-auguste"
+      ]
     },
     {
       "id": "metifiot-adelaide-1848",
@@ -1343,11 +1366,11 @@
       "nom": "Métifiot",
       "sexe": "F",
       "naissance": "28 mars 1848, Livron-sur-Drôme",
-      "deces": null,
+      "deces": "12 juillet 1910, Livron-sur-Drôme, quartier de Pommier",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Fille de Claude Auguste Métifiot et de Philippine Boiron. Elle sait signer.",
-      "actes": ["mariage-1869-bretouze-metifiot"]
+      "actes": ["mariage-1869-bretouze-metifiot", "deces-1910-adelaide-metifiot"]
     },
     {
       "id": "bretouze-jeanne-victoire-1843",
@@ -1653,6 +1676,54 @@
       "variantes": [],
       "note": "",
       "actes": ["mariage-1701-berthouze-chareyre"]
+    },
+    {
+      "id": "bretouze-albert-joseph-1904",
+      "prenom": "Albert Joseph",
+      "nom": "Bretouze",
+      "sexe": "M",
+      "naissance": "27 décembre 1904, Livron-sur-Drôme, Petits Robins",
+      "deces": "2 mars 1907, Livron-sur-Drôme, quartier de [Miraillet]",
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": [],
+      "note": "Frère aîné de Martial.",
+      "actes": ["naissance-1904-albert-joseph", "deces-1907-albert-joseph"]
+    },
+    {
+      "id": "bretouze-alberta-germaine-1906",
+      "prenom": "Alberta Germaine",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "6 octobre 1906, Livron-sur-Drôme, quartier de [Dinetard]",
+      "deces": "17 mai 1988, Livron-sur-Drôme (marge de l'acte de naissance)",
+      "lieux": ["Livron-sur-Drôme", "Montmeyran"],
+      "variantes": [],
+      "note": "Sœur de Martial. Mariée à Montmeyran le 10 novembre 1928.",
+      "actes": ["naissance-1906-alberta-germaine"]
+    },
+    {
+      "id": "bretouze-lena-marguerite-1880",
+      "prenom": "Léna Marguerite",
+      "nom": "Bretouze",
+      "sexe": "F",
+      "naissance": "1er avril 1880, Livron-sur-Drôme",
+      "deces": null,
+      "lieux": ["Livron-sur-Drôme"],
+      "variantes": ["Lina (table décennale)", "Helena (sa signature)"],
+      "note": "Sœur d'Émile. Elle sait signer.",
+      "actes": ["mariage-1907-dufour-bretouze"]
+    },
+    {
+      "id": "dufour-auguste-1882",
+      "prenom": "Auguste",
+      "nom": "Dufour",
+      "sexe": "M",
+      "naissance": "[29] avril 1882, Étoile-sur-Rhône",
+      "deces": null,
+      "lieux": ["Étoile-sur-Rhône"],
+      "variantes": [],
+      "note": "Agriculteur, fils d'Adolphe Dufour et de Marie Victoire Joséphine Faure.",
+      "actes": ["mariage-1907-dufour-bretouze"]
     }
   ]
 }

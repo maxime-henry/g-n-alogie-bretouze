@@ -2639,6 +2639,192 @@
       "filiations": ["bretouze-emile-1878", "imbert-flavie-1875"]
     },
     {
+      "id": "naissance-1904-albert-joseph",
+      "type": "naissance",
+      "date": "1904-12-27",
+      "date_affichee": "27 décembre 1904",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance d'Albert Joseph Bretouze, aux Petits Robins",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-albert-joseph-1904" },
+        { "role": "père", "personne": "bretouze-emile-1878" },
+        { "role": "mère", "personne": "imbert-flavie-1875" }
+      ],
+      "transcription": "L'an mil neuf cent quatre, le vingt-huit Décembre, à dix heures du matin, devant nous Combier Joseph, maire, officier de l'Etat-civil de la commune de Livron, canton de Loriol, Drôme, est comparu en la mairie le sieur Bretouze Emile Joseph, âgé de vingt-six ans, cultivateur, domicilié à Livron, hameau des Petits-Robins, lequel nous a présenté un enfant du sexe masculin, né hier à huit heures du soir en son domicile de lui déclarant et de son épouse Imbert Marie Victoire Flavie, âgée de vingt-neuf ans, sans profession, domiciliée avec lui et auquel enfant il déclare donner les prénoms de Albert Joseph. Ces présentation et déclaration ont été faites en présence des sieurs Lamotte Gustave, âgé de quarante-neuf ans, boulanger, et Gignier Célestin, âgé de cinquante-quatre ans, secrétaire de la mairie, domiciliés à Livron, témoins choisis par le comparant et qui ont signé avec lui et nous le présent acte après lecture faite.\nSigné : C. Gignier, Bretouze, G. Lamotte [et la signature du maire]\nEn marge : N° 77. Bretouze Albert Joseph, 27 Décembre",
+      "francais": "Émile Bretouze, 26 ans, cultivateur aux Petits Robins, déclare la naissance de son fils Albert Joseph, né la veille à huit heures du soir. La mère, Flavie Imbert, a 29 ans.",
+      "interet": "Le premier enfant connu d'Émile et de Flavie, frère aîné de Martial.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1901-1904",
+          "image": 183,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/b04dcb5c-d367-4fc2-8a99-b2ea23848624"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1904-albert-joseph",
+      "filiations": ["bretouze-albert-joseph-1904"]
+    },
+    {
+      "id": "naissance-1906-alberta-germaine",
+      "type": "naissance",
+      "date": "1906-10-06",
+      "date_affichee": "6 octobre 1906",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance d'Alberta Germaine Bretouze, au quartier de Dinetard",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-alberta-germaine-1906" },
+        { "role": "père", "personne": "bretouze-emile-1878" },
+        { "role": "mère", "personne": "imbert-flavie-1875" }
+      ],
+      "transcription": "L'an mil neuf cent six, le sept octobre, à quatre heures du soir, devant nous Combier Joseph, maire officier de l'Etat-civil de la commune de Livron canton de Loriol, Drôme, a comparu en la mairie le sieur Bretouze Emile Joseph âgé de vingt-huit ans, cultivateur domicilié à Livron quartier de [Dinetard], lequel nous a présenté un enfant du sexe féminin née hier à quatre heures du soir en son domicile de lui déclarant et de son épouse Imbert Marie Victoire Flavie âgée de trente un ans sans profession domiciliée avec lui et auquel enfant il déclare donner les prénoms d'Alberta Germaine. Ces présentation et déclaration ont été faites en présence des sieurs Gignier Célestin âgé de cinquante-six ans, secrétaire de la mairie et Seygnobosc Adrien âgé de trente ans Instituteur, domiciliés à Livron, témoins choisis par le comparant et qui ont signé avec lui et nous le présent acte après lecture faite.\nSigné : C. Gignier, A. Seygnobosc, Bretouze [et la signature du maire]\nEn marge : N° 60. Bretouze Alberta Germaine, 6 octobre. Mariée à Montmeyran le 10 novembre 1928 avec Marcel Louis Roussillon. Valence le 3 janv. 1931. Décédé[e] à Livron le 17.5.88",
+      "francais": "Alberta Germaine naît à quatre heures du soir. En deux ans, la famille a quitté les Petits Robins pour un autre quartier de Livron. La marge raconte la suite : elle se marie à Montmeyran en 1928 et meurt à Livron le 17 mai 1988.",
+      "interet": "La sœur de Martial, et un nouveau quartier habité par la famille.",
+      "doutes": ["Le nom du quartier, [Dinetard], est à retrouver sur une carte."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1905-1906",
+          "image": 79,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/nvmxwpk628zt/0ecddb73-430e-4cca-8e0c-953cfae50772"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1906-alberta-germaine",
+      "filiations": ["bretouze-alberta-germaine-1906"]
+    },
+    {
+      "id": "deces-1907-albert-joseph",
+      "type": "deces",
+      "date": "1907-03-02",
+      "date_affichee": "2 mars 1907",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Mort d'Albert Joseph Bretouze, à deux ans",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-albert-joseph-1904" },
+        { "role": "père", "personne": "bretouze-emile-1878" },
+        { "role": "mère", "personne": "imbert-flavie-1875" }
+      ],
+      "transcription": "Le deux mars mil neuf cent sept, à quatre heures du soir, devant nous Joseph Combier maire officier de l'Etat-civil de Livron Drôme il a été fait la déclaration que l'enfant Albert Joseph Bretouze âgé de deux ans, né et domicilié à Livron, fils de Emile Joseph Bretouze et de Marie Victoire Flavie Imbert cultivateurs domiciliés à Livron, est décédé ce jour à midi dans la maison Marsal, sise en cette commune quartier de [Miraillet]. Les déclarants ont été M. Louis Lubaud fermier âgé de trente ans et M. Célestin Gignier secrétaire de la mairie âgé de cinquante-six ans, domiciliés à Livron non parents du défunt. De tout ce, et après nous être assuré du décès, nous avons dressé le présent acte lequel, après lecture faite, a été signé par nous et les témoins comparants.\nSigné : Lubaud Louis, C. Gignier [et la signature du maire]\nEn marge : N° 29. Bretouze Albert Joseph, 2 mars",
+      "francais": "Albert Joseph meurt à midi, à deux ans, dans la maison Marsal, où ses parents sont cultivateurs. Un fermier et le secrétaire de la mairie déclarent le décès.",
+      "interet": "La famille change encore de quartier, en cinq mois. Martial naîtra cinq ans plus tard.",
+      "doutes": ["Le nom du quartier, [Miraillet], est à retrouver sur une carte."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1907-1908",
+          "image": 53,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/wrlpzhsn6c09/3ee0d00f-88ba-484d-9b20-110250895e31"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "deces-1907-albert-joseph",
+      "filiations": ["bretouze-albert-joseph-1904"]
+    },
+    {
+      "id": "mariage-1907-dufour-bretouze",
+      "type": "mariage",
+      "date": "1907-11-08",
+      "date_affichee": "8 novembre 1907",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Léna Marguerite Bretouze épouse Auguste Dufour",
+      "personnes": [
+        { "role": "époux", "personne": "dufour-auguste-1882" },
+        { "role": "épouse", "personne": "bretouze-lena-marguerite-1880" },
+        { "role": "père de l'épouse", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "mère de l'épouse", "personne": "courbier-emilie-1850" }
+      ],
+      "transcription": "L'an mil neuf cent sept et le huit novembre à cinq heures du soir, devant nous Joseph Combier maire, officier de l'Etat-civil de Livron, arrondissement de Valence Drôme, ont comparu M. Auguste Dufour agriculteur âgé de vingt cinq ans révolus, né le vingt [neuf] avril mil huit cent quatre vingt deux à Etoile (Drôme), domicilié à Etoile (Drôme) fils majeur et légitime de feu Adolphe Dufour décédé à Valence le vingt novembre mil huit cent quatre vingt dix-neuf et de survivante Marie Victoire Josephine Faure sans profession domiciliée à Etoile, d'une part ; Et demoiselle Bretouze Léna Marguerite sans profession, âgée de vingt sept ans, née le premier avril mil huit cent quatre vingt à Livron, y domiciliée, fille majeure et légitime de Bretouze Joseph propriétaire et de Emilie Courbier sans profession domiciliés à Livron, d'autre part. Les dits comparants procédant le futur, avec l'assistance de sa mère ici présente et consentante, la future avec l'assistance de son père ici présent et consentant et l'autorisation de sa mère donnée par devant Monsieur le Maire de Livron le sept novembre courant, nous ont requis de procéder à la célébration de leur mariage, dont les publications a été faite à Livron et à Etoile. Aucune opposition ne nous ayant été signifiée, faisant droit à leur réquisition, après nous être assuré que le futur avait satisfait à la loi du recrutement, et avoir donné lecture de toutes les pièces relatives à l'état des parties et aux formalités du mariage ainsi que du chapitre six titre cinq du Code civil intitulé du mariage et relatif aux droits et devoirs respectifs des époux, nous avons demandé au futur époux et à la future épouse s'ils voulaient se prendre pour mari et pour femme. Chacun d'eux ayant répondu séparément et affirmativement, nous avons prononcé au nom de la loi que Auguste Dufour et Léna Marguerite Bretouze sont unis par le mariage. Et de même suite nous avons demandé aux époux et à ceux qui les assistent d'avoir à nous déclaré s'il a été fait un contrat de mariage ? Ils nous ont répondu négativement. Dont acte fait et lu publiquement en Mairie en présence des témoins suivants : M. Aimé [Gauthier] secrétaire de Mairie, âgé de cinquante cinq ans ; Filliat Jean Pierre garde champêtre âgé de cinquante cinq ans ; Colombet Paul boulanger âgé de soixante onze ans ; Lapassat Jules photographe âgé de cinquante huit ans ; tous les quatre domiciliés à Livron, non parents des époux. Et ont les époux, le père de l'épouse et les témoins signé avec nous le présent acte après lecture faite, à l'exception de la mère de l'épouse qui a déclaré ne savoir signer.\nSigné : Helena Bretouze, Bretouz, Auguste Dufour, Filliat, Jules de Lapassat, Colombet, A. Gauthier [et la signature du maire]\nEn marge : N° 35. Auguste Dufour et Léna Marguerite Bretouze, 8 Novembre",
+      "francais": "Léna Marguerite, 27 ans, fille de Joseph Bretouze et d'Émilie Courbier, épouse un agriculteur d'Étoile, de deux ans plus jeune. Son père est là et signe. Sa mère a donné son accord la veille, devant le maire. L'un des témoins est photographe à Livron.",
+      "interet": "La sœur d'Émile, et la preuve que Louis Joseph et Marie Émilie vivent encore en novembre 1907. La mariée signe « Helena ».",
+      "doutes": [
+        "Le jour de naissance d'Auguste Dufour, [neuf], est effacé : le 20 ou le 29 avril.",
+        "« La mère de l'épouse » ne sait pas signer, mais l'acte ne la dit pas présente."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1907-1908",
+          "image": 40,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/wrlpzhsn6c09/93a972e3-dc70-437c-82af-67d6f5a73d7f"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1907-dufour-bretouze",
+      "filiations": ["bretouze-lena-marguerite-1880"]
+    },
+    {
+      "id": "deces-1910-adelaide-metifiot",
+      "type": "deces",
+      "date": "1910-07-12",
+      "date_affichee": "12 juillet 1910",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Mort d'Adélaïde Métifiot, épouse Bretouze",
+      "personnes": [
+        { "role": "défunte", "personne": "metifiot-adelaide-1848" },
+        { "role": "époux", "personne": "bretouze-jean-pierre-auguste-1841" }
+      ],
+      "transcription": "Le Treize Juillet mil neuf cent dix, à neuf heures du matin, devant nous Léon Aubin Maire Officier de l'État civil de Livron (Drôme) il a été fait la déclaration que dame Métifiot Adélaïde ménagère âgée de soixante deux ans née à Livron domiciliée à Livron épouse de Bretouze Jean Pierre Auguste fille de feus [Claude] Auguste Métifiot et de Philippine Boiron est décédée hier, à dix heures du soir dans sa maison d'habitation sise au quartier de Pommier. Les déclarants ont été M Métifiot Henri agriculteur âgé de soixante deux ans et M. Gaugler Bernard Receveur-buraliste âgé de quarante huit ans domiciliés à Livron, le premier beau-frère de la défunte et le second non parent ni voisin. De tout ce, et après nous être assuré du décès, avons dressé le présent acte, lequel, après lecture faite, a été signé par nous et les Comparants.\nSigné : Aubin, Métifiot henri, B. Gaugler\nEn marge : N° 43. Métifiot Adélaïde épse Bretouze, 12 Juillet",
+      "francais": "Adélaïde Métifiot meurt à 62 ans, à dix heures du soir, chez elle, au quartier de Pommier. Son beau-frère Henri Métifiot déclare le décès.",
+      "interet": "La femme de Jean Pierre Auguste. Le couple vivait toujours à Pommier.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1909-1910",
+          "image": 126,
+          "page": "droite",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/71cfw3z0bv42/e5bdbb64-c97e-4f44-8134-cd41d2881a17"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "deces-1910-adelaide-metifiot",
+      "filiations": []
+    },
+    {
+      "id": "deces-1912-jean-pierre-auguste",
+      "type": "deces",
+      "date": "1912-09-27",
+      "date_affichee": "27 septembre 1912",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Mort de Jean Pierre Auguste Bretouze, à Pommier",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-jean-pierre-auguste-1841" },
+        { "role": "père", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère", "personne": "favet-jeanne-1812" },
+        { "role": "déclarant", "personne": "bretouze-emile-1878" }
+      ],
+      "transcription": "Le Vingt sept septembre mil neuf cent douze, à cinq heures du soir, devant nous Boissonnat Jean Pierre, Maire Officier de l'État civil de Livron, Drôme il a été fait la déclaration que Bretouze Jean Pierre Auguste âgé de Soixante onze ans né à Livron domicilié à Livron Veuf de Métifiot Adélaïde fils de feus Jean Pierre Bretouze et de Jeanne Favet est décédé ce jour, à huit heures du matin dans sa maison d'habitation sise au quartier de Pommier. Les déclarants ont été M Bretouze Emile Joseph, cultivateur âgé de trente cinq ans et M. Girard Henri préposé de l'abattoir âgé de quarante deux ans domiciliés à Livron, le premier neveu du défunt et le second non parent ni voisin. De tout ce, et après nous être assuré du décès, avons dressé le présent acte, lequel, après lecture faite, a été signé par nous et les comparants.\nSigné : Girard, Bretouz Joseph, Boissonnat\nEn marge : N° 39. Bretouze Jean Pierre Auguste, Vf Métifiot, 27 Sept.",
+      "francais": "Jean Pierre Auguste, veuf, meurt à 70 ans passés, chez lui, à Pommier. C'est son neveu Émile, le père de Martial, qui déclare le décès et signe « Bretouz Joseph ».",
+      "interet": "Un acte qui relie deux générations : Émile y est dit neveu du frère de Louis Joseph. C'est une preuve de plus qu'il est bien le fils de Louis Joseph.",
+      "doutes": [
+        "Il est dit âgé de 71 ans ; né le 7 décembre 1841, il en a 70. Émile est dit avoir 35 ans ; il en a 34."
+      ],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1911-1912",
+          "image": 136,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/d051be31-7362-4a4d-8dff-42de6fe1c733"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "deces-1912-jean-pierre-auguste",
+      "filiations": ["bretouze-emile-1878", "bretouze-jean-pierre-auguste-1841"]
+    },
+    {
       "id": "naissance-1912-martial",
       "type": "naissance",
       "date": "1912-11-22",

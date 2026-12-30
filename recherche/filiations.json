@@ -18,8 +18,8 @@
       "pere": "bretouze-louis-joseph-1846",
       "mere": "courbier-emilie-1850",
       "niveau": "prouvé",
-      "actes": ["mariage-1902-bretouze-imbert", "naissance-1878-emile"],
-      "documents_de_la_page": [],
+      "actes": ["mariage-1902-bretouze-imbert", "naissance-1878-emile", "deces-1912-jean-pierre-auguste"],
+      "documents_de_la_page": ["deces-1912-jean-pierre-auguste"],
       "confirme": true
     },
     {
@@ -478,8 +478,8 @@
       "pere": "bretouze-jean-pierre-1808",
       "mere": "favet-jeanne-1812",
       "niveau": "prouvé",
-      "actes": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre"],
-      "documents_de_la_page": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre"],
+      "actes": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre", "deces-1912-jean-pierre-auguste"],
+      "documents_de_la_page": ["mariage-1869-bretouze-metifiot", "deces-1879-jean-pierre", "deces-1912-jean-pierre-auguste"],
       "confirme": false
     },
     {
@@ -630,6 +630,36 @@
       "niveau": "prouvé",
       "actes": ["bapteme-1702-mariane-berthouze"],
       "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-albert-joseph-1904",
+      "enfant": "bretouze-albert-joseph-1904",
+      "pere": "bretouze-emile-1878",
+      "mere": "imbert-flavie-1875",
+      "niveau": "prouvé",
+      "actes": ["naissance-1904-albert-joseph", "deces-1907-albert-joseph"],
+      "documents_de_la_page": ["naissance-1904-albert-joseph", "deces-1907-albert-joseph"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-alberta-germaine-1906",
+      "enfant": "bretouze-alberta-germaine-1906",
+      "pere": "bretouze-emile-1878",
+      "mere": "imbert-flavie-1875",
+      "niveau": "prouvé",
+      "actes": ["naissance-1906-alberta-germaine"],
+      "documents_de_la_page": ["naissance-1906-alberta-germaine"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-lena-marguerite-1880",
+      "enfant": "bretouze-lena-marguerite-1880",
+      "pere": "bretouze-louis-joseph-1846",
+      "mere": "courbier-emilie-1850",
+      "niveau": "prouvé",
+      "actes": ["mariage-1907-dufour-bretouze"],
+      "documents_de_la_page": ["mariage-1907-dufour-bretouze"],
       "confirme": false
     }
   ],

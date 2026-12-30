@@ -259,5 +259,48 @@
     "document": "mariage-1728-bretouze-malaval",
     "preuve": "acte",
     "demeure": true
+  },
+  {
+    "annee": 1904,
+    "date": "27 décembre 1904",
+    "titre": "Albert Joseph naît aux Petits Robins",
+    "texte": "C'est le premier enfant connu d'Émile et de Flavie.",
+    "personnes": ["emile-joseph-bretouze-1878", "marie-victoire-flavie-imbert-1875", "albert-joseph-bretouze-1904"],
+    "lieu": "petits-robins",
+    "document": "naissance-1904-albert-joseph",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1907,
+    "date": "2 mars 1907",
+    "titre": "Albert Joseph meurt à deux ans",
+    "texte": "La famille a encore changé de quartier. Il reste une petite fille, Alberta, née cinq mois plus tôt.",
+    "personnes": ["emile-joseph-bretouze-1878", "marie-victoire-flavie-imbert-1875", "albert-joseph-bretouze-1904"],
+    "lieu": "livron",
+    "document": "deces-1907-albert-joseph",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1907,
+    "date": "8 novembre 1907",
+    "titre": "Léna épouse Auguste Dufour",
+    "texte": "Son père Louis Joseph, 60 ans, est présent et signe.",
+    "personnes": ["louis-joseph-bretouze-1846", "marie-emilie-courbier-1850", "lena-marguerite-bretouze-1880"],
+    "lieu": "livron",
+    "document": "mariage-1907-dufour-bretouze",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1912,
+    "date": "27 septembre 1912",
+    "titre": "L'oncle Jean Pierre Auguste meurt à Pommier",
+    "texte": "Son neveu Émile déclare le décès.",
+    "personnes": ["jean-pierre-auguste-bretouze-1841", "emile-joseph-bretouze-1878"],
+    "lieu": "pommier",
+    "document": "deces-1912-jean-pierre-auguste",
+    "preuve": "acte"
   }
 ]

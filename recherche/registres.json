@@ -365,6 +365,48 @@
       "cote": "BMS 1688-1710",
       "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/1",
       "periode_affichee": "1688-1710 (paroisse catholique)"
+    },
+    "livron-1905-1906": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "2 Mi 2948/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/nvmxwpk628zt",
+      "periode_affichee": "1905-1906"
+    },
+    "livron-1907-1908": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "4 E 5368",
+      "lien": "https://archives.ladrome.fr/ark:/24626/wrlpzhsn6c09",
+      "periode_affichee": "1907-1908"
+    },
+    "livron-1909-1910": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "4 E 5369",
+      "lien": "https://archives.ladrome.fr/ark:/24626/71cfw3z0bv42",
+      "periode_affichee": "1909-1910"
+    },
+    "livron-tables-1903-1912": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/cl0hzs96pk2v",
+      "periode_affichee": "1903-1912"
+    },
+    "livron-tables-1913-1922": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/3zsfdc7pkw9r",
+      "periode_affichee": "1913-1922"
+    },
+    "livron-tables-1923-1932": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Livron-sur-Drôme",
+      "cote": "table décennale",
+      "lien": "https://archives.ladrome.fr/ark:/24626/kgj9z7p210b6",
+      "periode_affichee": "1923-1932"
     }
   }
 }
