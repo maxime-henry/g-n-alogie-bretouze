@@ -23,14 +23,13 @@
   "louis-imbert": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Limis, vivant en 1902. Il ne sait pas signer. Ses parents viennent d'un mariage de 1873, où l'épouse s'appelle Rose Virginie Bertrand, et non Eugénie. C'est probablement la même femme : cela reste à confirmer.",
+    "texte": "Cultivateur à Limis, vivant en 1902. Il ne sait pas signer. Il épouse Eugénie en 1873, dans la commune où elle est née.",
     "aChercher": "Sa naissance : le 4 décembre 1843, d'après ce mariage, mais les registres de Chanéac ne l'ont pas."
   },
   "eugenie-bertrand-d1899": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Ménagère, née à Saint-Julien-Boutières. Elle meurt à Limis à 45 ans. Le mariage de sa fille dit 1899, son acte de décès dit 1889. Elle est probablement la Rose Virginie Bertrand mariée à Louis Imbert en 1873 : cela reste à confirmer.",
-    "aChercher": "Une preuve qu'Eugénie et Rose Virginie sont la même femme."
+    "texte": "Ménagère, née à Chambonnet haut. Elle s'appelle Rose Virginie à sa naissance et à son mariage, puis Eugénie dans tous les autres actes. Elle meurt à Limis en 1889, à 47 ans ; l'acte dit 45. Le mariage de sa fille donne 1899 par erreur."
   },
   "joseph-courbier": {
     "preuve": "acte",

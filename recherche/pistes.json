@@ -564,7 +564,7 @@
       "question": "Qui sont les parents de Louis Imbert et d'Eugénie Bertrand, de Chanéac ?",
       "priorite": "moyenne",
       "statut": "ouverte",
-      "reponse_actuelle": "Eugénie Bertrand est la fille de Jacques Bertrand et de Victoire Plagnas, de Saint-Julien-Boutières (prouvé). Louis Imbert est probablement le fils de Jean Antoine Imbert et de Marguerite Dupin, de Chanéac : cela suppose qu'Eugénie est la Rose Virginie du mariage de 1873.",
+      "reponse_actuelle": "Eugénie Bertrand, dite aussi Rose Virginie, est la fille de Jacques Bertrand et de Victoire Plagnas, de Saint-Julien-Boutières. Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin, de Chanéac (confirmé par le responsable le 30 décembre 2026). Reste à remonter plus haut.",
       "candidats": [],
       "indices_pour": [
         "Le mariage de 1873 et le décès de 1889 donnent à l'épouse de Louis Imbert les mêmes parents et la même commune.",
@@ -590,13 +590,6 @@
         "naissance-1842-rose-virginie-bertrand"
       ],
       "prochaines_etapes": [
-        {
-          "texte": "Saint-Julien-Boutières, naissances 1833-1842 : Jacques Bertrand et Victoire Planiat ont-ils une autre fille, prénommée Eugénie ?",
-          "lien": "https://archives.ardeche.fr/ark:/39673/vta697e8891b64da7f9/daogrp/0/1"
-        },
-        {
-          "texte": "Saint-Julien-Boutières, table des décès 1873-1882 : Rose Virginie Bertrand y meurt-elle avant septembre 1875 ?"
-        },
         {
           "texte": "Lachapelle-sous-Chanéac, naissances 1843 : Louis Imbert, 4 décembre.",
           "lien": "https://archives.ardeche.fr/ark:/39673/vta548213b05ddb045a/daogrp/0/1"

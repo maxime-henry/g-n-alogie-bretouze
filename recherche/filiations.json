@@ -677,10 +677,10 @@
       "enfant": "imbert-louis",
       "pere": "imbert-jean-antoine",
       "mere": "dupin-marguerite",
-      "niveau": "probable",
+      "niveau": "prouvé",
       "actes": ["mariage-1873-imbert-bertrand"],
       "documents_de_la_page": ["mariage-1873-imbert-bertrand"],
-      "confirme": false
+      "confirme": true
     }
   ],
   "rapprochements": [
@@ -940,7 +940,7 @@
       "question": "Eugénie Bertrand (1875, 1889) est-elle Rose Virginie, mariée à Louis Imbert en 1873 ?",
       "personne_a": "bertrand-eugenie-d1899",
       "personne_b": "imbert-louis",
-      "niveau": "probable",
+      "niveau": "prouvé",
       "pour": [
         "Même mari : Louis Imbert, cultivateur à Chanéac.",
         "Mêmes parents : Jacques Bertrand et Victoire, « planiat » en 1873, « Plagnas » en 1889.",
@@ -968,8 +968,9 @@
         "deces-1889-eugenie-bertrand",
         "naissance-1842-rose-virginie-bertrand"
       ],
-      "confirme": false,
-      "consequence": "Si oui, Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin. Les parents d'Eugénie, eux, sont prouvés par son décès. En attente de la confirmation du responsable. Le responsable a demandé une preuve de plus le 30 décembre 2026 : deux recherches faites, toutes deux favorables."
+      "confirme": true,
+      "consequence": "Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin : lien confirmé par le responsable le 30 décembre 2026.",
+      "confirmation": { "date": "2026-12-30" }
     }
   ]
 }

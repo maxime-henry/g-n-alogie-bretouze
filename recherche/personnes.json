@@ -112,10 +112,10 @@
       "prenom": "Eugénie",
       "nom": "Bertrand",
       "sexe": "F",
-      "naissance": "entre 1842 et 1849, Saint-Julien-Boutières (31 mai 1842 si elle est Rose Virginie)",
+      "naissance": "31 mai 1842, Chambonnet haut, Saint-Julien-Boutières",
       "deces": "28 octobre 1889, Chanéac, à Limis (le mariage de 1902 dit 1899)",
       "lieux": ["Saint-Julien-Boutières", "Chanéac, à Limis"],
-      "variantes": ["Rose Virginie (1873), probablement"],
+      "variantes": ["Rose Virginie (1842, 1873)"],
       "note": "Ménagère. L'identifiant garde l'ancienne date, 1899.",
       "actes": [
         "naissance-1842-rose-virginie-bertrand",

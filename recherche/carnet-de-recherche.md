@@ -192,13 +192,13 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Eugénie Bertrand | entre 1842 et 1849, Saint-Julien-Boutières (31 mai 1842 si elle est Rose Virginie) | 28 octobre 1889, Chanéac, à Limis (le mariage de 1902 dit 1899) | prouvé | [1889](https://archives.ardeche.fr/ark:/39673/vtac2e86cb85fa963bd/daogrp/0/11) |
+| Eugénie Bertrand | 31 mai 1842, Chambonnet haut, Saint-Julien-Boutières | 28 octobre 1889, Chanéac, à Limis (le mariage de 1902 dit 1899) | prouvé | [1889](https://archives.ardeche.fr/ark:/39673/vtac2e86cb85fa963bd/daogrp/0/11) |
 
 ### Jean Antoine Imbert et Marguerite Dupin
 
 | Enfant | Naissance | Décès | Lien | Actes |
 |---|---|---|---|---|
-| Louis Imbert | 4 décembre 1843, Chanéac (mariage de 1873), ou vers 1841 (34 ans en 1875) |  | probable | [1873](https://archives.ardeche.fr/ark:/39673/vta54f1efdbec5a7bd5/daogrp/0/4) |
+| Louis Imbert | 4 décembre 1843, Chanéac (mariage de 1873), ou vers 1841 (34 ans en 1875) |  | prouvé | [1873](https://archives.ardeche.fr/ark:/39673/vta54f1efdbec5a7bd5/daogrp/0/4) |
 
 ### Joseph Courbier et Marie Moulin
 
@@ -331,21 +331,6 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Contre : Leur mariage, entre 1702 et 1706, n'est pas trouvé.
 - Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable.
 
-**Eugénie Bertrand (1875, 1889) est-elle Rose Virginie, mariée à Louis Imbert en 1873 ?** (probable)
-
-- Pour : Même mari : Louis Imbert, cultivateur à Chanéac.
-- Pour : Mêmes parents : Jacques Bertrand et Victoire, « planiat » en 1873, « Plagnas » en 1889.
-- Pour : Même commune de naissance, Saint-Julien-Boutières.
-- Pour : Aucune Eugénie Bertrand dans les naissances de Saint-Julien-Boutières de 1843 à 1852.
-- Pour : Aucun autre mariage Imbert et Bertrand à Chanéac ni à Saint-Julien-Boutières de 1863 à 1882.
-- Pour : Rose Virginie naît bien le 31 mai 1842, de Jacques Bertrand et de Victoire Planiat.
-- Pour : Aucune Bertrand, et aucune Rose Virginie Imbert, dans la table des décès de Chanéac de 1873 à 1879 : rien n'indique une première femme morte.
-- Contre : Les prénoms sont tout à fait différents.
-- Contre : L'âge ne colle pas : née en 1842, elle aurait 33 ans en 1875 et non 26, 47 ans en 1889 et non 45.
-- Contre : Louis a pu se marier deux fois, avec deux sœurs, dans une commune pas encore cherchée.
-- Contre : Aucun acte ne porte les deux prénoms ensemble. Rose Virginie a pu mourir ailleurs qu'à Chanéac.
-- Si oui, Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin. Les parents d'Eugénie, eux, sont prouvés par son décès. En attente de la confirmation du responsable. Le responsable a demandé une preuve de plus le 30 décembre 2026 : deux recherches faites, toutes deux favorables.
-
 **Marie Louise Bastier, baptisée en 1768, est-elle Louise, épouse de Pierre ?** (piste)
 
 - Pour : Mêmes parents.
@@ -390,6 +375,21 @@ Un acte prouve qu'un enfant a tels parents. Il ne prouve pas que cet enfant est 
 - Pour : Sa fille Marguerite, au mariage de 1789, le dit mort.
 - Contre : L'acte de 1787 ne nomme pas sa femme.
 - Le père de Louise est mort le 28 avril 1787.
+
+**Eugénie Bertrand (1875, 1889) est-elle Rose Virginie, mariée à Louis Imbert en 1873 ?** (prouvé, confirmé le 30 décembre 2026)
+
+- Pour : Même mari : Louis Imbert, cultivateur à Chanéac.
+- Pour : Mêmes parents : Jacques Bertrand et Victoire, « planiat » en 1873, « Plagnas » en 1889.
+- Pour : Même commune de naissance, Saint-Julien-Boutières.
+- Pour : Aucune Eugénie Bertrand dans les naissances de Saint-Julien-Boutières de 1843 à 1852.
+- Pour : Aucun autre mariage Imbert et Bertrand à Chanéac ni à Saint-Julien-Boutières de 1863 à 1882.
+- Pour : Rose Virginie naît bien le 31 mai 1842, de Jacques Bertrand et de Victoire Planiat.
+- Pour : Aucune Bertrand, et aucune Rose Virginie Imbert, dans la table des décès de Chanéac de 1873 à 1879 : rien n'indique une première femme morte.
+- Contre : Les prénoms sont tout à fait différents.
+- Contre : L'âge ne colle pas : née en 1842, elle aurait 33 ans en 1875 et non 26, 47 ans en 1889 et non 45.
+- Contre : Louis a pu se marier deux fois, avec deux sœurs, dans une commune pas encore cherchée.
+- Contre : Aucun acte ne porte les deux prénoms ensemble. Rose Virginie a pu mourir ailleurs qu'à Chanéac.
+- Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin : lien confirmé par le responsable le 30 décembre 2026.
 
 ## Les pistes et la suite
 
@@ -639,7 +639,7 @@ Marie Émilie Courbier est remontée jusqu'à Pierre Courbier et Marie Robin. Au
 
 Ouverte. Priorité moyenne.
 
-Eugénie Bertrand est la fille de Jacques Bertrand et de Victoire Plagnas, de Saint-Julien-Boutières (prouvé). Louis Imbert est probablement le fils de Jean Antoine Imbert et de Marguerite Dupin, de Chanéac : cela suppose qu'Eugénie est la Rose Virginie du mariage de 1873.
+Eugénie Bertrand, dite aussi Rose Virginie, est la fille de Jacques Bertrand et de Victoire Plagnas, de Saint-Julien-Boutières. Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin, de Chanéac (confirmé par le responsable le 30 décembre 2026). Reste à remonter plus haut.
 
 - Pour : Le mariage de 1873 et le décès de 1889 donnent à l'épouse de Louis Imbert les mêmes parents et la même commune.
 - Pour : Rosalie Imbert, 60 ans, femme de Pierre Chanal, fille de feu Jean Antoine Imbert et de feue Marguerite Dupin, meurt à Limis le 16 novembre 1899 (Chanéac, décès 1899, n° 30, vue 16) : sans doute une sœur de Louis.
@@ -649,8 +649,6 @@ Eugénie Bertrand est la fille de Jacques Bertrand et de Victoire Plagnas, de Sa
 
 À faire :
 
-- Saint-Julien-Boutières, naissances 1833-1842 : Jacques Bertrand et Victoire Planiat ont-ils une autre fille, prénommée Eugénie ? [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta697e8891b64da7f9/daogrp/0/1)
-- Saint-Julien-Boutières, table des décès 1873-1882 : Rose Virginie Bertrand y meurt-elle avant septembre 1875 ?
 - Lachapelle-sous-Chanéac, naissances 1843 : Louis Imbert, 4 décembre. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta548213b05ddb045a/daogrp/0/1)
 - Chanéac, table des mariages 1823-1832 : Jean Antoine Imbert et Marguerite Dupin. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vtaac87a4d2391c71df/daogrp/0/1)
 - Saint-Julien-Boutières, table des mariages 1833-1842 : Jacques Bertrand et Victoire Plagnas. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta5eb2ac88ae53f427/daogrp/0/1)
@@ -1797,7 +1795,7 @@ Louis Imbert, cultivateur à Chanéac, épouse Rose Virginie Bertrand, de Saint-
 
 Pourquoi il compte : Il nomme les parents de Louis Imbert. L'épouse a les mêmes parents et la même commune qu'Eugénie Bertrand.
 
-Doutes : L'épouse s'appelle ici Rose Virginie. Tous les autres actes disent Eugénie. Probablement la même personne, ou deux sœurs : à confirmer. Nom de la mère de l'épouse : « planiat » ici, « Plagnas » en 1889. La naissance de Louis, le 4 décembre 1843, n'est pas dans les registres de Chanéac de 1833 à 1852.
+Doutes : L'épouse s'appelle ici Rose Virginie. Tous les autres actes disent Eugénie. Même femme : confirmé par le responsable le 30 décembre 2026. Nom de la mère de l'épouse : « planiat » ici, « Plagnas » en 1889. La naissance de Louis, le 4 décembre 1843, n'est pas dans les registres de Chanéac de 1833 à 1852.
 
 Source : Archives départementales de l'Ardèche, Saint-Julien-Boutières, NC 17095, vue 4, page de droite, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/vta54f1efdbec5a7bd5/daogrp/0/4) et avancer jusqu'à la vue 4.
 
