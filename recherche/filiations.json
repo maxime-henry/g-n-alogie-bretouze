@@ -1385,6 +1385,16 @@
       "actes": ["naissance-1855-jeanne-marie", "mariage-1873-rousset-bretouze"],
       "documents_de_la_page": ["naissance-1855-jeanne-marie", "mariage-1873-rousset-bretouze"],
       "confirme": false
+    },
+    {
+      "id": "jean-pierre-de-boulliane",
+      "enfant": "boulliane-jean-pierre",
+      "pere": "bouilliane-pierre",
+      "mere": "marquet-marie",
+      "niveau": "probable",
+      "actes": ["bapteme-1723-jean-pierre-bouilliane"],
+      "documents_de_la_page": ["bapteme-1723-jean-pierre-bouilliane"],
+      "confirme": true
     }
   ],
   "rapprochements": [

@@ -944,5 +944,16 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Propriétaire cultivateur à Livron, il a 33 ans quand il [[document:mariage-1873-rousset-bretouze|épouse Jeanne Marie Bretouze]], qui en a 17. Son père s'appelle Victor. Il cultive encore ses terres [[document:recensement-1906-marie|en 1906]]."
+  },
+  "pierre-de-bouilliane": {
+    "preuve": "lien-a-prouver",
+    "vivant": false,
+    "texte": "« Noble » Pierre de Bouilliane épouse Marie Marquet à [[lieu:la-baume-cornillane|La Baume-Cornillane]] en [[document:mariage-1713-bouilliane-marquet|1713]]. Leur fils Jean Pierre est baptisé en [[document:bapteme-1723-jean-pierre-bouilliane|1723]]. Il est probablement le père de [[personne:marie-bouillanne-1760|Marie]], mais aucun acte ne le prouve.",
+    "aChercher": "Un acte qui relie son fils au Jean Pierre marié à Anne Reynier."
+  },
+  "marie-marquet": {
+    "preuve": "lien-a-prouver",
+    "vivant": false,
+    "texte": "Femme de [[personne:pierre-de-bouilliane|Pierre de Bouilliane]]. Elle meurt en octobre 1752 et est [[document:deces-1752-marie-marquet|enterrée « en terre profane »]], comme les protestants qui refusaient les sacrements."
   }
 }

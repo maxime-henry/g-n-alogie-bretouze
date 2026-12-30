@@ -5786,5 +5786,65 @@
       "rang": 1,
       "lien": "https://archives.ladrome.fr/ark:/24626/cbs9n8w27l43/dba0b06e-bbd8-4014-a1b3-c5c0b975f128"
     }
+  },
+  {
+    "id": "mariage-1713-bouilliane-marquet",
+    "genre": "acte",
+    "annee": 1713,
+    "date": "23 février 1713",
+    "titre": "Mariage de Noble Pierre de Bouilliane et de Marie Marquet",
+    "personnes": ["pierre-de-bouilliane", "marie-marquet"],
+    "lieu": "la-baume-cornillane",
+    "texte": "Lan 1713 et le 23e feb. Noble pierre de Bouilliane habitant au Mandement de Labaume fils legitime de Noble [ysüe] de bouilliene et de feue Eue [allouoy] D'une part Et honneste Marie Marquet fille legitime de Sr pierre et de Marguerite chessiere dud. lieu ont receu la Benediction Nuptiale apres avoir Eté publiés trois fois aux Messes parroissiales dud. Labaume sans Empechement Canonique le tout En presence de Sr pierre penel Me de la Jeunesse dud. lieu et de Jean Berengier qui ont signés avec Moy non les parties Illiterés.\nSigné : Berengier, Jaquet curé.",
+    "aujourdhui": "Pierre, dit noble, fils de Noble [ysüe] de Bouilliane, épouse Marie Marquet à l'église de La Baume.",
+    "note": "Le curé donne le titre de « Noble » au père et au fils.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 60, page de droite",
+      "depot": "Archives départementales de la Drôme",
+      "vue": 60,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa"
+    }
+  },
+  {
+    "id": "bapteme-1723-jean-pierre-bouilliane",
+    "genre": "acte",
+    "annee": 1723,
+    "date": "1723",
+    "titre": "Baptême de Jean Pierre Bouilliane",
+    "personnes": ["pierre-de-bouilliane", "marie-marquet", "jean-pierre-de-boulliane"],
+    "lieu": "la-baume-cornillane",
+    "texte": "Lan susd. et le 12e [f…] a été baptisé Jean pierre Bouilliane né le 8e dud. fils legitime de pierre et de Marie Marquet le parrin Jean [saign] [&] Josephe Michelet la presenté et la Marraine Louise chenebier et La Marie Eynard tout Illiteres.",
+    "aujourdhui": "Jean Pierre, fils de Pierre et de Marie Marquet, est baptisé à La Baume.",
+    "note": "Probablement le père de Marie Bouillanne, non prouvé. Le mois de l'acte est de lecture incertaine.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1717-1746, vue 35, page de droite",
+      "depot": "Archives départementales de la Drôme",
+      "vue": 35,
+      "page": "droite",
+      "lien": "https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/bd63eb52-1f9e-40e7-807d-b7f4627b954e"
+    }
+  },
+  {
+    "id": "deces-1752-marie-marquet",
+    "genre": "acte",
+    "annee": 1752,
+    "date": "1 octobre 1752",
+    "titre": "Décès de Marie Marquet",
+    "personnes": ["marie-marquet", "pierre-de-bouilliane"],
+    "lieu": "la-baume-cornillane",
+    "texte": "Sr pierre de boulliane Mest venu declarer que [S…] Marie Marquet agee d'Environ sexstante annees est decedée le premier octobre annee 1752 et Etee Enterrée en terre profane.\nSigné : Jaquet curé.",
+    "aujourdhui": "Pierre vient déclarer au curé que Marie Marquet, environ 60 ans, est morte et enterrée hors du cimetière.",
+    "note": "L'enterrement « en terre profane » montre qu'elle est morte sans les sacrements catholiques.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1717-1746, vue 30, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "vue": 30,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/9db28cd9-bcd5-4404-8c6f-86a7b0fb4608"
+    }
   }
 ]
