@@ -134,7 +134,7 @@ Sans `texte`, la fiche raconte la vie en quelques phrases, d'après les dates de
 
 Pour les archives, noter toujours `fichier` et `vue` en plus du `lien` : les adresses changent.
 
-Une vue du ciel a `images` (`hier`, `aujourdhui`, `largeur`, `hauteur`, et si l'on veut `plan`, la carte d'état-major du même endroit), `epoques` et `legende`. `python3 outils/ciel.py` la fabrique pour chaque lieu de `lieux.json` qui n'en a pas ; `python3 outils/ciel.py livron` la refait. Une carte a `fond`, un fond de `cartes.json`.
+Une photo sous licence Creative Commons a aussi `source.licence` (`nom`, `lien`), et sa légende cite l'auteur. Une vue du ciel a `images` (`hier`, `aujourdhui`, `largeur`, `hauteur`, et si l'on veut `plan`, la carte d'état-major du même endroit), `epoques` et `legende`. `python3 outils/ciel.py` la fabrique pour chaque lieu de `lieux.json` qui n'en a pas ; `python3 outils/ciel.py livron` la refait. Une carte a `fond`, un fond de `cartes.json`.
 
 ## Les autres fichiers
 

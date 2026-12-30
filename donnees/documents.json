@@ -3228,15 +3228,15 @@
   {
     "id": "carte-montoison-portail",
     "genre": "carte-postale",
-    "annee": 1910,
-    "date": "début du XXe siècle",
+    "annee": 1900,
+    "date": "vers 1900",
     "titre": "Montoison, le portail du vieux village",
     "personnes": [],
     "lieu": "montoison",
     "image": { "fichier": "cartes-postales/carte-montoison-portail.webp", "largeur": 1017, "hauteur": 1600 },
-    "note": "La carte n'est pas datée. Personne n'y est identifié.",
+    "note": "Personne n'y est identifié.",
     "source": {
-      "texte": "Carte postale « La Drôme illustrée » n° 8, Lang fils aîné, photographe-éditeur, Montélimar et Crest, édition Chatel. Médiathèques Valence Romans agglomération, via Wikimedia Commons",
+      "texte": "Carte postale « La Drôme illustrée » n° 8, Lang fils aîné, photographe-éditeur, Montélimar et Crest, édition Chatel. Médiathèques Valence Romans agglomération, via Wikimedia Commons, aucune restriction de droits connue",
       "lien": "https://commons.wikimedia.org/wiki/File:Montoison_-_Vieux_portail_d'entr%C3%A9e_du_vieux_village_(34528892626).jpg"
     }
   },
@@ -3332,5 +3332,21 @@
     "epoques": ["1950-1965", "Aujourd'hui"],
     "legende": "La même place sur la carte d'état-major (1820-1866), en 1950-1965 et aujourd'hui. L'image couvre 1,5 km de large.",
     "source": { "texte": "IGN, Géoplateforme", "lien": "https://remonterletemps.ign.fr/" }
+  },
+  {
+    "id": "vue-la-voulte-pont",
+    "genre": "vue",
+    "annee": 2010,
+    "date": "2010 au plus tard",
+    "titre": "La Voulte, le pont suspendu sur le Rhône",
+    "personnes": [],
+    "lieu": "la-voulte",
+    "image": { "fichier": "cartes-postales/vue-la-voulte-pont.webp", "largeur": 1600, "hauteur": 1200 },
+    "note": "Une photo récente : ce pont n'existait pas quand Mathieu et Marianne ont passé le fleuve, avant 1789.",
+    "source": {
+      "texte": "Photo de MOSSOT, via Wikimedia Commons, taille réduite",
+      "lien": "https://commons.wikimedia.org/wiki/File:La_Voulte-sur-Rh%C3%B4ne_-_Pont_suspendu.JPG",
+      "licence": { "nom": "CC BY-SA 3.0", "lien": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr" }
+    }
   }
 ]
