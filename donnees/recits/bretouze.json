@@ -306,8 +306,25 @@
     {
       "id": "lena",
       "titre": "Léna, Lina ou Helena",
-      "date": "8 novembre 1907",
+      "date": "1880-1907",
       "blocs": [
+        {
+          "type": "texte",
+          "texte": "Léna naît à [[lieu:pommier|Pommier]], comme son frère Émile et sa sœur Zélie."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Léna Marguerite Bretouze, à Pommier",
+          "date": "1er avril 1880",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent quatre-vingt et le deux Avril à dix heures du matin ; Devant nous, Léopold Combier, Maire, officier de l'Etat-civil de la commune de la commune de Livron, canton de Loriol (Drôme) A comparu sieur Bretouze Joseph, propriétaire-cultivateur âgé de trente-trois ans, domicilié à Livron lequel nous a présenté un enfant du sexe féminin, né hier à trois heures du soir, de lui déclarant et de Emilie Courbier son épouse, ménagère âgée de trente ans, en leur maison d'habitation, située sur la commune de Livron, au quartier de Pommier, auquel enfant il a dit vouloir donner les prénoms de Léna Marguerite ; Lesdites présentation et déclaration faites en présence des sieurs Mazade Auguste, Rentier, âgé de cinquante-cinq ans, et Lamotte Ferdinand négociant âgé de quarante-huit ans, tous les deux domiciliés à Livron, témoins qui ont signé le présent acte avec le comparant et nous après en avoir donné lecture.",
+            "Signé : Lamotte, Bretouze, [A.] Mazade [et la signature du maire]",
+            "En marge : 19. Bretouze Léna Marguerite, fille de Joseph et de Emilie Courbier, 1er avril. Mariée à Livron le 8 9bre 1907 avec Dufour auguste. Valence, le 15 9bre 1907. Décédée à Grenoble (Isère) le 27 Novembre 1950. Valence 24.10.51"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 196, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/64a5800f-3635-47a0-b6ae-b893b965e501"
+        },
         {
           "type": "texte",
           "texte": "[[personne:emile-joseph-bretouze-1878|Émile]] a une sœur, [[personne:lena-marguerite-bretouze-1880|Léna Marguerite]]. La table des naissances écrit Lina, le maire Léna, et elle signe Helena. Son père est à la mairie : [[personne:louis-joseph-bretouze-1846|Louis Joseph]] vit donc encore en 1907."
@@ -484,6 +501,111 @@
           ],
           "source": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R3, vue 464, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q/2cdb41c8-b702-426a-a6f5-54b1e1298725"
+        }
+      ]
+    },
+    {
+      "id": "maisons",
+      "titre": "De Giton à Grane, six naissances",
+      "date": "1838-1852",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Où [[personne:jean-pierre-bretouze-1808|Jean Pierre]] et [[personne:jeanne-favet-1812|Jeanne]] ont-ils vécu ? Les actes de naissance de leurs enfants donnent la maison, année après année. Les quatre premiers naissent à [[lieu:giton|Giton]], comme si rien ne bougeait."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Jeanne Marie Louise Bretouze, à Giton",
+          "date": "11 août 1838",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent trente huit et le onze du mois d'août à quatre heures du soir, pardevant nous Joseph numa Bernard, Maire officier de l'état Civil de la commune de Livron, canton de Loriol, Département de la Drôme, est comparu en la Mairie, le sieur pierre Bretouze, âgé de trente un ans, cultivateur domicilié en cette commune lequel nous a présenté un enfant du sexe féminin qu'il nous a déclaré être né ajourd'hui à neuf heures du matin de lui déclarant en sa maison, au quartier de giton et de son épouse jeanne favet, âgée de vingt sept ans et auquel il donne les prénoms de jeanne Marie Louise : lesdites présentation et déclaration faites en présence des sieurs Simon Morel, âgé de quarante trois ans, secrétaire de la mairie et françois Rigaud, âgé de quarante un ans, propriétaire domiciliés en cette commune, et après qu'il a été fait lecture au déclarant et aux témoins du présent acte de naissance, l'ont signé avec nous les sieurs Morel et Rigaud, non le sieur Bretouze pour ne le savoir.",
+            "Signé : Morel, Rigaud, Bernard",
+            "En marge : 48. Bretouze jeanne marie Louise"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 316, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/05423d56-a29c-4ba7-bef8-cd2f45a01c83"
+        },
+        {
+          "type": "texte",
+          "texte": "Pour les deux suivants, la sage-femme fait elle-même le chemin de la mairie."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Jean Pierre Auguste Bretouze, à Giton",
+          "date": "7 décembre 1841",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent quarante un et le huit du mois de décembre à deux heures après midi dans la maison Commune pardevant nous Jean Antoine Agrel ainé Maire officier de l'état Civil de la Commune de Livron Canton de Loriol département de la Drôme est Comparu la Dame Julie Carra femme Chataigneray accoucheuse agée de cinquante ans domiciliés à Livron laquelle nous a présenté un enfant du sexe Masculin né hier à onze heures du soir de Jean Pierre Bretouze agé de trente deux ans et de Jeanne Favet son épouse agée de vingt six ans demeurants ensemble au domaine de Giton Commune de Livron, et auquel elle a déclaré vouloir donner les prenoms de Jean Pierre Auguste les dites présentation et déclaration faites en présence des Sieurs Joseph Girard tailleur d'habits agé de vingt cinq ans et Jean François Delappassa serrurier agé de trente un ans tous domicilié à Livron lesquels ont signé avec nous le présent acte après lecture faite, [renvoi : ainsi que la déclarante] appròuvons le renvoi.",
+            "Signé : delapassat, Girard, Chataignerey, Agrel",
+            "En marge : 107. Bretouze Jean Pierre Auguste"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R14, vue 540, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/fb4c5fa4-5163-4739-b76e-3209cfb077fe"
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Jeanne Victoire Bretouze, à Giton",
+          "date": "10 février 1843",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent quarante trois et le dix du mois de Fevrier à quatre heures du soir, dans la maison commune, pardevant nous Jean Antoine Agrel ainé, Maire officier de l'état Civil de la Commune de Livron Canton de Loriol département de la Drôme est Comparu la Dame Julie Carra épouse Chataigneray Accoucheuse demeurant à Livron, agée de Cinquante ans, laquelle nous a déclaré que Jeanne Favet agée de trente deux ans épouse du sieur Jean Bretouse âgé de trente quatre ans demeurent ensemble au domaine de Gitton Commune de Livron s'est accouchée aujourd'hui à neuf heures du matin d'un enfant du sexe féminin qu'elle nous présente, et auquel elle a déclaré vouloir donner les Prenoms de Jeanne Victorine les dites présentation et déclaration faites en présence des sieurs Antoine Tallon agé de vingt sept ans et François Souchier agé de quarante trois ans Cultivateurs demeurants tous les deux audit Livron, et a la déclarante signé avec nous le présent acte de naissance après qu'il en a été donné lecture, non lesdits Tallon et Souchier qui se sont déclarés illiterés.",
+            "Signé : Chataignerey, Agrel ainé maire",
+            "En marge : 15. Bretouze Jeanne Victorine fille de Jean et de Jeanne Favet"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R15, vue 9, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/3cfe3c52-7938-4fbd-a392-f456e3999ed2"
+        },
+        {
+          "type": "texte",
+          "texte": "En 1846, à la naissance de [[personne:louis-joseph-bretouze-1846|Louis Joseph]], le maire précise enfin à qui est la ferme : monsieur Philippe [Dupin]. Jean Pierre y est granger, il cultive la terre d'un autre."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Louis Joseph Bretouze, à Giton",
+          "date": "7 décembre 1846",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent quarante six et le sept du mois de decembre à quatre heures après midi, pardevant nous Jean antoine Agrel ainé maire officier de l'état civil de la Commune de Livron canton de Loriol département de la drôme, est comparu à la mairie le sieur Jean pierre Bretouze âgé de trente six ans granger au domaine de Monsieur philippe [Dupin] à Getton commune de Livron, lequel nous a présenté un enfant du sexe masculin, né aujourd'hui à dix heures du matin de lui déclarant et de jeanne favet agée de vingt six ans, son épouse manouvrière domiciliée avec lui, et auquel il a déclaré vouloir donner les prénoms de Louis Josephe ; lesdites présentation et déclaration faites en présence du sieur Josephe Girard âgé de vingt neuf ans concierge de l'hôtel de ville et de françois Delappassat fils âgé de trente sept ans serrurier demeurans tous les deux audit Livron, lesquels ont signé avec nous le présent acte de naissance après qu'il en a été donné lecture, non le père qui s'est déclaré illétré.",
+            "Signé : Girard, delapassat, Agrel ainé maire",
+            "En marge : 111. Brétouze Louis Josephe"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 5 Mi 66/R15, vue 227, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/c518b11b-ef9a-43a0-afb3-76711c7ca19f"
+        },
+        {
+          "type": "texte",
+          "texte": "Puis la famille s'en va. En mars 1850 elle est à [[lieu:grane|Grane]], au quartier de Viron, qui n'est plus sur les cartes."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Nésida Bretouze, au quartier de Viron, à Grane",
+          "date": "6 mars 1850",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit Cent Cinquante et le sept du mois de mars, a quatre heures du soir par devant nous jacques paulin, amoric Maire officier de l'état Civil de la Commune de grane Canton de Crest Sud departement de la drôme est Comparu en la mairie le Sieur Bretouze jean pierre âgé de trente huit ans Cultivateur domicilié en Cette Commune lequel nous à présenté un enfant du Sexe feminin qu'il a déclaré être né le jour d'hier a deux heures du Soir de lui déclarant en Sa maison d'habitation quartier de viron et de Son epouse jeanne favel menagere âgée de trente huit ans habitant ensemble et auquel il donne le prénom de Nezidat les dites presentations et declarations faites en presence de jean Baptiste Louis amoric age de trente trois ans Secretaire de Cette mairie et de prunier jacques age de vingt Sept ans Cafetier l'un et l'autre domiciliés en Cette Commune et apres avoir fait lecture au déclarant et aux temoins du present acte de Naissance Nous l'avons Signé avec les temoins non le déclarant qui à declaré ne le Savoir de Ce interpellé.",
+            "Signé : P. amoric, prunier, Amoric",
+            "En marge : N° 5. Bretouze nezidat"
+          ],
+          "source": "Archives départementales de la Drôme, Grane, 5 Mi 221/R15, vue 297, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/05bfqzvnt68x/70929a24-e7c4-499d-8b27-9fe6f799178f"
+        },
+        {
+          "type": "texte",
+          "texte": "Deux ans plus tard, elle a déjà changé de maison. [[lieu:trinquet|Trinquet]] existe toujours."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Casimir Bretouze, à Trinquet, commune de Grane",
+          "date": "19 août 1852",
+          "nature": "epoque",
+          "textes": [
+            "L'An mil huit cent cinquante Deux le vingt du mois D'Aoùt à neuf heures Du matin, par Devant Nous jean Baptiste Aribat, Maire officier De l'Etat-civil De la commune De Grâne, canton De Crest sud Département De la Drôme, Est comparu en la Mairie le sieur Bretouze jean pierre agé De quarante quatre ans cultivateur, Domicilié en cette commune, Lequel nous a présenté un enfant Du sexe masculin, qu'il a Déclaré être né le jour D'hier à cinq heures Du matin, De lui Déclarant en sa maison D'habitation située au quartier De Trinquet et De son Epouse Favet jeanne agée De trente neuf ans, et auquel il Donne le prénom De Casimir ; Lesdites présentation et Déclaration faites en présence Du sieur Guiraud Auguste agé De Vingt neuf ans garde champêtre et Du sieur Salier Louis agé De quarante Deux ans moulinier en soie, l'un et l'autre Domiciliés en cette commune ; Et après qu'il a été fait lecture au Déclarant et aux témoins Du présent acte De naissance, l'ont signé avec Nous les témoins non le père pour ne le savoir De ce enquis.",
+            "Signé : Guiraud, Salier, Aribat",
+            "En marge : N° 32. Bretouze Casimir"
+          ],
+          "source": "Archives départementales de la Drôme, Grane, 5 Mi 221/R15, vue 389, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/05bfqzvnt68x/2a399066-2c19-4c0f-9aec-52dcd9eabb23"
         }
       ]
     },
@@ -1252,7 +1374,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "[[personne:louis-joseph-bretouze-1846|Louis Joseph]], le grand-père de Martial, n'était pas seul. [[personne:jean-pierre-bretouze-1808|Jean Pierre]] et [[personne:jeanne-favet-1812|Jeanne Favet]] ont au moins six enfants. Les deux derniers, Nésida et Casimir, naissent à Grane, en 1850 et 1852. En 1866, la famille est à [[lieu:pommier|Pommier]], au bord du Rhône, et le père est dit propriétaire. En dix ans, les six se marient."
+          "texte": "[[personne:louis-joseph-bretouze-1846|Louis Joseph]], le grand-père de Martial, n'était pas seul. [[personne:jean-pierre-bretouze-1808|Jean Pierre]] et [[personne:jeanne-favet-1812|Jeanne Favet]] ont au moins six enfants. Les deux derniers, Nésida et Casimir, naissent [[recit:bretouze/maisons|à Grane]], en 1850 et 1852. En 1866, la famille est à [[lieu:pommier|Pommier]], au bord du Rhône, et le père est dit propriétaire. En dix ans, les six se marient."
         },
         {
           "type": "texte",
@@ -1983,6 +2105,74 @@
       ]
     },
     {
+      "id": "adresses",
+      "titre": "Les maisons de la famille",
+      "date": "1779-1919",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Un siècle et demi d'adresses, d'après les actes. Presque toutes tiennent dans quelques kilomètres, au bord du Rhône."
+        },
+        {
+          "type": "liste",
+          "points": [
+            {
+              "titre": "1779, Saint-Michel",
+              "texte": "À [[lieu:saint-michel|La Voulte]], en Ardèche. [[document:mariage-1779-bretouze-desenfants|Mathieu y vit]] quand il se marie."
+            },
+            {
+              "titre": "1789 à 1846, Giton",
+              "texte": "[[lieu:giton|Sur la rive de Livron]]. Trois générations, de [[document:bapteme-1789-marianne-giton|Marianne]] à [[document:naissance-1846-louis-joseph|Louis Joseph]]. En 1816, un acte dit seulement « [[document:deces-1816-jumeaux|près le hameau des Robins]] »."
+            },
+            {
+              "titre": "1850, Viron",
+              "texte": "À Grane, [[document:naissance-1850-nesida|naissance de Nésida]]. Place inconnue."
+            },
+            {
+              "titre": "1852, Trinquet",
+              "texte": "À [[lieu:trinquet|Grane]], [[document:naissance-1852-casimir|naissance de Casimir]]."
+            },
+            {
+              "titre": "1866 à 1867, Pommier",
+              "texte": "[[lieu:pommier|Retour à Livron]], [[document:mariage-1866-dumont-bretouze|propriétaires cette fois]]."
+            },
+            {
+              "titre": "1869 et 1870, Théolier",
+              "texte": "[[lieu:theolier|Juste à côté de Pommier]]. Deux mariages y sont annoncés, [[document:mariage-1869-bretouze-metifiot|l'un en 1869]], [[document:mariage-1870-cliot-bretouze|l'autre en 1870]]."
+            },
+            {
+              "titre": "1875 à 1890, Pommier",
+              "texte": "Louis Joseph y a ses trois enfants connus, d'[[document:naissance-1878-emile|Émile]] à [[document:naissance-1890-zelie|Zélie]]. Son frère Jean Pierre Auguste y [[document:deces-1912-jean-pierre-auguste|meurt en 1912]]."
+            },
+            {
+              "titre": "1879, Basses Domazanes",
+              "texte": "[[lieu:domazane|Domazane]] aujourd'hui. [[document:deces-1879-jean-pierre|Jean Pierre y meurt]]."
+            },
+            {
+              "titre": "1904, Petits Robins",
+              "texte": "[[lieu:petits-robins|Émile et Flavie]] y ont [[document:naissance-1904-albert-joseph|leur premier enfant connu]]."
+            },
+            {
+              "titre": "1906, Dinetard",
+              "texte": "[[lieu:dinetard|Un autre quartier]], pour [[document:naissance-1906-alberta-germaine|la naissance d'Alberta]]."
+            },
+            {
+              "titre": "1907, Miraillet",
+              "texte": "[[lieu:miraillet|La maison Marsal]], où [[document:deces-1907-albert-joseph|Albert Joseph meurt]]."
+            },
+            {
+              "titre": "1912, Petits Robins",
+              "texte": "Retour au hameau, où [[document:naissance-1912-martial|Martial naît]]."
+            },
+            {
+              "titre": "1913 et 1919, Allex",
+              "texte": "Louis Joseph meurt [[document:deces-1913-louis-joseph|au village]], Marie Émilie [[document:deces-1919-marie-emilie-courbier|au quartier]] de [[lieu:barnaire|Barnaire]]."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "contradictions",
       "titre": "Quand les actes se contredisent",
       "date": "1703-1954",
@@ -2081,6 +2271,14 @@
             {
               "titre": "La naissance de Louis Imbert",
               "texte": "Son [[document:mariage-1873-imbert-bertrand|mariage]] dit le 4 décembre 1843 à Chanéac. La [[document:naissance-1875-flavie-imbert|naissance de Flavie]] lui donne 34 ans en 1875, donc vers 1841. Les registres de Chanéac n'ont ni l'un ni l'autre. Rien n'est retenu."
+            },
+            {
+              "titre": "La naissance de Casimir",
+              "texte": "Son [[document:mariage-1876-bretouze-durand|mariage]] dit le 20 août 1852. Son [[document:naissance-1852-casimir|acte de naissance]], dressé le 20, dit « le jour d'hier ». Retenu : le 19 août."
+            },
+            {
+              "titre": "Victoire ou Victorine",
+              "texte": "Elle est Victorine à sa [[document:naissance-1843-jeanne-victorine|naissance]], Victoire à son [[document:mariage-1867-parpaillon-bretouze|mariage]]. C'est la même personne : même jour, mêmes parents."
             }
           ]
         }

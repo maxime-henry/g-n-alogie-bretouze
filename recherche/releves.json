@@ -723,6 +723,36 @@
       "images": "38-47",
       "periode": "1917",
       "note": "naissances et mariages de 1917"
+    },
+    {
+      "registre": "livron-1833-1842",
+      "images": "303, 310, 315-317, 540",
+      "periode": "1838, 1841",
+      "note": "naissances, pour les lieux-dits"
+    },
+    {
+      "registre": "livron-1843-1852",
+      "images": "8-10, 198-200, 226-228",
+      "periode": "1843, 1846",
+      "note": "naissances, pour les lieux-dits"
+    },
+    {
+      "registre": "livron-1877-1888",
+      "images": "194, 196",
+      "periode": "1880",
+      "note": "naissances de février à avril"
+    },
+    {
+      "registre": "montoison-1844-1874",
+      "images": "188-193, 262-266",
+      "periode": "1851, 1854",
+      "note": "naissances, pour les lieux-dits"
+    },
+    {
+      "registre": "grane-1843-1852",
+      "images": "295-297, 388-390",
+      "periode": "1850, 1852",
+      "note": "naissances de Nésida et de Casimir"
     }
   ],
   "mentions": []

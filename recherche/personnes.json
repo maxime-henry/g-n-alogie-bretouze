@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-29",
+  "mis_a_jour": "2026-12-30",
   "mode_d_emploi": "LISEZMOI.md",
   "personnes": [
     {
@@ -70,16 +70,18 @@
       "prenom": "Louis Joseph",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "7 décembre 1846, Livron-sur-Drôme",
+      "naissance": "7 décembre 1846, Giton, Livron-sur-Drôme",
       "deces": "7 décembre 1913, Allex, au village",
       "lieux": ["Livron-sur-Drôme", "Allex"],
       "variantes": ["Joseph (1878, 1902)"],
       "note": "Cultivateur.",
       "actes": [
+        "naissance-1846-louis-joseph",
         "mariage-1876-bretouze-durand",
         "mariage-1876-bretouze-courbier",
         "naissance-1878-emile",
         "deces-1879-marie",
+        "naissance-1880-lena",
         "naissance-1890-zelie",
         "mariage-1902-bretouze-imbert",
         "mariage-1907-dufour-bretouze",
@@ -102,6 +104,7 @@
         "naissance-1850-marie-emilie-courbier",
         "mariage-1876-bretouze-courbier",
         "naissance-1878-emile",
+        "naissance-1880-lena",
         "naissance-1890-zelie",
         "mariage-1902-bretouze-imbert",
         "mariage-1907-dufour-bretouze",
@@ -191,7 +194,13 @@
       "actes": [
         "naissance-1808-jean-pierre",
         "mariage-1836-bretouze-favet",
+        "naissance-1838-jeanne-marie-louise",
+        "naissance-1841-jean-pierre-auguste",
+        "naissance-1843-jeanne-victorine",
         "mariage-1843-bretouze-baux",
+        "naissance-1846-louis-joseph",
+        "naissance-1850-nesida",
+        "naissance-1852-casimir",
         "mariage-1866-dumont-bretouze",
         "mariage-1867-parpaillon-bretouze",
         "mariage-1869-bretouze-metifiot",
@@ -217,6 +226,12 @@
       "actes": [
         "naissance-1812-jeanne-favet",
         "mariage-1836-bretouze-favet",
+        "naissance-1838-jeanne-marie-louise",
+        "naissance-1841-jean-pierre-auguste",
+        "naissance-1843-jeanne-victorine",
+        "naissance-1846-louis-joseph",
+        "naissance-1850-nesida",
+        "naissance-1852-casimir",
         "mariage-1866-dumont-bretouze",
         "mariage-1867-parpaillon-bretouze",
         "mariage-1869-bretouze-metifiot",
@@ -998,12 +1013,13 @@
       "prenom": "Joseph",
       "nom": "Mazard",
       "sexe": "M",
-      "naissance": "15 juillet 1851",
+      "naissance": "15 juillet 1851, les Monniers, Montoison",
       "deces": null,
       "lieux": ["Montoison"],
       "variantes": [],
       "note": "Cultivateur, puis métayer à Vaunaveys. En 1873, un certificat du préfet le dit exempté du service militaire « pour défaut de taille ».",
       "actes": [
+        "naissance-1851-joseph-mazard",
         "mariage-1873-mazard-bret",
         "naissance-1893-maria-mazard",
         "deces-1897-marie-bret",
@@ -1015,12 +1031,13 @@
       "prenom": "Marie Adélaïde",
       "nom": "Bret",
       "sexe": "F",
-      "naissance": "21 septembre 1854",
+      "naissance": "21 septembre 1854, Rousset, Montoison",
       "deces": "5 novembre 1897",
       "lieux": ["Montoison", "Les Picoux, Vaunaveys-la-Rochette"],
       "variantes": [],
       "note": "Née à Montoison en 1854, mariée à 18 ans. Elle meurt à 43 ans au quartier des Picous.",
       "actes": [
+        "naissance-1854-marie-adelaide-bret",
         "mariage-1873-mazard-bret",
         "naissance-1893-maria-mazard",
         "deces-1897-marie-bret",
@@ -1096,7 +1113,7 @@
       "lieux": [],
       "variantes": [],
       "note": "",
-      "actes": ["mariage-1873-mazard-bret"]
+      "actes": ["naissance-1851-joseph-mazard", "mariage-1873-mazard-bret"]
     },
     {
       "id": "rosalie-hugon",
@@ -1108,7 +1125,7 @@
       "lieux": [],
       "variantes": [],
       "note": "",
-      "actes": ["mariage-1873-mazard-bret"]
+      "actes": ["naissance-1851-joseph-mazard", "mariage-1873-mazard-bret"]
     },
     {
       "id": "jean-frederic-bret",
@@ -1120,7 +1137,7 @@
       "lieux": [],
       "variantes": [],
       "note": "",
-      "actes": ["mariage-1873-mazard-bret"]
+      "actes": ["naissance-1854-marie-adelaide-bret", "mariage-1873-mazard-bret"]
     },
     {
       "id": "marie-fumat",
@@ -1132,7 +1149,7 @@
       "lieux": [],
       "variantes": [],
       "note": "",
-      "actes": ["mariage-1873-mazard-bret"]
+      "actes": ["naissance-1854-marie-adelaide-bret", "mariage-1873-mazard-bret"]
     },
     {
       "id": "andre-arthaud-1753",
@@ -1370,12 +1387,17 @@
       "prenom": "Jeanne Marie Louise",
       "nom": "Bretouze",
       "sexe": "F",
-      "naissance": "11 août 1838, Livron-sur-Drôme",
+      "naissance": "11 août 1838, Giton, Livron-sur-Drôme",
       "deces": "23 décembre 1879, Livron-sur-Drôme, Basses Domazanes",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Dite Marie. Mariée en 1866 à Jean Antoine Dumont, en 1875 à Antoine Batarre.",
-      "actes": ["mariage-1866-dumont-bretouze", "mariage-1875-batarre-bretouze", "deces-1879-marie"]
+      "actes": [
+        "naissance-1838-jeanne-marie-louise",
+        "mariage-1866-dumont-bretouze",
+        "mariage-1875-batarre-bretouze",
+        "deces-1879-marie"
+      ]
     },
     {
       "id": "dumont-jean-antoine-1824",
@@ -1406,12 +1428,13 @@
       "prenom": "Jean Pierre Auguste",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "7 décembre 1841, Livron-sur-Drôme",
+      "naissance": "7 décembre 1841, Giton, Livron-sur-Drôme",
       "deces": "27 septembre 1912, Livron-sur-Drôme, quartier de Pommier",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Dit Augustin en 1879. Ne sait pas signer. Libéré du service militaire en 1869.",
       "actes": [
+        "naissance-1841-jean-pierre-auguste",
         "mariage-1869-bretouze-metifiot",
         "deces-1879-jean-pierre",
         "deces-1910-adelaide-metifiot",
@@ -1435,12 +1458,12 @@
       "prenom": "Jeanne Victoire",
       "nom": "Bretouze",
       "sexe": "F",
-      "naissance": "10 février 1843, Livron-sur-Drôme",
+      "naissance": "10 février 1843, Giton, Livron-sur-Drôme",
       "deces": null,
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "« Jeanne Victorine » dans la table décennale.",
-      "actes": ["mariage-1867-parpaillon-bretouze"]
+      "actes": ["naissance-1843-jeanne-victorine", "mariage-1867-parpaillon-bretouze"]
     },
     {
       "id": "parpaillon-louis-1843",
@@ -1459,12 +1482,12 @@
       "prenom": "Nésida",
       "nom": "Bretouze",
       "sexe": "F",
-      "naissance": "6 mars 1850, Grane",
+      "naissance": "6 mars 1850, quartier de Viron, Grane",
       "deces": "17 mai 1895, Livron-sur-Drôme (table décennale, acte non lu)",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": null,
-      "actes": ["mariage-1870-cliot-bretouze"]
+      "actes": ["naissance-1850-nesida", "mariage-1870-cliot-bretouze"]
     },
     {
       "id": "cliot-jean-1842",
@@ -1483,12 +1506,12 @@
       "prenom": "Casimir",
       "nom": "Bretouze",
       "sexe": "M",
-      "naissance": "20 août 1852, Grane",
+      "naissance": "19 août 1852, Trinquet, Grane",
       "deces": null,
       "lieux": ["Livron-sur-Drôme"],
       "variantes": [],
       "note": "Il sait signer. Dispensé du service militaire : un frère sous les drapeaux.",
-      "actes": ["mariage-1876-bretouze-durand"]
+      "actes": ["naissance-1852-casimir", "mariage-1876-bretouze-durand"]
     },
     {
       "id": "durand-marie-louise-henriette-1851",
@@ -1764,12 +1787,12 @@
       "prenom": "Léna Marguerite",
       "nom": "Bretouze",
       "sexe": "F",
-      "naissance": "1er avril 1880, Livron-sur-Drôme",
-      "deces": null,
+      "naissance": "1er avril 1880, Pommier, Livron-sur-Drôme",
+      "deces": "27 novembre 1950, Grenoble (marge de son acte de naissance)",
       "lieux": ["Livron-sur-Drôme"],
       "variantes": ["Lina (table décennale)", "Helena (sa signature)"],
       "note": "Sœur d'Émile. Elle sait signer.",
-      "actes": ["mariage-1907-dufour-bretouze"]
+      "actes": ["naissance-1880-lena", "mariage-1907-dufour-bretouze"]
     },
     {
       "id": "dufour-auguste-1882",

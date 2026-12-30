@@ -154,7 +154,7 @@
     "titre": "Pierre Bretouze meurt à Livron",
     "texte": "Il avait 51 ans et venait d'Ardèche. Sa maison était au quartier de Giton.",
     "personnes": ["pierre-bretouze-1785"],
-    "lieu": "livron",
+    "lieu": "giton",
     "preuve": "acte",
     "demeure": true
   },
@@ -229,7 +229,7 @@
     "titre": "Jean Pierre meurt aux Basses Domazanes",
     "texte": "Il avait 70 ans. Sa fille Marie meurt dans le même quartier, dix mois plus tard.",
     "personnes": ["jean-pierre-bretouze-1808"],
-    "lieu": "livron",
+    "lieu": "domazane",
     "document": "deces-1879-jean-pierre",
     "preuve": "acte"
   },
@@ -280,9 +280,9 @@
     "annee": 1907,
     "date": "2 mars 1907",
     "titre": "Albert Joseph meurt à deux ans",
-    "texte": "La famille a encore changé de quartier. Il reste une petite fille, Alberta, née cinq mois plus tôt.",
+    "texte": "La famille habite maintenant [[lieu:miraillet|Miraillet]], après [[lieu:dinetard|Dinetard]]. Il reste une petite fille, Alberta, née cinq mois plus tôt.",
     "personnes": ["emile-joseph-bretouze-1878", "marie-victoire-flavie-imbert-1875", "albert-joseph-bretouze-1904"],
-    "lieu": "livron",
+    "lieu": "miraillet",
     "document": "deces-1907-albert-joseph",
     "preuve": "acte",
     "demeure": true
@@ -452,6 +452,61 @@
     "personnes": ["mathieu-bretouze", "jean-bretouze-d1779", "marianne-malaval"],
     "lieu": "la-voulte",
     "document": "bapteme-1732-mathieu",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1846,
+    "date": "7 décembre 1846",
+    "titre": "Louis Joseph naît à Giton",
+    "texte": "Son père est granger : il cultive le domaine de monsieur Philippe [Dupin].",
+    "personnes": ["louis-joseph-bretouze-1846", "jean-pierre-bretouze-1808", "jeanne-favet-1812"],
+    "lieu": "giton",
+    "document": "naissance-1846-louis-joseph",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1850,
+    "date": "6 mars 1850",
+    "titre": "La famille est à Grane",
+    "texte": "Nésida naît au quartier de Viron. Les Bretouze ont quitté Giton, où ils vivaient depuis 1789 au moins.",
+    "personnes": ["jean-pierre-bretouze-1808", "jeanne-favet-1812", "nesida-bretouze-1850"],
+    "lieu": "grane",
+    "document": "naissance-1850-nesida",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1852,
+    "date": "19 août 1852",
+    "titre": "Casimir naît à Trinquet",
+    "texte": "Encore une nouvelle maison, toujours à Grane.",
+    "personnes": ["jean-pierre-bretouze-1808", "jeanne-favet-1812", "casimir-bretouze-1852"],
+    "lieu": "trinquet",
+    "document": "naissance-1852-casimir",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1870,
+    "date": "23 avril 1870",
+    "titre": "Nésida se marie, ses parents vivent à Théolier",
+    "texte": "Le domaine touche Pommier, où vit la famille du marié.",
+    "personnes": ["jean-pierre-bretouze-1808", "jeanne-favet-1812", "nesida-bretouze-1850"],
+    "lieu": "theolier",
+    "document": "mariage-1870-cliot-bretouze",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1906,
+    "date": "6 octobre 1906",
+    "titre": "Alberta naît à Dinetard",
+    "texte": "En moins de deux ans, Émile et Flavie ont quitté les Petits Robins.",
+    "personnes": ["emile-joseph-bretouze-1878", "marie-victoire-flavie-imbert-1875", "alberta-germaine-bretouze-1906"],
+    "lieu": "dinetard",
+    "document": "naissance-1906-alberta-germaine",
     "preuve": "acte",
     "demeure": true
   }

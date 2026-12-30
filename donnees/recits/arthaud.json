@@ -272,9 +272,42 @@
     {
       "id": "mazard",
       "titre": "Les Mazard et les Bret",
-      "date": "1873 et 1897",
+      "date": "1851-1897",
       "blocs": [
-        { "type": "texte", "texte": "Côté Mazard, l'histoire passe par Montoison, Upie et Vaunaveys." },
+        {
+          "type": "texte",
+          "texte": "Côté Mazard, l'histoire passe par Montoison, Upie et Vaunaveys. [[personne:joseph-mazard-1851|Joseph]] naît [[lieu:monniers|aux Monniers]], au sud du bourg de Montoison."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Joseph Mazard, aux Monniers",
+          "date": "15 juillet 1851",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil huit cent cinquante un, et le quinze du mois de Juillet à trois heures du soir, Pardevant nous Jean pierre Colombat, maire et officier de l'Etat-civil de la commune de Montoison, canton de Crest-nord département de la drôme est comparu en la mairie le Sieur Joseph Mazard cultivateur agé de vingt sept ans domicilié en cette commune, lequel nous a présenté un enfant du sexe masculin, qu'il a déclaré être né cejourd'hui à huit heures du matin, de lui, déclarant en sa maison située au quartier des moniers, et de son épouse rosalie hugon ménagère agée de vingt ans domiciliée en cette commune, et auquel il a déclaré vouloir donner le prénom de Joseph : les dites présentation et déclaration faites en présence des Sieurs françois Evêque agé de quarante huit ans propriétaire et françois Benistant agé de quarante ans maréchal, tous les deux domiciliés en cette commune, et après qu'il a été fait lecture au déclarant et aux témoins du présent acte de naissance, l'ont signé avec nous les Sieurs Evêque et Benistant et non le Sieur Mazard qui a déclaré ne le savoir.",
+            "Signé : Evêque, Benistant, Colombat",
+            "En marge : N° 18. Mazard Joseph"
+          ],
+          "source": "Archives départementales de la Drôme, Montoison, 2 Mi 919/R1, vue 191, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/0ca4e444-4f59-44df-8781-316da1ea731f"
+        },
+        {
+          "type": "texte",
+          "texte": "[[personne:marie-adelaide-bret-1854|Marie Adélaïde]] naît trois ans plus tard dans la même commune, à [[lieu:rousset|Rousset]]. Dix-huit ans après, ils se marient."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance de Marie Adélaïde Bret, à Rousset",
+          "date": "21 septembre 1854",
+          "nature": "epoque",
+          "textes": [
+            "L'an Mil huit cent cinquante quatre, et le vingt-deux du Mois de Septembre, à dix heures du Matin, pardevant nous laurent Vel Maire et officier de l'état civil de la commune de Montoison, canton de crest (nord) département de la drôme, est comparu, à la mairie, le Sieur jean frédéric Bret agé de vingt-quatre ans, cultivateur et domicilié en cette Commune, lequel nous a présenté un enfant du Sexe féminin qu'il a déclaré être né le jour d'hier, à neuf heures du soir, de lui déclarant, en sa Maison d'habitation située sur le territoire de la commune de Montoison, quartier de rousset, et de Marie fumat son épouse, agée de vingt-deux ans, ménagère et domiciliée aussi en cette commune, auquel il donne les prénoms de Marie adélaïde. les dites présentation et déclaration faites en présence des Sieurs léger albessard propriétaire agé de Cinquante quatre ans, et de jean louis tabardet tisserand agé de quarante ans, tous les deux domiciliés en cette commune, et après lecture faite au déclarant et aux témoins du présent acte de naissance, ils l'ont tous signé avec nous.",
+            "Signé : albessard, frederic Bret, tabardet, vel",
+            "En marge : N° 24. Marie adélaïde Bret"
+          ],
+          "source": "Archives départementales de la Drôme, Montoison, 2 Mi 919/R1, vue 266, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/e6e49c31-e547-4fe9-80d7-b9cdda282446"
+        },
         {
           "type": "piece",
           "titre": "Mariage de Joseph Mazard et Marie Adélaïde Bret",

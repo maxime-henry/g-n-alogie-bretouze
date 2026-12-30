@@ -763,6 +763,13 @@
       "commune": "Beaumont-lès-Valence",
       "lien": "https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149",
       "periode_affichee": "1915-1920"
+    },
+    "grane-1843-1852": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Grane",
+      "cote": "5 Mi 221/R15",
+      "lien": "https://archives.ladrome.fr/ark:/24626/05bfqzvnt68x",
+      "periode_affichee": "1843-1852"
     }
   }
 }

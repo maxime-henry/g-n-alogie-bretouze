@@ -3495,6 +3495,36 @@
       "filiations": ["bretouze-jean-pierre-1808", "favet-jeanne-1812"]
     },
     {
+      "id": "naissance-1838-jeanne-marie-louise",
+      "type": "naissance",
+      "date": "1838-08-11",
+      "date_affichee": "11 août 1838",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Jeanne Marie Louise Bretouze, à Giton",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-jeanne-marie-louise-1838" },
+        { "role": "père", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère", "personne": "favet-jeanne-1812" }
+      ],
+      "transcription": "L'an mil huit cent trente huit et le onze du mois d'août à quatre heures du soir, pardevant nous Joseph numa Bernard, Maire officier de l'état Civil de la commune de Livron, canton de Loriol, Département de la Drôme, est comparu en la Mairie, le sieur pierre Bretouze, âgé de trente un ans, cultivateur domicilié en cette commune lequel nous a présenté un enfant du sexe féminin qu'il nous a déclaré être né ajourd'hui à neuf heures du matin de lui déclarant en sa maison, au quartier de giton et de son épouse jeanne favet, âgée de vingt sept ans et auquel il donne les prénoms de jeanne Marie Louise : lesdites présentation et déclaration faites en présence des sieurs Simon Morel, âgé de quarante trois ans, secrétaire de la mairie et françois Rigaud, âgé de quarante un ans, propriétaire domiciliés en cette commune, et après qu'il a été fait lecture au déclarant et aux témoins du présent acte de naissance, l'ont signé avec nous les sieurs Morel et Rigaud, non le sieur Bretouze pour ne le savoir.\nSigné : Morel, Rigaud, Bernard\nEn marge : 48. Bretouze jeanne marie Louise",
+      "francais": "Jeanne Marie Louise naît à neuf heures du matin dans la maison de ses parents, au quartier de Giton. Son père vient la déclarer l'après-midi. Il ne sait pas signer.",
+      "interet": "L'aînée connue naît à Giton, deux ans après la mort du grand-père Pierre. L'acte appelle le père Pierre tout court et lui donne 31 ans ; il en a 30.",
+      "doutes": ["L'acte appelle le père Pierre, et non Jean Pierre."],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1833-1842",
+          "image": 316,
+          "page": "gauche",
+          "rang": 3,
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/05423d56-a29c-4ba7-bef8-cd2f45a01c83"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1838-jeanne-marie-louise",
+      "filiations": ["bretouze-jeanne-marie-louise-1838"]
+    },
+    {
       "id": "naissance-1841-jean-pierre-arthaud",
       "type": "naissance",
       "date": "1841-08-22",
@@ -3532,6 +3562,36 @@
       "filiations": ["jean-pierre-arthaud-1841"]
     },
     {
+      "id": "naissance-1841-jean-pierre-auguste",
+      "type": "naissance",
+      "date": "1841-12-08",
+      "date_affichee": "7 décembre 1841",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Jean Pierre Auguste Bretouze, à Giton",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-jean-pierre-auguste-1841" },
+        { "role": "père", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère", "personne": "favet-jeanne-1812" }
+      ],
+      "transcription": "L'an mil huit cent quarante un et le huit du mois de décembre à deux heures après midi dans la maison Commune pardevant nous Jean Antoine Agrel ainé Maire officier de l'état Civil de la Commune de Livron Canton de Loriol département de la Drôme est Comparu la Dame Julie Carra femme Chataigneray accoucheuse agée de cinquante ans domiciliés à Livron laquelle nous a présenté un enfant du sexe Masculin né hier à onze heures du soir de Jean Pierre Bretouze agé de trente deux ans et de Jeanne Favet son épouse agée de vingt six ans demeurants ensemble au domaine de Giton Commune de Livron, et auquel elle a déclaré vouloir donner les prenoms de Jean Pierre Auguste les dites présentation et déclaration faites en présence des Sieurs Joseph Girard tailleur d'habits agé de vingt cinq ans et Jean François Delappassa serrurier agé de trente un ans tous domicilié à Livron lesquels ont signé avec nous le présent acte après lecture faite, [renvoi : ainsi que la déclarante] appròuvons le renvoi.\nSigné : delapassat, Girard, Chataignerey, Agrel\nEn marge : 107. Bretouze Jean Pierre Auguste",
+      "francais": "La sage-femme, Julie Carra, vient déclarer l'enfant à la place du père. Il est né la veille à onze heures du soir, au domaine de Giton. Elle signe de son nom de femme mariée, Chataignerey.",
+      "interet": "La sage-femme de Livron revient deux ans plus tard pour Jeanne Victoire.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1833-1842",
+          "image": 540,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/jstdkqvc7p3z/fb4c5fa4-5163-4739-b76e-3209cfb077fe"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1841-jean-pierre-auguste",
+      "filiations": ["bretouze-jean-pierre-auguste-1841"]
+    },
+    {
       "id": "naissance-1842-rose-virginie-bertrand",
       "type": "naissance",
       "date": "1842-06-01",
@@ -3563,6 +3623,36 @@
       "scans": [],
       "document_de_la_page": "naissance-1842-rose-virginie-bertrand",
       "filiations": []
+    },
+    {
+      "id": "naissance-1843-jeanne-victorine",
+      "type": "naissance",
+      "date": "1843-02-10",
+      "date_affichee": "10 février 1843",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Jeanne Victoire Bretouze, à Giton",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-jeanne-victoire-1843" },
+        { "role": "père", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère", "personne": "favet-jeanne-1812" }
+      ],
+      "transcription": "L'an mil huit cent quarante trois et le dix du mois de Fevrier à quatre heures du soir, dans la maison commune, pardevant nous Jean Antoine Agrel ainé, Maire officier de l'état Civil de la Commune de Livron Canton de Loriol département de la Drôme est Comparu la Dame Julie Carra épouse Chataigneray Accoucheuse demeurant à Livron, agée de Cinquante ans, laquelle nous a déclaré que Jeanne Favet agée de trente deux ans épouse du sieur Jean Bretouse âgé de trente quatre ans demeurent ensemble au domaine de Gitton Commune de Livron s'est accouchée aujourd'hui à neuf heures du matin d'un enfant du sexe féminin qu'elle nous présente, et auquel elle a déclaré vouloir donner les Prenoms de Jeanne Victorine les dites présentation et déclaration faites en présence des sieurs Antoine Tallon agé de vingt sept ans et François Souchier agé de quarante trois ans Cultivateurs demeurants tous les deux audit Livron, et a la déclarante signé avec nous le présent acte de naissance après qu'il en a été donné lecture, non lesdits Tallon et Souchier qui se sont déclarés illiterés.\nSigné : Chataignerey, Agrel ainé maire\nEn marge : 15. Bretouze Jeanne Victorine fille de Jean et de Jeanne Favet",
+      "francais": "Jeanne Favet accouche à neuf heures du matin au domaine de « Gitton ». La sage-femme présente la petite fille à la mairie dans l'après-midi.",
+      "interet": "Ici l'enfant s'appelle Victorine. À son mariage, en 1867, elle s'appelle Victoire. Même jour de naissance, mêmes parents : c'est bien elle.",
+      "doutes": ["Prénom : Victorine ici, Victoire au mariage de 1867."],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1843-1852",
+          "image": 9,
+          "page": "gauche",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/3cfe3c52-7938-4fbd-a392-f456e3999ed2"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1843-jeanne-victorine",
+      "filiations": ["bretouze-jeanne-victoire-1843"]
     },
     {
       "id": "mariage-1843-bretouze-baux",
@@ -3632,6 +3722,36 @@
       "filiations": ["bretouze-louis-isidore-1844"]
     },
     {
+      "id": "naissance-1846-louis-joseph",
+      "type": "naissance",
+      "date": "1846-12-07",
+      "date_affichee": "7 décembre 1846",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Louis Joseph Bretouze, à Giton",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "père", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère", "personne": "favet-jeanne-1812" }
+      ],
+      "transcription": "L'an mil huit cent quarante six et le sept du mois de decembre à quatre heures après midi, pardevant nous Jean antoine Agrel ainé maire officier de l'état civil de la Commune de Livron canton de Loriol département de la drôme, est comparu à la mairie le sieur Jean pierre Bretouze âgé de trente six ans granger au domaine de Monsieur philippe [Dupin] à Getton commune de Livron, lequel nous a présenté un enfant du sexe masculin, né aujourd'hui à dix heures du matin de lui déclarant et de jeanne favet agée de vingt six ans, son épouse manouvrière domiciliée avec lui, et auquel il a déclaré vouloir donner les prénoms de Louis Josephe ; lesdites présentation et déclaration faites en présence du sieur Josephe Girard âgé de vingt neuf ans concierge de l'hôtel de ville et de françois Delappassat fils âgé de trente sept ans serrurier demeurans tous les deux audit Livron, lesquels ont signé avec nous le présent acte de naissance après qu'il en a été donné lecture, non le père qui s'est déclaré illétré.\nSigné : Girard, delapassat, Agrel ainé maire\nEn marge : 111. Brétouze Louis Josephe",
+      "francais": "Louis Joseph naît à dix heures du matin à Giton, écrit ici « Getton ». Son père est granger au domaine de monsieur Philippe Dupin : il cultive la ferme d'un autre. Sa mère est manouvrière.",
+      "interet": "Le premier acte lu qui nomme le propriétaire de Giton. Les Bretouze n'y sont donc pas chez eux, alors que la famille y vit depuis 1789 au moins. Vingt ans plus tard, ils sont propriétaires à Pommier. L'acte rajeunit les parents : Jean Pierre a 38 ans et Jeanne 34.",
+      "doutes": ["Le nom du propriétaire, [Dupin].", "Les âges des parents sont trop bas."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "livron-1843-1852",
+          "image": 227,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/8rx5fwzqtg9v/c518b11b-ef9a-43a0-afb3-76711c7ca19f"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1846-louis-joseph",
+      "filiations": ["bretouze-louis-joseph-1846"]
+    },
+    {
       "id": "deces-1849-marguerite-arthaud",
       "type": "décès",
       "date": "1849-04-26",
@@ -3661,6 +3781,36 @@
       "scans": [],
       "document_de_la_page": "deces-1849-marguerite-arthaud",
       "filiations": ["marguerite-arthaud-1763"]
+    },
+    {
+      "id": "naissance-1850-nesida",
+      "type": "naissance",
+      "date": "1850-03-07",
+      "date_affichee": "6 mars 1850",
+      "lieu": "Grane",
+      "titre": "Naissance de Nésida Bretouze, au quartier de Viron, à Grane",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-nesida-1850" },
+        { "role": "père", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère", "personne": "favet-jeanne-1812" }
+      ],
+      "transcription": "L'an mil huit Cent Cinquante et le sept du mois de mars, a quatre heures du soir par devant nous jacques paulin, amoric Maire officier de l'état Civil de la Commune de grane Canton de Crest Sud departement de la drôme est Comparu en la mairie le Sieur Bretouze jean pierre âgé de trente huit ans Cultivateur domicilié en Cette Commune lequel nous à présenté un enfant du Sexe feminin qu'il a déclaré être né le jour d'hier a deux heures du Soir de lui déclarant en Sa maison d'habitation quartier de viron et de Son epouse jeanne favel menagere âgée de trente huit ans habitant ensemble et auquel il donne le prénom de Nezidat les dites presentations et declarations faites en presence de jean Baptiste Louis amoric age de trente trois ans Secretaire de Cette mairie et de prunier jacques age de vingt Sept ans Cafetier l'un et l'autre domiciliés en Cette Commune et apres avoir fait lecture au déclarant et aux temoins du present acte de Naissance Nous l'avons Signé avec les temoins non le déclarant qui à declaré ne le Savoir de Ce interpellé.\nSigné : P. amoric, prunier, Amoric\nEn marge : N° 5. Bretouze nezidat",
+      "francais": "Nésida naît à deux heures de l'après-midi, dans la maison de ses parents, au quartier de Viron, à Grane. Le maire écrit « Nezidat » et appelle sa mère « Favel ». Un cafetier est témoin.",
+      "interet": "La famille a quitté Giton. Viron n'est ni sur les cartes de l'IGN ni au cadastre d'aujourd'hui : sa place reste à trouver.",
+      "doutes": ["Le quartier de Viron n'est pas situé."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "grane-1843-1852",
+          "image": 297,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/05bfqzvnt68x/70929a24-e7c4-499d-8b27-9fe6f799178f"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1850-nesida",
+      "filiations": ["bretouze-nesida-1850"]
     },
     {
       "id": "naissance-1850-marie-emilie-courbier",
@@ -3700,6 +3850,68 @@
       "filiations": ["courbier-emilie-1850"]
     },
     {
+      "id": "naissance-1851-joseph-mazard",
+      "type": "naissance",
+      "date": "1851-07-15",
+      "date_affichee": "15 juillet 1851",
+      "lieu": "Montoison",
+      "titre": "Naissance de Joseph Mazard, aux Monniers",
+      "personnes": [
+        { "role": "enfant", "personne": "joseph-mazard-1851" },
+        { "role": "père", "personne": "joseph-mazard-pere" },
+        { "role": "mère", "personne": "rosalie-hugon" }
+      ],
+      "transcription": "L'an mil huit cent cinquante un, et le quinze du mois de Juillet à trois heures du soir, Pardevant nous Jean pierre Colombat, maire et officier de l'Etat-civil de la commune de Montoison, canton de Crest-nord département de la drôme est comparu en la mairie le Sieur Joseph Mazard cultivateur agé de vingt sept ans domicilié en cette commune, lequel nous a présenté un enfant du sexe masculin, qu'il a déclaré être né cejourd'hui à huit heures du matin, de lui, déclarant en sa maison située au quartier des moniers, et de son épouse rosalie hugon ménagère agée de vingt ans domiciliée en cette commune, et auquel il a déclaré vouloir donner le prénom de Joseph : les dites présentation et déclaration faites en présence des Sieurs françois Evêque agé de quarante huit ans propriétaire et françois Benistant agé de quarante ans maréchal, tous les deux domiciliés en cette commune, et après qu'il a été fait lecture au déclarant et aux témoins du présent acte de naissance, l'ont signé avec nous les Sieurs Evêque et Benistant et non le Sieur Mazard qui a déclaré ne le savoir.\nSigné : Evêque, Benistant, Colombat\nEn marge : N° 18. Mazard Joseph",
+      "francais": "Joseph Mazard naît à huit heures du matin, au quartier « des Moniers », à Montoison. Son père a 27 ans, sa mère 20. Un maréchal-ferrant est témoin.",
+      "interet": "Les Monniers sont toujours un lieu-dit de Montoison, au sud du bourg.",
+      "doutes": [],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "montoison-1844-1874",
+          "image": 191,
+          "page": "gauche",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/0ca4e444-4f59-44df-8781-316da1ea731f"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1851-joseph-mazard",
+      "filiations": ["joseph-mazard-1851"]
+    },
+    {
+      "id": "naissance-1852-casimir",
+      "type": "naissance",
+      "date": "1852-08-20",
+      "date_affichee": "19 août 1852",
+      "lieu": "Grane",
+      "titre": "Naissance de Casimir Bretouze, à Trinquet, commune de Grane",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-casimir-1852" },
+        { "role": "père", "personne": "bretouze-jean-pierre-1808" },
+        { "role": "mère", "personne": "favet-jeanne-1812" }
+      ],
+      "transcription": "L'An mil huit cent cinquante Deux le vingt du mois D'Aoùt à neuf heures Du matin, par Devant Nous jean Baptiste Aribat, Maire officier De l'Etat-civil De la commune De Grâne, canton De Crest sud Département De la Drôme, Est comparu en la Mairie le sieur Bretouze jean pierre agé De quarante quatre ans cultivateur, Domicilié en cette commune, Lequel nous a présenté un enfant Du sexe masculin, qu'il a Déclaré être né le jour D'hier à cinq heures Du matin, De lui Déclarant en sa maison D'habitation située au quartier De Trinquet et De son Epouse Favet jeanne agée De trente neuf ans, et auquel il Donne le prénom De Casimir ; Lesdites présentation et Déclaration faites en présence Du sieur Guiraud Auguste agé De Vingt neuf ans garde champêtre et Du sieur Salier Louis agé De quarante Deux ans moulinier en soie, l'un et l'autre Domiciliés en cette commune ; Et après qu'il a été fait lecture au Déclarant et aux témoins Du présent acte De naissance, l'ont signé avec Nous les témoins non le père pour ne le savoir De ce enquis.\nSigné : Guiraud, Salier, Aribat\nEn marge : N° 32. Bretouze Casimir",
+      "francais": "Casimir naît à cinq heures du matin, au quartier de Trinquet. Son père vient le déclarer le lendemain. Un moulinier en soie est témoin.",
+      "interet": "Trinquet est toujours un lieu-dit de Grane, dans la plaine, à mi-chemin du bourg et de Livron. L'acte dit « né le jour d'hier », donc le 19 août ; son acte de mariage, en 1876, dit le 20.",
+      "doutes": [
+        "« Trinquet » : le T est de forme peu courante, mais le nom est au cadastre et sur la carte de l'IGN."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "grane-1843-1852",
+          "image": 389,
+          "page": "droite",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/05bfqzvnt68x/2a399066-2c19-4c0f-9aec-52dcd9eabb23"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1852-casimir",
+      "filiations": ["bretouze-casimir-1852"]
+    },
+    {
       "id": "deces-1853-louise-bastier",
       "type": "décès",
       "date": "1853-06-24",
@@ -3728,6 +3940,36 @@
       "scans": [],
       "document_de_la_page": "deces-1853-louise-bastier",
       "filiations": ["bretouze-louis-1817"]
+    },
+    {
+      "id": "naissance-1854-marie-adelaide-bret",
+      "type": "naissance",
+      "date": "1854-09-22",
+      "date_affichee": "21 septembre 1854",
+      "lieu": "Montoison",
+      "titre": "Naissance de Marie Adélaïde Bret, à Rousset",
+      "personnes": [
+        { "role": "enfant", "personne": "marie-adelaide-bret-1854" },
+        { "role": "père", "personne": "jean-frederic-bret" },
+        { "role": "mère", "personne": "marie-fumat" }
+      ],
+      "transcription": "L'an Mil huit cent cinquante quatre, et le vingt-deux du Mois de Septembre, à dix heures du Matin, pardevant nous laurent Vel Maire et officier de l'état civil de la commune de Montoison, canton de crest (nord) département de la drôme, est comparu, à la mairie, le Sieur jean frédéric Bret agé de vingt-quatre ans, cultivateur et domicilié en cette Commune, lequel nous a présenté un enfant du Sexe féminin qu'il a déclaré être né le jour d'hier, à neuf heures du soir, de lui déclarant, en sa Maison d'habitation située sur le territoire de la commune de Montoison, quartier de rousset, et de Marie fumat son épouse, agée de vingt-deux ans, ménagère et domiciliée aussi en cette commune, auquel il donne les prénoms de Marie adélaïde. les dites présentation et déclaration faites en présence des Sieurs léger albessard propriétaire agé de Cinquante quatre ans, et de jean louis tabardet tisserand agé de quarante ans, tous les deux domiciliés en cette commune, et après lecture faite au déclarant et aux témoins du présent acte de naissance, ils l'ont tous signé avec nous.\nSigné : albessard, frederic Bret, tabardet, vel\nEn marge : N° 24. Marie adélaïde Bret",
+      "francais": "Marie Adélaïde naît à neuf heures du soir, au quartier de Rousset, à Montoison. Son père a 24 ans, sa mère 22. Il signe « Frédéric Bret », le prénom dont il se sert.",
+      "interet": "Rousset est toujours un lieu-dit de Montoison, au nord-ouest du bourg. Joseph Mazard, son futur mari, est né trois ans plus tôt aux Monniers, à moins de quatre kilomètres.",
+      "doutes": [],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "montoison-1844-1874",
+          "image": 266,
+          "page": "gauche",
+          "rang": 2,
+          "lien": "https://archives.ladrome.fr/ark:/24626/vpc0zsbj1wk8/e6e49c31-e547-4fe9-80d7-b9cdda282446"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1854-marie-adelaide-bret",
+      "filiations": ["marie-adelaide-bret-1854"]
     },
     {
       "id": "naissance-1854-blache",
@@ -4496,6 +4738,36 @@
       "scans": [],
       "document_de_la_page": "deces-1880-francoise-liotard",
       "filiations": ["jean-pierre-arthaud-1841"]
+    },
+    {
+      "id": "naissance-1880-lena",
+      "type": "naissance",
+      "date": "1880-04-02",
+      "date_affichee": "1er avril 1880",
+      "lieu": "Livron-sur-Drôme",
+      "titre": "Naissance de Léna Marguerite Bretouze, à Pommier",
+      "personnes": [
+        { "role": "enfant", "personne": "bretouze-lena-marguerite-1880" },
+        { "role": "père", "personne": "bretouze-louis-joseph-1846" },
+        { "role": "mère", "personne": "courbier-emilie-1850" }
+      ],
+      "transcription": "L'an mil huit cent quatre-vingt et le deux Avril à dix heures du matin ; Devant nous, Léopold Combier, Maire, officier de l'Etat-civil de la commune de la commune de Livron, canton de Loriol (Drôme) A comparu sieur Bretouze Joseph, propriétaire-cultivateur âgé de trente-trois ans, domicilié à Livron lequel nous a présenté un enfant du sexe féminin, né hier à trois heures du soir, de lui déclarant et de Emilie Courbier son épouse, ménagère âgée de trente ans, en leur maison d'habitation, située sur la commune de Livron, au quartier de Pommier, auquel enfant il a dit vouloir donner les prénoms de Léna Marguerite ; Lesdites présentation et déclaration faites en présence des sieurs Mazade Auguste, Rentier, âgé de cinquante-cinq ans, et Lamotte Ferdinand négociant âgé de quarante-huit ans, tous les deux domiciliés à Livron, témoins qui ont signé le présent acte avec le comparant et nous après en avoir donné lecture.\nSigné : Lamotte, Bretouze, [A.] Mazade [et la signature du maire]\nEn marge : 19. Bretouze Léna Marguerite, fille de Joseph et de Emilie Courbier, 1er avril. Mariée à Livron le 8 9bre 1907 avec Dufour auguste. Valence, le 15 9bre 1907. Décédée à Grenoble (Isère) le 27 Novembre 1950. Valence 24.10.51",
+      "francais": "Léna Marguerite naît à trois heures de l'après-midi, à Pommier. Son père, propriétaire-cultivateur, signe. La marge raconte la suite : un mariage à Livron en 1907, une mort à Grenoble le 27 novembre 1950.",
+      "interet": "Les trois enfants connus de Louis Joseph et de Marie Émilie sont donc nés à Pommier : Émile, Léna et Zélie.",
+      "doutes": [],
+      "lecture": "sûre",
+      "sources": [
+        {
+          "registre": "livron-1877-1888",
+          "image": 196,
+          "page": "gauche",
+          "rang": 1,
+          "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/64a5800f-3635-47a0-b6ae-b893b965e501"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "naissance-1880-lena",
+      "filiations": ["bretouze-lena-marguerite-1880"]
     },
     {
       "id": "naissance-1882-joseph-elie",
