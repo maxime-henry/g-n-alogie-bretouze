@@ -58,6 +58,7 @@ Aux registres catholiques de La Baume, « Noble » Pierre de Bouilliane épouse 
 
 - Récit « Les titres perdus » (`donnees/recits/titres.json`), 31 décembre 2026. Ajouts des deux sources : noblesse reconnue en 1606, 1619, 1639, 1666 ; maintien provisoire 1780-1783 ; pas de jugement final connu ([association](https://www.asso-richaud-bouillanne.fr/chronologie.php), [aoustois](https://histoire-patrimoine-aoustois.fr/?p=8375)).
 - Arbres en ligne (31 décembre 2026) : aucun couple [Josué ou Isaac] de Bouillane et Eve Allouon trouvé. [L'arbre de Bernard Audra](https://gw.geneanet.org/abgalaxie?lang=fr&m=N&v=de+BOUILLANNE) a un Isaac marié à Marguerite Bouvier (fille mariée en 1706), sans lien montré avec le nôtre. Non lues : bodin.leoncel.free.fr et liroquois.org (inaccessibles), l'article de guyboulianne.com (échec), la « Descendance de François de Bouillanne » sur Scribd.
+- Comparaison avec l'arbre de Bernard Audra (31 décembre 2026, branches repliées non vues) : aucun conjoint Marquet, Rondet, Reynier, Valentin, Bérard ou Allouon. Homonymes écartés : Marie de Bouilhanne (1760-1838), mariée en 1775 à Pierre Louis de Bouillanne (la nôtre épouse Joseph Valentin et meurt en 1852) ; Jeanne Marie (1720-1803), mariée à David Faure (la nôtre est baptisée en 1716). Des Cherfils y épousent des Bouillanne ; la mère de Marie Bérard s'appelle [Cherfil], sans lien établi.
 - Suite : piste `bouillanne-de-quint`.
 
 ## Ce qui n'est pas retenu
