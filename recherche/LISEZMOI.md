@@ -16,4 +16,6 @@ On écrit dans les fichiers JSON et dans `introduction.md`. `node outils/carnet.
 
 `epoque.md` s'écrit à la main : les sources des dates de `donnees/histoire.json`, les lieux-dits et les curiosités.
 
+`pistes-nobles.md` s'écrit à la main : les notables rencontrés dans les actes, et ce qu'on sait de leur lien avec la famille.
+
 Un élément de `scans/` est une image d'archive : la vérifier à l'œil avant de l'envoyer, marges comprises.

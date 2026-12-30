@@ -432,6 +432,40 @@
           "texte": "Le domaine « Blache » de Gigors, où meurt Jean Liotard, est peut-être « les Blaches » d'aujourd'hui : à vérifier au cadastre."
         }
       ]
+    },
+    {
+      "id": "pistes-nobles",
+      "question": "Y a-t-il des nobles dans la famille Bretouze ou autour d'elle ?",
+      "priorite": "basse",
+      "statut": "ouverte",
+      "reponse_actuelle": "Aucun ancêtre noble trouvé : dans les actes lus, les Bretouze sont laboureurs, travailleurs de terre, grangers. Mais ils sont entourés de notables. Un seigneur, un médecin et un notaire royal sont témoins des trois mariages de 1769. Un Jean Jacques Malaval, du nom de la mère de Mathieu, est parrain en 1789 ; un Jean Jacques Maleval est maire de La Voulte en 1799. Détail dans pistes-nobles.md.",
+      "candidats": [],
+      "indices_pour": [
+        "Un « Sr. Jean Jacques Malaval » de La Voulte signe comme parrain de Marianne Bretouze en 1789.",
+        "Marie Molière Giraudel est dite « sa cousine » au baptême de Marie Bretouze en 1786. Le même nom, Molière, est celui du seigneur témoin en 1769 : aucun lien établi."
+      ],
+      "indices_contre": [
+        "Des témoins de même rang signent les trois mariages du même jour : cela peut être l'usage de la paroisse, pas une parenté.",
+        "« Sieur » n'est pas un titre de noblesse."
+      ],
+      "actes_lus": [
+        "mariage-1769-bretouze-usson",
+        "mariages-1769-catherine-pierre",
+        "bapteme-1768-marie-louise-bastier",
+        "bapteme-1786-marie",
+        "bapteme-1789-marianne-giton",
+        "jugement-1820-marie-magdeleine"
+      ],
+      "documents_de_la_page": [],
+      "prochaines_etapes": [
+        {
+          "texte": "La Voulte, avant 1760 : le mariage de Jean Bretouze et de Marianne Malaval dirait le rang des Malaval et leur lien avec Jean Jacques. À lire avec la piste origine-ardeche."
+        },
+        {
+          "texte": "Notaires de La Voulte, dont Fabrice Dupin, notaire royal en 1769 : contrats de mariage de janvier 1769 et baux de la grange de Saint-Michel, qui nommeraient le propriétaire."
+        },
+        { "texte": "Cadastre ancien de Livron et état des sections : propriétaires de Giton et de Pommeau." }
+      ]
     }
   ]
 }

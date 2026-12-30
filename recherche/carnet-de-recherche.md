@@ -512,6 +512,23 @@ Blache et Bonnet à Eygluy, Mazard et Hugon puis Bret et Fumat à Montoison et U
 - Mariages Mazard-Hugon et Bret-Fumat dans les tables de Montoison et d'Upie (1843-1852).
 - Le domaine « Blache » de Gigors, où meurt Jean Liotard, est peut-être « les Blaches » d'aujourd'hui : à vérifier au cadastre.
 
+### Y a-t-il des nobles dans la famille Bretouze ou autour d'elle ?
+
+Ouverte. Priorité basse.
+
+Aucun ancêtre noble trouvé : dans les actes lus, les Bretouze sont laboureurs, travailleurs de terre, grangers. Mais ils sont entourés de notables. Un seigneur, un médecin et un notaire royal sont témoins des trois mariages de 1769. Un Jean Jacques Malaval, du nom de la mère de Mathieu, est parrain en 1789 ; un Jean Jacques Maleval est maire de La Voulte en 1799. Détail dans pistes-nobles.md.
+
+- Pour : Un « Sr. Jean Jacques Malaval » de La Voulte signe comme parrain de Marianne Bretouze en 1789.
+- Pour : Marie Molière Giraudel est dite « sa cousine » au baptême de Marie Bretouze en 1786. Le même nom, Molière, est celui du seigneur témoin en 1769 : aucun lien établi.
+- Contre : Des témoins de même rang signent les trois mariages du même jour : cela peut être l'usage de la paroisse, pas une parenté.
+- Contre : « Sieur » n'est pas un titre de noblesse.
+
+À faire :
+
+- La Voulte, avant 1760 : le mariage de Jean Bretouze et de Marianne Malaval dirait le rang des Malaval et leur lien avec Jean Jacques. À lire avec la piste origine-ardeche.
+- Notaires de La Voulte, dont Fabrice Dupin, notaire royal en 1769 : contrats de mariage de janvier 1769 et baux de la grange de Saint-Michel, qui nommeraient le propriétaire.
+- Cadastre ancien de Livron et état des sections : propriétaires de Giton et de Pommeau.
+
 ## Les actes
 
 Les mots entre crochets sont incertains, […] marque un mot illisible.

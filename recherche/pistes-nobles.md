@@ -1,0 +1,34 @@
+# Les pistes nobles
+
+Enquête du 30 décembre 2026, faite sur les actes déjà transcrits et quelques sources en ligne. Aucun registre nouveau n'a été ouvert.
+
+**Résultat : aucun ancêtre noble trouvé.** Dans les actes lus, les Bretouze travaillent la terre des autres. Ce qui est réel, c'est leur entourage : seigneur, médecin, notaire, avocat. Aucune parenté avec eux n'est établie, sauf une « cousine » Molière Giraudel dont le lien exact reste inconnu.
+
+## Les notables dans les actes
+
+| Personne | Ce que dit l'acte | Acte |
+|---|---|---|
+| [Gilbert] Molière de Vienne | « Seigneur de [filles] », premier témoin des trois mariages Bretouze du 24 janvier 1769 | `mariage-1769-bretouze-usson`, `mariages-1769-catherine-pierre` |
+| Antoine Grégoire | Docteur en médecine de la faculté de Montpellier, témoin des mêmes mariages | les mêmes |
+| Fabrice Dupin | Notaire royal, témoin des mêmes mariages | les mêmes |
+| Louis Valantin | Bourgeois, contrôleur des [péages], témoin des mêmes mariages | les mêmes |
+| [Louis Robert] et Marie [Clotilde] Robert | Avocat au parlement, et demoiselle : parrain et marraine de Marie Louise Bastier, 1768 | baptême du 29 novembre 1768 |
+| [Jean Claude Grégoire] | Avocat et [lieutenant] général de La Voulte, présent au même baptême | le même |
+| Sr. Jean Jacques Malaval | « de cette ville » (La Voulte), parrain de Marianne Bretouze, signe | `bapteme-1789-marianne-giton` |
+| Marie Molière Giraudel | Marraine de Marie Bretouze en 1786, dite « sa cousine » ; elle ne sait pas signer | `bapteme-1786-marie` |
+| Monsieur Dupin | Jean Bretouze est son granger en 1820 ; Jean vit au domaine de Pommeau | `jugement-1820-marie-magdeleine` |
+| Jean Jacques de Sinard | Maire de Livron, reçoit des déclarations de la famille de 1811 à 1813 | actes de Livron, 1811 à 1813 |
+| Humbert Isaac Cartier La Fauchetière | Adjoint de Livron, reçoit la déclaration de 1808 | naissance de Jean Pierre, 23 avril 1808 |
+
+## Ce que disent les sources en ligne
+
+- La liste des maires de La Voulte ([Geneawiki](https://fr.geneawiki.com/wiki/07349_-_La_Voulte-sur-Rh%C3%B4ne)) donne Jean Jacques Maleval (1799), Gilbert Molière de Saint Alban, avocat (1799-1800), Antoine Grégoire (1800-1811) et Louis Pierre Martial Dupin (1811-1817). Ce sont les noms des témoins et du parrain. Qu'il s'agisse des mêmes hommes, ou de leurs parents, n'est **pas prouvé**.
+- Celle de Livron ([Geneawiki](https://fr.geneawiki.com/wiki/26165_-_Livron-sur-Dr%C3%B4me)) donne Humbert Isaac Cartier de la Fauchetière (1800-1808), puis Jean-Jacques de Chevallier, « Comte de Sinard » (1808-1815). C'est le « de Sinard » des actes. Il agit comme maire, pas comme proche.
+- Même source : l'évêque de Valence était seigneur de Livron et avait vendu une partie de la seigneurie aux Cartier de la Sablière avant la Révolution.
+- Le château de La Voulte est lié aux Lévis-Ventadour ([Cirkwi](https://www.cirkwi.com/fr/point-interet/3140141-chateau-de-la-voulte-sur-rhone)). Le seigneur du temps de Mathieu et le propriétaire de Saint-Michel n'ont pas été trouvés.
+
+## Ce qui n'est pas retenu
+
+- « Sieur » ou « Sr. » devant un nom : c'est une politesse, pas un titre.
+- Le nom « Molière de Vienne » n'a donné aucun résultat utile en ligne. Le fief, lu « filles », n'est pas identifié.
+- Les hypothèses à vérifier : Jean Jacques Malaval parent de Marianne Malaval ; le Monsieur Dupin de 1820 parent du notaire de 1769. Rien n'entre dans l'arbre.
