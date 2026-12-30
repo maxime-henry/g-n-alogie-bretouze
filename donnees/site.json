@@ -12,7 +12,8 @@
       "titre": "Les Bertrand et les Perrier",
       "recit": "recits/bertrand-perrier.json"
     },
-    { "id": "pasteurs", "titre": "Les pasteurs clandestins", "recit": "recits/pasteurs.json" }
+    { "id": "pasteurs", "titre": "Les pasteurs clandestins", "recit": "recits/pasteurs.json" },
+    { "id": "titres", "titre": "Les titres perdus", "recit": "recits/titres.json" }
   ],
   "motifs": { "Drôme": "lavande", "Ardèche": "chataigne" }
 }
