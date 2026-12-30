@@ -581,6 +581,56 @@
       "actes": ["mariage-1806-courbier-robin"],
       "documents_de_la_page": ["mariage-1806-courbier-robin"],
       "confirme": false
+    },
+    {
+      "id": "bretouze-jean-d1779",
+      "enfant": "bretouze-jean-d1779",
+      "pere": "bretouze-jean-pere",
+      "mere": "crespin-gabrielle",
+      "niveau": "prouvé",
+      "actes": ["mariage-1728-bretouze-malaval", "bapteme-1706-jean-bretouze"],
+      "documents_de_la_page": ["mariage-1728-bretouze-malaval", "bapteme-1706-jean-bretouze"],
+      "confirme": false
+    },
+    {
+      "id": "malaval-marianne",
+      "enfant": "malaval-marianne",
+      "pere": "malaval-jean",
+      "mere": "balain-anne",
+      "niveau": "prouvé",
+      "actes": ["mariage-1728-bretouze-malaval"],
+      "documents_de_la_page": ["mariage-1728-bretouze-malaval"],
+      "confirme": false
+    },
+    {
+      "id": "bretouze-francois-1730",
+      "enfant": "bretouze-francois-1730",
+      "pere": "bretouze-jean-d1779",
+      "mere": "malaval-marianne",
+      "niveau": "probable",
+      "actes": ["sepulture-1731-francois-bretouze", "mariage-1728-bretouze-malaval"],
+      "documents_de_la_page": ["sepulture-1731-francois-bretouze"],
+      "confirme": false
+    },
+    {
+      "id": "berthouze-jean-m1701",
+      "enfant": "berthouze-jean-m1701",
+      "pere": "berthouze-jean-augieres",
+      "mere": "faure-jeanne",
+      "niveau": "prouvé",
+      "actes": ["mariage-1701-berthouze-chareyre"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "berthouze-mariane-1702",
+      "enfant": "berthouze-mariane-1702",
+      "pere": "berthouze-jean-m1701",
+      "mere": "chareyre-marie",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1702-mariane-berthouze"],
+      "documents_de_la_page": [],
+      "confirme": false
     }
   ],
   "rapprochements": [
@@ -814,6 +864,26 @@
       "documents_de_la_page": ["mariage-1806-courbier-robin", "mariage-1834-courbier-moulin"],
       "confirme": false,
       "consequence": "Si oui, Joseph Courbier est le petit-fils de Jean Courbier et de Marie Vallet, et de Pierre Robin et Louise Morel. En attente de la confirmation du responsable."
+    },
+    {
+      "id": "jean-berthouze-1701",
+      "question": "Jean Berthouze, marié en 1701, est-il le mari de Gabrielle Crespin ?",
+      "personne_a": "berthouze-jean-m1701",
+      "personne_b": "bretouze-jean-pere",
+      "niveau": "probable",
+      "pour": [
+        "Même prénom, même nom rare, même paroisse, même métier de travailleur de terre.",
+        "Il est veuf en septembre 1702 ; Jean, fils de Gabrielle Crespin, naît en juillet 1706.",
+        "Le parrain de 1706 est du bourg du Bousquet, où vivait Jean Berthouze en 1702."
+      ],
+      "contre": [
+        "Aucun acte ne dit le mari de Gabrielle veuf de Marie Chareyre.",
+        "Leur mariage, entre 1702 et 1706, n'est pas trouvé."
+      ],
+      "actes": ["mariage-1701-berthouze-chareyre", "sepulture-1702-marie-chareyre", "bapteme-1706-jean-bretouze"],
+      "documents_de_la_page": [],
+      "confirme": false,
+      "consequence": "Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable."
     }
   ]
 }

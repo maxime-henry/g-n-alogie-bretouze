@@ -70,3 +70,20 @@ Lus dans les registres paroissiaux. Points d'après l'IGN.
 | Domaine de [Donzol], en Dauphiné | Pas situé | 1790 |
 | Grange de Gary (ajout du 30 décembre 2026) | « Gary » est sur le plan de 1809, dans la section des Îles, tout près de Giton : l'identification est maintenant très probable | 1771, 1777 |
 | Domaine de [Donzol] (ajout) | Peut-être « Dojol », maison du plan de 1809, entre Giton et les Petits Robins : hypothèse | 1790 |
+
+## Saint-Laurent-du-Pape, 1700-1708 (ajout du 30 décembre 2026)
+
+Lus dans le registre BMS 1688-1710. Points d'après la Géoplateforme et l'API Géo.
+
+| Nom dans les actes | Aujourd'hui | Actes |
+|---|---|---|
+| St Laurens, St Laurent d'Autussac | Saint-Laurent-du-Pape, 44.8224, 4.7633. Restent le chemin et la montée d'Autussac | 1700 à 1728 |
+| Bourg du Bousquet ; « bourg du pape » en janvier 1708 (vue 304) | Rue et calade du Bousquet, 44.825, 4.765. Le bourg semble changer de nom dans le registre vers 1707 : à vérifier | 1701 à 1708 |
+| Beaumaze | Beaumazet, 44.8266, 4.7494 | 1701, 1702 |
+| Royas, paroisse voisine | Royas, 44.8185, 4.7392, dans la commune de Saint-Laurent-du-Pape | 1706, 1769 |
+| Hauteville, demeure des Rioufol, maires de la terre de Pierregourde | Domaine d'Hauteville, 44.8241, 4.7425 | 1700 à 1707 |
+| [Augières], paroisse Saint-André | **Pas situé** | 1701 |
+
+**Les troubles de 1704.** Le curé Bones baptise des enfants d'autres paroisses parce que leurs curés ont fui (vues 278 et 279). Il écrit, en février 1704 : « Ces troubles arriuez dans Le Viuarez et icy passez ayant obligé Mr Le Curé de [Gruzac] de s'absenter son Egl. par[lle] ayant été brulée, et Luy ne pouuant resider ny [faire] ses fonctions ». Extrait seulement : l'acte entier est à relire en grand. C'est l'époque des camisards ; le registre ne les nomme pas.
+
+**Mourir sans curé.** Le même curé note, en 1702 et 1705, des morts enterrés sans cérémonie, « suivant les declarations du Roy », parce qu'ils n'ont pas demandé de prêtre (vues 265, 266 et 289).

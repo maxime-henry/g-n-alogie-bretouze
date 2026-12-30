@@ -237,5 +237,27 @@
     "personnes": ["martial-joseph-bretouze-1912"],
     "lieu": "montmeyran",
     "demeure": true
+  },
+  {
+    "annee": 1706,
+    "date": "11 juillet 1706",
+    "titre": "Jean Bretouze est baptisé",
+    "texte": "Son parrain est chapelier au bourg du Bousquet.",
+    "personnes": ["jean-bretouze-d1779", "jean-bretouze", "gabrielle-crespin"],
+    "lieu": "saint-laurent-du-pape",
+    "document": "bapteme-1706-jean-bretouze",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
+    "annee": 1728,
+    "date": "13 janvier 1728",
+    "titre": "Jean épouse Marianne Malaval",
+    "texte": "Lui vient de Saint-Laurent-du-Pape, elle de Rompon. Tous deux vivent à La Voulte depuis plusieurs années.",
+    "personnes": ["jean-bretouze-d1779", "marianne-malaval"],
+    "lieu": "la-voulte",
+    "document": "mariage-1728-bretouze-malaval",
+    "preuve": "acte",
+    "demeure": true
   }
 ]

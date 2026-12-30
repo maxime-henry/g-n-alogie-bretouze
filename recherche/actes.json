@@ -3,6 +3,205 @@
   "mode_d_emploi": "LISEZMOI.md",
   "actes": [
     {
+      "id": "mariage-1701-berthouze-chareyre",
+      "type": "mariage",
+      "date": "1701-02-07",
+      "date_affichee": "7 février 1701",
+      "lieu": "Saint-Laurent-du-Pape",
+      "titre": "Mariage de Jean Berthouze et de Marie Chareyre",
+      "personnes": [
+        { "role": "époux", "personne": "berthouze-jean-m1701" },
+        { "role": "épouse", "personne": "chareyre-marie" },
+        { "role": "père de l'époux", "personne": "berthouze-jean-augieres" },
+        { "role": "mère de l'époux", "personne": "faure-jeanne" }
+      ],
+      "transcription": "Ce septie. Jor. de feber. 1701. dans Nre. Egl. parlle. St Laurens A été Celebré mariage, L'acte Receu Sr. Brun Nore. de LaVoulte Le 21e Januier susd. Année Entre Jean Berthouze travaille. de terre d'enuir. 2[7] ans hant. depuis plus de 10 ans en La pnte. parsse. fils Legit. a feus au[tr]e Jean et Jeañe faure mariez, Viuants hants. [au] Lieu Dit [Augieres], parse. St André : d'une part, et Marie Chareyre d'enuir. 22 A. fille Legit. a feus Jacqs. et Louise tafanel du lieu de beaumaze pnte parousse D'aue. apres Les 3 bans deuemt. publiez Le 23e et Le 30e Jor de Janer et Le 2e de feber [susd. controollez] a La Voulte Le 6e de febr. susd. an 1701 Sr. brun Comis ont été pnts. Louis Meynar beaufrere de Lad. Epouse, travaill. hant. dud. beaumaze, Jacqs. Colombet hôte et Jean Anthe. Cheuallier march. tous deux hants. au bourg du bousquet soussnez. Non Led. Meynar, Epoux et Epouse qui ont dit ne scau. signer Interpellez.\nSigné : Cheuallier, Collombet, Bones Curé",
+      "francais": "Jean Berthouze, travailleur de terre, environ 27 ans, vit à Saint-Laurent depuis plus de dix ans. Il est le fils de feu Jean Berthouze et de feue Jeanne Faure, qui vivaient à [Augières], paroisse Saint-André. Il épouse Marie Chareyre, 22 ans, de Beaumaze.",
+      "interet": "Ce Jean est peut-être le père du Jean de 1706, remarié avec Gabrielle Crespin. Il donnerait encore une génération.",
+      "doutes": [
+        "L'âge de l'époux : 2[7] ans.",
+        "Le lieu [Augières] et la paroisse Saint-André, peut-être Saint-André de Bruzac, citée ailleurs dans le registre."
+      ],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 244,
+          "page": "seule",
+          "rang": 2,
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/244"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["berthouze-jean-m1701"]
+    },
+    {
+      "id": "bapteme-1702-mariane-berthouze",
+      "type": "baptême",
+      "date": "1702-03-03",
+      "date_affichee": "3 [mars] 1702",
+      "lieu": "Saint-Laurent-du-Pape",
+      "titre": "Baptême de Mariane Berthouze",
+      "personnes": [
+        { "role": "baptisée", "personne": "berthouze-mariane-1702" },
+        { "role": "père", "personne": "berthouze-jean-m1701" },
+        { "role": "mère", "personne": "chareyre-marie" }
+      ],
+      "transcription": "Ce 3e [Mars] 1702 dans L'egl. parlle. St Laurens a eté baptisée Mariane née hier fille Legit. de Jean berthouse brassier et Marie Chareyre, Mariez hants. au bourg du bousquet, parr. Louis Meynar travaille. hant. a beaumaze pnte. paroisse beaufrere de Lad. Marie mere ; Marr. Claudine bois du susd. bourg. Lesqls. ont dit nescau. signer Intpellez, Le susd. berthouse pere aussi pnt. Icy et Illitere Enqs.\nSigné : Bones Curé",
+      "francais": "Mariane, fille de Jean Berthouze, brassier, et de Marie Chareyre, est née la veille. La famille habite le bourg du Bousquet.",
+      "interet": "Montre que Jean Berthouze vit alors au bourg du Bousquet.",
+      "doutes": ["Le mois est raturé ; l'acte suivant est du 13 mars."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 258,
+          "page": "seule",
+          "rang": 3,
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/258"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": ["berthouze-mariane-1702"]
+    },
+    {
+      "id": "sepulture-1702-marie-chareyre",
+      "type": "sépulture",
+      "date": "1702-09-16",
+      "date_affichee": "16 septembre 1702",
+      "lieu": "Saint-Laurent-du-Pape",
+      "titre": "Sépulture de Marie Chareyre, femme de Jean Berthouze",
+      "personnes": [
+        { "role": "défunte", "personne": "chareyre-marie" },
+        { "role": "mari", "personne": "berthouze-jean-m1701" }
+      ],
+      "transcription": "Ce 16e 7bre 1702 dans Le Cimetr. de L'egl. parlle. St Laur. a eté Enterrée Marie Chareyre aagée d'enuir. 2[3] ans decedée hier feme de Jean berthouse brassier hant. au bourg du bousquet, ont eté pnts. Louis Chareyre frere de Lad. deffuncte de beaumaze, pier. sauinas trauaill. de terre, et Matthieu Chaumier Compagnon Chapelier hants. aud. bourg tous Lesquels ont dit ne scauoir signer Intpellez\nSigné : Bones Curé",
+      "francais": "Marie Chareyre meurt le 15 septembre 1702. Son mari, Jean Berthouze, est brassier au bourg du Bousquet.",
+      "interet": "Jean Berthouze est donc veuf quatre ans avant le baptême de Jean, fils de Gabrielle Crespin.",
+      "doutes": ["L'âge : 2[3] ans, le chiffre est surchargé."],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 266,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/266"
+        },
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 267,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/267"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1706-jean-bretouze",
+      "type": "baptême",
+      "date": "1706-07-11",
+      "date_affichee": "11 juillet 1706",
+      "lieu": "Saint-Laurent-du-Pape",
+      "titre": "Baptême de Jean Bretouze, écrit « bertouse »",
+      "personnes": [
+        { "role": "baptisé", "personne": "bretouze-jean-d1779" },
+        { "role": "père", "personne": "bretouze-jean-pere" },
+        { "role": "mère", "personne": "crespin-gabrielle" }
+      ],
+      "transcription": "Ce 11e. Juillet 1706 dans L'egl. parlle St Laurens baptisé Jean Né depuis [4 jours] fils Nat. & legit. de Jean bertouse icy pnt. travailleur de tre. hant. [locataire] au Lieu de St Laurens [et de] gabrielle Crespin Mariez ; parr. Jean fustier fils [de] famille Chapellier du bourg du bousquet soussné. Marr. Magdeleine Moyon de la parsse. de Royas, laqlle. et Le[d.] bertouse pere ont dit Ne scauoir signer Interpellez\nSigné : fustier, Bones Curé",
+      "francais": "Jean, né quatre jours plus tôt, est le fils de Jean Bretouze, travailleur de terre à Saint-Laurent, et de Gabrielle Crespin. Le parrain, Jean Fustier, est chapelier au bourg du Bousquet et sait signer. La marraine, Magdeleine Moyon, vient de Royas.",
+      "interet": "Mêmes parents et même paroisse que dans le mariage de 1728 : c'est lui. Il avait donc 72 ans à sa mort en 1779.",
+      "doutes": [
+        "« [4 jours] » : lecture probable, d'où une naissance vers le 7 juillet.",
+        "[locataire] : le début du mot est taché.",
+        "Le nom est écrit « bertouse » : c'est une variante de Bretouze."
+      ],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-laurent-du-pape-bms-1688-1710",
+          "image": 297,
+          "page": "seule",
+          "rang": 3,
+          "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/297"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "bapteme-1706-jean-bretouze",
+      "filiations": ["bretouze-jean-d1779"]
+    },
+    {
+      "id": "mariage-1728-bretouze-malaval",
+      "type": "mariage",
+      "date": "1728-01-13",
+      "date_affichee": "13 janvier 1728",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Mariage de Jean Bretouze et de Marianne Malaval",
+      "personnes": [
+        { "role": "époux", "personne": "bretouze-jean-d1779" },
+        { "role": "épouse", "personne": "malaval-marianne" },
+        { "role": "père de l'époux, défunt", "personne": "bretouze-jean-pere" },
+        { "role": "mère de l'époux", "personne": "crespin-gabrielle" },
+        { "role": "père de l'épouse", "personne": "malaval-jean" },
+        { "role": "mère de l'épouse", "personne": "balain-anne" }
+      ],
+      "transcription": "l'an mil sept cent vingt huit et le trezieme du mois de janvier apres les publications des promesses de mariage entre honnête jean Bretouze fils naturel et legitime de feu autre jean Bretouze fils naturel et legitime de feu autre jean Bretouze et de gabrielle crespine mariez, natif de la paroisse de St laurent dautussac habitant depuis plusieurs années aud. la voulte d'une part [renvoi au bas de l'acte] et honnête marie malaval fille naturelle et legitime de jean et de anne Balain aussi mariez habitant du lieu et paroisse de Rompon demeurant aussi depuis plusieurs années aud. la voulte d'autre part [fin du renvoi] lesd. publications faites dans cette église pendant trois fois aux Messes de paroisse jour de dimanche ou fête, n'ayant decouvert aucun empechement civil et canonique je leur ay donné la benediction nuptiale en presence de Sr. claude Le jeune temoin sous signé jacques perier, Blaise [otar], charles lombard, françois Bois illiterés, comme aussi les parties.\nSigné : Le Jeune, Baratier curé\nAu bas, à la suite du renvoi : les susd. publications faites aussi dans la paroisse de rompon comme appert par le certificat a moy donné par mre le curé de rompon. Baratier\nEn marge : mariage de jean Bretouze et de marie anne Malaval",
+      "francais": "Jean Bretouze épouse Marianne Malaval. Il est né dans la paroisse de Saint-Laurent d'Autussac, aujourd'hui Saint-Laurent-du-Pape. Son père, aussi nommé Jean Bretouze, est mort ; sa mère est Gabrielle Crespin. Marianne est la fille de Jean Malaval et d'Anne Balain, de Rompon. Les époux vivent tous deux à La Voulte depuis plusieurs années. Ils ne savent pas signer.",
+      "interet": "Donne une génération de plus des deux côtés, et le village d'où viennent les Bretouze.",
+      "doutes": [
+        "« fils naturel et legitime de feu autre jean Bretouze » est écrit deux fois de suite : répétition du curé, sans doute, et non une génération de plus.",
+        "Le nom du témoin Blaise [otar]."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-bms-1725-1734",
+          "image": 106,
+          "page": "seule",
+          "rang": 2,
+          "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "mariage-1728-bretouze-malaval",
+      "filiations": ["bretouze-jean-d1779", "malaval-marianne", "bretouze-francois-1730"]
+    },
+    {
+      "id": "sepulture-1731-francois-bretouze",
+      "type": "sépulture",
+      "date": "1731-08-15",
+      "date_affichee": "15 août [1731]",
+      "lieu": "La Voulte-sur-Rhône",
+      "titre": "Sépulture de François Bretouze, onze mois",
+      "personnes": [
+        { "role": "défunt", "personne": "bretouze-francois-1730" },
+        { "role": "père", "personne": "bretouze-jean-d1779" }
+      ],
+      "transcription": "Lan mil sept cent trente [et un] le quinzieme du mois d'aoust a été enterré dans le cimetiere de cette parroisse francois Bretouse, fils a Jean Bretouse agé d'onze mois.\nSigné : f. J. Reynaud augustin\nEn marge : Enterrement de francois Bretouse",
+      "francais": "François, fils de Jean Bretouze, meurt à onze mois. L'enterrement est fait par un religieux augustin.",
+      "interet": "Un enfant de Jean et de Marianne jusqu'ici inconnu, né vers septembre 1730.",
+      "doutes": [
+        "L'année : « trente [et un] », comme les actes voisins. L'écriture est mauvaise à cet endroit.",
+        "La mère n'est pas nommée. Aucun autre Jean Bretouze marié n'est connu à La Voulte à cette date."
+      ],
+      "lecture": "bonne",
+      "sources": [
+        {
+          "registre": "la-voulte-bms-1725-1734",
+          "image": 221,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/221"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": "sepulture-1731-francois-bretouze",
+      "filiations": ["bretouze-francois-1730"]
+    },
+    {
       "id": "bapteme-1768-marie-louise-bastier",
       "type": "baptême",
       "date": "1768-11-29",
@@ -246,7 +445,7 @@
       ],
       "transcription": "Lan mil Sept Cent Soixante & dix neuf & Le vingt quatrieme jour de fevrier a Eté Enterré au Cimetiere de L'Eglise parroissiale de Lavoulte [jean] bretouze decedé Le jour precedant a la grange de St michel de cette [paroisse] agé d'Environ Soixante & [onze] ans muni des Sacrements de [penitence] d'Eucharistie & d'Extreme onction. ont assisté au Convoi Sr. Louis [perrin] & jean Chabriere habitants dud. Lavoulte Signés avec nous",
       "francais": "Jean Bretouze meurt le 23 février 1779 à la grange de Saint-Michel, à environ 71 ans.",
-      "interet": "Le père de Mathieu serait né vers 1708. Il meurt là où vit son fils. C'est le plus ancien Bretouze trouvé.",
+      "interet": "Il meurt là où vit son fils. L'âge donné le ferait naître vers 1708 ; son baptême, trouvé depuis, est de juillet 1706.",
       "doutes": [
         "L'âge : « soixante & [onze] », à relire.",
         "L'acte ne nomme pas ses enfants ; le mariage de Mathieu, en juin 1779, dit son père mort."

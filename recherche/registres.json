@@ -351,6 +351,20 @@
       "cote": "table décennale",
       "lien": "https://archives.ladrome.fr/ark:/24626/6mzpj49wqkrg",
       "periode_affichee": "1843-1852 (table décennale)"
+    },
+    "la-voulte-bms-1725-1734": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "La Voulte-sur-Rhône",
+      "cote": "BMS 1725-1734",
+      "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/1",
+      "periode_affichee": "1725-1734 (paroisse catholique)"
+    },
+    "saint-laurent-du-pape-bms-1688-1710": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-Laurent-du-Pape",
+      "cote": "BMS 1688-1710",
+      "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/1",
+      "periode_affichee": "1688-1710 (paroisse catholique)"
     }
   }
 }

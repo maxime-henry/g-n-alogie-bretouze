@@ -216,7 +216,7 @@
     "personnes": ["jean-bretouze-d1779"],
     "texte": "Lan mil Sept Cent Soixante & dix neuf & Le vingt quatrieme jour de fevrier a Eté Enterré au Cimetiere de L'Eglise parroissiale de Lavoulte [jean] bretouze decedé Le jour precedant a la grange de St michel de cette [paroisse] agé d'Environ Soixante & [onze] ans muni des Sacrements de [penitence] d'Eucharistie & d'Extreme onction. ont assisté au Convoi Sr. Louis [perrin] & jean Chabriere habitants dud. Lavoulte Signés avec nous",
     "aujourdhui": "Jean Bretouze meurt le 23 février 1779 à la grange de Saint-Michel, à environ 71 ans.",
-    "note": "Le père de Mathieu serait né vers 1708. Il meurt là où vit son fils. C'est le plus ancien Bretouze trouvé.",
+    "note": "Il meurt là où vit son fils. L'âge le ferait naître vers 1708 ; son baptême est de juillet 1706.",
     "lecture": "bonne",
     "source": {
       "texte": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1773-1782, vue 211",
@@ -1885,5 +1885,77 @@
       "page": "gauche",
       "lien": "https://archives.ladrome.fr/ark:/24626/3c2bkpxrvtlg/ac12ffda-85b7-4a41-9ef3-3545defc6f2c"
     }
+  },
+  {
+    "id": "mariage-1728-bretouze-malaval",
+    "genre": "acte",
+    "annee": 1728,
+    "date": "13 janvier 1728",
+    "titre": "Mariage de Jean Bretouze et de Marianne Malaval",
+    "personnes": [
+      "jean-bretouze-d1779",
+      "marianne-malaval",
+      "jean-bretouze",
+      "gabrielle-crespin",
+      "jean-malaval",
+      "anne-balain"
+    ],
+    "texte": "l'an mil sept cent vingt huit et le trezieme du mois de janvier apres les publications des promesses de mariage entre honnête jean Bretouze fils naturel et legitime de feu autre jean Bretouze fils naturel et legitime de feu autre jean Bretouze et de gabrielle crespine mariez, natif de la paroisse de St laurent dautussac habitant depuis plusieurs années aud. la voulte d'une part [renvoi au bas de l'acte] et honnête marie malaval fille naturelle et legitime de jean et de anne Balain aussi mariez habitant du lieu et paroisse de Rompon demeurant aussi depuis plusieurs années aud. la voulte d'autre part [fin du renvoi] lesd. publications faites dans cette église pendant trois fois aux Messes de paroisse jour de dimanche ou fête, n'ayant decouvert aucun empechement civil et canonique je leur ay donné la benediction nuptiale en presence de Sr. claude Le jeune temoin sous signé jacques perier, Blaise [otar], charles lombard, françois Bois illiterés, comme aussi les parties.\nSigné : Le Jeune, Baratier curé\nAu bas, à la suite du renvoi : les susd. publications faites aussi dans la paroisse de rompon comme appert par le certificat a moy donné par mre le curé de rompon. Baratier\nEn marge : mariage de jean Bretouze et de marie anne Malaval",
+    "aujourdhui": "Jean Bretouze épouse Marianne Malaval. Il est né dans la paroisse de Saint-Laurent d'Autussac, aujourd'hui Saint-Laurent-du-Pape. Son père, aussi nommé Jean Bretouze, est mort ; sa mère est Gabrielle Crespin. Marianne est la fille de Jean Malaval et d'Anne Balain, de Rompon. Les époux vivent tous deux à La Voulte depuis plusieurs années. Ils ne savent pas signer.",
+    "note": "Cet acte donne les parents des deux époux et le village des Bretouze. Le curé a écrit deux fois « fils de feu autre Jean Bretouze » : sans doute une répétition.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 106",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "BMS 1725-1734",
+      "vue": 106,
+      "page": "seule",
+      "rang": 2,
+      "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106"
+    },
+    "lieu": "la-voulte"
+  },
+  {
+    "id": "bapteme-1706-jean-bretouze",
+    "genre": "acte",
+    "annee": 1706,
+    "date": "11 juillet 1706",
+    "titre": "Baptême de Jean Bretouze, écrit « bertouse »",
+    "personnes": ["jean-bretouze-d1779", "jean-bretouze", "gabrielle-crespin"],
+    "texte": "Ce 11e. Juillet 1706 dans L'egl. parlle St Laurens baptisé Jean Né depuis [4 jours] fils Nat. & legit. de Jean bertouse icy pnt. travailleur de tre. hant. [locataire] au Lieu de St Laurens [et de] gabrielle Crespin Mariez ; parr. Jean fustier fils [de] famille Chapellier du bourg du bousquet soussné. Marr. Magdeleine Moyon de la parsse. de Royas, laqlle. et Le[d.] bertouse pere ont dit Ne scauoir signer Interpellez\nSigné : fustier, Bones Curé",
+    "aujourdhui": "Jean, né quatre jours plus tôt, est le fils de Jean Bretouze, travailleur de terre à Saint-Laurent, et de Gabrielle Crespin. Le parrain, Jean Fustier, est chapelier au bourg du Bousquet et sait signer. La marraine, Magdeleine Moyon, vient de Royas.",
+    "note": "Le curé écrit « bertouse ». Ce sont les parents nommés au mariage de 1728, dans la même paroisse. L'âge donné à sa mort, en 1779, le faisait naître vers 1708.",
+    "lecture": "difficile",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 297",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "BMS 1688-1710",
+      "vue": 297,
+      "page": "seule",
+      "rang": 3,
+      "lien": "https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/297"
+    },
+    "lieu": "saint-laurent-du-pape"
+  },
+  {
+    "id": "sepulture-1731-francois-bretouze",
+    "genre": "acte",
+    "annee": 1731,
+    "date": "15 août [1731]",
+    "titre": "Sépulture de François Bretouze, onze mois",
+    "personnes": ["jean-bretouze-d1779"],
+    "texte": "Lan mil sept cent trente [et un] le quinzieme du mois d'aoust a été enterré dans le cimetiere de cette parroisse francois Bretouse, fils a Jean Bretouse agé d'onze mois.\nSigné : f. J. Reynaud augustin\nEn marge : Enterrement de francois Bretouse",
+    "aujourdhui": "François, fils de Jean Bretouze, meurt à onze mois. L'enterrement est fait par un religieux augustin.",
+    "note": "La mère n'est pas nommée, et l'année est difficile à lire : 1731 d'après les actes voisins.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de l'Ardèche, La Voulte-sur-Rhône, BMS 1725-1734, vue 221",
+      "depot": "Archives départementales de l'Ardèche",
+      "cote": "BMS 1725-1734",
+      "vue": 221,
+      "page": "seule",
+      "lien": "https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/221"
+    },
+    "lieu": "la-voulte"
   }
 ]
