@@ -8,7 +8,7 @@ import { groupe, medaillon, nombre, rangPersonne, rangs } from './morceaux.js';
 import { chapitre, sommaire } from './recit.js';
 
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-const TERRE = /laboureur|cultivat|agricult/i;   /* ceux-là sont trop nombreux pour être nommés un par un */
+const TERRE = /laboureur|cultivat|agricult|travailleur de terre|granger|fermier|métayer|journalier/i, FOYER = /ménagère|propriétaire/i;   /* ceux-là sont trop nombreux pour être nommés un par un */
 
 const ancetres = () => etat.donnees.ancetres.map(id => etat.donnees.personnes.get(id));
 const exacte = d => d?.annee && d.precision === 'exacte';
@@ -74,8 +74,8 @@ const CALCULS = {
 
   metiers() {
     const gens = ancetres().filter(p => p.metiers.length), terre = gens.filter(p => p.metiers.some(m => TERRE.test(m)));
-    const autres = gens.filter(p => p.metiers.some(m => !TERRE.test(m) || /,| et /.test(m))).sort((a, b) => (a.naissance?.annee ?? a.deces?.annee ?? 0) - (b.naissance?.annee ?? b.deces?.annee ?? 0));
-    return constat(`On connaît le métier de ${gens.length} ancêtres. ${terre.length} sont laboureurs ou cultivateurs. Voici les autres.`,
+    const autres = gens.filter(p => p.metiers.some(m => (!TERRE.test(m) && !FOYER.test(m)) || /,| et /.test(m))).sort((a, b) => (a.naissance?.annee ?? a.deces?.annee ?? 0) - (b.naissance?.annee ?? b.deces?.annee ?? 0));
+    return constat(`On connaît le métier de ${gens.length} ancêtres. ${terre.length} travaillent la terre. Voici ceux qui ont, ou ont eu, un autre métier.`,
       `<div class="metiers">${autres.map(p => `<a href="#p-${p.id}">${medaillon(p)}<span><b>${ecrit(majuscule(p.metier))}</b><small>${ecrit(`${p.nomComplet}, ${p.dates}`)}</small></span></a>`).join('')}</div>`);
   },
 

@@ -1,4 +1,4 @@
-/* La famille en chiffres : prénoms, âges, saisons, mariages entre cousins, distance entre époux.
+/* La famille en chiffres : prénoms, métiers, âges, saisons, mariages entre cousins, distance entre époux.
    Tout se calcule sur les personnes que la page montre. Chaque chiffre dit sur combien de personnes il porte.
    Un point est une personne ou un couple : on le touche pour ouvrir sa fiche. */
 import { $, $$, etat } from './outils.js';
@@ -10,7 +10,7 @@ import { distance, longueur, marche } from './presence.js';
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const ROMAINS = { 15: 'XVIe', 16: 'XVIIe', 17: 'XVIIIe', 18: 'XIXe', 19: 'XXe' };
 const TOUS = 'tous';
-let siecle = TOUS, sexe = 'F', calculs = null, cibles = new Map();
+let siecle = TOUS, sexe = 'F', metierDe = 'M', calculs = null, cibles = new Map();
 
 /* ------------------------------------------------------------------ calculs */
 
@@ -34,6 +34,20 @@ function couples(gens) {
     liste.push({ femme, mari, union: u });
   }
   return liste;
+}
+
+/** « Agriculteur » et « cultivateur » disent la même chose, parfois pour la même personne à un an d'écart. */
+const memeMetier = nom => nom.replace(/^Agricult/, 'Cultivat');
+
+/** Les métiers d'un groupe, du plus courant au plus rare : chaque personne une fois par métier, à la première année connue. */
+function metiers(gens) {
+  const par = new Map();
+  for (const p of gens) for (const { nom, annee } of p.emplois) {
+    const cle = memeMetier(nom), l = par.get(cle) ?? par.set(cle, new Map()).get(cle), avant = l.get(p);
+    l.set(p, Math.min(avant ?? Infinity, annee ?? Infinity));
+  }
+  return [...par].map(([nom, l]) => ({ nom, gens: [...l].map(([p, annee]) => ({ p, annee: Number.isFinite(annee) ? annee : null })).sort((a, b) => (a.annee ?? 9999) - (b.annee ?? 9999)) }))
+    .sort((a, b) => b.gens.length - a.gens.length || a.nom.localeCompare(b.nom, 'fr'));
 }
 
 /** Tous les ancêtres d'une personne, elle comprise, avec le chemin le plus court qui y mène. */
@@ -83,6 +97,13 @@ function calcule() {
   }
   const annees = nommes.map(p => p.naissance.annee);
 
+  const actifs = tous.filter(p => p.emplois.length), parSexe = Object.fromEntries(['F', 'M'].map(s => {
+    const du = actifs.filter(p => p.sexe === s);
+    return [s, { total: du.length, plusieurs: du.filter(p => new Set(p.emplois.map(e => memeMetier(e.nom))).size > 1).length, rangs: metiers(du) }];
+  }));
+  const actes = actifs.flatMap(p => p.emplois.map(e => e.annee)).filter(Boolean);
+  const travail = actes.length ? { ...parSexe, tous: tous.length, de: Math.floor(Math.min(...actes) / 50) * 50, a: Math.ceil(Math.max(...actes) / 50) * 50 } : null;
+
   const deces = ancetres.map(id => gens.get(id)).filter(p => exacte(p.naissance) && exacte(p.deces)).map(p => ({ p, x: age(p.naissance, p.deces), siecle: Math.floor(p.naissance.annee / 100) }));
 
   /* Le premier mariage connu de chacun. */
@@ -105,7 +126,7 @@ function calcule() {
   const boucle = [...cousins.sort(proches), ...entre.sort(proches)];
 
   const places = familles.find(f => f.parties.length)?.cases.size ?? 0;
-  return { prenoms, de: Math.floor(Math.min(...annees) / 50) * 50, a: Math.ceil(Math.max(...annees) / 50) * 50, deces, ancetres: ancetres.length, noces, saisons, ecarts, unis: unis.length, boucle, places };
+  return { prenoms, travail, de: Math.floor(Math.min(...annees) / 50) * 50, a: Math.ceil(Math.max(...annees) / 50) * 50, deces, ancetres: ancetres.length, noces, saisons, ecarts, unis: unis.length, boucle, places };
 }
 
 /* ------------------------------------------------------------------ dessins */
@@ -147,11 +168,24 @@ const ans = v => `${Math.floor(v)} ans`;
 function dessinePrenoms(section) {
   const { prenoms, de, a } = calculs, { rangs, total } = prenoms[sexe], place = $('[data-dessin="prenoms"]', section);
   $('[data-note="prenoms"]', section).innerHTML = ecrit(`Premier prénom de ${total} ${sexe === 'F' ? 'femmes' : 'hommes'} dont la naissance est datée. Les orthographes proches sont réunies.`);
-  const pc = annee => (annee - de) / (a - de) * 100;
-  const reperes = []; for (let y = Math.ceil(de / 100) * 100; y <= a; y += 100) reperes.push(y);
-  place.innerHTML = `${rangs.map(r => `<details class="prenom"><summary><b>${ecrit(r.nom)}</b><span class="portee" aria-hidden="true">${r.gens.map(p => `<i style="left:${pc(p.naissance.annee).toFixed(2)}%"></i>`).join('')}</span><span class="combien">${r.gens.length}</span></summary>
-      <p>${r.gens.map(p => `<a href="#p-${p.id}">${ecrit(p.nomComplet)}<small>${ecrit(p.dates)}</small></a>`).join('')}</p></details>`).join('')}
-    <div class="prenom echelle" aria-hidden="true"><b></b><span class="portee">${reperes.map(y => `<em style="left:${pc(y).toFixed(2)}%">${y}</em>`).join('')}</span><span class="combien"></span></div>`;
+  place.innerHTML = lignes(rangs.map(r => ({ nom: r.nom, gens: r.gens.map(p => ({ p, annee: p.naissance.annee, detail: p.dates })) })), de, a);
+}
+
+/** Des lignes qui s'ouvrent : un nom, un trait par personne à son année, le nombre, et la liste des personnes. */
+function lignes(rangs, de, a) {
+  const pc = annee => ((annee - de) / (a - de) * 100).toFixed(2), reperes = [];
+  for (let y = Math.ceil(de / 100) * 100; y <= a; y += 100) reperes.push(y);
+  return `${rangs.map(r => `<details class="prenom"><summary><b>${ecrit(r.nom)}</b><span class="portee" aria-hidden="true">${r.gens.filter(g => g.annee).map(g => `<i style="left:${pc(g.annee)}%"></i>`).join('')}</span><span class="combien">${r.gens.length}</span></summary>
+      <p>${r.gens.map(({ p, detail }) => `<a href="#p-${p.id}">${ecrit(p.nomComplet)}<small>${ecrit(detail)}</small></a>`).join('')}</p></details>`).join('')}
+    <div class="prenom echelle" aria-hidden="true"><b></b><span class="portee">${reperes.map(y => `<em style="left:${pc(y)}%">${y}</em>`).join('')}</span><span class="combien"></span></div>`;
+}
+
+function dessineMetiers(section) {
+  const { travail } = calculs;
+  if (!travail) return;
+  const { rangs, total, plusieurs } = travail[metierDe], femmes = metierDe === 'F';
+  $('[data-dessin="metiers"]', section).innerHTML = lignes(rangs.map(r => ({ nom: r.nom, gens: r.gens.map(({ p, annee }) => ({ p, annee, detail: annee ? `en ${annee}` : 'après sa mort' })) })), travail.de, travail.a);
+  $('[data-note="metiers"]', section).innerHTML = ecrit(`Métier lu dans un acte pour ${total} ${femmes ? 'femmes' : 'hommes'}. ${plusieurs} en ont plusieurs et comptent dans chacun. Un trait est la première année où un acte le dit. ${femmes ? 'Les actes disent souvent « sans profession » ou « ménagère » : le travail des femmes à la ferme y manque.' : '« Agriculteur » est compté avec « cultivateur ».'} « Propriétaire » dit qu'on possède sa terre ou sa maison.`);
 }
 
 function dessineDeces(section) {
@@ -227,6 +261,7 @@ function bulle(section, x, y, lignes) {
 function dessine(section) {
   cibles = new Map();
   dessinePrenoms(section);
+  dessineMetiers(section);
   dessineNoces(section);
   dessineDeces(section);
   dessineEcarts(section);
@@ -240,11 +275,12 @@ export const chiffres = {
     section = ici;
     calculs = calcule();
     siecle = TOUS;
-    const { saisons, noces, ecarts, unis, boucle: liens, places, ancetres, deces } = calculs;
+    const { travail, saisons, noces, ecarts, unis, boucle: liens, places, ancetres, deces } = calculs;
     /* Un siècle avec moins de quinze ancêtres ne dit rien : il n'a pas de bouton. */
     const siecles = [...new Set(deces.map(o => o.siecle))].sort().filter(s => deces.filter(o => o.siecle === s).length >= 15);
     section.innerHTML = `<div class="page chiffres">${sommaire('chiffres')}<h2 class="enseigne">En chiffres</h2>
       <section><h3>Prénoms</h3>${segments('sexe', [['F', 'Femmes'], ['M', 'Hommes']], sexe)}<div data-dessin="prenoms"></div><p class="source" data-note="prenoms"></p></section>
+      ${travail ? `<section class="travail"><h3>Métiers</h3>${segments('metiers', [['M', 'Hommes'], ['F', 'Femmes']], metierDe)}<div data-dessin="metiers"></div><p class="source" data-note="metiers"></p></section>` : ''}
       <section><h3>Âge au mariage</h3><h4>Femmes</h4><div data-dessin="noces-F"></div><h4>Hommes</h4><div data-dessin="noces-M"></div>
         <p class="source">${ecrit(`Premier mariage connu de ${noces.F.length} femmes et ${noces.M.length} hommes, dates exactes seulement. La moitié s'est mariée avant l'âge marqué.`)}</p></section>
       <section><h3>Âge au décès</h3>${segments('siecle', [[TOUS, 'Tous'], ...siecles.map(s => [s, ROMAINS[s]])], siecle)}<div data-dessin="deces"></div><p class="source" data-note="deces"></p></section>
@@ -254,10 +290,11 @@ export const chiffres = {
       <div class="bulle-chiffre" hidden></div></div>`;
     dessine(section);
     section.onclick = e => {
-      const s = e.target.closest('[data-sexe]'), c = e.target.closest('[data-siecle]'), bouton = s ?? c;
+      const s = e.target.closest('[data-sexe]'), c = e.target.closest('[data-siecle]'), m = e.target.closest('[data-metiers]'), bouton = s ?? c ?? m;
       if (bouton) {
         $$('button', bouton.parentElement).forEach(b => b.setAttribute('aria-pressed', String(b === bouton)));
         if (s) { sexe = s.dataset.sexe; dessinePrenoms(section); }
+        else if (m) { metierDe = m.dataset.metiers; dessineMetiers(section); }
         else { siecle = c.dataset.siecle === TOUS ? TOUS : +c.dataset.siecle; dessineDeces(section); }
         return;
       }

@@ -937,6 +937,9 @@ img { display: block; filter: var(--image); }
 .prenom > p a:hover { color: var(--teinte-texte); }
 .prenom > p small { flex: none; font-size: 13px; color: var(--encre-2); }
 
+.travail .prenom summary, .travail .prenom.echelle { grid-template-columns: 150px minmax(0, 1fr) 34px; }
+.travail .prenom b { font-size: 19px; }
+
 .saisons { display: grid; gap: 30px; }
 .saisons figcaption { display: flex; align-items: baseline; gap: 8px; font-size: 15px; }
 .saisons figcaption b { font-weight: 500; }
@@ -961,7 +964,7 @@ img { display: block; filter: var(--image); }
 .bulle-chiffre { position: fixed; z-index: 15; transform: translate(-50%, calc(-100% - 12px)); max-width: 280px; padding: 8px 13px; border-radius: 12px; background: var(--releve); box-shadow: var(--ombre); font-size: 14px; line-height: 1.35; text-align: center; pointer-events: none; }
 .bulle-chiffre b { display: block; font-weight: 600; }
 .bulle-chiffre small { font-size: 13px; color: var(--encre-2); }
-@media (min-width: 820px) { .saisons { grid-template-columns: repeat(3, 1fr); } .prenom summary, .prenom.echelle { grid-template-columns: 150px minmax(0, 1fr) 40px; } }
+@media (min-width: 820px) { .saisons { grid-template-columns: repeat(3, 1fr); } .prenom summary, .prenom.echelle { grid-template-columns: 150px minmax(0, 1fr) 40px; } .travail .prenom summary, .travail .prenom.echelle { grid-template-columns: 200px minmax(0, 1fr) 40px; } }
 
 /* Un acte transcrit sans image : une seule colonne, le texte et le lien vers les archives. */
 #visionneuse.sans-image { grid-template: 64px minmax(0, 1fr) / minmax(0, 1fr); }

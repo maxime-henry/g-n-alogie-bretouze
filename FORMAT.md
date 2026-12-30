@@ -34,7 +34,12 @@ Un fichier GEDCOM ordinaire, 5.5, 5.5.1 ou 7, en UTF-8. La page y lit :
 
 - le nom, le sexe, la naissance (ou le baptême), le décès (ou la sépulture), avec dates et lieux ;
 - les couples et leurs enfants, le mariage ;
-- les métiers (`OCCU`), même sans date : ils se lisent sur la fiche et dans la liste d'une année ;
+- les métiers (`OCCU`), un par ligne, au genre de la personne (« Cultivatrice », « Propriétaire ») : ils se lisent sur la fiche, dans la liste d'une année et dans « En chiffres ». Dessous, `DATE` donne la première année où un acte le dit et `SOUR` l'identifiant de cet acte dans `documents.json`. Sans `DATE` si l'acte parle de quelqu'un de déjà mort. « Propriétaire cultivateur » fait deux lignes. « Sans profession » ne s'écrit pas :
+  ```
+  1 OCCU Garde champêtre
+  2 DATE 1915
+  2 SOUR deces-1915-amedee-perrier
+  ```
 - les recensements, domiciles et métiers (`CENS`, `RESI`, `OCCU`) qui ont une date et un lieu : ils disent où l'on vit ;
 - les lieux, `PLAC`, écrits « hameau, commune, département, région, pays », avec leurs coordonnées sous `MAP` (`LATI`, `LONG`). Sans `MAP`, une commune déjà connue ailleurs dans l'arbre garde ses coordonnées. Un hameau pas encore situé prend les coordonnées de son bourg, ou aucune : la carte le range alors avec la commune. « Le Moulin » et « Moulin » sont un seul hameau ;
 - `REFN`, l'identifiant stable. S'il manque, la page le calcule avec le prénom, le nom et l'année ;

@@ -74,6 +74,8 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Prénom de l'épouse d'Amédée Perrier | Lydie (`naissance-1887-marie-denise-perrier`, `mariage-1916-bertrand-perrier`). Victoire Adye (`deces-1913-adye-reynaud`, `deces-1915-amedee-perrier`) | Victoire Adye, dite Lydie : mêmes mari, hameau et âge |
 | Âge de Jean Pierre Bonnet | 51 ans en mars 1835 (`deces-1835-therese-jourdan`). 57 ans en août 1839 (`deces-1839-jean-pierre-bonnet`) | Ouvert : né entre 1782 et 1784 |
 | Mort de Thérèse Mas | 19 avril 1871 (marge de l'acte, `mariage-1883-bertrand-bonnet`). « Ce jourd'hui », 20 avril (texte de `deces-1871-therese-marc`) | 19 avril : l'acte est dressé à huit heures du matin et la mort est à cinq heures du soir, donc la veille |
+| Jean Liotard, fermier ou propriétaire | « Cultivateur, fermier » (`deces-1823-jean-liotard`). « Propriétaire cultivateur » (`deces-1880-francoise-liotard`) | Fermier : acte de sa propre mort. Le second est écrit 57 ans plus tard |
+| Métier de Joseph Bertrand (1815) | Marchand épicier (`naissance-1860-fernand-bertrand`, `deces-1871-joseph-bertrand`). Négociant (`mariage-1883-bertrand-bonnet`, après sa mort) | Marchand épicier : actes de son vivant et de sa mort |
 | Métier de Louis Bonnet | Cultivateur (1855, 1859, 1871). Charron (`mariage-1883-bertrand-bonnet`) | Les deux, à des dates différentes |
 
 ## Actes encore incomplets

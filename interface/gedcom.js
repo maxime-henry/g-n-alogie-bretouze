@@ -108,6 +108,8 @@ export function litGedcom(texte, alias = {}) {
       parentsIncertains: /challenged/i.test(un(lien, 'STAT')?.valeur ?? ''),
       unions: [],
       metiers: tous(n, 'OCCU').map(o => o.valeur.trim()).filter(Boolean),
+      /* Chaque métier, avec l'année et l'acte qui le dit. Sans année, l'acte parle de quelqu'un de déjà mort. */
+      emplois: tous(n, 'OCCU').filter(o => o.valeur.trim()).map(o => ({ nom: o.valeur.trim(), annee: litDate(un(o, 'DATE')?.valeur)?.annee, document: un(o, 'SOUR')?.valeur.trim() })),
       faits: n.enfants.filter(e => FAITS.includes(e.balise)).map(e => ({ genre: e.balise, ...evenement(e) })).filter(f => f.annee && f.lieu),
     };
     personnes.set(id, p);

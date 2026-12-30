@@ -4,7 +4,7 @@ import { ecrit, enrichi, enumere, majuscule, de } from './texte.js';
 import { generation } from './famille.js';
 import { distance, litLieu, longueur } from './presence.js';
 import { ficheAnnee, toutPres } from './annee.js';
-import { carteDocument, dates, entete, groupe, medaillon, nombre, ouvreExtrait, personnel, precisionLieu, rang, rangLieu, rangPersonne, rangs, rangsRecits, section, teinte, vueDuCiel } from './morceaux.js';
+import { carteDocument, dates, entete, groupe, lienDocument, medaillon, nombre, ouvreExtrait, personnel, precisionLieu, rang, rangLieu, rangPersonne, rangs, rangsRecits, section, teinte, vueDuCiel } from './morceaux.js';
 
 const personne = id => etat.donnees.personnes.get(id);
 const ruban = documents => documents.length ? `<div class="ruban">${documents.map(d => carteDocument(d)).join('')}</div>` : '';
@@ -28,6 +28,12 @@ function datesDuGedcom(p) {
   const faits = [[p.naissance, `Né${e}`], ...p.unions.map(u => [u, `Union avec ${personne(u.conjoint)?.nomComplet ?? 'une autre personne'}`]), [p.deces, `Mort${e}`]];
   return faits.filter(([d]) => d?.annee && d.lieu).map(([d, titre]) => ({ annee: d.annee, titre, texte: d.lieu.split(', ').slice(0, 2).join(', ') }));
 }
+
+/** Chaque métier, l'année où un acte le dit, et cet acte. */
+const metiers = p => rangs(p.emplois.map(({ nom, annee, document }) => {
+  const acte = etat.donnees.document.get(document), detail = [annee, acte?.titre].filter(Boolean).join(', ');
+  return acte ? rang({ lien: lienDocument(acte), avant: `<span class="signe">${icone('documents')}</span>`, titre: nom, detail }) : '';
+}).filter(Boolean));
 
 const PREUVES = {
   acte: () => 'Lu dans un acte.',
@@ -93,6 +99,7 @@ function fichePersonne(p) {
     ${ruban(actes)}
     ${section(p.sexe === 'F' ? 'Là où elle est née' : 'Là où il est né', paysNatal(p))}
     ${section('Sa vie en dates', dates(vie))}
+    ${section(p.emplois.length > 1 ? 'Ses métiers' : 'Son métier', metiers(p))}
     ${section('Ce qui se passe de son vivant', deSonVivant(p))}
     ${section('Sa famille', groupe(p.parentsIncertains ? 'Ses parents probables' : 'Ses parents', parents.map(x => rangPersonne(x)))
       + groupe(conjoints.length > 1 ? 'Ses unions' : p.sexe === 'F' ? 'Son époux' : 'Son épouse', conjoints.map(x => rangPersonne(x)))

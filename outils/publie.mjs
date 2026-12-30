@@ -1,7 +1,7 @@
 /* node outils/publie.mjs [dossier]
    Prépare la version à mettre en ligne, dans un dossier neuf : publication/2026-12-23-2110 par défaut.
    Toute personne qui ouvre la page peut lire tous les fichiers qui l'accompagnent. On ne laisse donc passer que :
-     - les personnes décédées, sans les notes ni les sources du GEDCOM ;
+     - les personnes décédées, sans les notes ni les sources du GEDCOM, sauf l'acte qui dit un métier ;
      - les documents et les événements qui ne citent aucune personne vivante ;
      - les images que la page utilise.
    L'arbre publié s'appelle arbre.txt : les pages Claude, entre autres, refusent de servir un fichier .ged.
@@ -21,12 +21,12 @@ const DATE_LIEU = { DATE: {}, PLAC: { MAP: { LATI: {}, LONG: {} } } };
 const PUBLIC = {
   INDI: {
     NAME: { GIVN: {}, SURN: {} }, SEX: {}, BIRT: DATE_LIEU, BAPM: DATE_LIEU, CHR: DATE_LIEU, DEAT: DATE_LIEU, BURI: DATE_LIEU,
-    CENS: DATE_LIEU, RESI: DATE_LIEU, OCCU: DATE_LIEU,
+    CENS: DATE_LIEU, RESI: DATE_LIEU, OCCU: { ...DATE_LIEU, SOUR: {} },
     FAMC: { PEDI: {}, STAT: {} }, FAMS: {},
   },
   FAM: { HUSB: {}, WIFE: {}, CHIL: {}, MARR: DATE_LIEU, MARL: DATE_LIEU, ENGA: DATE_LIEU },
 };
-const garde = (n, modele) => ({ ...n, enfants: n.enfants.filter(e => modele[e.balise]).map(e => garde(e, modele[e.balise])) });
+const garde = (n, modele) => ({ ...n, enfants: n.enfants.filter(e => modele[e.balise] && (e.balise !== 'SOUR' || /^[a-z0-9-]+$/.test(e.valeur))).map(e => garde(e, modele[e.balise])) });
 const lignes = n => [`${n.niveau} ${n.ref ? `@${n.ref}@ ` : ''}${n.balise}${n.valeur ? ` ${n.valeur.replace(/\s+/g, ' ')}` : ''}`, ...n.enfants.flatMap(lignes)];
 
 function arbrePublic(gedcom, gens, caches, titre) {
