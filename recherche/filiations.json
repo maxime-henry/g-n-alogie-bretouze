@@ -805,6 +805,106 @@
       "actes": ["deces-1826-francois-bretouze"],
       "documents_de_la_page": [],
       "confirme": false
+    },
+    {
+      "id": "bertouze-marie-1707",
+      "enfant": "bertouze-marie-1707",
+      "pere": "bertouze-jean-virilha",
+      "mere": "virilha-marie",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1707-marie-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-anne-1708",
+      "enfant": "bertouze-anne-1708",
+      "pere": "bertouze-jean-virilha",
+      "mere": "virilha-marie",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1708-anne-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-pierre-1711",
+      "enfant": "bertouze-pierre-1711",
+      "pere": "bertouze-jean-virilha",
+      "mere": "virilha-marie",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1711-pierre-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-jeanne-1712",
+      "enfant": "bertouze-jeanne-1712",
+      "pere": "bertouze-claude",
+      "mere": "collange-louise",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1712-jeanne-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-marie-1714",
+      "enfant": "bertouze-marie-1714",
+      "pere": "bertouze-claude",
+      "mere": "collange-louise",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1714-marie-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-francoise-1716",
+      "enfant": "bertouze-francoise-1716",
+      "pere": "bertouze-claude",
+      "mere": "collange-louise",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1716-francoise-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "bertouze-jacques-1717",
+      "enfant": "bertouze-jacques-1717",
+      "pere": "bertouze-claude",
+      "mere": "collange-louise",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1717-jacques-bertouze"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "beal-marie-1719",
+      "enfant": "beal-marie-1719",
+      "pere": "beal-jacques-d1727",
+      "mere": "bertouze-marie-beal",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1719-marie-beal"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "beal-jean-1720",
+      "enfant": "beal-jean-1720",
+      "pere": "beal-jacques-d1727",
+      "mere": "bertouze-marie-beal",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1720-jean-beal"],
+      "documents_de_la_page": [],
+      "confirme": false
+    },
+    {
+      "id": "beal-jean-1724",
+      "enfant": "beal-jean-1724",
+      "pere": "beal-jacques-d1727",
+      "mere": "bertouze-marie-beal",
+      "niveau": "prouvé",
+      "actes": ["bapteme-1724-jean-beal"],
+      "documents_de_la_page": [],
+      "confirme": false
     }
   ],
   "rapprochements": [

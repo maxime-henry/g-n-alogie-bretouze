@@ -39,6 +39,31 @@ Ce que disent les actes. La colonne « Lien » donne la preuve entre l'enfant et
 |---|---|---|---|---|
 | Jean Bretouze | vers le 7 juillet 1706, baptisé le 11 à Saint-Laurent-du-Pape (l'âge au décès donnait vers 1708) | 23 février 1779, Saint-Michel, La Voulte-sur-Rhône | prouvé | [1728](https://archives.ardeche.fr/ark:/39673/f87a72a04fe9ab72656d722915bf1151/daogrp/0/106), [1706](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/297), [1703](https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/63) |
 
+### Jean Bertouze et Marie Virilha
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Bertouze | 12 avril 1707, Faugères |  | prouvé | [1707](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/27) |
+| Anne Bertouze | décembre 1708, Faugères |  | prouvé | [1708](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/38) |
+| Pierre Bertouze | 12 mai 1711, Faugères |  | prouvé | [1711](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/55) |
+
+### Claude Bertouze et Louise Collange
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Jeanne Bertouze | 9 janvier 1712, Faugères |  | prouvé | [1712](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/70) |
+| Marie Bertouze | 3 juin 1714 |  | prouvé | [1714](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/104) |
+| Françoise Bertouze | 21 février 1716 | fin mars 1716 | prouvé | [1716](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/125) |
+| Jacques Bertouze | 6 mars 1717 |  | prouvé | [1717](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/138) |
+
+### Jacques Béal et Marie Bertouze
+
+| Enfant | Naissance | Décès | Lien | Actes |
+|---|---|---|---|---|
+| Marie Béal | 1er juillet 1719 | 5 août 1719 | prouvé | [1719](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/181) |
+| Jean Béal | 3 août 1720 |  | prouvé | [1720](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/195) |
+| Jean Béal | 27 mai 1724 |  | prouvé | [1724](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/252) |
+
 ### Jean Malaval et Anne Balain
 
 | Enfant | Naissance | Décès | Lien | Actes |
@@ -496,8 +521,10 @@ Probablement Jean Berthouze et Jeanne Faure, de [Faugières], paroisse Saint-And
 - Pour : L'arbre saintland (Geneanet) datait bien le mariage du 9 octobre 1703, mais à Saint-Laurent-du-Pape : l'acte est au registre de Royas.
 - Pour : Jean Pierre Faure, du lieu du Pape, est témoin en 1703 : même nom que Jeanne Faure.
 - Pour : À Faugères, paroisse Saint-André des Effangeas, vivent des Bertouze : Marguerite (1667, 1670), Abel, huguenot (1670), Jean (1688), André et Jeanne (1692). Des Faure y vivent aussi.
+- Pour : Une Jeanne Faure vit à Faugères et y meurt le 11 décembre 1712, à environ 62 ans : les deux noms de 1701 existent bien dans ce hameau.
 - Contre : Le mariage de 1703 ne dit pas Jean veuf et ne nomme pas ses parents.
 - Contre : À Faugères, aucun acte lu ne nomme ensemble Jean Bertouze et Jeanne Faure.
+- Contre : Cette Jeanne Faure ne peut pas être la mère du marié de 1701 si l'acte de 1701 dit vrai : il dit ses deux parents « feus ». Son acte ne nomme pas de mari.
 
 À faire :
 
@@ -753,12 +780,13 @@ Ses parents sont prouvés : Jean Bertouze et Isabeau Vallas, de Faugères, à Sa
 - Pour : Le Jean Berthouze marié en 1701 à Saint-Laurent-du-Pape est fils d'un Jean de « [faugieres] », paroisse Saint-André (relu ; première lecture : « [Augieres] »). C'est sans doute le même hameau que la famille de François.
 - Pour : En 1800, François est témoin du petit-fils de Jean Bretouze, tailleur comme lui.
 - Pour : Jean, l'un des jumeaux de Jean Bertouze et de Claire Mazel, né à Faugères le 18 janvier 1692, a l'âge d'être le père de François : hypothèse, aucun acte ne le dit.
+- Pour : Le registre 1704-1730 ne donne aucun baptême d'un Jean Bertouze. Le père de François est donc né avant 1704, ou ailleurs, ou bien son baptême manque. Un Pierre Valla devait être parrain de Pierre Bertouze en 1711 : les deux familles se connaissaient déjà.
 - Contre : L'acte de 1800 dit les témoins « amis », pas parents.
 - Contre : Il y a plusieurs paroisses Saint-André en Ardèche.
 
 À faire :
 
-- Saint-André-en-Vivarais, 1636-1698 et 1704-1730 : le Jean Berthouze de 1701 et le père de François. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0)
+- Registre 1704-1730 lu le 30 décembre 2026 : ni mariage de Jean et d'Isabeau, ni sépulture de Jean. Chercher au Chambon-sur-Lignon (Haute-Loire), d'où venait Claire Mazel, et à Tence et Montregard.
 - Pourquoi des enfants « naturels » pendant dix ans : chercher un mariage protestant, ou un mariage tardif de Jean et d'Isabeau après 1745.
 - Mariage de François et de Jeanne Marie Pourchaire, et naissance de leurs enfants. Son neveu par alliance, Jean Baptiste Douard, gendarme retraité, a épousé une nièce.
 
@@ -1090,6 +1118,156 @@ Pourquoi il compte : Mêmes parents et même paroisse que dans le mariage de 172
 Doutes : « [4 jours] » : lecture probable, d'où une naissance vers le 7 juillet. [locataire] : le début du mot est taché. Le nom est écrit « bertouse » : c'est une variante de Bretouze.
 
 Source : Archives départementales de l'Ardèche, Saint-Laurent-du-Pape, BMS 1688-1710, vue 297, page de seule, 3e acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/826f95426fdc35d7a0409331b7eb07cc/daogrp/0/297) et avancer jusqu'à la vue 297.
+
+### 13 avril 1707 : Baptême de Marie Bertouze, de Faugères
+
+Saint-André-en-Vivarais, Faugères. Lecture bonne.
+
+> le 12 apuril 1707 est nee a fougeres marie bertouse fille naturelle et legetime de jean bertouse et marie virilha mariez et a esté baptisee le tresiesme son parrain a esté iaques viallette et sa marraine marie champaurie
+
+Marie naît à Faugères le 12 avril 1707. Ses parents, Jean Bertouze et Marie Virilha, sont mariés.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 27, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/27) et avancer jusqu'à la vue 27.
+
+### Décembre 1708 : Baptême d'Anne Bertouze, enfant de « nouveaux convertis »
+
+Saint-André-en-Vivarais, Faugères. Lecture difficile.
+
+> le [12] decembre 1708 est nee a fogeres [anne] bertouse fille naturelle et legitime de iean bertouse et marie virilha mariez et nouueaux conuertis et a este baptisee le mesme iour son parrain a esté iean dumont et sa marraine anne cursoux du [ce lieu]
+
+Anne naît à Faugères en décembre 1708. Le curé dit ses parents « nouveaux convertis ».
+
+Pourquoi il compte : « Nouveaux convertis » est le nom donné aux protestants passés, souvent de force, à l'église catholique après 1685.
+
+Doutes : Le haut de la page est taché : le jour et le prénom de l'enfant se lisent mal.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 38, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/38) et avancer jusqu'à la vue 38.
+
+### 14 mai 1711 : Baptême de Pierre Bertouze, de Faugères
+
+Saint-André-en-Vivarais, Faugères. Lecture bonne.
+
+> Pierre Bertouze fils Legitime a Jean et a Marie Virilha mariés du Lieu de faugere Paroisse de St. andré des Effangeas etant né le douzieme jour du mois de May Mil sept cents onze a eté baptisé Le quatorzieme jour desd. mois et an : son parrain Claude Bertouze hnt dud. Lieu de faugere a la place de pierre valla. Sa marraine Marie Gyre du Lieu de La Pyreyre paroisse de St. Romain Le Desert tous deux illiterés de cé enquis et requis. Mezard curé. En marge : faugere. Bapt.
+
+Pierre naît le 12 mai 1711. Claude Bertouze, du même hameau, est parrain à la place de Pierre Valla.
+
+Pourquoi il compte : Un « Valla » est déjà proche des Bertouze, plus de vingt ans avant Isabeau Vallas, la mère de François.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 55, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/55) et avancer jusqu'à la vue 55.
+
+### 11 janvier 1712 : Baptême de Jeanne Bertouze, de Faugères
+
+Saint-André-en-Vivarais, Faugères. Lecture bonne.
+
+> Jeanne Bertouze fille Legitime a [Jaques, rayé] Claude et a Louize Colange mariés du Lieu de faugeres paroisse de St. André des Effangeas etant née Le neuvieme jour du mois de janvier Mil sept cents douze a eté baptisée [à la page suivante] Le onzieme jour desd. mois et an : son parrain Gabriel Collange du Lieu de La Grange paroisse de Montregard nayant pû signer : sa marraine Jeanne Baud dud. [lieu de] faugeres qui n'a sceu signer de cé enquis. Mezard [curé]. En marge : [faugeres]. Bapt.
+
+Jeanne naît à Faugères le 9 janvier 1712. Son père est Claude Bertouze, sa mère Louise Collange.
+
+Doutes : La marge est prise dans la reliure.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 70, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/70) et avancer jusqu'à la vue 70.
+
+### 12 décembre 1712 : Sépulture d'une Jeanne Faure, de Faugères
+
+Saint-André-en-Vivarais, Faugères. Lecture bonne.
+
+> Jeanne faure du Lieu de faugere paroisse de St. andré des Effangeas agée d'environ soixante deux ans apres avoir receu Les Sacremens en professant La Religion Cath. etant decedée Le onzieme jour du mois de Decembre Mil sept cents douze, fut inhumée dans Le cimetiere dud. St. andré Le douzieme desd. mois et an pnts Michel poulenard dud. Lieu de faugere et Jean Chabans hnt aud. St. andré illiterés. Mezard curé. En marge : faugere. Enterr.
+
+Jeanne Faure meurt à Faugères le 11 décembre 1712, à environ 62 ans, « en professant la religion catholique ».
+
+Pourquoi il compte : Même nom et même hameau que la mère de Jean Berthouze, le marié de 1701. Mais l'acte de 1701 dit cette mère déjà morte.
+
+Doutes : L'acte ne nomme ni mari ni enfants. Une homonyme est l'explication la plus simple.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 84, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/84) et avancer jusqu'à la vue 84.
+
+### 4 juin 1714 : Baptême de Marie Bertouze, fille de Claude
+
+Saint-André-en-Vivarais. Lecture bonne.
+
+> Marie Bertouze fille Legitime a Claude Bertouze et a Louize Collange mariez hnts au lieu et paroisse de St. andré, etant née Le troisieme [à la page suivante] Le 3e jour du mois de juin Mil sept cents quatorze fut baptisée Le quatrieme jour desd. mois et an son parrain Claude Collange hnt au Lieu de La souchere paroisse de Dunieres, sa marraine Marie Baud hnte aux effangeas susd. paroisse de St. andré illiterés de ce enquis et requis. Mezard curé. En marge : St. andré. Bapt.
+
+Marie naît le 3 juin 1714. Ses parents habitent maintenant le bourg.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 104, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/104) et avancer jusqu'à la vue 104.
+
+### 24 février 1716 : Baptême de Françoise Bertouze, fille de Claude
+
+Saint-André-en-Vivarais. Lecture bonne.
+
+> françoise Bertouze fille Legitime de Claude et de Louize Collange mariez hnts au Lieu et paroisse de St. andré d[es] Effangeas etant née Le vingt-unieme jour du mo[is de] fevrier Mil sept cents seize at été baptisée Le vingt-quatrieme jour desd. mois et an : son parrain Jaques André hnt aud. [St.] andré sa marraine Françoise Collange du Lieu de [mot perdu] parroisse de Montregard illiterez. Martin vic[aire]. En marge : St. André. Bapt.
+
+Françoise naît le 21 février 1716.
+
+Doutes : Une tache et la reliure cachent quelques lettres.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 125, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/125) et avancer jusqu'à la vue 125.
+
+### 30 mars 1716 : Sépulture de Françoise Bertouze, quarante jours
+
+Saint-André-en-Vivarais. Lecture bonne.
+
+> françoise Bertouze agée environ de quarente jours etant decedée Le 2[9] fevrier fut inhumée Le 30e Mars 1716 dans Le Cimetiere dud. St. andré pnts jean Chabanis et gabriel mezard hants aud. St. andré. Mezar[d]. En marge : St. andré. Enterrem.
+
+Françoise meurt à quarante jours et elle est enterrée le 30 mars 1716.
+
+Doutes : L'acte dit « février » pour la mort, sans doute par erreur : à quarante jours, on est fin mars.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 127, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/127) et avancer jusqu'à la vue 127.
+
+### 8 mars 1717 : Baptême de Jacques Bertouze, fils de Claude
+
+Saint-André-en-Vivarais. Lecture bonne.
+
+> Jaques Bertouze fils Legitime a Claude et a Louize Collange mariés hnts au Lieu et parroisse de St. andré des Effangeas etant né sixieme jour du mois de Mars Mil sept cents dixsept a eté baptisé Le huitieme desd. mois et an : son parrain Me. Jaques André cherpentier du Lieu du Mas parroisse de Tense ; la marraine catherine Collange du Lieu du Chatel parroisse de montregard tous deux illiterés de ce enquis et req. Martin vicar. En marge : Bapt.
+
+Jacques naît le 6 mars 1717. Son parrain, maître Jacques André, est charpentier.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 138, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/138) et avancer jusqu'à la vue 138.
+
+### 2 juillet 1719 : Baptême de Marie Béal, ondoyée par la sage-femme
+
+Saint-André-en-Vivarais, Grand Vacheresse. Lecture bonne.
+
+> Marie Beal fille legitime a Jaques et a marie Bertouse demurant au grand vacheresse parroisse de St. André des Effangeas estant née le premier jour du mois de juillet Mil sept cens dixneuf le meme jour fut ondoyée a la maison par la sage famme antiene catholique et reputée bien instruite et le second desd. mois et an [luy] ont eté faites les Ceremonies du St. bapteme ayant ete tenues sur les fons baptismaux par Jean Dumon sousigné et par catherine nairon famme dud. dumon qui n'a seu signer demurant aud. lieu et parroisse de St. André. Martin vicar. Dumon[t]. En marge : Grand vacheresse. Bapt.
+
+Marie naît le 1er juillet 1719. La sage-femme l'ondoie à la maison. Le vicaire précise qu'elle est « ancienne catholique et réputée bien instruite ».
+
+Pourquoi il compte : En pays protestant, le curé vérifie que l'eau a été donnée par une catholique de souche.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 181, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/181) et avancer jusqu'à la vue 181.
+
+### 6 août 1719 : Sépulture de Marie Béal, un mois
+
+Saint-André-en-Vivarais, Grand Vacheresse. Lecture bonne.
+
+> Marie Beal mentionnée cy dessus en La pnte page etant decedée Le cinquieme jour d'aoust Mil sept cents dixneuf fut inhumée Le six[ieme] jour desd. mois et an dans Le cimetiere de St. andr[é] en presence de Jean Dumond sousne. hnt aud. [St.] andré et de Laurens pyreire hnt au Lieu de faugeres susd. paroisse illiteré. Dumont. Mezard curé. En marge : Grand vacheresse. Enterr.
+
+Marie meurt le 5 août 1719. Un habitant de Faugères est à l'enterrement.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 181, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/181) et avancer jusqu'à la vue 181.
+
+### 4 août 1720 : Baptême de Jean Béal
+
+Saint-André-en-Vivarais, Grand Vacheresse. Lecture bonne.
+
+> Jean Beal fils Legitime a Jaques et a Marie Bertouze mariez demeurant au Grand vacheresse paroisse de St. andré des Effangeas etant né Le troisieme jour du mois d'aoust Mil sept cents vingt a eté baptisé sous condition Le quatrieme jour desd. mois et an, son parrain Jean la marse dud. Lieu et parroisse de St. André : sa marraine Magdeleine Chabanacy demeurant au Lieu de Montiver[t] susd. parroisse tous deux sousnez. Martin vicar. En marge : Grand vacheresse. Bapt.
+
+Jean naît le 3 août 1720 au Grand Vacheresse.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 195, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/195) et avancer jusqu'à la vue 195.
+
+### 28 mai 1724 : Baptême d'un second Jean Béal
+
+Saint-André-en-Vivarais, Grand Vacheresse. Lecture bonne.
+
+> Jean Beal fils Legitime a Jaques et a feu Marie [blanc] mariez demeurant au Lieu du Grand vacheresse parroisse de St. andré des Effangeas etant né Le vingt-septieme jour du mois de May Mil sept cents vingt-quatre, a eté baptisé Le vingt-huitieme jour desd. mois et an : son parrain Jean Dumont demeurant aud. Lieu de St. andré sousné. sa marraine Marie Boit demeurant au Lieu de ruelle susd. parroisse qui a declaré ne savoir signer de cé enquise. Dumont. Mezard curé. En marge : vacheresse. Bapt.
+
+Un autre Jean naît le 27 mai 1724. Au baptême, le lendemain, sa mère est dite morte.
+
+Doutes : Le nom de la mère est laissé en blanc. Le père et le lieu disent que c'est Marie Bertouze.
+
+Source : Archives départementales de l'Ardèche, Saint-André-en-Vivarais, BMS 1704-1730, vue 252, page de seule, 1er acte. [Ouvrir le registre](https://archives.ardeche.fr/ark:/39673/5fe9c5e89be6b6403e734c002b5c74ab/daoloc/0/252) et avancer jusqu'à la vue 252.
 
 ### 13 janvier 1728 : Mariage de Jean Bretouze et de Marianne Malaval
 
@@ -3183,3 +3361,4 @@ Source : Archives départementales de la Drôme, Allex, 4 E 4806, vue 105, page 
 | Saint-André-en-Vivarais (Saint-André des Effangeas), BMS 1636-1698 | 120-147, 188-209, 211-230, 232-299 | 1667-1671, 1679-1680, 1685-1698 (Parcouru en petit format, à la recherche des Bertouze et de Faugères. Sept actes transcrits. Lacune de 1671 à 1679. Une Marguerite Bertouze, des Valets, paroisse de Saint-Agrève, est marraine le 9 novembre 1690 (vue 234). À Faugères vivent aussi des Faure : François, fils de Jean Faure, né le 18 septembre 1687 (vue 209, lecture rapide). Non lues : 1-119, 148-187, 210.) |
 | Gilhac-et-Bruzac, BMS 1692-1735 | 2-60 | 1692-1702 (Parcouru en petit format : aucun Berthouze. Des Crespin à Gilhac et à Pierregourde. Pas de registre plus ancien.) |
 | Saint-Laurent-du-Pape (Royas), BMS 1676-1793 | 2-61 | 1688-1703 (Parcouru en petit format. Malgré le titre, les actes commencent en 1688 : pas de baptême de Gabrielle Crespin. Pages en désordre : 1699 à la vue 2, 1688-1691 aux vues 3 à 14, 1692-1696 aux vues 17 à 38, 1697 à 1702 aux vues 39 à 58. À Combe Chaude, Jean Ithalide et Catherine Crispin ont des enfants en 1698, 1702 et 1703 ; un parrain est Giraud Mouyon, témoin du mariage de 1703. Parenté avec Gabrielle inconnue.) |
+| Saint-André-en-Vivarais, BMS 1704-1730 | 2-323 | 1704-1730 (Parcouru en petit format : marges et débuts d'actes. Un acte sans nom de hameau en marge (avant 1710), ou un parrain Bertouze, a pu échapper. Treize actes transcrits. Aucun mariage ni aucune sépulture d'un adulte Bertouze. Après 1717, plus aucun baptême Bertouze ; après mai 1724, plus aucune mention vue. Claude Bertouze est aussi parrain d'Anne Poulenard (26 décembre 1711, vue 70) et de Françoise Saignes (8 février 1716, vue 125), toutes deux de Faugères. Jacques Béal, mari de Marie Bertouze, meurt à Vacheresse le 22 octobre 1727 (vue 285) ; un autre Jacques Béal, environ 16 ans, meurt à Faugères le 2 mai 1730 (vue 311). Curiosités : prises d'habit et vœux des sœurs de Saint-Joseph ; un dragon normand, Geoffroy Mauger, mort aux Fayes en mai 1722.) |
