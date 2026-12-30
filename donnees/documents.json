@@ -1480,7 +1480,8 @@
     "source": {
       "texte": "Carte postale n° 5, Poreaud photographe à Valence. Médiathèques Valence Romans agglomération, via Wikimedia Commons, aucune restriction de droits connue",
       "lien": "https://commons.wikimedia.org/wiki/File:Loriol_(Dr%C3%B4me)_-_La_gare_(34183885430).jpg"
-    }
+    },
+    "familles": ["bretouze"]
   },
   {
     "id": "deces-1834-marie",
@@ -3208,5 +3209,77 @@
     "fond": "ajd",
     "vignette": "vignettes/carte-rhone-ajd.webp",
     "source": { "texte": "IGN, Géoplateforme" }
+  },
+  {
+    "id": "carte-montmeyran-montalivet",
+    "genre": "carte-postale",
+    "annee": 1908,
+    "date": "vers 1908",
+    "titre": "Montmeyran, le château de Montalivet",
+    "personnes": [],
+    "lieu": "montmeyran",
+    "image": { "fichier": "cartes-postales/carte-montmeyran-montalivet.webp", "largeur": 1600, "hauteur": 1026 },
+    "note": "Une main a écrit « 19 juillet 1914 » sur la carte, deux semaines avant la guerre.",
+    "source": {
+      "texte": "Carte postale, édition Lagier (nom peu lisible). Médiathèques Valence Romans agglomération, via Flickr Commons, aucune restriction de droits connue",
+      "lien": "https://www.flickr.com/photos/mediathequesvalenceromansagglo/33759772393"
+    }
+  },
+  {
+    "id": "carte-montoison-portail",
+    "genre": "carte-postale",
+    "annee": 1910,
+    "date": "début du XXe siècle",
+    "titre": "Montoison, le portail du vieux village",
+    "personnes": [],
+    "lieu": "montoison",
+    "image": { "fichier": "cartes-postales/carte-montoison-portail.webp", "largeur": 1017, "hauteur": 1600 },
+    "note": "La carte n'est pas datée. Personne n'y est identifié.",
+    "source": {
+      "texte": "Carte postale « La Drôme illustrée » n° 8, Lang fils aîné, photographe-éditeur, Montélimar et Crest, édition Chatel. Médiathèques Valence Romans agglomération, via Wikimedia Commons",
+      "lien": "https://commons.wikimedia.org/wiki/File:Montoison_-_Vieux_portail_d'entr%C3%A9e_du_vieux_village_(34528892626).jpg"
+    }
+  },
+  {
+    "id": "carte-loriol-place-eglise",
+    "genre": "carte-postale",
+    "annee": 1905,
+    "date": "vers 1905",
+    "titre": "Loriol, place de l'Église et rue Marchande",
+    "personnes": [],
+    "familles": ["bretouze"],
+    "image": { "fichier": "cartes-postales/carte-loriol-place-eglise.webp", "largeur": 1600, "hauteur": 1029 },
+    "source": {
+      "texte": "Carte postale n° 3, Poreaud photographe à Valence. Médiathèques Valence Romans agglomération, via Wikimedia Commons, aucune restriction de droits connue",
+      "lien": "https://commons.wikimedia.org/wiki/File:Loriol_(Dr%C3%B4me)_-_Place_de_l'Eglise_et_rue_marchande_(34183885960).jpg"
+    }
+  },
+  {
+    "id": "carte-loriol-grande-rue",
+    "genre": "carte-postale",
+    "annee": 1900,
+    "date": "vers 1900",
+    "titre": "Loriol, la Grande-Rue et la mairie",
+    "personnes": [],
+    "familles": ["bretouze"],
+    "image": { "fichier": "cartes-postales/carte-loriol-grande-rue.webp", "largeur": 1033, "hauteur": 1600 },
+    "source": {
+      "texte": "Carte postale n° 1, Poreaud photographe à Valence. Médiathèques Valence Romans agglomération, via Wikimedia Commons, aucune restriction de droits connue",
+      "lien": "https://commons.wikimedia.org/wiki/File:Loriol_(Dr%C3%B4me)_-_Grande_rue_et_Mairie_(34183885020).jpg"
+    }
+  },
+  {
+    "id": "carte-crest-vue",
+    "genre": "carte-postale",
+    "annee": 1939,
+    "date": "envoyée en 1939",
+    "titre": "Crest, la tour et la Drôme",
+    "personnes": [],
+    "familles": ["bretouze", "arthaud"],
+    "image": { "fichier": "cartes-postales/carte-crest-vue.webp", "largeur": 1600, "hauteur": 1001 },
+    "source": {
+      "texte": "Carte postale LL n° 27. Via Wikimedia Commons, domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Crest_Drome_-_Vue.jpg"
+    }
   }
 ]

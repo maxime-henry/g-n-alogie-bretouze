@@ -515,7 +515,8 @@ img { display: block; filter: var(--image); }
 .chapitre figure, .chapitre .bloc-image { margin: 0 0 26px; }
 .chapitre .prose + figure, .chapitre .prose + .bloc-image { margin-top: 26px; }
 .chapitre figure img { width: 100%; height: auto; border-radius: var(--rayon); }
-.chapitre figure img.haute { aspect-ratio: 4 / 3; object-fit: cover; }
+.chapitre figure img.haute { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 80%; }
+.chapitre .source + figure { margin-top: 22px; }
 .chapitre figcaption { margin-top: 10px; }
 .chapitre .extrait { border-radius: var(--rayon); }
 .chapitre .bloc-ciel { margin-top: 28px; }

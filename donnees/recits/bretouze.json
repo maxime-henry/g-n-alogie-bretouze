@@ -25,11 +25,21 @@
           "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/97f439fc-f69e-47e8-8c7e-aeb9e2f86d9c"
         },
         {
+          "type": "image",
+          "document": "carte-montoison-portail",
+          "legende": "Montoison au début du XXe siècle. Martial et Marie Arthaud s'y marient en 1936."
+        },
+        {
           "type": "encadre",
           "titre": "Maire de Montmeyran",
           "textes": ["Martial est maire de [[lieu:montmeyran|Montmeyran]] de 1977 à 1983."]
         },
         { "type": "source", "texte": "Source : commune de Montmeyran, « Les maires », montmeyran.fr." },
+        {
+          "type": "image",
+          "document": "carte-montmeyran-montalivet",
+          "legende": "Le château de Montalivet, à Montmeyran, vers 1908. Martial devient maire de la commune en 1977."
+        },
         {
           "type": "image",
           "document": "carte-livron-pont",
@@ -200,6 +210,11 @@
           "type": "image",
           "document": "carte-loriol-gare",
           "legende": "La gare de Loriol, la commune voisine de Livron, vers 1900, à l'époque du mariage d'Émile et de Flavie. On ne sait pas s'ils y prenaient le train."
+        },
+        {
+          "type": "image",
+          "document": "carte-loriol-place-eglise",
+          "legende": "Loriol, la place de l'Église et la rue Marchande, vers 1905."
         }
       ]
     },
@@ -429,6 +444,11 @@
         {
           "type": "texte",
           "texte": "Sa mère, [[personne:marie-robin|Marie Robin]], sait signer. Fille d'un serrurier de Loriol, elle écrit « mari robin » à son mariage, en 1806, puis à celui de son fils, en 1834. [[personne:jean-pierre-courbier-1783|Jean Pierre]], son mari, ne signe ni l'un ni l'autre."
+        },
+        {
+          "type": "image",
+          "document": "carte-loriol-grande-rue",
+          "legende": "La Grande-Rue de Loriol, vers 1900, un siècle après le serrurier Robin, père de Marie."
         },
         {
           "type": "piece",
