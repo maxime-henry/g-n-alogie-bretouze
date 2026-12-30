@@ -30,7 +30,7 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Ménagère, née à Saint-Julien-Boutières. Elle meurt à Limis à 45 ans. Le mariage de sa fille dit 1899, son acte de décès dit 1889. Elle est probablement la Rose Virginie Bertrand mariée à Louis Imbert en 1873 : cela reste à confirmer.",
-    "aChercher": "Son acte de naissance, entre 1842 et 1849."
+    "aChercher": "Une preuve qu'Eugénie et Rose Virginie sont la même femme."
   },
   "joseph-courbier": {
     "preuve": "acte",
@@ -314,12 +314,12 @@
   "jacques-bertrand": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Cultivateur à Saint-Julien-Boutières, mort avant juin 1873.",
+    "texte": "Cultivateur au hameau de Chambonnet haut, à Saint-Julien-Boutières. Il a 37 ans en 1842 et meurt avant juin 1873. Il ne sait pas signer.",
     "aChercher": "Son mariage avec Victoire Plagnas."
   },
   "victoire-plagnas": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Présente à un mariage, le 4 juin 1873, où son nom s'écrit « planiat ». Elle ne sait pas signer. Elle est morte avant octobre 1889."
+    "texte": "Elle a 32 ans en 1842 et vit à Chambonnet haut. Son nom s'écrit « planiat » en 1842 et en 1873, « Plagnas » en 1889. Elle ne sait pas signer. Elle est morte avant octobre 1889."
   }
 }

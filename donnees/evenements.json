@@ -148,6 +148,17 @@
     "demeure": true
   },
   {
+    "annee": 1842,
+    "date": "31 mai 1842",
+    "titre": "Naissance de Rose Virginie Bertrand",
+    "texte": "Elle naît à Chambonnet haut. C'est probablement la future femme de Louis Imbert, qu'on appelle Eugénie.",
+    "personnes": ["jacques-bertrand", "victoire-plagnas"],
+    "lieu": "chambonnet-haut",
+    "document": "naissance-1842-rose-virginie-bertrand",
+    "preuve": "acte",
+    "demeure": true
+  },
+  {
     "annee": 1850,
     "date": "4 mai 1850",
     "titre": "Naissance de Marie Émilie Courbier",

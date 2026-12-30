@@ -201,5 +201,15 @@
     "texte": "[[personne:eugenie-bertrand-d1899|Eugénie Bertrand]] y est née. Ses parents, [[personne:jacques-bertrand|Jacques]] et [[personne:victoire-plagnas|Victoire]], y vivent. La commune fait aujourd'hui partie de Saint-Julien-d'Intres.",
     "familles": ["bretouze"],
     "precision": "Ardèche"
+  },
+  "chambonnet-haut": {
+    "nom": "Chambonnet haut",
+    "commune": "Saint-Julien-Boutières",
+    "genre": "hameau",
+    "lat": 44.9729,
+    "lon": 4.3328,
+    "texte": "[[personne:jacques-bertrand|Jacques Bertrand]] et [[personne:victoire-plagnas|Victoire]] y vivent en 1842. Le hameau porte le même nom sur les cartes d'aujourd'hui.",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
   }
 }
