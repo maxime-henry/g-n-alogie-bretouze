@@ -38,6 +38,64 @@
       ]
     },
     {
+      "id": "avant-martial",
+      "titre": "Avant Martial, Albert et Alberta",
+      "date": "1904-1907",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:martial-joseph-bretouze-1912|Martial]] n'est pas le premier enfant. [[personne:albert-joseph-bretouze-1904|Albert Joseph]] naît aux Petits Robins fin 1904."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance d'Albert Joseph Bretouze, aux Petits Robins",
+          "date": "27 décembre 1904",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil neuf cent quatre, le vingt-huit Décembre, à dix heures du matin, devant nous Combier Joseph, maire, officier de l'Etat-civil de la commune de Livron, canton de Loriol, Drôme, est comparu en la mairie le sieur Bretouze Emile Joseph, âgé de vingt-six ans, cultivateur, domicilié à Livron, hameau des Petits-Robins, lequel nous a présenté un enfant du sexe masculin, né hier à huit heures du soir en son domicile de lui déclarant et de son épouse Imbert Marie Victoire Flavie, âgée de vingt-neuf ans, sans profession, domiciliée avec lui et auquel enfant il déclare donner les prénoms de Albert Joseph. Ces présentation et déclaration ont été faites en présence des sieurs Lamotte Gustave, âgé de quarante-neuf ans, boulanger, et Gignier Célestin, âgé de cinquante-quatre ans, secrétaire de la mairie, domiciliés à Livron, témoins choisis par le comparant et qui ont signé avec lui et nous le présent acte après lecture faite.",
+            "Signé : C. Gignier, Bretouze, G. Lamotte [et la signature du maire]",
+            "En marge : N° 77. Bretouze Albert Joseph, 27 Décembre"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 1467/R1, vue 183, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/psb4gxzfjkn3/b04dcb5c-d367-4fc2-8a99-b2ea23848624"
+        },
+        {
+          "type": "texte",
+          "texte": "Moins de deux ans plus tard, la famille habite un autre quartier de Livron. [[personne:alberta-germaine-bretouze-1906|Alberta Germaine]] y naît. Elle vivra 81 ans."
+        },
+        {
+          "type": "piece",
+          "titre": "Naissance d'Alberta Germaine Bretouze, au quartier de Dinetard",
+          "date": "6 octobre 1906",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil neuf cent six, le sept octobre, à quatre heures du soir, devant nous Combier Joseph, maire officier de l'Etat-civil de la commune de Livron canton de Loriol, Drôme, a comparu en la mairie le sieur Bretouze Emile Joseph âgé de vingt-huit ans, cultivateur domicilié à Livron quartier de [Dinetard], lequel nous a présenté un enfant du sexe féminin née hier à quatre heures du soir en son domicile de lui déclarant et de son épouse Imbert Marie Victoire Flavie âgée de trente un ans sans profession domiciliée avec lui et auquel enfant il déclare donner les prénoms d'Alberta Germaine. Ces présentation et déclaration ont été faites en présence des sieurs Gignier Célestin âgé de cinquante-six ans, secrétaire de la mairie et Seygnobosc Adrien âgé de trente ans Instituteur, domiciliés à Livron, témoins choisis par le comparant et qui ont signé avec lui et nous le présent acte après lecture faite.",
+            "Signé : C. Gignier, A. Seygnobosc, Bretouze [et la signature du maire]",
+            "En marge : N° 60. Bretouze Alberta Germaine, 6 octobre. Mariée à Montmeyran le 10 novembre 1928 avec Marcel Louis Roussillon. Valence le 3 janv. 1931. Décédé[e] à Livron le 17.5.88"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 2948/R1, vue 79, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/nvmxwpk628zt/0ecddb73-430e-4cca-8e0c-953cfae50772"
+        },
+        {
+          "type": "texte",
+          "texte": "Cinq mois après, Albert meurt, dans un troisième quartier. Martial naîtra en 1912."
+        },
+        {
+          "type": "piece",
+          "titre": "Mort d'Albert Joseph Bretouze, à deux ans",
+          "date": "2 mars 1907",
+          "nature": "epoque",
+          "textes": [
+            "Le deux mars mil neuf cent sept, à quatre heures du soir, devant nous Joseph Combier maire officier de l'Etat-civil de Livron Drôme il a été fait la déclaration que l'enfant Albert Joseph Bretouze âgé de deux ans, né et domicilié à Livron, fils de Emile Joseph Bretouze et de Marie Victoire Flavie Imbert cultivateurs domiciliés à Livron, est décédé ce jour à midi dans la maison Marsal, sise en cette commune quartier de [Miraillet]. Les déclarants ont été M. Louis Lubaud fermier âgé de trente ans et M. Célestin Gignier secrétaire de la mairie âgé de cinquante-six ans, domiciliés à Livron non parents du défunt. De tout ce, et après nous être assuré du décès, nous avons dressé le présent acte lequel, après lecture faite, a été signé par nous et les témoins comparants.",
+            "Signé : Lubaud Louis, C. Gignier [et la signature du maire]",
+            "En marge : N° 29. Bretouze Albert Joseph, 2 mars"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5368, vue 53, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/wrlpzhsn6c09/3ee0d00f-88ba-484d-9b20-110250895e31"
+        }
+      ]
+    },
+    {
       "id": "soie",
       "titre": "Le cultivateur et l'ouvrière en soie",
       "date": "4 avril 1902",
@@ -66,6 +124,30 @@
           "type": "image",
           "document": "carte-loriol-gare",
           "legende": "La gare de Loriol, la commune voisine de Livron, vers 1900, à l'époque du mariage d'Émile et de Flavie. On ne sait pas s'ils y prenaient le train."
+        }
+      ]
+    },
+    {
+      "id": "lena",
+      "titre": "Léna, Lina ou Helena",
+      "date": "8 novembre 1907",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:emile-joseph-bretouze-1878|Émile]] a une sœur, [[personne:lena-marguerite-bretouze-1880|Léna Marguerite]]. La table des naissances écrit Lina, le maire Léna, et elle signe Helena. Son père est à la mairie : [[personne:louis-joseph-bretouze-1846|Louis Joseph]] vit donc encore en 1907."
+        },
+        {
+          "type": "piece",
+          "titre": "Léna Marguerite Bretouze épouse Auguste Dufour",
+          "date": "8 novembre 1907",
+          "nature": "epoque",
+          "textes": [
+            "L'an mil neuf cent sept et le huit novembre à cinq heures du soir, devant nous Joseph Combier maire, officier de l'Etat-civil de Livron, arrondissement de Valence Drôme, ont comparu M. Auguste Dufour agriculteur âgé de vingt cinq ans révolus, né le vingt [neuf] avril mil huit cent quatre vingt deux à Etoile (Drôme), domicilié à Etoile (Drôme) fils majeur et légitime de feu Adolphe Dufour décédé à Valence le vingt novembre mil huit cent quatre vingt dix-neuf et de survivante Marie Victoire Josephine Faure sans profession domiciliée à Etoile, d'une part ; Et demoiselle Bretouze Léna Marguerite sans profession, âgée de vingt sept ans, née le premier avril mil huit cent quatre vingt à Livron, y domiciliée, fille majeure et légitime de Bretouze Joseph propriétaire et de Emilie Courbier sans profession domiciliés à Livron, d'autre part. Les dits comparants procédant le futur, avec l'assistance de sa mère ici présente et consentante, la future avec l'assistance de son père ici présent et consentant et l'autorisation de sa mère donnée par devant Monsieur le Maire de Livron le sept novembre courant, nous ont requis de procéder à la célébration de leur mariage, dont les publications a été faite à Livron et à Etoile. Aucune opposition ne nous ayant été signifiée, faisant droit à leur réquisition, après nous être assuré que le futur avait satisfait à la loi du recrutement, et avoir donné lecture de toutes les pièces relatives à l'état des parties et aux formalités du mariage ainsi que du chapitre six titre cinq du Code civil intitulé du mariage et relatif aux droits et devoirs respectifs des époux, nous avons demandé au futur époux et à la future épouse s'ils voulaient se prendre pour mari et pour femme. Chacun d'eux ayant répondu séparément et affirmativement, nous avons prononcé au nom de la loi que Auguste Dufour et Léna Marguerite Bretouze sont unis par le mariage. Et de même suite nous avons demandé aux époux et à ceux qui les assistent d'avoir à nous déclaré s'il a été fait un contrat de mariage ? Ils nous ont répondu négativement. Dont acte fait et lu publiquement en Mairie en présence des témoins suivants : M. Aimé [Gauthier] secrétaire de Mairie, âgé de cinquante cinq ans ; Filliat Jean Pierre garde champêtre âgé de cinquante cinq ans ; Colombet Paul boulanger âgé de soixante onze ans ; Lapassat Jules photographe âgé de cinquante huit ans ; tous les quatre domiciliés à Livron, non parents des époux. Et ont les époux, le père de l'épouse et les témoins signé avec nous le présent acte après lecture faite, à l'exception de la mère de l'épouse qui a déclaré ne savoir signer.",
+            "Signé : Helena Bretouze, Bretouz, Auguste Dufour, Filliat, Jules de Lapassat, Colombet, A. Gauthier [et la signature du maire]",
+            "En marge : N° 35. Auguste Dufour et Léna Marguerite Bretouze, 8 Novembre"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5368, vue 40, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/wrlpzhsn6c09/93a972e3-dc70-437c-82af-67d6f5a73d7f"
         }
       ]
     },
@@ -708,6 +790,47 @@
           ],
           "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 2 Mi 878/R3, vue 188, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/801zvblrk9x5/4cfb4f93-d076-4d2c-a901-0d054fc5db7c"
+        }
+      ]
+    },
+    {
+      "id": "pommier-1912",
+      "titre": "Le neveu Émile",
+      "date": "1910-1912",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "[[personne:jean-pierre-auguste-bretouze-1841|Jean Pierre Auguste]], le frère aîné de Louis Joseph, vit à [[lieu:pommier|Pommier]] avec Adélaïde Métifiot. Elle meurt en 1910."
+        },
+        {
+          "type": "piece",
+          "titre": "Mort d'Adélaïde Métifiot, épouse Bretouze",
+          "date": "12 juillet 1910",
+          "nature": "epoque",
+          "textes": [
+            "Le Treize Juillet mil neuf cent dix, à neuf heures du matin, devant nous Léon Aubin Maire Officier de l'État civil de Livron (Drôme) il a été fait la déclaration que dame Métifiot Adélaïde ménagère âgée de soixante deux ans née à Livron domiciliée à Livron épouse de Bretouze Jean Pierre Auguste fille de feus [Claude] Auguste Métifiot et de Philippine Boiron est décédée hier, à dix heures du soir dans sa maison d'habitation sise au quartier de Pommier. Les déclarants ont été M Métifiot Henri agriculteur âgé de soixante deux ans et M. Gaugler Bernard Receveur-buraliste âgé de quarante huit ans domiciliés à Livron, le premier beau-frère de la défunte et le second non parent ni voisin. De tout ce, et après nous être assuré du décès, avons dressé le présent acte, lequel, après lecture faite, a été signé par nous et les Comparants.",
+            "Signé : Aubin, Métifiot henri, B. Gaugler",
+            "En marge : N° 43. Métifiot Adélaïde épse Bretouze, 12 Juillet"
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5369, vue 126, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/71cfw3z0bv42/e5bdbb64-c97e-4f44-8134-cd41d2881a17"
+        },
+        {
+          "type": "texte",
+          "texte": "Il la suit deux ans plus tard. [[personne:emile-joseph-bretouze-1878|Émile]] vient à la mairie, et l'acte le dit « neveu du défunt »."
+        },
+        {
+          "type": "piece",
+          "titre": "Mort de Jean Pierre Auguste Bretouze, à Pommier",
+          "date": "27 septembre 1912",
+          "nature": "epoque",
+          "textes": [
+            "Le Vingt sept septembre mil neuf cent douze, à cinq heures du soir, devant nous Boissonnat Jean Pierre, Maire Officier de l'État civil de Livron, Drôme il a été fait la déclaration que Bretouze Jean Pierre Auguste âgé de Soixante onze ans né à Livron domicilié à Livron Veuf de Métifiot Adélaïde fils de feus Jean Pierre Bretouze et de Jeanne Favet est décédé ce jour, à huit heures du matin dans sa maison d'habitation sise au quartier de Pommier. Les déclarants ont été M Bretouze Emile Joseph, cultivateur âgé de trente cinq ans et M. Girard Henri préposé de l'abattoir âgé de quarante deux ans domiciliés à Livron, le premier neveu du défunt et le second non parent ni voisin. De tout ce, et après nous être assuré du décès, avons dressé le présent acte, lequel, après lecture faite, a été signé par nous et les comparants.",
+            "Signé : Girard, Bretouz Joseph, Boissonnat",
+            "En marge : N° 39. Bretouze Jean Pierre Auguste, Vf Métifiot, 27 Sept."
+          ],
+          "source": "Archives départementales de la Drôme, Livron-sur-Drôme, 4 E 5370, vue 136, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/j3qz2174gdnx/d051be31-7362-4a4d-8dff-42de6fe1c733"
         }
       ]
     },

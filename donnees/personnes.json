@@ -6,13 +6,14 @@
   "emile-joseph-bretouze-1878": {
     "preuve": "acte",
     "vivant": false,
-    "texte": "Il naît à Livron le 28 mars 1878, à dix heures du soir, et meurt à Montmeyran le 22 juillet 1948."
+    "texte": "Il naît à Livron le 28 mars 1878, à dix heures du soir, et meurt à Montmeyran le 22 juillet 1948. En 1912, il déclare le [[document:deces-1912-jean-pierre-auguste|décès de son oncle]] Jean Pierre Auguste, deux mois avant la naissance de Martial."
   },
   "marie-victoire-flavie-imbert-1875": { "preuve": "acte", "vivant": false },
   "louis-joseph-bretouze-1846": {
     "preuve": "acte",
     "vivant": false,
-    "fratrie": "Il a deux sœurs et un frère aînés, [[document:mariage-1866-dumont-bretouze|Jeanne Marie Louise]], [[document:mariage-1869-bretouze-metifiot|Jean Pierre Auguste]] et [[document:mariage-1867-parpaillon-bretouze|Jeanne Victoire]], puis une sœur et un frère cadets, [[document:mariage-1870-cliot-bretouze|Nésida]] et [[document:mariage-1876-bretouze-durand|Casimir]]. On l'appelle Joseph au [[document:deces-1879-marie|décès de sa sœur]], en 1879."
+    "fratrie": "Il a deux sœurs et un frère aînés, [[document:mariage-1866-dumont-bretouze|Jeanne Marie Louise]], [[document:mariage-1869-bretouze-metifiot|Jean Pierre Auguste]] et [[document:mariage-1867-parpaillon-bretouze|Jeanne Victoire]], puis une sœur et un frère cadets, [[document:mariage-1870-cliot-bretouze|Nésida]] et [[document:mariage-1876-bretouze-durand|Casimir]]. On l'appelle Joseph au [[document:deces-1879-marie|décès de sa sœur]], en 1879.",
+    "texte": "Cultivateur puis propriétaire à Livron, on l'appelle Joseph. Il assiste au [[document:mariage-1907-dufour-bretouze|mariage de sa fille Léna]] en novembre 1907. Un arbre en ligne le dit mort en 1913 ; les tables de Livron ne le montrent pas, l'acte reste à trouver."
   },
   "marie-emilie-courbier-1850": { "preuve": "acte", "vivant": false },
   "louis-imbert": { "preuve": "acte", "vivant": false },
@@ -244,5 +245,45 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "Elle est nommée en 1728 au mariage de sa fille Marianne, avec son mari, de [[lieu:rompon|Rompon]]."
+  },
+  "jeanne-marie-louise-bretouze-1838": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Dite Marie. Elle épouse [[document:mariage-1866-dumont-bretouze|Jean Antoine Dumont]] en 1866 puis [[document:mariage-1875-batarre-bretouze|Antoine Batarre]] en 1875. Elle meurt le [[document:deces-1879-marie|23 décembre 1879]], dix mois après son père."
+  },
+  "jean-pierre-auguste-bretouze-1841": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur, il épouse [[document:mariage-1869-bretouze-metifiot|Adélaïde Métifiot]] en 1869. Il ne sait pas signer. Il meurt à [[lieu:pommier|Pommier]] le [[document:deces-1912-jean-pierre-auguste|27 septembre 1912]], deux ans après [[document:deces-1910-adelaide-metifiot|sa femme]]. C'est son neveu Émile, le père de Martial, qui le déclare."
+  },
+  "jeanne-victoire-bretouze-1843": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Elle épouse [[document:mariage-1867-parpaillon-bretouze|Louis Parpaillon]] en 1867."
+  },
+  "nesida-bretouze-1850": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née à Grane, elle épouse [[document:mariage-1870-cliot-bretouze|Jean Cliot]] en 1870. D'après la table des décès de Livron, elle meurt le 17 mai 1895. L'acte n'est pas encore lu."
+  },
+  "casimir-bretouze-1852": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Né à Grane, il épouse [[document:mariage-1876-bretouze-durand|Marie Louise Henriette Durand]] en 1876. Il sait signer."
+  },
+  "lena-marguerite-bretouze-1880": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "La table des naissances l'appelle Lina, son acte de mariage Léna, et elle signe Helena. Elle épouse [[document:mariage-1907-dufour-bretouze|Auguste Dufour]], agriculteur d'Étoile, en 1907."
+  },
+  "albert-joseph-bretouze-1904": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Premier enfant connu d'Émile et de Flavie, il [[document:naissance-1904-albert-joseph|naît aux Petits Robins]] et [[document:deces-1907-albert-joseph|meurt à deux ans]], cinq ans avant la naissance de Martial."
+  },
+  "alberta-germaine-bretouze-1906": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "La sœur de Martial. Elle se marie à Montmeyran le 10 novembre 1928 et meurt à Livron le 17 mai 1988, d'après la marge de son [[document:naissance-1906-alberta-germaine|acte de naissance]]."
   }
 }

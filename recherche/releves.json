@@ -321,6 +321,54 @@
       "images": "240-251, 256-286, 288-311",
       "periode": "1700-1711",
       "note": "Survol, sans noms en marge, en petite taille : un acte a pu échapper. Vues 236 à 239 et 252 à 255 non vues, vue 287 blanche. Le registre passe de mars 1708 à la fin de 1709 entre les vues 307 et 308. Repères : 1690 à la vue 60, 1693 à la vue 130, 1695 à la vue 180, 1698 à la vue 220. Une page par vue."
+    },
+    {
+      "registre": "livron-tables-1903-1912",
+      "images": "3, 4, 16-19, 26-30",
+      "periode": "1903-1912",
+      "note": "Lettre B en entier. Naissances Bretouze : Albert Joseph (28 décembre 1904), Alberta Germaine (7 octobre 1906), Martial Joseph (22 novembre 1912), dates des déclarations. Mariage : Léna Marguerite (8 novembre 1907). Décès : Albert Joseph (2 mars 1907), Adélaïde, épouse (13 juillet 1910), Jean Pierre Auguste (27 septembre 1912)."
+    },
+    {
+      "registre": "livron-tables-1913-1922",
+      "images": "25, 26, 28, 30-32",
+      "periode": "1913-1922 (décès, lettre B)",
+      "note": "Aucun décès Bretouze, donc pas celui de Louis Joseph. Une Anne Courbier meurt le 7 mars 1922, sans lien connu."
+    },
+    {
+      "registre": "livron-tables-1923-1932",
+      "images": "24, 26-28",
+      "periode": "1923-1932 (décès, B en partie, et C)",
+      "note": "Aucun décès Bretouze ni Courbier sur ces pages ; la vue 25 reste à lire."
+    },
+    {
+      "registre": "livron-1901-1904",
+      "images": "181-183, 185, 192, 199",
+      "periode": "1904",
+      "note": "naissance d'Albert Joseph"
+    },
+    {
+      "registre": "livron-1905-1906",
+      "images": "78-80, 82, 86",
+      "periode": "1906",
+      "note": "naissance d'Alberta Germaine"
+    },
+    {
+      "registre": "livron-1907-1908",
+      "images": "40-42, 47, 50-53",
+      "periode": "1907",
+      "note": "mariage de Léna Marguerite, décès d'Albert Joseph"
+    },
+    {
+      "registre": "livron-1909-1910",
+      "images": "112, 118, 125-127",
+      "periode": "1910",
+      "note": "décès d'Adélaïde Métifiot"
+    },
+    {
+      "registre": "livron-1911-1912",
+      "images": "118, 124, 135-137",
+      "periode": "1912",
+      "note": "décès de Jean Pierre Auguste"
     }
   ],
   "mentions": []

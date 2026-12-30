@@ -625,6 +625,48 @@
           "texte": "Rompon, vers 1690-1710 : mariage de Jean Malaval et d'Anne Balain, baptême de Marianne. Le site des archives a deux registres pour cette paroisse, à partir de 1673."
         }
       ]
+    },
+    {
+      "id": "arbres-en-ligne",
+      "question": "Que disent les arbres en ligne sur les Bretouze ?",
+      "priorite": "haute",
+      "statut": "ouverte",
+      "reponse_actuelle": "Geneanet compte 232 Bretouze. Quatre arbres en nomment le plus : michelemarieg (31 personnes), saintland (25), ollioules1871 (22), bridget2607 (11). L'arbre pascaline4 suit la lignée de Louis Joseph. Ils n'ont pas encore été lus : Geneanet demande une connexion. Seuls les résumés publics ont été vus, et chaque fait contrôlé dans les registres. Vérifié : Albert Joseph et Alberta Germaine, frère et sœur de Martial. Corrigé : Albert Joseph est né en décembre 1904, pas en 1905. Pas trouvé : le décès de Louis Joseph en 1913, absent des tables de Livron.",
+      "candidats": [],
+      "indices_pour": [
+        "Une Catherine Bretouze mariée à un Crespin (arbre pcoste) : sans doute celle de La Voulte, mariée en 1769 à Jacques Crespin.",
+        "Un Eugène Jean Antoine Bretouze est nommé dans un arbre sur la catastrophe ferroviaire d'Ollioules-Bandol, en 1871 : lien inconnu.",
+        "Victoire Bretouze, née en 1857, épouse Jean Louis Milot ou Millot en 1890 : lien inconnu.",
+        "Alfred Gabriel Bretouze (1913-1998), né et mort en Ardèche, époux de Léonie Perrine Magnin en 1938 (arbre veronikita07) : lien inconnu."
+      ],
+      "indices_contre": [],
+      "actes_lus": [
+        "naissance-1904-albert-joseph",
+        "naissance-1906-alberta-germaine",
+        "deces-1907-albert-joseph",
+        "mariage-1907-dufour-bretouze",
+        "deces-1910-adelaide-metifiot",
+        "deces-1912-jean-pierre-auguste"
+      ],
+      "documents_de_la_page": [
+        "naissance-1904-albert-joseph",
+        "naissance-1906-alberta-germaine",
+        "deces-1907-albert-joseph",
+        "mariage-1907-dufour-bretouze",
+        "deces-1910-adelaide-metifiot",
+        "deces-1912-jean-pierre-auguste"
+      ],
+      "prochaines_etapes": [
+        {
+          "texte": "Lire les listes Bretouze des quatre grands arbres, une fois connecté à Geneanet, et les comparer aux actes de La Voulte.",
+          "lien": "https://www.geneanet.org/nom-de-famille/BRETOUZE"
+        },
+        {
+          "texte": "Chercher le décès de Louis Joseph vers 1913 hors de Livron : Montmeyran, Loriol, Étoile. Voir d'abord la commune donnée par l'arbre.",
+          "lien": "https://gw.geneanet.org/pascaline4"
+        },
+        { "texte": "Situer les quartiers de [Dinetard] et de [Miraillet], à Livron." }
+      ]
     }
   ]
 }

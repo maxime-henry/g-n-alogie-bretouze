@@ -702,6 +702,104 @@
 1 SEX F
 1 REFN anne-balain
 1 FAMS @F28@
+0 @I57@ INDI
+1 NAME Jeanne Marie Louise /Bretouze/
+2 GIVN Jeanne Marie Louise
+2 SURN Bretouze
+1 SEX F
+1 REFN jeanne-marie-louise-bretouze-1838
+1 BIRT
+2 DATE 11 AUG 1838
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 23 DEC 1879
+2 PLAC Les Basses Domazanes, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F5@
+0 @I58@ INDI
+1 NAME Jean Pierre Auguste /Bretouze/
+2 GIVN Jean Pierre Auguste
+2 SURN Bretouze
+1 SEX M
+1 REFN jean-pierre-auguste-bretouze-1841
+1 BIRT
+2 DATE 7 DEC 1841
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 27 SEP 1912
+2 PLAC Pommier, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F5@
+0 @I59@ INDI
+1 NAME Jeanne Victoire /Bretouze/
+2 GIVN Jeanne Victoire
+2 SURN Bretouze
+1 SEX F
+1 REFN jeanne-victoire-bretouze-1843
+1 BIRT
+2 DATE 10 FEB 1843
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F5@
+0 @I60@ INDI
+1 NAME Nésida /Bretouze/
+2 GIVN Nésida
+2 SURN Bretouze
+1 SEX F
+1 REFN nesida-bretouze-1850
+1 BIRT
+2 DATE 6 MAR 1850
+2 PLAC Grane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.7313
+4 LONG E4.9229
+1 DEAT
+2 DATE 17 MAY 1895
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F5@
+0 @I61@ INDI
+1 NAME Casimir /Bretouze/
+2 GIVN Casimir
+2 SURN Bretouze
+1 SEX M
+1 REFN casimir-bretouze-1852
+1 BIRT
+2 DATE 20 AUG 1852
+2 PLAC Grane, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F5@
+0 @I62@ INDI
+1 NAME Léna Marguerite /Bretouze/
+2 GIVN Léna Marguerite
+2 SURN Bretouze
+1 SEX F
+1 REFN lena-marguerite-bretouze-1880
+1 BIRT
+2 DATE 1 APR 1880
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F3@
+0 @I63@ INDI
+1 NAME Albert Joseph /Bretouze/
+2 GIVN Albert Joseph
+2 SURN Bretouze
+1 SEX M
+1 REFN albert-joseph-bretouze-1904
+1 BIRT
+2 DATE 27 DEC 1904
+2 PLAC Les Petits Robins, Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 2 MAR 1907
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F2@
+0 @I64@ INDI
+1 NAME Alberta Germaine /Bretouze/
+2 GIVN Alberta Germaine
+2 SURN Bretouze
+1 SEX F
+1 REFN alberta-germaine-bretouze-1906
+1 BIRT
+2 DATE 6 OCT 1906
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 17 MAY 1988
+2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
+1 FAMC @F2@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -715,6 +813,8 @@
 1 HUSB @I3@
 1 WIFE @I4@
 1 CHIL @I1@
+1 CHIL @I63@
+1 CHIL @I64@
 1 MARR
 2 DATE 4 APR 1902
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
@@ -725,6 +825,7 @@
 1 HUSB @I5@
 1 WIFE @I6@
 1 CHIL @I3@
+1 CHIL @I62@
 1 MARR
 2 DATE 27 MAY 1876
 2 PLAC Mirmande, Drôme, Auvergne-Rhône-Alpes, France
@@ -736,6 +837,11 @@
 1 HUSB @I9@
 1 WIFE @I10@
 1 CHIL @I5@
+1 CHIL @I57@
+1 CHIL @I58@
+1 CHIL @I59@
+1 CHIL @I60@
+1 CHIL @I61@
 1 MARR
 2 DATE 8 DEC 1836
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
