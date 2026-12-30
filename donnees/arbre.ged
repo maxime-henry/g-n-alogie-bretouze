@@ -107,7 +107,6 @@
 1 REFN louis-imbert
 1 OCCU Cultivateur
 1 FAMC @F29@
-2 STAT challenged
 1 FAMS @F4@
 0 @I8@ INDI
 1 NAME Eugénie /Bertrand/
@@ -116,11 +115,11 @@
 1 SEX F
 1 REFN eugenie-bertrand-d1899
 1 BIRT
-2 DATE BET 1842 AND 1849
-2 PLAC Saint-Julien-Boutières, Ardèche, Auvergne-Rhône-Alpes, France
+2 DATE 31 MAY 1842
+2 PLAC Chambonnet haut, Saint-Julien-Boutières, Ardèche, Auvergne-Rhône-Alpes, France
 3 MAP
-4 LATI N44.9745
-4 LONG E4.3527
+4 LATI N44.9729
+4 LONG E4.3328
 1 DEAT
 2 DATE 28 OCT 1889
 2 PLAC Limis, Chanéac, Ardèche, Auvergne-Rhône-Alpes, France
@@ -878,6 +877,12 @@
 1 HUSB @I7@
 1 WIFE @I8@
 1 CHIL @I4@
+1 MARR
+2 DATE 4 JUN 1873
+2 PLAC Saint-Julien-Boutières, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.9745
+4 LONG E4.3527
 0 @F5@ FAM
 1 HUSB @I9@
 1 WIFE @I10@

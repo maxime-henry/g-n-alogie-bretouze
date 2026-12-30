@@ -1859,7 +1859,7 @@
       "lieu": "Saint-Julien-Boutières",
       "titre": "Naissance de Rose Virginie Bertrand",
       "personnes": [
-        { "role": "enfant (probablement Eugénie)", "personne": "bertrand-eugenie-d1899" },
+        { "role": "enfant (Eugénie)", "personne": "bertrand-eugenie-d1899" },
         { "role": "père", "personne": "bertrand-jacques" },
         { "role": "mère", "personne": "plagnas-victoire" }
       ],
@@ -2189,7 +2189,7 @@
       "titre": "Mariage de Louis Imbert et de Rose Virginie Bertrand",
       "personnes": [
         { "role": "époux", "personne": "imbert-louis" },
-        { "role": "épouse (probablement Eugénie)", "personne": "bertrand-eugenie-d1899" },
+        { "role": "épouse (Eugénie)", "personne": "bertrand-eugenie-d1899" },
         { "role": "père de l'époux", "personne": "imbert-jean-antoine" },
         { "role": "mère de l'époux", "personne": "dupin-marguerite" },
         { "role": "père de l'épouse", "personne": "bertrand-jacques" },
@@ -2199,7 +2199,7 @@
       "francais": "Louis Imbert, cultivateur à Chanéac, épouse Rose Virginie Bertrand, de Saint-Julien-Boutières. Leurs pères sont morts. Leurs mères sont là et donnent leur accord. Ni les mariés ni leurs mères ne savent signer.",
       "interet": "Il nomme les parents de Louis Imbert. L'épouse a les mêmes parents et la même commune qu'Eugénie Bertrand.",
       "doutes": [
-        "L'épouse s'appelle ici Rose Virginie. Tous les autres actes disent Eugénie. Probablement la même personne, ou deux sœurs : à confirmer.",
+        "L'épouse s'appelle ici Rose Virginie. Tous les autres actes disent Eugénie. Même femme : confirmé par le responsable le 30 décembre 2026.",
         "Nom de la mère de l'épouse : « planiat » ici, « Plagnas » en 1889.",
         "La naissance de Louis, le 4 décembre 1843, n'est pas dans les registres de Chanéac de 1833 à 1852."
       ],

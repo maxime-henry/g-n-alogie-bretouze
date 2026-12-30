@@ -153,7 +153,7 @@
         },
         {
           "type": "texte",
-          "texte": "Deux ans plus tôt, à [[lieu:saint-julien-boutieres|Saint-Julien-Boutières]], Louis épouse une Rose Virginie Bertrand. Les autres actes disent Eugénie, mais donnent les mêmes parents et la même commune : c'est probablement la même femme. Leurs deux mères, veuves, sont là. Aucun des quatre ne sait signer."
+          "texte": "Deux ans plus tôt, à [[lieu:saint-julien-boutieres|Saint-Julien-Boutières]], Louis épouse Rose Virginie Bertrand. C'est [[personne:eugenie-bertrand-d1899|Eugénie]] : les autres actes lui donnent ce prénom, avec les mêmes parents et la même commune. Leurs deux mères, veuves, sont là. Aucun des quatre ne sait signer."
         },
         {
           "type": "piece",
@@ -176,7 +176,7 @@
         },
         {
           "type": "texte",
-          "texte": "Rose Virginie est née en 1842 à [[lieu:chambonnet-haut|Chambonnet haut]], un hameau de Saint-Julien-Boutières. Aucune table de Chanéac ne note son décès entre 1873 et 1879 : rien ne montre que Louis ait eu deux femmes."
+          "texte": "Rose Virginie est née en 1842 à [[lieu:chambonnet-haut|Chambonnet haut]], un hameau de Saint-Julien-Boutières. Aucune table de Chanéac ne note son décès entre 1873 et 1879 : rien ne montre que Louis ait eu deux femmes. Rose Virginie et Eugénie sont donc retenues comme une seule personne."
         },
         {
           "type": "piece",
@@ -194,7 +194,7 @@
         },
         {
           "type": "texte",
-          "texte": "[[personne:eugenie-bertrand-d1899|Eugénie]] meurt chez elle, à Limis, un soir d'octobre 1889. Elle a 45 ans, et Flavie 14. Son acte de décès nomme ses parents, [[personne:jacques-bertrand|Jacques Bertrand]] et [[personne:victoire-plagnas|Victoire Plagnas]]."
+          "texte": "[[personne:eugenie-bertrand-d1899|Eugénie]] meurt chez elle, à Limis, un soir d'octobre 1889. L'acte lui donne 45 ans, elle en a 47. Flavie en a 14. Son acte de décès nomme ses parents, [[personne:jacques-bertrand|Jacques Bertrand]] et [[personne:victoire-plagnas|Victoire Plagnas]]."
         },
         {
           "type": "piece",
@@ -1190,7 +1190,7 @@
             },
             {
               "titre": "Eugénie ou Rose Virginie",
-              "texte": "Louis Imbert épouse Rose Virginie Bertrand en [[document:mariage-1873-imbert-bertrand|1873]]. Sa femme s'appelle Eugénie en [[document:naissance-1875-flavie-imbert|1875]] et en [[document:deces-1889-eugenie-bertrand|1889]], avec les mêmes parents. Rose Virginie est [[document:naissance-1842-rose-virginie-bertrand|née en 1842]], et aucun décès à son nom n'est noté à Chanéac de 1873 à 1879. Probablement la même femme, mais les âges ne s'accordent pas. À confirmer."
+              "texte": "Louis Imbert épouse Rose Virginie Bertrand en [[document:mariage-1873-imbert-bertrand|1873]]. Sa femme s'appelle Eugénie en [[document:naissance-1875-flavie-imbert|1875]] et en [[document:deces-1889-eugenie-bertrand|1889]], avec les mêmes parents. Rose Virginie est [[document:naissance-1842-rose-virginie-bertrand|née en 1842]], et aucun décès à son nom n'est noté à Chanéac de 1873 à 1879. Retenu : une seule femme, même si les âges ne s'accordent pas."
             },
             {
               "titre": "La naissance de Louis Imbert",
