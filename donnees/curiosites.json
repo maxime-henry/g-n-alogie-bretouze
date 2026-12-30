@@ -357,6 +357,23 @@
         "texte": "Archives départementales de la Drôme, Mirmande, 5 Mi 67/R3, vue 464, page de gauche",
         "lien": "https://archives.ladrome.fr/ark:/24626/dl6h8z72gw4q/2cdb41c8-b702-426a-a6f5-54b1e1298725"
       }
+    },
+    {
+      "id": "nourrisson-lyon-limis",
+      "annee": 1899,
+      "date": "23 décembre 1899, Limis (Chanéac)",
+      "titre": "Le nourrisson venu de Lyon",
+      "theme": "registres",
+      "qui": "Un voisin",
+      "famille": false,
+      "personnes": ["louis-imbert"],
+      "note": "Un bébé né à Lyon, de parents non déclarés, meurt à dix jours chez ses nourriciers, à [[lieu:limis|Limis]]. L'un des deux voisins qui le déclarent s'appelle Louis Imbert : c'est sans doute [[personne:louis-imbert|le père de Flavie]].",
+      "texte": "L'an mil huit cent quatre-vingt dix neuf, le vingt quatre du mois de décembre, à huit heures du matin Par-devant nous soussigné Ranc Pierre François maire Officier de l'état civil de la commune de Chanéac canton de St Martin de Val[amas] département de l'Ardèche, sont comparus : 1° Blanc Félix âgé de trente ans, profession de cultivateur demeurant à Chanéac voisin du défunt 2° Imbert Louis âgé de cinquante ans, profession de cultivateur demeurant à Chanéac voisin du défunt lesquels nous ont déclaré que Jomant Elie âgé de dix jours demeurant à Chanéac né à Lyon (Rhône) fils de père non déclaré et de mère non déclarée est décédé le vingt trois du mois de décembre à onze heures du matin dans la maison de [ses père] et mère nourriciers située à Limis commune de Chanéac duquel décès nous nous sommes assuré.\nAprès lecture du présent acte, les témoins ont déclaré ne savoir signer. Trois mots rayés nuls.\nSigné : Ranc\nEn marge : N° 33 Jomant Elie. Clos et arrêté par nous maire de la commune de Chanéac le premier Janvier mil neuf cent. Ranc",
+      "aujourdhui": "Élie Jomant, né à Lyon, meurt à dix jours dans la maison de son père et de sa mère nourriciers. L'acte ne nomme ni ses parents ni ses nourriciers.",
+      "source": {
+        "texte": "Archives départementales de l'Ardèche, Chanéac, NC 17236, vue 18, page de gauche",
+        "lien": "https://archives.ardeche.fr/ark:/39673/vtad82a8e04795a75f9/daogrp/0/18"
+      }
     }
   ]
 }

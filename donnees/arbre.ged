@@ -68,7 +68,10 @@
 1 REFN marie-victoire-flavie-imbert-1875
 1 BIRT
 2 DATE 25 SEP 1875
-2 PLAC Chanéac, Ardèche, Auvergne-Rhône-Alpes, France
+2 PLAC Limis, Chanéac, Ardèche, Auvergne-Rhône-Alpes, France
+1 DEAT
+2 DATE 8 DEC 1958
+2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
 1 OCCU Ouvrière en soie
 1 FAMC @F4@
 1 FAMS @F2@
@@ -103,6 +106,8 @@
 1 SEX M
 1 REFN louis-imbert
 1 OCCU Cultivateur
+1 FAMC @F29@
+2 STAT challenged
 1 FAMS @F4@
 0 @I8@ INDI
 1 NAME Eugénie /Bertrand/
@@ -110,9 +115,17 @@
 2 SURN Bertrand
 1 SEX F
 1 REFN eugenie-bertrand-d1899
+1 BIRT
+2 DATE BET 1842 AND 1849
+2 PLAC Saint-Julien-Boutières, Ardèche, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.9745
+4 LONG E4.3527
 1 DEAT
-2 DATE 28 OCT 1899
-2 PLAC Chanéac, Ardèche, Auvergne-Rhône-Alpes, France
+2 DATE 28 OCT 1889
+2 PLAC Limis, Chanéac, Ardèche, Auvergne-Rhône-Alpes, France
+1 OCCU Ménagère
+1 FAMC @F30@
 1 FAMS @F4@
 0 @I9@ INDI
 1 NAME Jean Pierre /Bretouze/
@@ -800,6 +813,38 @@
 2 DATE 17 MAY 1988
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 FAMC @F2@
+0 @I65@ INDI
+1 NAME Jean Antoine /Imbert/
+2 GIVN Jean Antoine
+2 SURN Imbert
+1 SEX M
+1 REFN jean-antoine-imbert
+1 OCCU Cultivateur
+1 FAMS @F29@
+0 @I66@ INDI
+1 NAME Marguerite /Dupin/
+2 GIVN Marguerite
+2 SURN Dupin
+1 SEX F
+1 REFN marguerite-dupin
+1 OCCU Ménagère
+1 FAMS @F29@
+0 @I67@ INDI
+1 NAME Jacques /Bertrand/
+2 GIVN Jacques
+2 SURN Bertrand
+1 SEX M
+1 REFN jacques-bertrand
+1 OCCU Cultivateur
+1 FAMS @F30@
+0 @I68@ INDI
+1 NAME Victoire /Plagnas/
+2 GIVN Victoire
+2 SURN Plagnas
+1 SEX F
+1 REFN victoire-plagnas
+1 OCCU Ménagère
+1 FAMS @F30@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -979,4 +1024,12 @@
 1 HUSB @I55@
 1 WIFE @I56@
 1 CHIL @I22@
+0 @F29@ FAM
+1 HUSB @I65@
+1 WIFE @I66@
+1 CHIL @I7@
+0 @F30@ FAM
+1 HUSB @I67@
+1 WIFE @I68@
+1 CHIL @I8@
 0 TRLR

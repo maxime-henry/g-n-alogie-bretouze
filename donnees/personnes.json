@@ -8,7 +8,11 @@
     "vivant": false,
     "texte": "Il naît à Livron le 28 mars 1878, à dix heures du soir, et meurt à Montmeyran le 22 juillet 1948. En 1912, il déclare le [[document:deces-1912-jean-pierre-auguste|décès de son oncle]] Jean Pierre Auguste, deux mois avant la naissance de Martial."
   },
-  "marie-victoire-flavie-imbert-1875": { "preuve": "acte", "vivant": false },
+  "marie-victoire-flavie-imbert-1875": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Née au hameau de Limis, à Chanéac. Elle a 14 ans quand sa mère meurt. Elle devient ouvrière en soie à Livron. Une mention sur son acte de naissance dit qu'elle est morte à Montmeyran le 8 décembre 1958, à 83 ans."
+  },
   "louis-joseph-bretouze-1846": {
     "preuve": "acte",
     "vivant": false,
@@ -16,8 +20,18 @@
     "texte": "Cultivateur puis propriétaire à Livron, on l'appelle Joseph. Il assiste au [[document:mariage-1907-dufour-bretouze|mariage de sa fille Léna]] en novembre 1907. Un arbre en ligne le dit mort en 1913 ; les tables de Livron ne le montrent pas, l'acte reste à trouver."
   },
   "marie-emilie-courbier-1850": { "preuve": "acte", "vivant": false },
-  "louis-imbert": { "preuve": "acte", "vivant": false },
-  "eugenie-bertrand-d1899": { "preuve": "acte", "vivant": false },
+  "louis-imbert": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Limis, vivant en 1902. Il ne sait pas signer. Ses parents viennent d'un mariage de 1873, où l'épouse s'appelle Rose Virginie Bertrand, et non Eugénie. C'est probablement la même femme : cela reste à confirmer.",
+    "aChercher": "Sa naissance : le 4 décembre 1843, d'après ce mariage, mais les registres de Chanéac ne l'ont pas."
+  },
+  "eugenie-bertrand-d1899": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Ménagère, née à Saint-Julien-Boutières. Elle meurt à Limis à 45 ans. Le mariage de sa fille dit 1899, son acte de décès dit 1889. Elle est probablement la Rose Virginie Bertrand mariée à Louis Imbert en 1873 : cela reste à confirmer.",
+    "aChercher": "Son acte de naissance, entre 1842 et 1849."
+  },
   "joseph-courbier": {
     "preuve": "acte",
     "vivant": false,
@@ -285,5 +299,27 @@
     "preuve": "acte",
     "vivant": false,
     "texte": "La sœur de Martial. Elle se marie à Montmeyran le 10 novembre 1928 et meurt à Livron le 17 mai 1988, d'après la marge de son [[document:naissance-1906-alberta-germaine|acte de naissance]]."
+  },
+  "jean-antoine-imbert": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Chanéac, mort avant juin 1873.",
+    "aChercher": "Son mariage avec Marguerite Dupin."
+  },
+  "marguerite-dupin": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Présente au mariage de son fils, en 1873. Elle ne sait pas signer."
+  },
+  "jacques-bertrand": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Cultivateur à Saint-Julien-Boutières, mort avant juin 1873.",
+    "aChercher": "Son mariage avec Victoire Plagnas."
+  },
+  "victoire-plagnas": {
+    "preuve": "acte",
+    "vivant": false,
+    "texte": "Présente à un mariage, le 4 juin 1873, où son nom s'écrit « planiat ». Elle ne sait pas signer. Elle est morte avant octobre 1889."
   }
 }

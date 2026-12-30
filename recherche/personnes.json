@@ -40,11 +40,12 @@
       "nom": "Imbert",
       "sexe": "F",
       "naissance": "25 septembre 1875, Chanéac (Ardèche)",
-      "deces": null,
-      "lieux": ["Chanéac", "Livron-sur-Drôme"],
+      "deces": "8 décembre 1958, Montmeyran (mention sur son acte de naissance)",
+      "lieux": ["Chanéac, à Limis", "Livron-sur-Drôme", "Montmeyran"],
       "variantes": ["Marie Victorine Flavie (1902, une fois)"],
       "note": "Ouvrière en soie en 1902.",
       "actes": [
+        "naissance-1875-flavie-imbert",
         "mariage-1902-bretouze-imbert",
         "naissance-1904-albert-joseph",
         "naissance-1906-alberta-germaine",
@@ -94,24 +95,34 @@
       "prenom": "Louis",
       "nom": "Imbert",
       "sexe": "M",
-      "naissance": null,
+      "naissance": "4 décembre 1843, Chanéac (mariage de 1873), ou vers 1841 (34 ans en 1875)",
       "deces": null,
-      "lieux": ["Chanéac"],
-      "variantes": [],
-      "note": "Cultivateur à Chanéac, vivant en 1902.",
-      "actes": ["mariage-1902-bretouze-imbert"]
+      "lieux": ["Chanéac, à Limis"],
+      "variantes": ["Ymbert (1875)"],
+      "note": "Cultivateur à Limis, vivant en 1902. Ne sait pas signer. En décembre 1899, un Louis Imbert de 50 ans, sans doute lui, déclare le décès d'un nourrisson à Limis.",
+      "actes": [
+        "mariage-1873-imbert-bertrand",
+        "naissance-1875-flavie-imbert",
+        "deces-1889-eugenie-bertrand",
+        "mariage-1902-bretouze-imbert"
+      ]
     },
     {
       "id": "bertrand-eugenie-d1899",
       "prenom": "Eugénie",
       "nom": "Bertrand",
       "sexe": "F",
-      "naissance": null,
-      "deces": "28 octobre 1899, Chanéac",
-      "lieux": ["Chanéac"],
-      "variantes": [],
-      "note": null,
-      "actes": ["mariage-1902-bretouze-imbert"]
+      "naissance": "entre 1842 et 1849, Saint-Julien-Boutières (31 mai 1842 si elle est Rose Virginie)",
+      "deces": "28 octobre 1889, Chanéac, à Limis (le mariage de 1902 dit 1899)",
+      "lieux": ["Saint-Julien-Boutières", "Chanéac, à Limis"],
+      "variantes": ["Rose Virginie (1873), probablement"],
+      "note": "Ménagère. L'identifiant garde l'ancienne date, 1899.",
+      "actes": [
+        "mariage-1873-imbert-bertrand",
+        "naissance-1875-flavie-imbert",
+        "deces-1889-eugenie-bertrand",
+        "mariage-1902-bretouze-imbert"
+      ]
     },
     {
       "id": "courbier-joseph",
@@ -1724,6 +1735,54 @@
       "variantes": [],
       "note": "Agriculteur, fils d'Adolphe Dufour et de Marie Victoire Joséphine Faure.",
       "actes": ["mariage-1907-dufour-bretouze"]
+    },
+    {
+      "id": "imbert-jean-antoine",
+      "prenom": "Jean Antoine",
+      "nom": "Imbert",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Chanéac"],
+      "variantes": [],
+      "note": "Cultivateur, mort avant juin 1873.",
+      "actes": ["mariage-1873-imbert-bertrand"]
+    },
+    {
+      "id": "dupin-marguerite",
+      "prenom": "Marguerite",
+      "nom": "Dupin",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Chanéac"],
+      "variantes": [],
+      "note": "Vivante en 1873, morte avant novembre 1899. Ne sait pas signer.",
+      "actes": ["mariage-1873-imbert-bertrand"]
+    },
+    {
+      "id": "bertrand-jacques",
+      "prenom": "Jacques",
+      "nom": "Bertrand",
+      "sexe": "M",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Saint-Julien-Boutières"],
+      "variantes": [],
+      "note": "Cultivateur, mort avant juin 1873.",
+      "actes": ["mariage-1873-imbert-bertrand", "deces-1889-eugenie-bertrand"]
+    },
+    {
+      "id": "plagnas-victoire",
+      "prenom": "Victoire",
+      "nom": "Plagnas",
+      "sexe": "F",
+      "naissance": null,
+      "deces": null,
+      "lieux": ["Saint-Julien-Boutières"],
+      "variantes": ["planiat (1873)"],
+      "note": "Vivante en 1873, morte avant octobre 1889. Ne sait pas signer.",
+      "actes": ["mariage-1873-imbert-bertrand", "deces-1889-eugenie-bertrand"]
     }
   ]
 }

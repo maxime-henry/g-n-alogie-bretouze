@@ -28,7 +28,7 @@
       "pere": "imbert-louis",
       "mere": "bertrand-eugenie-d1899",
       "niveau": "prouvé",
-      "actes": ["mariage-1902-bretouze-imbert"],
+      "actes": ["mariage-1902-bretouze-imbert", "naissance-1875-flavie-imbert"],
       "documents_de_la_page": [],
       "confirme": false
     },
@@ -661,6 +661,26 @@
       "actes": ["mariage-1907-dufour-bretouze"],
       "documents_de_la_page": ["mariage-1907-dufour-bretouze"],
       "confirme": false
+    },
+    {
+      "id": "bertrand-eugenie-d1899",
+      "enfant": "bertrand-eugenie-d1899",
+      "pere": "bertrand-jacques",
+      "mere": "plagnas-victoire",
+      "niveau": "prouvé",
+      "actes": ["deces-1889-eugenie-bertrand"],
+      "documents_de_la_page": ["deces-1889-eugenie-bertrand"],
+      "confirme": false
+    },
+    {
+      "id": "imbert-louis",
+      "enfant": "imbert-louis",
+      "pere": "imbert-jean-antoine",
+      "mere": "dupin-marguerite",
+      "niveau": "probable",
+      "actes": ["mariage-1873-imbert-bertrand"],
+      "documents_de_la_page": ["mariage-1873-imbert-bertrand"],
+      "confirme": false
     }
   ],
   "rapprochements": [
@@ -914,6 +934,29 @@
       "documents_de_la_page": [],
       "confirme": false,
       "consequence": "Si oui, une génération de plus : Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. En attente de la preuve ou de la confirmation du responsable."
+    },
+    {
+      "id": "eugenie-rose-virginie-bertrand",
+      "question": "Eugénie Bertrand (1875, 1889) est-elle Rose Virginie, mariée à Louis Imbert en 1873 ?",
+      "personne_a": "bertrand-eugenie-d1899",
+      "personne_b": "imbert-louis",
+      "niveau": "probable",
+      "pour": [
+        "Même mari : Louis Imbert, cultivateur à Chanéac.",
+        "Mêmes parents : Jacques Bertrand et Victoire, « planiat » en 1873, « Plagnas » en 1889.",
+        "Même commune de naissance, Saint-Julien-Boutières.",
+        "Aucune Eugénie Bertrand dans les naissances de Saint-Julien-Boutières de 1843 à 1852.",
+        "Aucun autre mariage Imbert et Bertrand à Chanéac ni à Saint-Julien-Boutières de 1863 à 1882."
+      ],
+      "contre": [
+        "Les prénoms sont tout à fait différents.",
+        "L'âge ne colle pas : née en 1842, elle aurait 33 ans en 1875 et non 26, 47 ans en 1889 et non 45.",
+        "Louis a pu se marier deux fois, avec deux sœurs, dans une commune pas encore cherchée."
+      ],
+      "actes": ["mariage-1873-imbert-bertrand", "naissance-1875-flavie-imbert", "deces-1889-eugenie-bertrand"],
+      "documents_de_la_page": ["mariage-1873-imbert-bertrand", "naissance-1875-flavie-imbert", "deces-1889-eugenie-bertrand"],
+      "confirme": false,
+      "consequence": "Si oui, Louis Imbert est le fils de Jean Antoine Imbert et de Marguerite Dupin. Les parents d'Eugénie, eux, sont prouvés par son décès. En attente de la confirmation du responsable."
     }
   ]
 }

@@ -407,6 +407,104 @@
       "cote": "table décennale",
       "lien": "https://archives.ladrome.fr/ark:/24626/kgj9z7p210b6",
       "periode_affichee": "1923-1932"
+    },
+    "saint-julien-boutieres-mariages-1873": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-Julien-Boutières",
+      "cote": "NC 17095",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta54f1efdbec5a7bd5/daogrp/0/1",
+      "periode_affichee": "1873 (mariages)"
+    },
+    "chaneac-naissances-1875": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17099",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtaf86623b2f1559eb0/daogrp/0/1",
+      "periode_affichee": "1875 (naissances)"
+    },
+    "chaneac-deces-1889": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17116",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtac2e86cb85fa963bd/daogrp/0/1",
+      "periode_affichee": "1889 (décès)"
+    },
+    "chaneac-deces-1899": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17236",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtad82a8e04795a75f9/daogrp/0/1",
+      "periode_affichee": "1899 (décès)"
+    },
+    "chaneac-naissances-1843": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17050",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta31d737c43a77a7b9/daogrp/0/1",
+      "periode_affichee": "1843 (naissances)"
+    },
+    "chaneac-tables-naissances-1833-1842": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 16735",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta60d14507b9f0f0bb/daogrp/0/1",
+      "periode_affichee": "1833-1842 (table décennale des naissances)"
+    },
+    "chaneac-tables-naissances-1843-1852": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17050",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtad4b52bd07c2d25d7/daogrp/0/1",
+      "periode_affichee": "1843-1852 (table décennale des naissances)"
+    },
+    "chaneac-tables-mariages-1863-1872": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17059",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta1c9ff55bf70826d2/daogrp/0/1",
+      "periode_affichee": "1863-1872 (table décennale des mariages)"
+    },
+    "chaneac-tables-mariages-1873-1882": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17093",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtafe62895b36004284/daogrp/0/1",
+      "periode_affichee": "1873-1882 (table décennale des mariages)"
+    },
+    "chaneac-tables-deces-1883-1892": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17113",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtad98a7f66ce7404a9/daogrp/0/1",
+      "periode_affichee": "1883-1892 (table décennale des décès)"
+    },
+    "chaneac-tables-deces-1893-1902": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Chanéac",
+      "cote": "NC 17126",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta99e3cec7f93c37c7/daogrp/0/1",
+      "periode_affichee": "1893-1902 (table décennale des décès)"
+    },
+    "saint-julien-boutieres-tables-mariages-1863-1872": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-Julien-Boutières",
+      "cote": "NC 17059",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtaa7d6fbfbbac10a89/daogrp/0/1",
+      "periode_affichee": "1863-1872 (table décennale des mariages)"
+    },
+    "saint-julien-boutieres-tables-mariages-1873-1882": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-Julien-Boutières",
+      "cote": "NC 17095",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vta21fa1cfd0239d35e/daogrp/0/1",
+      "periode_affichee": "1873-1882 (table décennale des mariages)"
+    },
+    "saint-julien-boutieres-tables-naissances-1843-1852": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-Julien-Boutières",
+      "cote": "NC 17050",
+      "lien": "https://archives.ardeche.fr/ark:/39673/vtaea9b846168dc22e9/daogrp/0/1",
+      "periode_affichee": "1843-1852 (table décennale des naissances)"
     }
   }
 }
