@@ -703,6 +703,8 @@
 3 MAP
 4 LATI N44.8224
 4 LONG E4.7633
+1 FAMC @F33@
+2 STAT challenged
 1 FAMS @F27@
 0 @I54@ INDI
 1 NAME Gabrielle /Crespin/
@@ -973,6 +975,24 @@
 2 DATE 18 OCT 1828
 2 PLAC Livron-sur-Drôme, Drôme, Auvergne-Rhône-Alpes, France
 1 FAMC @F32@
+0 @I80@ INDI
+1 NAME Jean /Berthouze/
+2 GIVN Jean
+2 SURN Berthouze
+1 SEX M
+1 REFN jean-berthouze
+1 DEAT
+2 DATE BEF 7 FEB 1701
+1 FAMS @F33@
+0 @I81@ INDI
+1 NAME Jeanne /Faure/
+2 GIVN Jeanne
+2 SURN Faure
+1 SEX F
+1 REFN jeanne-faure
+1 DEAT
+2 DATE BEF 7 FEB 1701
+1 FAMS @F33@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -1192,4 +1212,8 @@
 1 HUSB @I77@
 1 WIFE @I78@
 1 CHIL @I79@
+0 @F33@ FAM
+1 HUSB @I80@
+1 WIFE @I81@
+1 CHIL @I53@
 0 TRLR
