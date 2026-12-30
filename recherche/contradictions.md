@@ -10,6 +10,7 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 | Naissance de Pierre | Vers 1785 (décès, 1836), 1782 (1808), 1784 (1811), 1783 (1813), 1784 (1816), 1780 (1828) | Ouvert. Baptême du 12 février 1783 probable, pas confirmé par le responsable |
 | « St Michel (Ardèche) » | Saint-Michel-de-Chabrillanoux (première idée). Domaine de Saint-Michel, à La Voulte (actes de 1769 à 1786) | La Voulte : ses parents y vivent |
 | Naissance de Jean, père de Mathieu | Vers 1708 (`sepulture-1779-jean-bretouze`, « soixante & [onze] ans »). Juillet 1706 (`bapteme-1706-jean-bretouze`) | Juillet 1706 : baptême, mêmes parents qu'au mariage de 1728 |
+| Lieu des parents de Jean Berthouze (1701) | « [Augieres] », paroisse Saint-André, peut-être Saint-André de Bruzac (première lecture de `mariage-1701-berthouze-chareyre`). « [faugieres] » (relecture du 30 décembre 2026) | Faugères, à Saint-André-en-Vivarais : des Bertouze y vivent de 1667 à 1696 (`bapteme-1667-isabeau-teysseyre`). Lecture encore incertaine |
 | Nom des Bretouze vers 1700 | Bertouse (1706), Berthouze, Berthouse (1701, 1702). Bretouze (1728), Bretouse (1731) | Bretouze : le mariage de 1728 nomme les mêmes parents que le baptême de 1706 |
 | Naissance de Mathieu | Vers 1732 (`mariage-1794-bastier-bretouse`). Vers 1727 (`deces-1803-mathieu`) | 21 mai 1732 : baptême du 22 mai 1732 (`bapteme-1732-mathieu`). Il avait 71 ans à sa mort, non 76 |
 | Nom de Marianne | desenfans (1803), des enfants (1805), desenfants, desanfans, desanfants (La Voulte) | Desenfants : choix du responsable |

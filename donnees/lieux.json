@@ -258,5 +258,15 @@
     "texte": "Le « lieu de priouron » de l'acte de 1703, d'où vient [[personne:gabrielle-crespin|Gabrielle Crespin]].",
     "familles": ["bretouze"],
     "precision": "Ardèche"
+  },
+  "fougere": {
+    "nom": "Fougère",
+    "commune": "Saint-André-en-Vivarais",
+    "genre": "hameau",
+    "lat": 45.0945,
+    "lon": 4.4074,
+    "texte": "Le « faugeres » des vieux actes, sur le plateau, près du Chambon-sur-Lignon. Des Bertouze protestants y vivent dès 1667. C'est sans doute de là que viennent [[personne:jean-berthouze|Jean Berthouze]] et [[personne:jeanne-faure|Jeanne Faure]].",
+    "familles": ["bretouze"],
+    "precision": "Ardèche"
   }
 }

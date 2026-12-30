@@ -660,35 +660,51 @@
       "question": "Qui sont les parents de Jean Bretouze, mari de Gabrielle Crespin ?",
       "priorite": "haute",
       "statut": "ouverte",
-      "reponse_actuelle": "Probablement Jean Berthouze et Jeanne Faure, de [Augières], paroisse Saint-André. Le mariage de Jean et de Gabrielle est trouvé, à Royas, le 9 octobre 1703, mais il ne nomme pas leurs parents. Ils sont dans l'arbre comme probables, sur décision du responsable (30 décembre 2026).",
+      "reponse_actuelle": "Probablement Jean Berthouze et Jeanne Faure, de [Faugières], paroisse Saint-André. Le mariage de Jean et de Gabrielle est trouvé, à Royas, le 9 octobre 1703, mais il ne nomme pas leurs parents. Ils sont dans l'arbre comme probables, sur décision du responsable (30 décembre 2026). Leur lieu est sans doute Faugères, à Saint-André-en-Vivarais, où des Bertouze protestants vivent dès 1667.",
       "candidats": [],
       "indices_pour": [
         "Un Jean Berthouze, brassier au bourg du Bousquet, est veuf de Marie Chareyre en septembre 1702.",
         "La marraine de 1706 vient de Royas. Le mariage de 1703 s'y est fait, et Gabrielle est du lieu de Priouron.",
         "L'arbre saintland (Geneanet) datait bien le mariage du 9 octobre 1703, mais à Saint-Laurent-du-Pape : l'acte est au registre de Royas.",
-        "Jean Pierre Faure, du lieu du Pape, est témoin en 1703 : même nom que Jeanne Faure."
+        "Jean Pierre Faure, du lieu du Pape, est témoin en 1703 : même nom que Jeanne Faure.",
+        "À Faugères, paroisse Saint-André des Effangeas, vivent des Bertouze : Marguerite (1667, 1670), Abel, huguenot (1670), Jean (1688), André et Jeanne (1692). Des Faure y vivent aussi."
       ],
-      "indices_contre": ["Le mariage de 1703 ne dit pas Jean veuf et ne nomme pas ses parents."],
+      "indices_contre": [
+        "Le mariage de 1703 ne dit pas Jean veuf et ne nomme pas ses parents.",
+        "À Faugères, aucun acte lu ne nomme ensemble Jean Bertouze et Jeanne Faure."
+      ],
       "actes_lus": [
         "bapteme-1706-jean-bretouze",
         "mariage-1701-berthouze-chareyre",
         "bapteme-1702-mariane-berthouze",
         "sepulture-1702-marie-chareyre",
-        "mariage-1703-bretouze-crespin"
+        "mariage-1703-bretouze-crespin",
+        "bapteme-1667-isabeau-teysseyre",
+        "bapteme-1670-jean-teyssier",
+        "bapteme-1688-jean-grail",
+        "mariage-1691-bertouze-mazel",
+        "bapteme-1692-jumeaux-bertouze",
+        "bapteme-1694-marie-bertouze",
+        "bapteme-1696-isabeau-bertouze"
       ],
       "documents_de_la_page": [],
       "prochaines_etapes": [
         {
-          "texte": "Notaires de La Voulte, dont Me Brun, vers octobre 1703 : le contrat de mariage de Jean et de Gabrielle nommerait leurs parents et dirait si Jean est veuf."
+          "texte": "Contrat de mariage de 1703, sans doute chez un notaire de La Voulte. Les minutes de Fabien Rast, 1703-1707 (2 E 4139) et 1690-1705 (2 E 4136), et de Jean Annet Grégoire, 1705-1708 (2 E 3944), existent mais n'ont pas d'images en ligne : à demander aux Archives de l'Ardèche, ou à lire en salle à Privas. Le notaire du contrat n'est pas connu. Les minutes de Me Brun conservées ne commencent qu'en 1711 (2 E 3884) : le contrat de 1701 n'y est pas."
         },
         {
           "texte": "Saint-Laurent-du-Pape, 1711-1759 : décès de Jean Bretouze, avant 1728, et autres enfants.",
           "lien": "https://archives.ardeche.fr/ark:/39673/a2dd4b65655509c1308299fb2f7c8c7f/daogrp/0/1"
         },
-        { "texte": "Identifier [Augières], paroisse Saint-André." },
         {
-          "texte": "Royas, 1676-1693 : baptême de Gabrielle Crespin, de Priouron.",
-          "lien": "https://archives.ardeche.fr/ark:/39673/d911854fbd2bcc99747e6f08b36b3bc0/daogrp/0/1"
+          "texte": "Registres protestants du plateau avant 1685 (Devesset, Saint-Agrève, Le Chambon) : baptême de Jean, vers 1674, et mariage de Jean Berthouze et Jeanne Faure. Leur existence n'a pas été vérifiée. Le registre catholique de Saint-André a une lacune de 1671 à 1679."
+        },
+        {
+          "texte": "Gabrielle Crespin : Royas commence en 1688 et Gilhac-et-Bruzac en 1692, trop tard pour son baptême. Chercher un registre plus ancien dans les paroisses voisines."
+        },
+        {
+          "texte": "Saint-André-en-Vivarais, vues 148 à 187 (1680-1685) et 1 à 119 (1636-1667) : autres Bertouze de Faugères.",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/148"
         }
       ]
     },
@@ -726,7 +742,8 @@
         "Eugène Jean Antoine, né à La Voulte le 25 octobre 1843, soldat au 89e de ligne, meurt le 5 février 1871 dans la catastrophe ferroviaire de Bandol (arbre ollioules1871, qui cite les actes). Les arbres le font descendre de Jean Annet, frère de Mathieu, par Jean Marie (1772) et Jean Baptiste (1805-1851), époux de Louise Bravais. Actes non lus.",
         "Autres enfants de Pierre et de Marie Baux (arbre bridget2607) : Jean Pierre Aimé, né en 1848, marié en 1877 à Célestine Fournier. Louis Isidore aurait une fille, Philomène Louise (1869), mariée en 1887 à Louis Adrien Gasquet. Actes non lus.",
         "Casimir et Louise Durand auraient un fils, Adrien Casimir, né à La Voulte en 1878, mort au Teil en 1966 (index Geneanet). Acte non lu.",
-        "Un Émile Bretouze, « bouvier à Brunen, né en 1878 à Livron », aurait reçu le Mérite agricole (index Geneanet) : peut-être Émile, le père de Martial."
+        "Un Émile Bretouze, « bouvier à Brunen, né en 1878 à Livron », aurait reçu le Mérite agricole (index Geneanet) : peut-être Émile, le père de Martial.",
+        "Bertouze de Faugères sur Geneanet : Jean, né vers 1630, époux de Marie Verilhac (arbre fagier, sans source ; l'arbre aackermann place ce mariage à Saint-Agrève en 1703) ; Anne, mariée à Jacques Chambron, de Rochepaule, vers 1669 ou 1680 selon les arbres ; Matthieu et Marie Argaud, parents de Marie, née à Tence en 1685 (arbre fexpert). Aucun arbre trouvé ne donne le couple Jean Berthouze et Jeanne Faure."
       ],
       "indices_contre": [],
       "actes_lus": [
@@ -783,8 +800,9 @@
       "reponse_actuelle": "Ses parents sont prouvés : Jean Bertouze et Isabeau Vallas, de Faugères, à Saint-André-des-Effangeas (aujourd'hui Saint-André-en-Vivarais). Il meurt à La Voulte le 16 février 1826. Le lien avec Jean Bretouze, né en 1706, n'est pas prouvé. Avant cette découverte, on notait : inconnu, baptême absent de La Voulte de 1748 à 1753, mort avant 1802 ou ailleurs. C'était faux : il vivait encore.",
       "candidats": [],
       "indices_pour": [
-        "Le Jean Berthouze marié en 1701 à Saint-Laurent-du-Pape est fils d'un Jean de « [Augières] », paroisse Saint-André. Le mot pourrait se lire « Faugières », et la paroisse être celle-ci : à relire.",
-        "En 1800, François est témoin du petit-fils de Jean Bretouze, tailleur comme lui."
+        "Le Jean Berthouze marié en 1701 à Saint-Laurent-du-Pape est fils d'un Jean de « [faugieres] », paroisse Saint-André (relu ; première lecture : « [Augieres] »). C'est sans doute le même hameau que la famille de François.",
+        "En 1800, François est témoin du petit-fils de Jean Bretouze, tailleur comme lui.",
+        "Jean, l'un des jumeaux de Jean Bertouze et de Claire Mazel, né à Faugères le 18 janvier 1692, a l'âge d'être le père de François : hypothèse, aucun acte ne le dit."
       ],
       "indices_contre": [
         "L'acte de 1800 dit les témoins « amis », pas parents.",

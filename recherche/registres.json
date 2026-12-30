@@ -701,6 +701,20 @@
       "cote": "NC 12468",
       "lien": "https://archives.ardeche.fr/ark:/39673/vta86af0ffc49a9383e/daogrp/0/1",
       "periode_affichee": "1823-1832 (table des décès)"
+    },
+    "saint-andre-en-vivarais-bms-1636-1698": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Saint-André-en-Vivarais (Saint-André des Effangeas)",
+      "cote": "BMS 1636-1698",
+      "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0",
+      "periode_affichee": "1636-1698, lacune de 1671 à 1679"
+    },
+    "gilhac-et-bruzac-bms-1692-1735": {
+      "depot": "Archives départementales de l'Ardèche",
+      "commune": "Gilhac-et-Bruzac",
+      "cote": "BMS 1692-1735",
+      "lien": "https://archives.ardeche.fr/ark:/39673/c6eb27d7c5b820a2b38585ebf7447792/daoloc/0",
+      "periode_affichee": "1692-1735"
     }
   }
 }

@@ -3,6 +3,196 @@
   "mode_d_emploi": "LISEZMOI.md",
   "actes": [
     {
+      "id": "bapteme-1667-isabeau-teysseyre",
+      "type": "baptême",
+      "date": "1667-05-20",
+      "date_affichee": "20 mai 1667",
+      "lieu": "Saint-André-en-Vivarais",
+      "titre": "Baptême d'Isabeau Teysseyre, fille de Marguerite Bertouze",
+      "personnes": [],
+      "transcription": "Le vingthieme May 166[7] a esté baptizée Jsabeau Teysseyre née le [blanc] dud mois fillhe naturelle et legitime a Anthoyne et de Marguerite bertouze Mariés habitans a faugeres Laquelle fust pntée par Jean crouzet et Jsabeau charreyre de la religion pretendue et fust tenue au baptesme par Jean commen du lieu du cros par. Rochepaule et par catherine frays[se] dud faugeres Catoliques et c'est par moy soubzne\nSigné : Choudier pbr",
+      "francais": "Isabeau est la fille d'Antoine Teysseyre et de Marguerite Bertouze, qui habitent Faugères. Deux protestants présentent l'enfant. Deux catholiques la tiennent au baptême.",
+      "interet": "Plus ancien Bertouze lu à Faugères. La religion « prétendue » est la religion réformée.",
+      "doutes": [
+        "Le dernier chiffre de l'année est taché : l'acte suivant est de juin 1667.",
+        "Le nom de la marraine : Frays[se]."
+      ],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-andre-en-vivarais-bms-1636-1698",
+          "image": 120,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/120"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1670-jean-teyssier",
+      "type": "baptême",
+      "date": "1670-10-12",
+      "date_affichee": "12 octobre 1670",
+      "lieu": "Saint-André-en-Vivarais",
+      "titre": "Baptême de Jean Teyssier : le parrain choisi, Abel Bertouze, est huguenot",
+      "personnes": [],
+      "transcription": "Lan mil six Cens septante et le douzieme Jour du mois d'8bre a esté baptizé Jean Teyssier fils N. et legitime a Anthoyne catholique et margueritte bertouze [huguenotte] mariés [de] faugeres Ne le huictieme du Courant son parrain eleu Abel bertouze dud lieu huguenot et a esté tenu par claud[e] volcanson dud lieu et a eu pour marreine francoise [mot non lu] du lieu du cros pnts ave[c] Jean grand [mots non lus] et c'est par moy soubzne\nSigné : Choudier",
+      "francais": "Jean est le fils d'Antoine Teyssier, catholique, et de Marguerite Bertouze, huguenote. Le parrain choisi, Abel Bertouze, est huguenot lui aussi : c'est Claude Volcanson qui tient l'enfant.",
+      "interet": "L'acte dit deux Bertouze de Faugères protestants.",
+      "doutes": [
+        "Le mot « huguenotte », ajouté au-dessus de la ligne.",
+        "Le nom de la marraine et la qualité de Jean Grand."
+      ],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-andre-en-vivarais-bms-1636-1698",
+          "image": 136,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/136"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1688-jean-grail",
+      "type": "baptême",
+      "date": "1688-03-17",
+      "date_affichee": "17 mars 1688",
+      "lieu": "Saint-André-en-Vivarais",
+      "titre": "Baptême de Jean Grail : Jean Bertouze, parrain, signe",
+      "personnes": [],
+      "transcription": "Lan 1688 et le 15e. Jour du mois de mars nasquit Jean gr[ail] fill leg. de pierre et de anne verrotte du Lieu de faugeyres [mots rayés] esté baptizé ce 17e. dud. mois [et] an son parrain a este Jean bertouze dud. Lieu [de] faugeyres soubzné et sa marraine Marguerite Vaucanson du Lieu de faugeyres illiteree enquise et moy\nSigné : Galand curé, Bertouze[s]",
+      "francais": "Jean Grail, né le 15 mars à Faugères, a pour parrain Jean Bertouze, du même lieu, qui signe.",
+      "interet": "Un Jean Bertouze adulte vit à Faugères en 1688 et sait écrire. Rien ne dit s'il est le mari de Jeanne Faure.",
+      "doutes": [
+        "Le nom Grail est coupé par la reliure : il vient du mariage des parents, le 2 mars 1688 (vue 212).",
+        "La dernière lettre de la signature."
+      ],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-andre-en-vivarais-bms-1636-1698",
+          "image": 213,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/213"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "mariage-1691-bertouze-mazel",
+      "type": "mariage",
+      "date": "1691-04-26",
+      "date_affichee": "26 avril 1691",
+      "lieu": "Saint-André-en-Vivarais",
+      "titre": "Mariage de Jean Bertouze, de Faugères, et de Claire Mazel",
+      "personnes": [],
+      "transcription": "Lan mil six cens nonante un et le 26e Jour [du] moys dapvril Jean berthouse du Lieu de fauge[res] parroisse de St andre et Claire Masel [à la page suivante, du] Lieu de filatrame parroisse du chambon ont [con]tracte Mariage par parolle de pnt toutes formalites [re]quises et veu Lattestation du Sr. Curé du chambon ont [receu] La benediction nuptialle par moy soubsigne en presance [de] Louys maset de filatrame et pierre blanc du Lieu [de] [Lacelle] parroisse du chambon soussignes avec Lesposé [et moy]\nSigné : Goudard pbre, Mazel, PBlanc, JBertouze",
+      "francais": "Jean Bertouze, de Faugères, épouse Claire Mazel, de Philatrane, paroisse du Chambon. Il signe.",
+      "interet": "L'acte ne dit ni son âge, ni ses parents, ni s'il est veuf. Ce n'est pas le Jean de Saint-Laurent, qui ne sait pas signer.",
+      "doutes": ["Les mots au bord des pages, pris dans la reliure.", "Le lieu [Lacelle]."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-andre-en-vivarais-bms-1636-1698",
+          "image": 239,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/239"
+        },
+        {
+          "registre": "saint-andre-en-vivarais-bms-1636-1698",
+          "image": 240,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/240"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1692-jumeaux-bertouze",
+      "type": "baptême",
+      "date": "1692-01-20",
+      "date_affichee": "20 janvier 1692",
+      "lieu": "Saint-André-en-Vivarais",
+      "titre": "Baptême des jumeaux Jean et Louis Bertouze, de Faugères",
+      "personnes": [],
+      "transcription": "Lan mil six cens nonente deux et Le vinbtieme jour du mois de janvier ont esté baptizes Jean et Louys bertouze fills naturells et legitimes de Jean bertouze et de Claire mazel du Lieu de faugeyres et naquirent lesd. Jean et Louys le dixhuitieme du susd. mois et an le parrain dud. Jean bertouze a esté andré bertouze dud. Lieu de faugeyres et sa marraine marie mazel du Lieu de psilatrane parroisse du chambon illiteres come led. parrain enquis et requis et le parrain dud. Louys bertouze a esté Louys mazel dud. Lieu de psilatrane parroisse dud. chambon soubzné et sa marraine Jean[ne] bertouze dud. Lieu de faugeyres illiteree enquise et requise led. jean nasquit le premier quoi que tous soint nés [de la] meme [heure]\nSigné : Galand curé, Mazel",
+      "francais": "Jean et Louis, fils de Jean Bertouze et de Claire Mazel, sont nés le 18 janvier. André et Jeanne Bertouze, de Faugères, sont parrain et marraine. Le curé précise que Jean est né le premier.",
+      "interet": "André et Jeanne Bertouze vivent aussi à Faugères.",
+      "doutes": ["Les derniers mots : [de la] meme [heure]."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-andre-en-vivarais-bms-1636-1698",
+          "image": 244,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/244"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1694-marie-bertouze",
+      "type": "baptême",
+      "date": "1694-01-06",
+      "date_affichee": "6 janvier 1694",
+      "lieu": "Saint-André-en-Vivarais",
+      "titre": "Baptême de Marie Bertouze, de Faugères",
+      "personnes": [],
+      "transcription": "Lan mil six cens nonente quatre et le sixieme jour du mois de janvier a esté baptizee marie bertouze fille naturell[e et legitime] de Jean et de Claire m[azel] [mots rayés] du Lieu de faugeyres et naquit lad. marie le quatrieme jour desd. mois et an son parrain a esté andré bertouze dud. Lieu de faugeyres et sa marraine marie mazel du Lieu de psilatra[ne] [par.] du chambon illiteree come led. p[arrain enquis et requis] et moy\nSigné : Galand curé",
+      "francais": "Marie, fille de Jean Bertouze et de Claire Mazel, est née le 4 janvier.",
+      "interet": "Troisième naissance du couple.",
+      "doutes": ["L'encre a traversé le papier : la ligne des parents se lit mal."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-andre-en-vivarais-bms-1636-1698",
+          "image": 270,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/270"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
+      "id": "bapteme-1696-isabeau-bertouze",
+      "type": "baptême",
+      "date": "1696-03-17",
+      "date_affichee": "17 mars 1696",
+      "lieu": "Saint-André-en-Vivarais",
+      "titre": "Baptême d'Isabeau Bertouze, de Faugères",
+      "personnes": [],
+      "transcription": "le quinsiesme mars 1696 est nee isabeau bertou[se] fille legitime de Jean bertouse et claire masel mariés du lieu de fougeres et a esté baptisee le 17 dudit mois son parrain a esté [mot rayé] francois [Rosti] et sa marraine ieanne bertouse dudit lieu de fougeres par moy curé soubsiné\nSigné : Vial pbre et curé",
+      "francais": "Isabeau, fille de Jean Bertouze et de Claire Mazel, est née le 15 mars.",
+      "interet": "Le nouveau curé écrit « fougeres », comme la carte d'aujourd'hui.",
+      "doutes": ["Le nom du parrain."],
+      "lecture": "difficile",
+      "sources": [
+        {
+          "registre": "saint-andre-en-vivarais-bms-1636-1698",
+          "image": 287,
+          "page": "seule",
+          "lien": "https://archives.ardeche.fr/ark:/39673/e46c5c1484281208083a7fa025b93c11/daoloc/0/287"
+        }
+      ],
+      "scans": [],
+      "document_de_la_page": null,
+      "filiations": []
+    },
+    {
       "id": "mariage-1701-berthouze-chareyre",
       "type": "mariage",
       "date": "1701-02-07",
@@ -15,12 +205,12 @@
         { "role": "père de l'époux", "personne": "berthouze-jean-augieres" },
         { "role": "mère de l'époux", "personne": "faure-jeanne" }
       ],
-      "transcription": "Ce septie. Jor. de feber. 1701. dans Nre. Egl. parlle. St Laurens A été Celebré mariage, L'acte Receu Sr. Brun Nore. de LaVoulte Le 21e Januier susd. Année Entre Jean Berthouze travaille. de terre d'enuir. 2[7] ans hant. depuis plus de 10 ans en La pnte. parsse. fils Legit. a feus au[tr]e Jean et Jeañe faure mariez, Viuants hants. [au] Lieu Dit [Augieres], parse. St André : d'une part, et Marie Chareyre d'enuir. 22 A. fille Legit. a feus Jacqs. et Louise tafanel du lieu de beaumaze pnte parousse D'aue. apres Les 3 bans deuemt. publiez Le 23e et Le 30e Jor de Janer et Le 2e de feber [susd. controollez] a La Voulte Le 6e de febr. susd. an 1701 Sr. brun Comis ont été pnts. Louis Meynar beaufrere de Lad. Epouse, travaill. hant. dud. beaumaze, Jacqs. Colombet hôte et Jean Anthe. Cheuallier march. tous deux hants. au bourg du bousquet soussnez. Non Led. Meynar, Epoux et Epouse qui ont dit ne scau. signer Interpellez.\nSigné : Cheuallier, Collombet, Bones Curé",
-      "francais": "Jean Berthouze, travailleur de terre, environ 27 ans, vit à Saint-Laurent depuis plus de dix ans. Il est le fils de feu Jean Berthouze et de feue Jeanne Faure, qui vivaient à [Augières], paroisse Saint-André. Il épouse Marie Chareyre, 22 ans, de Beaumaze.",
+      "transcription": "Ce septie. Jor. de feber. 1701. dans Nre. Egl. parlle. St Laurens A été Celebré mariage, L'acte Receu Sr. Brun Nore. de LaVoulte Le 21e Januier susd. Année Entre Jean Berthouze travaille. de terre d'enuir. 2[7] ans hant. depuis plus de 10 ans en La pnte. parsse. fils Legit. a feus au[tr]e Jean et Jeañe faure mariez, Viuants hants. [au] Lieu Dit [faugieres], parse. St André : d'une part, et Marie Chareyre d'enuir. 22 A. fille Legit. a feus Jacqs. et Louise tafanel du lieu de beaumaze pnte parousse D'aue. apres Les 3 bans deuemt. publiez Le 23e et Le 30e Jor de Janer et Le 2e de feber [susd. controollez] a La Voulte Le 6e de febr. susd. an 1701 Sr. brun Comis ont été pnts. Louis Meynar beaufrere de Lad. Epouse, travaill. hant. dud. beaumaze, Jacqs. Colombet hôte et Jean Anthe. Cheuallier march. tous deux hants. au bourg du bousquet soussnez. Non Led. Meynar, Epoux et Epouse qui ont dit ne scau. signer Interpellez.\nSigné : Cheuallier, Collombet, Bones Curé",
+      "francais": "Jean Berthouze, travailleur de terre, environ 27 ans, vit à Saint-Laurent depuis plus de dix ans. Il est le fils de feu Jean Berthouze et de feue Jeanne Faure, qui vivaient à [Faugières], paroisse Saint-André, sans doute Faugères, à Saint-André-en-Vivarais. Il épouse Marie Chareyre, 22 ans, de Beaumaze.",
       "interet": "Ce Jean est peut-être le père du Jean de 1706, remarié avec Gabrielle Crespin. Il donnerait encore une génération.",
       "doutes": [
         "L'âge de l'époux : 2[7] ans.",
-        "Le lieu [Augières] et la paroisse Saint-André, peut-être Saint-André de Bruzac, citée ailleurs dans le registre."
+        "Le lieu : première lecture « Augieres », et l'idée de Saint-André de Bruzac. Relu « [faugieres] » : un trait descend devant le a, et des Bertouze vivent à Faugères, paroisse Saint-André des Effangeas, de 1667 à 1696 au moins."
       ],
       "lecture": "difficile",
       "sources": [
