@@ -77,7 +77,8 @@
           "type": "source",
           "texte": "Arrêt de 1745 : chronologie de l'association Richaud et Bouillanne",
           "lien": "https://www.asso-richaud-bouillanne.fr/chronologie.php"
-        }
+        },
+        { "type": "renvoi", "recit": "titres/arret-1745", "texte": "Comment ces titres ont été perdus" }
       ]
     },
     {
@@ -123,7 +124,8 @@
           ],
           "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1717-1746, vue 30, page de gauche",
           "lien": "https://archives.ladrome.fr/ark:/24626/b37w48dmjzsf/9db28cd9-bcd5-4404-8c6f-86a7b0fb4608"
-        }
+        },
+        { "type": "renvoi", "recit": "titres/notre-famille", "texte": "Ce que ces titres disent de la famille" }
       ]
     },
     {

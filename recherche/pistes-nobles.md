@@ -56,6 +56,7 @@ Aux registres catholiques de La Baume, « Noble » Pierre de Bouilliane épouse 
 - Autres enfants vus sans les transcrire : Suzanne (1713), Marguerite (1715), Jeanne Marie (1716), Marianne (1718), Jeanne (1721), Madeleine (1724).
 - Le grand-père, Noble [ysüe] de Bouilliane, et l'attache à Quint ne sont pas établis.
 
+- Récit « Les titres perdus » (`donnees/recits/titres.json`), 31 décembre 2026. Ajouts des deux sources : noblesse reconnue en 1606, 1619, 1639, 1666 ; maintien provisoire 1780-1783 ; pas de jugement final connu ([association](https://www.asso-richaud-bouillanne.fr/chronologie.php), [aoustois](https://histoire-patrimoine-aoustois.fr/?p=8375)).
 - Suite : piste `bouillanne-de-quint`.
 
 ## Ce qui n'est pas retenu

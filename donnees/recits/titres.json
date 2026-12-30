@@ -1,0 +1,116 @@
+{
+  "court": "Les titres perdus",
+  "chapeau": "Comment les Bouillane et les Richaud, nobles de la vallée de Quint, ont perdu leur noblesse, et ce que cela dit, ou ne dit pas, de notre famille. La légende, les faits et les probabilités sont séparés.",
+  "chapitres": [
+    {
+      "id": "ours",
+      "titre": "La légende de l'ours",
+      "date": "une tradition",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "On raconte que deux bûcherons de la vallée de Quint, un Bouillane et un Richaud, sauvèrent d'un ours le futur roi Louis XI, qui les fit nobles."
+        },
+        {
+          "type": "texte",
+          "texte": "**C'est une légende.** Les deux familles rendaient déjà hommage bien avant lui : Pierre Richaud en 1327, des Bouillane en 1345 et 1349."
+        },
+        {
+          "type": "source",
+          "texte": "Histoire et patrimoine aoustois",
+          "lien": "https://histoire-patrimoine-aoustois.fr/?p=8375"
+        }
+      ]
+    },
+    {
+      "id": "nobles-pauvres",
+      "titre": "Des nobles pauvres, toujours contestés",
+      "date": "1554 à 1744",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En 1554, le parlement de Grenoble confirme leur noblesse et leur exemption d'impôt. Ce n'est pas la fin : les villages contestent, car ce que ces familles ne paient pas, les autres le paient."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1630, des Richaud et des Bouillane disent être trop pauvres pour s'équiper pour la guerre. En 1606, 1619, 1639 et 1666, leur noblesse est à nouveau reconnue."
+        },
+        {
+          "type": "source",
+          "texte": "Chronologie de l'association Richaud et Bouillanne",
+          "lien": "https://www.asso-richaud-bouillanne.fr/chronologie.php"
+        }
+      ]
+    },
+    {
+      "id": "arret-1745",
+      "titre": "L'arrêt de 1745",
+      "date": "6 novembre 1745",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "La religion protestante est alors interdite. Des Richaud et des Bouillane vont aux assemblées secrètes. Le parlement de Grenoble les condamne pour cela : amende, perte de la noblesse, et pour certains les galères à perpétuité."
+        },
+        {
+          "type": "texte",
+          "texte": "Les titres ne sont donc pas perdus faute de preuves, mais **pour avoir pratiqué leur foi**. Des familles quittent la vallée."
+        },
+        {
+          "type": "texte",
+          "texte": "[[recit:pasteurs/quint|Sept ans plus tard, un pasteur clandestin marie encore un « de Boulliane » et une « de Richaud »]] à Saint-Julien-en-Quint."
+        },
+        {
+          "type": "source",
+          "texte": "Chronologie de l'association Richaud et Bouillanne",
+          "lien": "https://www.asso-richaud-bouillanne.fr/chronologie.php"
+        },
+        { "type": "renvoi", "recit": "pasteurs", "texte": "Lire : les pasteurs clandestins" }
+      ]
+    },
+    {
+      "id": "barnave",
+      "titre": "La défense de Barnave",
+      "date": "1775 à 1789",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En 1775, les familles attaquent l'arrêt de 1745. Le parlement les maintient provisoirement dans leur noblesse au début des années 1780. L'avocat Barnave, futur député de la Révolution, prend leur défense et imprime un long mémoire en 1787."
+        },
+        {
+          "type": "texte",
+          "texte": "Aucune décision finale n'est connue. En 1789, la Révolution abolit les privilèges : la querelle s'éteint."
+        },
+        {
+          "type": "source",
+          "texte": "Histoire et patrimoine aoustois",
+          "lien": "https://histoire-patrimoine-aoustois.fr/?p=8375"
+        },
+        {
+          "type": "source",
+          "texte": "Chronologie de l'association Richaud et Bouillanne",
+          "lien": "https://www.asso-richaud-bouillanne.fr/chronologie.php"
+        }
+      ]
+    },
+    {
+      "id": "notre-famille",
+      "titre": "Et notre famille ?",
+      "date": "1713 à 1852",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "**Prouvé par les actes** : à La Baume-Cornillane, en 1713, le curé écrit « Noble » devant le nom de [[personne:pierre-de-bouilliane|Pierre de Bouilliane]] et de son père ([[document:mariage-1713-bouilliane-marquet|mariage]]). En 1779, son nom s'écrit encore avec la particule au [[document:mariage-1779-boulliane-berard|mariage de Pierre, frère de Marie]]."
+        },
+        {
+          "type": "texte",
+          "texte": "**Probable** : que Pierre soit le grand-père de [[personne:marie-bouillanne-1760|Marie Bouillanne]], par [[personne:jean-pierre-de-boulliane|Jean Pierre]]."
+        },
+        {
+          "type": "texte",
+          "texte": "**Pas établi** : que cette branche de La Baume descende des Bouillane de Quint, et que l'arrêt de 1745 l'ait touchée. Pierre vit à La Baume dès 1713, bien avant l'arrêt."
+        },
+        { "type": "renvoi", "recit": "pasteurs/bouilliane-1713", "texte": "Lire : les parents probables" }
+      ]
+    }
+  ]
+}
