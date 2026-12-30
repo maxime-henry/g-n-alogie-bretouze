@@ -1085,7 +1085,196 @@
 2 SURN Nom caché
 1 SEX F
 1 REFN epouse-de-gilbert
+1 FAMC @F37@
 1 FAMS @F36@
+0 @I90@ INDI
+1 NAME René André Gabriel /Charras/
+2 GIVN René André Gabriel
+2 SURN Charras
+1 SEX M
+1 REFN rene-andre-gabriel-charras-1914
+1 BIRT
+2 DATE 22 MAR 1914
+2 PLAC Les Perrots, La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8285
+4 LONG E5.0402
+1 DEAT
+2 DATE 9 NOV 1991
+2 PLAC Bron, Rhône, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N45.7338
+4 LONG E4.9093
+1 FAMC @F38@
+1 FAMS @F37@
+0 @I91@ INDI
+1 NAME Thérèse Louise Lydie /Bertrand/
+2 GIVN Thérèse Louise Lydie
+2 SURN Bertrand
+1 SEX F
+1 REFN therese-louise-lydie-bertrand-1917
+1 BIRT
+2 DATE 1 OCT 1917
+2 PLAC La Plaine, Beaumont-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8609
+4 LONG E4.9414
+1 FAMC @F39@
+1 FAMS @F37@
+0 @I92@ INDI
+1 NAME Élie Auguste /Charras/
+2 GIVN Élie Auguste
+2 SURN Charras
+1 SEX M
+1 REFN elie-auguste-charras-1872
+1 BIRT
+2 DATE 27 JUL 1872
+2 PLAC Combovin, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8741
+4 LONG E5.0769
+1 DEAT
+2 DATE 19 OCT 1948
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 FAMC @F40@
+1 FAMS @F38@
+0 @I93@ INDI
+1 NAME Justine Marie Lydie /Lombard/
+2 GIVN Justine Marie Lydie
+2 SURN Lombard
+1 SEX F
+1 REFN justine-marie-lydie-lombard-1877
+1 BIRT
+2 DATE 26 NOV 1877
+2 PLAC Les Perrots, La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8285
+4 LONG E5.0402
+1 FAMC @F41@
+1 FAMS @F38@
+0 @I94@ INDI
+1 NAME Louis Aimé /Bertrand/
+2 GIVN Louis Aimé
+2 SURN Bertrand
+1 SEX M
+1 REFN louis-aime-bertrand-1888
+1 BIRT
+2 DATE ABT 1888
+1 FAMS @F39@
+0 @I95@ INDI
+1 NAME Marie Denise /Perrier/
+2 GIVN Marie Denise
+2 SURN Perrier
+1 SEX F
+1 REFN marie-denise-perrier-1887
+1 BIRT
+2 DATE ABT 1887
+1 FAMS @F39@
+0 @I96@ INDI
+1 NAME Élie /Charras/
+2 GIVN Élie
+2 SURN Charras
+1 SEX M
+1 REFN elie-charras-1839
+1 BIRT
+2 DATE ABT 1839
+1 FAMS @F40@
+0 @I97@ INDI
+1 NAME Émilie /Coupier/
+2 GIVN Émilie
+2 SURN Coupier
+1 SEX F
+1 REFN emilie-coupier-1848
+1 BIRT
+2 DATE ABT 1848
+1 FAMS @F40@
+0 @I98@ INDI
+1 NAME Jean Pierre /Lombard/
+2 GIVN Jean Pierre
+2 SURN Lombard
+1 SEX M
+1 REFN jean-pierre-lombard-1839
+1 BIRT
+2 DATE 15 FEB 1839
+2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.834
+4 LONG E4.9745
+1 DEAT
+2 DATE 21 SEP 1898
+2 PLAC Les Perrots, La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8285
+4 LONG E5.0402
+1 FAMC @F42@
+1 FAMS @F41@
+0 @I99@ INDI
+1 NAME Justine /Valentin/
+2 GIVN Justine
+2 SURN Valentin
+1 SEX F
+1 REFN justine-valentin-1843
+1 BIRT
+2 DATE 16 MAR 1843
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+1 DEAT
+2 DATE 14 MAR 1913
+2 PLAC Les Granges, La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8308
+4 LONG E5.0328
+1 FAMC @F43@
+1 FAMS @F41@
+0 @I100@ INDI
+1 NAME Jean /Lombard/
+2 GIVN Jean
+2 SURN Lombard
+1 SEX M
+1 REFN jean-lombard
+1 DEAT
+2 DATE BEF 1898
+2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.834
+4 LONG E4.9745
+1 FAMS @F42@
+0 @I101@ INDI
+1 NAME Henriette /Giraud/
+2 GIVN Henriette
+2 SURN Giraud
+1 SEX F
+1 REFN henriette-giraud
+1 DEAT
+2 DATE BEF 1898
+2 PLAC Montmeyran, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.834
+4 LONG E4.9745
+1 FAMS @F42@
+0 @I102@ INDI
+1 NAME Louis /Valentin/
+2 GIVN Louis
+2 SURN Valentin
+1 SEX M
+1 REFN louis-valentin
+1 DEAT
+2 DATE BEF 1913
+1 FAMS @F43@
+0 @I103@ INDI
+1 NAME Justine /Chazalet/
+2 GIVN Justine
+2 SURN Chazalet
+1 SEX F
+1 REFN justine-chazalet
+1 DEAT
+2 DATE BEF 1913
+1 FAMS @F43@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -1338,4 +1527,50 @@
 3 MAP
 4 LATI N44.8233
 4 LONG E5.0393
+0 @F37@ FAM
+1 HUSB @I90@
+1 WIFE @I91@
+1 CHIL @I89@
+1 MARR
+2 DATE 9 NOV 1940
+2 PLAC Beaumont-lès-Valence, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8609
+4 LONG E4.9414
+0 @F38@ FAM
+1 HUSB @I92@
+1 WIFE @I93@
+1 CHIL @I90@
+1 MARR
+2 DATE 21 MAY 1898
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+0 @F39@ FAM
+1 HUSB @I94@
+1 WIFE @I95@
+1 CHIL @I91@
+0 @F40@ FAM
+1 HUSB @I96@
+1 WIFE @I97@
+1 CHIL @I92@
+0 @F41@ FAM
+1 HUSB @I98@
+1 WIFE @I99@
+1 CHIL @I93@
+1 MARR
+2 DATE 13 SEP 1862
+2 PLAC La Baume-Cornillane, Drôme, Auvergne-Rhône-Alpes, France
+3 MAP
+4 LATI N44.8233
+4 LONG E5.0393
+0 @F42@ FAM
+1 HUSB @I100@
+1 WIFE @I101@
+1 CHIL @I98@
+0 @F43@ FAM
+1 HUSB @I102@
+1 WIFE @I103@
+1 CHIL @I99@
 0 TRLR

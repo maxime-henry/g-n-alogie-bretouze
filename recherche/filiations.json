@@ -915,6 +915,66 @@
       "actes": ["bapteme-1724-jean-beal"],
       "documents_de_la_page": [],
       "confirme": false
+    },
+    {
+      "id": "charras-rene-1914",
+      "enfant": "charras-rene-1914",
+      "pere": "charras-elie-auguste-1872",
+      "mere": "lombard-lydie-1877",
+      "niveau": "prouvé",
+      "actes": ["naissance-1914-rene-charras"],
+      "documents_de_la_page": ["naissance-1914-rene-charras"],
+      "confirme": false
+    },
+    {
+      "id": "bertrand-therese-1917",
+      "enfant": "bertrand-therese-1917",
+      "pere": "bertrand-louis-aime-1888",
+      "mere": "perrier-marie-denise-1887",
+      "niveau": "prouvé",
+      "actes": ["naissance-1917-therese-bertrand"],
+      "documents_de_la_page": ["naissance-1917-therese-bertrand"],
+      "confirme": false
+    },
+    {
+      "id": "charras-elie-auguste-1872",
+      "enfant": "charras-elie-auguste-1872",
+      "pere": "charras-elie-1839",
+      "mere": "coupier-emilie-1848",
+      "niveau": "prouvé",
+      "actes": ["mariage-1898-charras-lombard", "naissance-1872-elie-auguste-charras"],
+      "documents_de_la_page": ["mariage-1898-charras-lombard", "naissance-1872-elie-auguste-charras"],
+      "confirme": false
+    },
+    {
+      "id": "lombard-lydie-1877",
+      "enfant": "lombard-lydie-1877",
+      "pere": "lombard-jean-pierre-1839",
+      "mere": "valentin-justine-1843",
+      "niveau": "prouvé",
+      "actes": ["mariage-1898-charras-lombard", "naissance-1877-lydie-lombard"],
+      "documents_de_la_page": ["mariage-1898-charras-lombard", "naissance-1877-lydie-lombard"],
+      "confirme": false
+    },
+    {
+      "id": "lombard-jean-pierre-1839",
+      "enfant": "lombard-jean-pierre-1839",
+      "pere": "lombard-jean",
+      "mere": "giraud-henriette",
+      "niveau": "prouvé",
+      "actes": ["deces-1898-jean-pierre-lombard", "mariage-1862-lombard-valentin"],
+      "documents_de_la_page": ["deces-1898-jean-pierre-lombard", "mariage-1862-lombard-valentin"],
+      "confirme": false
+    },
+    {
+      "id": "valentin-justine-1843",
+      "enfant": "valentin-justine-1843",
+      "pere": "valentin-louis",
+      "mere": "chazalet-justine",
+      "niveau": "prouvé",
+      "actes": ["deces-1913-justine-valentin", "mariage-1862-lombard-valentin"],
+      "documents_de_la_page": ["deces-1913-justine-valentin", "mariage-1862-lombard-valentin"],
+      "confirme": false
     }
   ],
   "rapprochements": [

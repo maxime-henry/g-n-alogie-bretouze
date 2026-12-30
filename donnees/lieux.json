@@ -277,5 +277,32 @@
     "lon": 4.9229,
     "texte": "[[personne:jean-pierre-bretouze-1808|Jean Pierre]] et [[personne:jeanne-favet-1812|Jeanne Favet]] y vivent vers 1850. Leurs deux derniers enfants, [[personne:nesida-bretouze-1850|Nésida]] et [[personne:casimir-bretouze-1852|Casimir]], y naissent en 1850 et 1852.",
     "familles": ["bretouze"]
+  },
+  "la-baume-cornillane": {
+    "nom": "La Baume-Cornillane",
+    "commune": "La Baume-Cornillane",
+    "genre": "bourg",
+    "lat": 44.8233,
+    "lon": 5.0393,
+    "familles": ["charras"],
+    "texte": "Village au pied du Vercors. [[personne:justine-valentin-1843|Justine Valentin]] y naît en 1843. La famille vit au quartier des Perrots, que les actes écrivent aussi « Perrot »."
+  },
+  "combovin": {
+    "nom": "Combovin",
+    "commune": "Combovin",
+    "genre": "bourg",
+    "lat": 44.8741,
+    "lon": 5.0769,
+    "familles": ["charras"],
+    "texte": "[[personne:elie-charras-1839|Élie Charras]] et [[personne:emilie-coupier-1848|Émilie Coupier]] y vivent en 1872."
+  },
+  "beaumont-les-valence": {
+    "nom": "Beaumont-lès-Valence",
+    "commune": "Beaumont-lès-Valence",
+    "genre": "bourg",
+    "lat": 44.8609,
+    "lon": 4.9414,
+    "familles": ["charras"],
+    "texte": "[[personne:therese-louise-lydie-bertrand-1917|Thérèse Bertrand]] y naît en 1917, au quartier de la Plaine, et s'y marie en 1940."
   }
 }

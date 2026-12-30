@@ -729,6 +729,40 @@
       "cote": "Livret de famille, page 2",
       "lien": null,
       "periode_affichee": "1962"
+    },
+    "la-baume-cornillane-1908-1916": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "4 E 5241",
+      "lien": "https://archives.ladrome.fr/ark:/24626/lstzxpkcfgn0",
+      "periode_affichee": "1908-1916"
+    },
+    "la-baume-cornillane-1897-1907": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "2 Mi 3132/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/7zr6cvd0xftn",
+      "periode_affichee": "1897-1907"
+    },
+    "la-baume-cornillane-1841-1896": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "La Baume-Cornillane",
+      "cote": "2 Mi 703/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/h7s9pm2fd6gv",
+      "periode_affichee": "1841-1896"
+    },
+    "combovin-1843-1874": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Combovin",
+      "cote": "2 Mi 827/R1",
+      "lien": "https://archives.ladrome.fr/ark:/24626/5k2j9mc3vf7p",
+      "periode_affichee": "1843-1874"
+    },
+    "beaumont-les-valence-1915-1920": {
+      "depot": "Archives départementales de la Drôme",
+      "commune": "Beaumont-lès-Valence",
+      "lien": "https://archives.ladrome.fr/ark:/24626/qpfmwgk6n149",
+      "periode_affichee": "1915-1920"
     }
   }
 }

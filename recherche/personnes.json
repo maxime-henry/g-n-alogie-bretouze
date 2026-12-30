@@ -2457,6 +2457,198 @@
       "variantes": [],
       "note": null,
       "actes": ["bapteme-1724-jean-beal"]
+    },
+    {
+      "id": "charras-rene-1914",
+      "prenom": "René André Gabriel",
+      "nom": "Charras",
+      "sexe": "M",
+      "naissance": "22 mars 1914, La Baume-Cornillane",
+      "deces": "9 novembre 1991, Bron (fichier des décès de l'Insee)",
+      "lieux": ["La Baume-Cornillane, quartier Perrot"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1914-rene-charras", "naissance-1917-therese-bertrand"]
+    },
+    {
+      "id": "bertrand-therese-1917",
+      "prenom": "Thérèse Louise Lydie",
+      "nom": "Bertrand",
+      "sexe": "F",
+      "naissance": "1er octobre 1917, Beaumont-lès-Valence",
+      "deces": null,
+      "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
+      "variantes": [],
+      "note": "Décédée, d'après le responsable (30 décembre 2026). Date à trouver.",
+      "actes": ["naissance-1914-rene-charras", "naissance-1917-therese-bertrand"]
+    },
+    {
+      "id": "charras-elie-auguste-1872",
+      "prenom": "Élie Auguste",
+      "nom": "Charras",
+      "sexe": "M",
+      "naissance": "27 juillet 1872, Combovin",
+      "deces": "19 octobre 1948, La Baume-Cornillane",
+      "lieux": ["Combovin", "Allex", "La Baume-Cornillane"],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "naissance-1872-elie-auguste-charras",
+        "naissance-1877-lydie-lombard",
+        "mariage-1898-charras-lombard",
+        "deces-1898-jean-pierre-lombard",
+        "deces-1913-justine-valentin",
+        "naissance-1914-rene-charras"
+      ]
+    },
+    {
+      "id": "lombard-lydie-1877",
+      "prenom": "Justine Marie Lydie",
+      "nom": "Lombard",
+      "sexe": "F",
+      "naissance": "26 novembre 1877, La Baume-Cornillane",
+      "deces": null,
+      "lieux": ["La Baume-Cornillane, quartier des Perrots"],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "naissance-1872-elie-auguste-charras",
+        "naissance-1877-lydie-lombard",
+        "mariage-1898-charras-lombard",
+        "naissance-1914-rene-charras"
+      ]
+    },
+    {
+      "id": "bertrand-louis-aime-1888",
+      "prenom": "Louis Aimé",
+      "nom": "Bertrand",
+      "sexe": "M",
+      "naissance": "vers 1888",
+      "deces": null,
+      "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1917-therese-bertrand"]
+    },
+    {
+      "id": "perrier-marie-denise-1887",
+      "prenom": "Marie Denise",
+      "nom": "Perrier",
+      "sexe": "F",
+      "naissance": "vers 1887",
+      "deces": null,
+      "lieux": ["Beaumont-lès-Valence, quartier de la Plaine"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1917-therese-bertrand"]
+    },
+    {
+      "id": "charras-elie-1839",
+      "prenom": "Élie",
+      "nom": "Charras",
+      "sexe": "M",
+      "naissance": "vers 1839",
+      "deces": null,
+      "lieux": ["Combovin", "Allex"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1872-elie-auguste-charras", "mariage-1898-charras-lombard"]
+    },
+    {
+      "id": "coupier-emilie-1848",
+      "prenom": "Émilie",
+      "nom": "Coupier",
+      "sexe": "F",
+      "naissance": "vers 1848",
+      "deces": null,
+      "lieux": ["Combovin", "Allex"],
+      "variantes": [],
+      "note": null,
+      "actes": ["naissance-1872-elie-auguste-charras", "mariage-1898-charras-lombard"]
+    },
+    {
+      "id": "lombard-jean-pierre-1839",
+      "prenom": "Jean Pierre",
+      "nom": "Lombard",
+      "sexe": "M",
+      "naissance": "15 février 1839, Montmeyran",
+      "deces": "21 septembre 1898, La Baume-Cornillane",
+      "lieux": ["Montmeyran", "La Baume-Cornillane, quartier des Perrots"],
+      "variantes": [],
+      "note": null,
+      "actes": [
+        "mariage-1862-lombard-valentin",
+        "naissance-1877-lydie-lombard",
+        "mariage-1898-charras-lombard",
+        "deces-1898-jean-pierre-lombard",
+        "deces-1913-justine-valentin"
+      ]
+    },
+    {
+      "id": "valentin-justine-1843",
+      "prenom": "Justine",
+      "nom": "Valentin",
+      "sexe": "F",
+      "naissance": "16 mars 1843, La Baume-Cornillane",
+      "deces": "14 mars 1913, La Baume-Cornillane",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": ["Valantin"],
+      "note": null,
+      "actes": [
+        "mariage-1862-lombard-valentin",
+        "naissance-1877-lydie-lombard",
+        "mariage-1898-charras-lombard",
+        "deces-1898-jean-pierre-lombard",
+        "deces-1913-justine-valentin"
+      ]
+    },
+    {
+      "id": "lombard-jean",
+      "prenom": "Jean",
+      "nom": "Lombard",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant septembre 1898, Montmeyran",
+      "lieux": ["Montmeyran"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1862-lombard-valentin", "deces-1898-jean-pierre-lombard"]
+    },
+    {
+      "id": "giraud-henriette",
+      "prenom": "Henriette",
+      "nom": "Giraud",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant septembre 1898, Montmeyran",
+      "lieux": ["Montmeyran"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1862-lombard-valentin", "deces-1898-jean-pierre-lombard"]
+    },
+    {
+      "id": "valentin-louis",
+      "prenom": "Louis",
+      "nom": "Valentin",
+      "sexe": "M",
+      "naissance": null,
+      "deces": "avant mars 1913",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1862-lombard-valentin", "deces-1913-justine-valentin"]
+    },
+    {
+      "id": "chazalet-justine",
+      "prenom": "Justine",
+      "nom": "Chazalet",
+      "sexe": "F",
+      "naissance": null,
+      "deces": "avant mars 1913",
+      "lieux": ["La Baume-Cornillane"],
+      "variantes": [],
+      "note": null,
+      "actes": ["mariage-1862-lombard-valentin", "deces-1913-justine-valentin"]
     }
   ]
 }
