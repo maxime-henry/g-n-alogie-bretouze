@@ -181,6 +181,21 @@
         },
         {
           "type": "texte",
+          "texte": "Nous avons cherché ce David dans le registre protestant classé à Saint-Julien-en-Quint (1621-1645). **Il n'y est pas** : ce cahier est en fait surtout celui de Marignac, près de Die. Un seul Bouillane y passe, parrain en 1635. Son prénom est resté en blanc, et rien ne le dit noble."
+        },
+        {
+          "type": "piece",
+          "titre": "Un parrain sans prénom",
+          "date": "octobre 1635",
+          "nature": "epoque",
+          "textes": [
+            "baptize du mesme mois suzane martine fille de mouyze marty pnt par [prénom laissé en blanc] boullane de [vercors] et suzane [nom laissé en blanc] de [vercharty]"
+          ],
+          "source": "Archives départementales de la Drôme, Saint-Julien-en-Quint, registre protestant 1621-1645, 2 Mi 251/R1, vue 14, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/j7c84kzxgbhr/859dc8cb-6dee-46ce-a39a-e485e20d5ad9"
+        },
+        {
+          "type": "texte",
           "texte": "Au Chaffal, sur le plateau, Jacques Bollane est laboureur en 1657 et en 1662, fils d'un Pierre déjà mort, et un Mathieu Bolhane y est berger en 1644 (actes du notaire Prompsal, de Châteaudouble, transcrits par Michel Chovet et publiés par les Archives de la Drôme, « Quelques actes de notaires de la Raye », tomes 6 et 7). Pierre, Jacques et Mathieu sont aussi des prénoms des Bouillane de La Baume. C'est une **piste**, pas une parenté."
         },
         {

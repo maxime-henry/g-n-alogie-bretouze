@@ -136,7 +136,9 @@ Récit « Les titres perdus » (`donnees/recits/titres.json`), 31 décembre 2026
 
 **Indices des pages de 1693 et 1695** : marraine Claudine Robert, de Valence, qui signe (1693) ; parrain Abraam Pise, de Montmeyran, et marraine Sara Alouon (1695). Suivre Sara Alouon et les Pise à Montmeyran.
 
-**À lire ensuite** : Saint-Julien-en-Quint, baptêmes protestants 1621-1645 (2 Mi 251/R1, 34 vues) pour David Bouillane ; Banc, notaire à Montmeyran, 1652-1661 (2 E 3183 et 3184) ; Eurre pour les Allouan ; La Baume, registre protestant 1563-1583 (1 Mi 1295/R1).
+**Saint-Julien-en-Quint, 1621-1645** (2 Mi 251/R1, 34 vues, parcouru en entier le 31 décembre 2026) : le registre est classé à Saint-Julien, mais presque tous ses actes sont de l'église de **Marignac**, au diocèse de Die (« Rolle des antiens du consistoyre de leglize de marignac », 1636, vue 23). David Bouillane n'y est pas. Un seul Bouillane vu, parrain, sans titre, en octobre 1635 d'après l'acte daté qui précède ([vue 14](https://archives.ladrome.fr/ark:/24626/j7c84kzxgbhr/859dc8cb-6dee-46ce-a39a-e485e20d5ad9), page de gauche) : « baptize du mesme mois suzane martine fille de mouyze marty pnt par [prénom laissé en blanc] boullane de [vercors] et suzane [nom laissé en blanc] de [vercharty] ». Plusieurs passages sont très pâles. **Ne pas relire.** Aucun registre d'avant 1685 pour le hameau de Bouillane n'a été trouvé en ligne.
+
+**À lire ensuite** : Marcel, notaire à Pontaix, 1660-1665 (2 E 5399, 183 vues), seul notaire proche de Quint trouvé en ligne pour 1640 ou 1665 ; Guion, notaire à Sainte-Croix, 1687-1690 (2 E 19158) ; Banc, notaire à Montmeyran, 1652-1661 (2 E 3183 et 3184) ; Eurre pour les Allouan ; La Baume, registre protestant 1563-1583 (1 Mi 1295/R1).
 
 ## Ce qui n'est pas retenu
 
