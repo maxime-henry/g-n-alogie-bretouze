@@ -105,3 +105,4 @@ Quand deux sources se contredisent, on garde les deux ici, avec la version reten
 
 - Prénom du père de Pierre : lu d'abord [Josué] ou Isaac au mariage de 1713 (« [ysüe] »), puis « ysue » et « hynes » aux baptêmes. **Retenu : Yves**. Les baptêmes de 1691 à 1698 écrivent « yues » et « hyues », et le notaire d'Upie « hiués » en 1691.
 - Rang d'Yves : « honnête » travailleur de terre en 1691 (si c'est le même homme), « Noble » au mariage de son fils en 1713. Les deux sont gardés ; aucun acte n'explique le changement.
+- Titre de Pierre : « Noble » dans deux actes de 1713, absent dès 1715 sous la plume du même curé. **Retenu : une mention du curé, pas une noblesse prouvée.** Tableau complet dans `pistes-nobles.md`.
