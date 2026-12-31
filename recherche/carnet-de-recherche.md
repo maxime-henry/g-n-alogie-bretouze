@@ -1666,6 +1666,22 @@ Doutes : Mots entre crochets incertains. Relu sur l'image le 30 décembre 2026 :
 
 Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 60, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/de7bfd74-8340-477d-b75b-81fa87e7d6fa) et avancer jusqu'à la vue 60.
 
+### 30 novembre 1713 : Baptême de Suzanne Bouilliane
+
+La Baume-Cornillane. Lecture bonne.
+
+> Lan susd. et le 30e 9bre a Estée baptisée Suzanne Bouilliane née le [28] dud. fille legitime de Noble pierre et de Marie Marquet Le parrin Imbert bouilleane et Jean Eynard Lapresentée. La Marraine Jeanne perier et Marianne [Perier] Lapresentée touttes Les parties Nont signees pour Ne scavoir.
+> Signé : Jacquet curé.
+
+La même année (1713), le 30 novembre, a été baptisée Suzanne Bouilliane, née le [28] du même mois, fille légitime de Noble Pierre et de Marie Marquet. Le parrain est Imbert Bouilleane, et Jean Eynard l'a présentée. La marraine est Jeanne Périer, et Marianne [Périer] l'a présentée. Aucune des parties n'a signé, faute de savoir écrire.
+Signé : Jacquet, curé.
+
+Pourquoi il compte : Second et dernier acte lu où Pierre est dit « Noble ». Parrain : Imbert Bouilliane.
+
+Doutes : Jour de naissance et nom entre crochets incertains.
+
+Source : Archives départementales de la Drôme, La Baume-Cornillane, undefined, vue 62, page de gauche. [Ouvrir le registre](https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/84854420-c467-45d8-a63d-c938dd8f899c) et avancer jusqu'à la vue 62.
+
 ### 4 juin 1714 : Baptême de Marie Bertouze, fille de Claude
 
 Saint-André-en-Vivarais. Lecture bonne.

@@ -99,7 +99,7 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "**Prouvé par les actes** : à La Baume-Cornillane, en 1713, le curé écrit « Noble » devant le nom de [[personne:pierre-de-bouilliane|Pierre de Bouilliane]] et de son père ([[document:mariage-1713-bouilliane-marquet|mariage]]). En 1779, son nom s'écrit encore avec la particule au [[document:mariage-1779-boulliane-berard|mariage de Pierre, frère de Marie]]."
+          "texte": "**Prouvé par les actes** : à La Baume-Cornillane, en 1713, le curé Jacquet écrit deux fois « Noble » devant le nom de [[personne:pierre-de-bouilliane|Pierre de Bouilliane]] : à son [[document:mariage-1713-bouilliane-marquet|mariage]], en février, où son père l'est aussi, et au [[document:bapteme-1713-suzanne-bouilliane|baptême de sa fille Suzanne]], en novembre."
         },
         {
           "type": "image",
@@ -121,6 +121,26 @@
           ],
           "source": "Archives départementales de la Drôme, notaire Jean Pierre Rey, Upie, 2 E 3149, folio 75, vues 79 et 80",
           "lien": "https://archives.ladrome.fr/ark:/24626/fc3ht7lzxpb1/53b8bd9b-d49d-4d17-bd40-41798618b6ec"
+        },
+        {
+          "type": "piece",
+          "titre": "Suzanne, fille de « Noble Pierre »",
+          "date": "30 novembre 1713",
+          "nature": "epoque",
+          "textes": [
+            "Lan susd. et le 30e 9bre a Estée baptisée Suzanne Bouilliane née le [28] dud. fille legitime de Noble pierre et de Marie Marquet Le parrin Imbert bouilleane et Jean Eynard Lapresentée. La Marraine Jeanne perier et Marianne [Perier] Lapresentée touttes Les parties Nont signees pour Ne scavoir.",
+            "Signé : Jacquet curé."
+          ],
+          "source": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 62, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/84854420-c467-45d8-a63d-c938dd8f899c"
+        },
+        {
+          "type": "texte",
+          "texte": "**Un titre qui apparaît et disparaît.** Aucun des curés qui baptisent Pierre et ses frères, de 1691 à 1698, n'écrit « Noble » ni « de ». Le titre ne paraît qu'en 1713. Puis le même curé Jacquet l'oublie : aux baptêmes des enfants suivants, en 1715, 1716, 1721, 1723 et 1724, il écrit seulement « Pierre ». En 1718 il écrit « Pierre de Bouilliane », et en 1752 « Sieur Pierre de Boulliane ». Le « de » revient chez les pasteurs en [[document:bapteme-1757-therese-de-bouillanne|1757]] et en [[document:mariage-1779-boulliane-berard|1779]], sans « Noble »."
+        },
+        {
+          "type": "texte",
+          "texte": "**Ce qu'on peut en conclure.** De 1691 à 1752, c'est bien le même Pierre : ses parents, puis sa femme, sont nommés d'un acte à l'autre. La génération suivante reste **probable**. Seule la façon d'écrire change. Le titre a disparu dès 1715, trente ans avant l'arrêt de 1745 : ce n'est donc pas l'arrêt qui l'a effacé de ces registres. L'explication la plus simple, **non prouvée**, est que la famille portait le nom des nobles de Quint et se disait noble, sans que le curé le répète. Un mot de curé ne prouve pas la noblesse ; il faudrait un jugement ou un rôle de taille."
         },
         {
           "type": "texte",

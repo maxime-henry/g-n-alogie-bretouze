@@ -6485,6 +6485,27 @@
     ]
   },
   {
+    "id": "bapteme-1713-suzanne-bouilliane",
+    "genre": "acte",
+    "annee": 1713,
+    "date": "30 novembre 1713",
+    "titre": "Baptême de Suzanne Bouilliane",
+    "personnes": ["pierre-de-bouilliane", "marie-marquet"],
+    "lieu": "la-baume-cornillane",
+    "texte": "Lan susd. et le 30e 9bre a Estée baptisée Suzanne Bouilliane née le [28] dud. fille legitime de Noble pierre et de Marie Marquet Le parrin Imbert bouilleane et Jean Eynard Lapresentée. La Marraine Jeanne perier et Marianne [Perier] Lapresentée touttes Les parties Nont signees pour Ne scavoir.\nSigné : Jacquet curé.",
+    "aujourdhui": "La même année (1713), le 30 novembre, a été baptisée Suzanne Bouilliane, née le [28] du même mois, fille légitime de Noble Pierre et de Marie Marquet. Le parrain est Imbert Bouilleane, et Jean Eynard l'a présentée. La marraine est Jeanne Périer, et Marianne [Périer] l'a présentée. Aucune des parties n'a signé, faute de savoir écrire.\nSigné : Jacquet, curé.",
+    "resume": "Suzanne, premier enfant connu de Pierre et de Marie Marquet, est baptisée à La Baume. Son père est encore dit « Noble ».",
+    "note": "C'est le second et dernier acte lu où Pierre est dit « Noble ». Le parrain, Imbert, porte le nom du frère de Pierre baptisé en 1693 ; l'acte ne dit pas leur parenté.",
+    "lecture": "bonne",
+    "source": {
+      "texte": "Archives départementales de la Drôme, La Baume-Cornillane, registre 1686-1717, vue 62, page de gauche",
+      "depot": "Archives départementales de la Drôme",
+      "vue": 62,
+      "page": "gauche",
+      "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/84854420-c467-45d8-a63d-c938dd8f899c"
+    }
+  },
+  {
     "id": "bapteme-1723-jean-pierre-bouilliane",
     "genre": "acte",
     "annee": 1723,

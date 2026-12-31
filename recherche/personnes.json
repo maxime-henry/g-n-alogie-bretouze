@@ -3774,10 +3774,11 @@
       "sexe": "M",
       "lieux": ["La Baume-Cornillane"],
       "variantes": ["Bouilliane", "Boulliane"],
-      "note": "Dit « Noble » en 1713.",
+      "note": "Dit « Noble » dans deux actes de 1713 seulement.",
       "actes": [
         "bapteme-1691-pierre-bouilliane",
         "mariage-1713-bouilliane-marquet",
+        "bapteme-1713-suzanne-bouilliane",
         "bapteme-1723-jean-pierre-bouilliane",
         "deces-1752-marie-marquet"
       ]
@@ -3791,7 +3792,12 @@
       "lieux": ["La Baume-Cornillane"],
       "variantes": [],
       "note": "",
-      "actes": ["mariage-1713-bouilliane-marquet", "bapteme-1723-jean-pierre-bouilliane", "deces-1752-marie-marquet"]
+      "actes": [
+        "mariage-1713-bouilliane-marquet",
+        "bapteme-1713-suzanne-bouilliane",
+        "bapteme-1723-jean-pierre-bouilliane",
+        "deces-1752-marie-marquet"
+      ]
     },
     {
       "id": "bouilliane-yves",
