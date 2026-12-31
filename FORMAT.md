@@ -16,6 +16,7 @@ L'arbre dit qui descend de qui. Les fichiers JSON ajoutent le reste : textes, do
 | `[[lieu:saint-exemple\|Saint-Exemple]]`, `[[document:1747\|l'acte]]`, `[[lignee:durand\|les Durand]]` | un lien vers un lieu, un document, une branche |
 | `[[recit:le-moulin\|son histoire]]`, `[[recit:le-moulin/les-meuniers\|son histoire]]` | un lien vers un récit, ou vers le chapitre qui porte cet `id` |
 | `~~Néant~~` | un mot barré |
+| `**prouvé**` | un mot en gras |
 | `\n`, `\t` | un retour à la ligne, une colonne de recensement |
 
 **Cadres.** `[x, y, largeur, hauteur]`, en pixels de l'image, depuis le coin en haut à gauche.

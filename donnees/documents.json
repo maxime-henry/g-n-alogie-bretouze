@@ -6245,7 +6245,7 @@
     "texte": "Lan mil six Cens nonante un Et Le premier Jour du Mois de mars avant Midy pardevant moy nore royal Du lieu duppie soubné Et presant Les Tesmoings bas Nommes Estably en sa personne honnest hiués Boulhane Travailheur de terre Du lieu de La Beaume Lequel De son bon gré Et volonté a Confessé Et Confesse debvoir a sieur Mathieu Boulhane son frere aussy dud. La beaume soldat au regimant De Bretaine Dans La Compagnie Du sieur [deborgere] presant aceptant La somme de Cinquante six livres Douze sol Et ce pour argeant presantemt Et reallemant presté en Louis Dor Dargeant Et aultre Bonne monnoye ayant Cours prinse Lad. somme Contée Retirée Et Embourcée par led. Debteur au veu de Moyd. nore Et Tesmoins Comptant de La reception en quitte Et renonce a toutte Exeption Contraire Laquelle susd. somme led. Debteur a promis Et Juré de payer Et randre aud. [Crediteur] son frere a son retour de [Larmée] avec Intz des Ce Jour quy auront Cours a La Cotte Dixhuitiesme a peyne de tous Despans Et pour ce faire a soubzmis Et oblige tous Et ungs Chescungs ses biens presants Et advenir a touttes Cours royalles ordres des parties par une [dicelles] seulle avec deube renonon a tous droitz au Contred. fait Et recitté aud. Uppie Dans la maison de moyd. nore En presance De honnest phelibert Colombier me Cordonnier Et de Claude Colombier son filz praticien dud. Uppie tesmoins requis Et signés non lesd. parties pour ne scavoir de ce Enquis Et requis.\nSigné : Ph Colombier, C Colombier, Et moyd. nore requis Rey nore.",
     "aujourdhui": "Le 1er mars 1691, avant midi, devant moi, notaire royal d'Upie soussigné, et les témoins nommés plus bas, s'est présenté honnête Yves Boulhane, travailleur de terre, de La Baume. De son plein gré, il reconnaît devoir au sieur Mathieu Boulhane, son frère, lui aussi de La Baume, soldat au régiment de Bretagne dans la compagnie du sieur [Deborgere], présent et qui accepte, la somme de 56 livres 12 sols. Cet argent lui est réellement prêté aujourd'hui, en louis d'or, en argent et en autre bonne monnaie ayant cours. L'emprunteur a compté, pris et empoché la somme sous les yeux du notaire et des témoins. Il est content de ce qu'il a reçu, en donne quittance et renonce à toute contestation. Il promet et jure de rendre la somme à son [prêteur] et frère à son retour de [l'armée], avec des intérêts qui courent dès ce jour au denier dix-huit (environ 5,5 % par an), sous peine de payer tous les frais. Pour garantie, il engage tous ses biens, présents et à venir, devant toutes les cours royales des parties, et renonce à tout droit contraire. Fait et lu à Upie, dans la maison du notaire, en présence d'honnête Philibert Colombier, maître cordonnier, et de Claude Colombier, son fils, praticien (homme de loi) d'Upie, témoins, qui ont signé, mais pas les deux frères, qui ne savent pas écrire.\nSigné : Ph. Colombier, C. Colombier, et moi, notaire, Rey.",
     "resume": "Yves, travailleur de terre à La Baume, emprunte 56 livres 12 sols à son frère Mathieu, soldat au régiment de Bretagne.",
-    "note": "Même prénom rare, même village, quatre mois avant le baptême de Pierre : cet Yves est probablement son père. L'acte ne nomme pas sa femme, donc ce n'est pas prouvé. Le notaire le dit « honnête » et travailleur de terre, pas noble.",
+    "note": "Même prénom rare, même village, quatre mois avant le baptême de Pierre : cet Yves est probablement son père. L'acte ne nomme pas sa femme, donc ce n'est pas prouvé. Le notaire le dit « honnête » et travailleur de terre, pas noble. L'image montre la première page de l'acte ; la fin est sur la vue 80.",
     "lecture": "bonne",
     "source": {
       "texte": "Archives départementales de la Drôme, notaire Jean Pierre Rey, Upie, 2 E 3149, folio 75, vues 79 et 80",
@@ -6253,7 +6253,66 @@
       "vue": 79,
       "page": "droite",
       "lien": "https://archives.ladrome.fr/ark:/24626/fc3ht7lzxpb1/53b8bd9b-d49d-4d17-bd40-41798618b6ec"
-    }
+    },
+    "image": { "fichier": "actes/1691-obligation-yves-bouillane.webp", "largeur": 696, "hauteur": 1062 },
+    "page": {
+      "fichier": "actes/1691-page-notaire-rey.webp",
+      "largeur": 2576,
+      "hauteur": 1824,
+      "cadre": [1455, 290, 696, 1062]
+    },
+    "vignette": "vignettes/obligation-1691-yves-bouillane.webp",
+    "mots": [
+      {
+        "mot": "La date",
+        "passage": "Lan mil six Cens nonante un",
+        "actuel": "Le 1er mars 1691",
+        "explication": "« Nonante » : quatre-vingt-dix. Le notaire étire ses fins de ligne pour qu'on n'y ajoute rien.",
+        "cadre": [20, 70, 610, 75]
+      },
+      {
+        "mot": "Yves, « honnête »",
+        "passage": "honnest hiués Boulhane",
+        "actuel": "honnête Yves Boulhane",
+        "explication": "« Honnête » est une politesse pour les gens respectables, sans noblesse.",
+        "cadre": [70, 222, 490, 48]
+      },
+      {
+        "mot": "Son travail",
+        "passage": "Travailheur de terre",
+        "actuel": "travailleur de terre",
+        "explication": "Il cultive la terre de ses mains. C'est le mot qui rend le « Noble » de 1713 si étonnant.",
+        "cadre": [70, 262, 310, 45]
+      },
+      {
+        "mot": "Mathieu, son frère",
+        "passage": "sieur Mathieu Boulhane son frere",
+        "actuel": "sieur Mathieu Boulhane, son frère",
+        "explication": "Le prêteur est le soldat ; le notaire lui donne du « sieur ».",
+        "cadre": [70, 338, 570, 50]
+      },
+      {
+        "mot": "Le régiment de Bretagne",
+        "passage": "soldat au regimant De Bretaine",
+        "actuel": "soldat au régiment de Bretagne",
+        "explication": "C'est le nom du régiment. Il ne dit pas que Mathieu soit allé en Bretagne.",
+        "cadre": [70, 375, 580, 70]
+      },
+      {
+        "mot": "La somme",
+        "passage": "Cinquante six livres Douze sol",
+        "actuel": "56 livres 12 sols",
+        "explication": "Prêtée en louis d'or, en argent et en autre monnaie.",
+        "cadre": [75, 470, 560, 75]
+      },
+      {
+        "mot": "Au retour de l'armée",
+        "passage": "a son retour de [Larmée]",
+        "actuel": "à son retour de [l'armée]",
+        "explication": "Une tache d'encre couvre la ligne du dessus. L'argent est à rendre quand Mathieu reviendra. La suite de l'acte est au dos, sur la vue suivante du registre.",
+        "cadre": [75, 840, 560, 65]
+      }
+    ]
   },
   {
     "id": "bapteme-1691-pierre-bouilliane",
@@ -6274,7 +6333,61 @@
       "vue": 11,
       "page": "gauche",
       "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/2f376252-53d7-4500-abc8-e73153973d2c"
-    }
+    },
+    "image": { "fichier": "actes/1691-bapteme-pierre-bouilliane.webp", "largeur": 979, "hauteur": 393 },
+    "page": { "fichier": "actes/1691-page-la-baume.webp", "largeur": 2576, "hauteur": 1822, "cadre": [264, 122, 979, 393] },
+    "vignette": "vignettes/bapteme-1691-pierre-bouilliane.webp",
+    "mots": [
+      {
+        "mot": "La date",
+        "passage": "L'an 1691 et le 15 Jour du mois de Juillet",
+        "actuel": "Le 15 juillet 1691",
+        "explication": "Le curé Rodet commence chaque acte par « L'an ». Il a rayé un mot à la fin de la ligne.",
+        "cadre": [20, 5, 860, 62]
+      },
+      {
+        "mot": "Pierre Bouillane",
+        "passage": "pierre Bouillane",
+        "actuel": "Pierre Bouillane",
+        "explication": "L'enfant baptisé est le marié de 1713. Ici, pas de « Noble » ni de « de » devant le nom.",
+        "cadre": [20, 58, 920, 100]
+      },
+      {
+        "mot": "Yves et Ève",
+        "passage": "dyues et de Eue Louon",
+        "actuel": "d'Yves et d'Ève Louon",
+        "explication": "Le u vaut un v : « yues » se lit Yves, « Eue » se lit Ève. Le curé coupe Allouon en « Louon ».",
+        "cadre": [20, 100, 930, 95]
+      },
+      {
+        "mot": "Le parrain",
+        "passage": "andré Eynard",
+        "actuel": "André Eynard",
+        "explication": "Les Eynard sont une famille en vue de La Baume.",
+        "cadre": [630, 145, 290, 55]
+      },
+      {
+        "mot": "La marraine",
+        "passage": "marguerite Rosan",
+        "actuel": "Marguerite Rosan",
+        "explication": "On la retrouve marraine d'une petite Jeanne Peloux, sur la page d'en face, en mars 1692.",
+        "cadre": [370, 185, 320, 58]
+      },
+      {
+        "mot": "Le témoin",
+        "passage": "Joseph faron",
+        "actuel": "Joseph Faron",
+        "explication": "Le seul des présents, avec le curé, qui sache signer.",
+        "cadre": [290, 232, 260, 55]
+      },
+      {
+        "mot": "Les signatures",
+        "passage": "Signé : Faron, Rodet curé.",
+        "actuel": "Signé : Faron, Rodet, curé.",
+        "explication": "Le parrain et la marraine ne savent pas écrire.",
+        "cadre": [190, 300, 620, 92]
+      }
+    ]
   },
   {
     "id": "bapteme-1693-imbert-bouillane",
@@ -6295,7 +6408,66 @@
       "vue": 14,
       "page": "droite",
       "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/e67e9fe4-8540-48f3-a271-2ce3aadb4f15"
-    }
+    },
+    "image": { "fichier": "actes/1693-bapteme-imbert-bouillane.webp", "largeur": 1140, "hauteur": 258 },
+    "page": {
+      "fichier": "actes/1693-page-la-baume.webp",
+      "largeur": 2576,
+      "hauteur": 1823,
+      "cadre": [1352, 734, 1140, 258]
+    },
+    "vignette": "vignettes/bapteme-1693-imbert-bouillane.webp",
+    "mots": [
+      {
+        "mot": "La date",
+        "passage": "Le vingt unieme febvrier 1693",
+        "actuel": "Le 21 février 1693",
+        "explication": "Le curé a changé : Sayn a remplacé Rodet.",
+        "cadre": [25, 5, 440, 48]
+      },
+      {
+        "mot": "Imbert",
+        "passage": "Imbert fils naturel et legitime",
+        "actuel": "Imbert, fils naturel et légitime",
+        "explication": "Un frère de Pierre. En 1713, un Imbert Bouillane est parrain de Suzanne, la fille de Pierre.",
+        "cadre": [645, 5, 425, 50]
+      },
+      {
+        "mot": "Yves et Ève",
+        "passage": "yues bouillane et de eue louon",
+        "actuel": "Yves Bouillane et d'Ève Louon",
+        "explication": "Aucun titre devant le nom du père.",
+        "cadre": [28, 45, 475, 48]
+      },
+      {
+        "mot": "Habitants de La Baume",
+        "passage": "habitants de la baulme",
+        "actuel": "habitants de La Baume",
+        "explication": "Le curé dit où ils vivent. « Baulme » est l'ancienne façon d'écrire Baume.",
+        "cadre": [500, 45, 320, 48]
+      },
+      {
+        "mot": "Le parrain",
+        "passage": "Jean Beranger",
+        "actuel": "Jean Béranger",
+        "explication": "Il signe « Berenger », en bas à gauche.",
+        "cadre": [35, 45, 1100, 80]
+      },
+      {
+        "mot": "La marraine",
+        "passage": "claudine robert de vallance",
+        "actuel": "Claudine Robert, de Valence",
+        "explication": "Elle vient de Valence et sait signer, ce qui est rare pour une femme à cette date. C'est un indice de relations en ville.",
+        "cadre": [360, 92, 420, 42]
+      },
+      {
+        "mot": "Les signatures",
+        "passage": "Signé : Berenger, Claudine robert, Sayn curé.",
+        "actuel": "Signé : Berenger, Claudine Robert, Sayn, curé.",
+        "explication": "Le père ne signe pas.",
+        "cadre": [20, 130, 730, 125]
+      }
+    ]
   },
   {
     "id": "bapteme-1695-jean-bouillane",
@@ -6316,7 +6488,59 @@
       "vue": 22,
       "page": "gauche",
       "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/4b4ae529-88aa-47fb-9000-c9ed6d8208cf"
-    }
+    },
+    "image": { "fichier": "actes/1695-bapteme-jean-bouillane.webp", "largeur": 1039, "hauteur": 202 },
+    "page": {
+      "fichier": "actes/1695-page-la-baume.webp",
+      "largeur": 2576,
+      "hauteur": 1798,
+      "cadre": [264, 1101, 1039, 202]
+    },
+    "vignette": "vignettes/bapteme-1695-jean-bouillane.webp",
+    "mots": [
+      {
+        "mot": "La date",
+        "passage": "Le 11me Xbre 1695",
+        "actuel": "Le 11 décembre 1695",
+        "explication": "« Xbre » se lit décembre : le X est le dix romain.",
+        "cadre": [15, 25, 250, 55]
+      },
+      {
+        "mot": "Yves et Ève",
+        "passage": "hyues bouillanne et de Eue alouon",
+        "actuel": "d'Yves Bouillanne et d'Ève Alouon",
+        "explication": "Le prénom du père est au bout de la ligne, « hyues ». Le nom d'Ève est écrit cette fois en entier : Alouon.",
+        "cadre": [20, 5, 1018, 110]
+      },
+      {
+        "mot": "Né l'avant-veille",
+        "passage": "né le 9me dud.",
+        "actuel": "né le 9 du même mois",
+        "explication": "L'enfant est baptisé deux jours après sa naissance.",
+        "cadre": [515, 62, 230, 50]
+      },
+      {
+        "mot": "Le parrain",
+        "passage": "abraam pise de montmeyran",
+        "actuel": "Abraam Pise, de Montmeyran",
+        "explication": "Un homme de Montmeyran, au prénom biblique. De tels prénoms sont fréquents chez les protestants, mais ne prouvent rien seuls.",
+        "cadre": [25, 108, 475, 48]
+      },
+      {
+        "mot": "La marraine",
+        "passage": "sara alouon",
+        "actuel": "Sara Alouon",
+        "explication": "Elle porte le nom d'Ève : sans doute une parente, l'acte ne dit pas laquelle.",
+        "cadre": [720, 100, 310, 55]
+      },
+      {
+        "mot": "Le curé",
+        "passage": "Signé : Sayn curé.",
+        "actuel": "Signé : Sayn, curé.",
+        "explication": "Seul le curé signe.",
+        "cadre": [340, 145, 250, 55]
+      }
+    ]
   },
   {
     "id": "deces-1695-jean-bouillane",
@@ -6337,7 +6561,45 @@
       "vue": 22,
       "page": "gauche",
       "lien": "https://archives.ladrome.fr/ark:/24626/bcd0r3fz4qj6/4b4ae529-88aa-47fb-9000-c9ed6d8208cf"
-    }
+    },
+    "image": { "fichier": "actes/1695-sepulture-jean-bouillane.webp", "largeur": 1050, "hauteur": 122 },
+    "page": {
+      "fichier": "actes/1695-page-la-baume.webp",
+      "largeur": 2576,
+      "hauteur": 1798,
+      "cadre": [264, 1275, 1050, 122]
+    },
+    "vignette": "vignettes/deces-1695-jean-bouillane.webp",
+    "mots": [
+      {
+        "mot": "Cinq jours plus tard",
+        "passage": "Le 16me dud. mois de Xbre",
+        "actuel": "Le 16 du même mois de décembre",
+        "explication": "L'acte suit, sur la même page, celui du baptême.",
+        "cadre": [20, 10, 320, 60]
+      },
+      {
+        "mot": "L'enfant",
+        "passage": "Jean bouillanne fils de hyues et de eue alouon",
+        "actuel": "Jean Bouillanne, fils d'Yves et d'Ève Alouon",
+        "explication": "Un autre fils recevra le même prénom en 1698, selon l'usage du temps.",
+        "cadre": [450, 28, 598, 48]
+      },
+      {
+        "mot": "Une semaine de vie",
+        "passage": "agé denviron 7 jours",
+        "actuel": "âgé d'environ 7 jours",
+        "explication": "Beaucoup d'enfants meurent alors dans leurs premiers jours.",
+        "cadre": [20, 65, 300, 45]
+      },
+      {
+        "mot": "Le curé",
+        "passage": "Signé : Sayn curé.",
+        "actuel": "Signé : Sayn, curé.",
+        "explication": "Le même curé qu'au baptême.",
+        "cadre": [325, 68, 185, 45]
+      }
+    ]
   },
   {
     "id": "bapteme-1698-jean-bouillane",
