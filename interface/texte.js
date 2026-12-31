@@ -28,6 +28,7 @@ const GENRES = { personne: 'p', lieu: 'l', document: 'd', lignee: 'b', vie: 'vie
  *   \t                                     grand espace, entre les colonnes d'un recensement
  */
 export const enrichi = t => ecrit(t)
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
   .replace(/\[\[(personne|lieu|document|lignee|vie|recit):([\w/-]+)\|([^\]]+)\]\]/g,
     (_, genre, id, mots) => `<a class="lien" href="#${GENRES[genre]}-${id}">${mots}</a>`)
   .replace(/~~([^~]+)~~/g, '<s>$1</s>')
@@ -35,7 +36,7 @@ export const enrichi = t => ecrit(t)
 
 /** Le même texte sans mise en forme : pour la recherche et les descriptions d'images. */
 export const brut = t => String(t ?? '')
-  .replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, '$1').replace(/~~/g, '').replace(/[\n\t]/g, ' ');
+  .replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, '$1').replace(/~~|\*\*/g, '').replace(/[\n\t]/g, ' ');
 
 /** Sans accents, sans majuscules, sans apostrophes : pour comparer deux textes. */
 export const nu = t => String(t ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')

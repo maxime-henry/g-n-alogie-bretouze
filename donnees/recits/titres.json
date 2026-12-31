@@ -144,11 +144,81 @@
         },
         {
           "type": "texte",
+          "texte": "**Plus haut : des Bouillane sans titre, et un lien avec Quint.** Aucun acte ne nomme encore les parents d'Yves. Mais des Bouillane vivent déjà entre Quint et La Baume. À La Bâtie-de-Baix, près de Plan-de-Baix, un Pierre Bouillane fait baptiser trois enfants au temple : Jeanne en 1639, Catherine en 1641 et Pierre en 1644. Le parrain du dernier est **David Bouillane, de Quint**. Personne n'y est dit noble."
+        },
+        {
+          "type": "piece",
+          "titre": "Un parrain venu de Quint",
+          "date": "20 mars 1644",
+          "nature": "epoque",
+          "textes": [
+            "Le Jour et an que dessus a esté batizé pierre filz de pierre boullane et pnté par david boulhane de quint et Lucresse drogue ses parain et marain et batizé par monsieur felix pasteur."
+          ],
+          "source": "Archives départementales de la Drôme, Plan-de-Baix, registre protestant 1638-1675, 5 Mi 212/R9, vue 9, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/m72lx4bqp1r0/071bf1c5-8ad6-4881-9780-5a5a1ed59fc7"
+        },
+        {
+          "type": "piece",
+          "titre": "Jeanne, fille de Pierre Bouillane",
+          "date": "17 avril 1639",
+          "nature": "epoque",
+          "textes": [
+            "Le dimenche dix sept apvril annee que dessus a esté pnté en bastesme Janne fille de pierre boulhane de La bastie de baix et la esté pour Jan drogue et Janne drogue ses parrain et marain et batisé par le sieur cherubin ministre du sainct evangile."
+          ],
+          "source": "Archives départementales de la Drôme, même registre, vue 5, page de droite",
+          "lien": "https://archives.ladrome.fr/ark:/24626/m72lx4bqp1r0/d55299e3-bd86-41b9-bcff-883c168dffc6"
+        },
+        {
+          "type": "piece",
+          "titre": "Catherine, fille de Pierre Bouillane",
+          "date": "décembre 1641",
+          "nature": "epoque",
+          "textes": [
+            "Le susd. Jour catherine fille de pre boullane de La bastie de baix a esté pntee en baptesme par Jean charfilz son oncle et catherine charfilz dud. plain de baix."
+          ],
+          "source": "Archives départementales de la Drôme, même registre, vue 7, page de gauche",
+          "lien": "https://archives.ladrome.fr/ark:/24626/m72lx4bqp1r0/bfeb6b88-37a9-4d89-98c9-a31d57f6eecf"
+        },
+        {
+          "type": "texte",
+          "texte": "Au Chaffal, sur le plateau, Jacques Bollane est laboureur en 1657 et en 1662, fils d'un Pierre déjà mort, et un Mathieu Bolhane y est berger en 1644 (actes du notaire Prompsal, de Châteaudouble, transcrits par Michel Chovet et publiés par les Archives de la Drôme, « Quelques actes de notaires de la Raye », tomes 6 et 7). Pierre, Jacques et Mathieu sont aussi des prénoms des Bouillane de La Baume. C'est une **piste**, pas une parenté."
+        },
+        {
+          "type": "texte",
+          "texte": "**Une piste pour les parents d'Ève.** En 1647, chez le notaire de La Baume, Jean Allouan, boulanger, probablement d'Eurre, épouse Claude Baraqua, de La Baume. Le mariage est promis « en l'église chrétienne et réformée ». La mère de la mariée semble s'appeler Ève Chenebier. [[personne:eve-allouon|Ève Allouon]] pourrait être leur fille, avec le prénom de sa grand-mère : même nom rare, même village, bonnes dates. Aucun acte lu ne le dit."
+        },
+        {
+          "type": "piece",
+          "titre": "Le contrat de Jean Allouan et de Claude Baraqua",
+          "date": "29 septembre 1647",
+          "nature": "epoque",
+          "textes": [
+            "Mariage faict et passé entre me Jean allouan boulangier filz de mre Jean allouan du lieu [deurre] dune part Et Claude baraqua filhe de pierre baraqua et de [Eue] chenebier de la baulme corne dautre [ptie].",
+            "Au nom de dieu soit faict amen Et a tous soit notoire que Lan mil six cents quarante sept et le vingt neufe Jour du mois de Septembre avant midy pardevant moy nore royal hereditaire soubzne Et pnts les tesms soubz nommes Se sont personellemt establis me Jean allouan boulangier filz de me Jean allouan du Lieu [deurre] dune partie lesquelles parties de leur bon gre ont faict et font les pactes et conventions de mariage en [ce que] sensuyvent",
+            "Procedant en ce Scavoir ledit allouan espoux de ladvis et conseil dud. me Jean allouan son pere de pierre et david allouan ses freres de daniel gaspard et david [fetier] ses beaux freres de gabriel ezechiel et guilhe chenebier ses cousins et lad. claude baraqua espouze procedant de ladvis dud. pierre baraqua son pere de [Eue] chenebier sa mere de me daniel et [simon] conte ses cousins de Abel baraqua son oncle et de plusieurs leurs autres parans et amis [icy] pnts et ce pnt mariage traictans [Lesquelz] ont promis soy prendre respectivemt et espouser lung laultre tous deux ensemble en lesglize Chrestienne et refformee a la premiere et [simple] requion lung de laultre [moyennant] quil ny advienne empeschemt au contraire que dieu ne veuille",
+            "Et parce que de toute [encieneté] la coustume est observee comme est encore de constituer dotte et verchiere aux femmes et filhes afin que leurs maris puissent plus facillemt supporter les charges de mariage a ceste cause cest personellemt estably led. pierre baraqua pere de lad. espouze qui de gré a donné et constitué en dotte et verchiere a lad. claude baraqua sa filhe et pour elle aud. allouan son espoux La somme de cent livres tz [mots peu lisibles] huict [linceulz] toille de maison bons et recepvables [et] trois brebis lachieres bonnes et recepvables que guilhe faure dict [gourgourel] tien a bon et loyal miscroix comme resulte de lacte sur ce receu par moy nore des an et Jour y contenus",
+            "Lesquelles led. espoux poura retirer avec le cruys dicelles au terme porté par led. acte lequel led. baraqua sera tenu balher et [delivrer] aud. espoux [soustenu et maintenu] bon deub et [debt] solvable encor luy donne deux nappes bonnes et recepvables et une oulle fer tenant denviron dix escullees et deux paires courtines [mots peu lisibles] frangees aussy bonnes et recepvables Et ce pour tous droitz paternels et maternels que lad. claude baraqua pourroit avoir demander et prethandre sur les biens et heritaige de ses pere et mere lesquelz au moyen de ce elle a quitté et quitte avec promesse de ny fe Jamais aulcune demande ne recherche payable tout ce que dessus scavoir largent en deux payes esgalles de cinquante livres la chune et commensera fe la premiere paye avec les meubles le Jour et feste de Saint Simond [et Jude] prochain venant et laultre paye a [mesme] Jour et feste de saint Simond apres suyvant a peyne de tous despans",
+            "Item lesd. espoux se sont donné lung a laultre de survie et augment au survivant deux scavoir led. espoux a lad. espouze [survivant] apres luy la somme de trente livres et au contraire lad. espouze a sond. espoux quinze livres qui seront payables par les hers du premier mourant au survivant deux [dans] ung [an] apres le deces led. espoux donne [encor] a sad. espouze pr Joyaux une robbe drap ou sarge de bouticque et de couleur a dire de parans et amis de laquelle elle sera vestue le Jour de leurs espouzalisses",
+            "Aussy led. espoux donne a sad. espouze Sa vie vestire et entretien sur tous et chungs ses biens vivant [viduellemt et honestemt] faisant les œuvres de ses [mots peu lisibles] de son pouvoir et delaissant son dot sur son heritaige lequel dot led. espoux sera tenu de recognoistre a sad. espouze sur tous et chungs ses biens pnts et advenir et sur chune [partie] diceux pour en cas de restituon luy estre randu et restitué a la forme du droit comme de pnt Il les luy recognoist situe et Incorpore sur tous sesd. biens pnts et advenir lesquelz Il confesse tenir soubz clause de constitut et de precaire",
+            "Et parce que led. pnt mariage est agreable aud. me Jean allouan de gre a donné a sond. filz ung coffre bois de noyer ung chalict [mot peu lisible] et ung [tonneau] le tout bon et recepvable quil promet de luy balher le Jour de [ses] espouzalisses Item Abel baraqua oncle de lad. espouze de gre luy a donné une brebis laciere portant ou [nonant] bonne et recepvable quil confesse avoir heu et receu et contant quitte avec pact de [nen] demander",
+            "Establis aussy Jean chenebier oncle de lad. espouze [magne] chenebier femme de me durand conte marie chessiere sa marrine phelippe chenebier sa tante Anne baraqua sa cousine et noel [Richaud] son cousin lesquelz de gre ont donné a lad. espouze Scavoir lesd. Jean chenebier marie chessiere [magne] chenebier Anne baraqua et [Richaud] le chung une nappe et lad. phelippe ung linceul toille le tout bon et recepvable que lesd. espoux confesse le tout avoir heu et receu et contant les en quitte avec pact de rien demander",
+            "Et ainsy que dessus est escript et contenu lesd. parties lont promis et Juré tenir et observer a peyne de tous despans domages et Interestz et par leurs [sermens] respectivemt prestés ont soubmis et obligé tous et chungs leurs biens pnts et advenir aux cours royalles dalphes de crest chabeul saint marcellin leurs ordres [et autres] Renoncant a tous droitz a ce contraires faict et recité au mandemt dud. la baulme en la bourgade [des mots peu lisibles] dans la maison dud. [Abel] baraqua en pnce de me daniel et [simon] conte et des susnommes tesms appelles Signes les sachant escripre [renvoi peu lisible]",
+            "Signé : [Gorce], Baraqua, S Conte, D Gaspard, M Baraqua, Et moy nore soubzne Berengier nore."
+          ],
+          "source": "Archives départementales de la Drôme, notaire Berengier, La Baume-Cornillane, 2 E 7907, vues 59 à 61",
+          "lien": "https://archives.ladrome.fr/ark:/24626/8fs3p1v0nw2x/aad96fc5-03d6-4d8e-a3c6-3b77ac3965c5"
+        },
+        {
+          "type": "texte",
+          "texte": "**Nos doutes.**\n\n1. « Noble » ne tient qu'à deux actes d'un seul curé, en 1713.\n2. L'Yves emprunteur de 1691 est **probablement** le père de Pierre : l'acte ne nomme pas sa femme.\n3. Que Jean Pierre, baptisé en 1723, soit le père de Marie n'est pas prouvé.\n4. Les parents d'Yves et d'Ève sont inconnus.\n5. Tous les Bouillane n'étaient pas nobles : porter le nom ne suffit pas."
+        },
+        {
+          "type": "texte",
           "texte": "**Probable** : que Pierre soit le grand-père de [[personne:marie-bouillanne-1760|Marie Bouillanne]], par [[personne:jean-pierre-de-boulliane|Jean Pierre]]."
         },
         {
           "type": "texte",
-          "texte": "**Pas établi** : que cette branche de La Baume descende des Bouillane de Quint, et que l'arrêt de 1745 l'ait touchée. Pierre vit à La Baume dès 1713, bien avant l'arrêt."
+          "texte": "**Pas établi** : que cette branche de La Baume descende des Bouillane nobles de Quint, et que l'arrêt de 1745 l'ait touchée. Pierre naît à La Baume en 1691, bien avant l'arrêt."
         },
         { "type": "renvoi", "recit": "pasteurs/bouilliane-1713", "texte": "Lire : les parents probables" }
       ]
